@@ -15591,6 +15591,60 @@
     "Why you're the same age,",
     "just broker"
    ]
+  },
+  "ep_v56da5e_p3/STRANGER-AT-THE-DELI-RISKS-400K": {
+   "plan": "ep_v56da5e_p3",
+   "source": "v56da5e.mp4",
+   "brand": "KT_SINGER",
+   "tries": 1,
+   "why": [
+    "FAIL 02_STRANGER-AT-THE-DELI-RISKS-400K_138s.mp4: ends off the planned words: plan ends 'feel terrible about that', clip ends '400 000 i feel terrible abo'"
+   ],
+   "slug": "STRANGER-AT-THE-DELI-RISKS-400K",
+   "in": 3104.0,
+   "out": 3247.5,
+   "start_words": "I said to him hey",
+   "end_words": "feel terrible about that",
+   "hook": [
+    "Why you never turn down",
+    "a $400,000 offer"
+   ]
+  },
+  "ep_v700gbc_p2/A-FELON-NOW-CLEARS-100K-A-MONTH": {
+   "plan": "ep_v700gbc_p2",
+   "source": "v700gbc.mp4",
+   "brand": "KT_COMEBACK",
+   "tries": 1,
+   "why": [
+    "drop KT_COMEBACK/A-FELON-NOW-CLEARS-100K-A-MONTH: hook - 781px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "A-FELON-NOW-CLEARS-100K-A-MONTH",
+   "in": 319.0,
+   "out": 392.0,
+   "start_words": "One fellow lives in Florida",
+   "end_words": "but it's also time freedom",
+   "hook": [
+    "Your past can't stop",
+    "$100,000 months from prison"
+   ]
+  },
+  "ep_v700gbc_p2/WHY-YOU-CANT-MAKE-A-PIG-SING": {
+   "plan": "ep_v700gbc_p2",
+   "source": "v700gbc.mp4",
+   "brand": "KT_COMEBACK",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "WHY-YOU-CANT-MAKE-A-PIG-SING",
+   "in": 2023.0,
+   "out": 2075.0,
+   "start_words": "I think the number one",
+   "end_words": "find a need and fill it",
+   "hook": [
+    "Why you keep trying",
+    "to make a pig sing"
+   ]
   }
  },
  "attempts": {
