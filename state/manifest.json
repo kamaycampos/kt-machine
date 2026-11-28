@@ -20352,14 +20352,29 @@
    "hook": "Why you fear failure Edison had 10,000 of them",
    "bytes": 27664092,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-11-28T18:22",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgTcpvRPxKy/",
+    "youtube": "https://youtube.com/shorts/I8nz_rbW1U0"
+   },
+   "caption_at_post": "Kevin Trudeau says John D. Rockefeller, worth an estimated $700 billion in today's money, put it simply: \"In every adversity are the seeds of a greater benefit. You have to find them.\"\n\nThomas Edison failed to build the light bulb 10,000 times. Asked how that felt, his answer was: \"I didn't fail 10,000 times. I successfully found 10,000 ways it didn't work.\"\n\nThat is the millionaire mindset Kevin Trudeau teaches: every failure is information, not a verdict. Comment \"BRAIN\" and I will send you the free training on how to think like this on purpose.\n\n#kevintrudeau #mindset #success #rockefeller #edison #millionairemindset",
+   "posted_at": "2026-11-28T18:37",
+   "tt_copy": "2026-11-28T23:37",
+   "tiktok_at": "2026-11-28T23:37"
   },
   {
    "file": "KT_SINGER/01_HE-MEMORIZED-1500-STOCK-SYMBOLS_82s.mp4",
