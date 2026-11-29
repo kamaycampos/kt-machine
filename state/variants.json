@@ -6219,5 +6219,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_HEIRLOOM__ANCESTORS-BAG-OF-GOLD-FEAR": {
+  "clip": "KT_HEIRLOOM/01_ANCESTORS-BAG-OF-GOLD-FEAR_107s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_HEIRLOOM__ANCESTORS-BAG-OF-GOLD-FEAR__V1.mp4",
+    "hook": [
+     "The gold brought him",
+     "only fear"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HEIRLOOM__ANCESTORS-BAG-OF-GOLD-FEAR__V2.mp4",
+    "hook": [
+     "Your DNA is the",
+     "real villain"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HEIRLOOM__ANCESTORS-BAG-OF-GOLD-FEAR__V3.mp4",
+    "hook": [
+     "Feared money, then",
+     "finally felt safe"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HEIRLOOM__ANCESTORS-BAG-OF-GOLD-FEAR__V4.mp4",
+    "hook": [
+     "Why you secretly",
+     "sabotage your money"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HEIRLOOM__ANCESTORS-BAG-OF-GOLD-FEAR__V5.mp4",
+    "hook": [
+     "Your ancestor's fear",
+     "still costs you"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HEIRLOOM__ANCESTORS-BAG-OF-GOLD-FEAR__V6.mp4",
+    "hook": [
+     "Kevin Trudeau on",
+     "your money fear"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HEIRLOOM__ANCESTORS-BAG-OF-GOLD-FEAR__V7.mp4",
+    "hook": [
+     "A stranger's gold",
+     "still haunts you"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }
