@@ -1,0 +1,48 @@
+{
+  "source": "v6x6fvg.mp4",
+  "brand": "AR_RECRUITEDR4",
+  "test": false,
+  "note": "29 Nov 2026 - 'Kevin Trudeau Classified - File 1 | Recruited At 6: Inside A Real Secret Society' (Rumble v6x6fvg). Awakened Rise weekly agent. SECOND CHANCE re-cut per AR_PLANNING.md 2c, both tries 1 (first re-cut) with WHY 'no clip came out of the render'. ALEX-JONES-FILMED-THE-REAL-MEETING: the old clip (243-303s) opened and spent most of its runtime on Kevin describing footage Alex Jones filmed at Bohemian Grove/Bilderberg - almost certainly the exact passage the show illustrates with that archival footage as a cutaway, which is why nothing came out of the face-on-camera render step. Moved to a different sentence in the same secret-societies arc (313-360s) where Kevin is talking straight to camera about the Brotherhood itself, never describing footage - same teaching, renamed slug since the content is no longer about Alex Jones's camera. HIS-UNCLE-WAS-A-JEDI-MASTER: the old out (467.0) landed on 'I want you to do this' - a dangling setup, not a payoff; 'this' was never said. Extended the end to the next cue (491.0), which actually names the exercise and closes the loop ('do that for 10 minutes every day... I'll see you in two weeks').",
+  "clips": [
+    {
+      "slug": "THE-BROTHERHOOD-RUNS-THE-WORLD",
+      "retry_of": "ar_v6x6fvg/ALEX-JONES-FILMED-THE-REAL-MEETING",
+      "in": 313.0,
+      "out": 360.0,
+      "start_words": "But there are other secret",
+      "end_words": "principles of those organizations",
+      "hook": ["Not politicians.", "A shadow government controls you."],
+      "trial_hooks": [
+        ["Top of the food chain.", "Not your guess."],
+        ["The Brotherhood.", "Above every government."],
+        ["Politicians don't run this.", "Something else does."],
+        ["Miss this,", "and you're still asleep."],
+        ["Kevin named them.", "The real rulers."],
+        ["Stop trusting the politicians.", "They're not in charge."],
+        ["Shadow government.", "Running the whole world."]
+      ],
+      "send": "A friend who swears they stay informed by watching the news - unease, because none of it ever names who's actually steering.",
+      "caption": "You've been told the politicians run things. They don't.\n\nKevin calls it the Brotherhood - a shadow organization, not a building you can point to, not a party you can vote out. Just people trained for generations to use abilities most of us never develop, placed quietly above the people we're told are in charge.\n\nSome of what they do, he says, is humanitarian. Some of it isn't. Either way, it was never up for a vote.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#brotherhood #shadowgovernment #secretsociety #awakening #disclosure #kevintrudeau"
+    },
+    {
+      "slug": "HIS-UNCLE-WAS-A-JEDI-MASTER",
+      "retry_of": "ar_v6x6fvg/HIS-UNCLE-WAS-A-JEDI-MASTER",
+      "in": 423.0,
+      "out": 491.0,
+      "start_words": "So in the Brotherhood",
+      "end_words": "for the next lesson",
+      "hook": ["Real Jedi training.", "Not the movies."],
+      "trial_hooks": [
+        ["Ten minutes a day.", "That's all it took."],
+        ["The Brotherhood assigned him", "a sponsor."],
+        ["Not family.", "A trained liaison."],
+        ["Miss this,", "and the training stays hidden."],
+        ["Like Star Wars' Jedi.", "He says it's real."],
+        ["Learn to move energy.", "That was lesson one."],
+        ["He trained his mind", "like a Jedi apprentice."]
+      ],
+      "send": "A friend who thinks they already have every spiritual teaching figured out - curiosity, because this isn't the kind of training books describe.",
+      "caption": "Every member of the Brotherhood got assigned a sponsor. They called him an uncle - no relation, just the person who trained you.\n\nKevin says his uncle would meet him at a coffee shop, sometimes a park bench, and hand him an exercise: watch that tree, move this energy, change your focus. Practice ten minutes a day, then come back in two weeks for the next lesson. He compares it to a Jedi Knight training under a master - not for a movie, for real life.\n\nComment RISE and I'll send you what the exercises actually were.\n\n#brotherhood #esoteric #mindtraining #awakening #consciousness #kevintrudeau"
+    }
+  ]
+}
