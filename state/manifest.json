@@ -20439,7 +20439,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202611291632146A2077D8760239A0D1E0'}}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media3",
    "cover": true,
@@ -20455,10 +20455,10 @@
    },
    "caption_at_post": "Kevin Trudeau says a man with ADD once called him flunking calculus, convinced he just could not concentrate. He had a test the next day and 20 equations he could not hold in his head.\n\nHe learned one memory technique from lesson seven of Kevin's course, studied one night, and scored 100%. The teacher was so sure he cheated that she made him retake the exam in the principal's office. His only problem: he could not forget the equations even if he tried.\n\nComment \"BRAIN\" and I will send you the free training behind the technique he used.\n\n#kevintrudeau #memory #studytips #focus #success #mindset",
    "posted_at": "2026-11-29T09:14",
-   "tt_copy": "2026-11-29T16:32",
-   "tiktok_retry": true,
+   "tt_copy": "2026-11-29T18:33",
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-29T18:32"
+   "tiktok_at": "2026-11-29T18:33",
+   "tiktok_tries": 1
   },
   {
    "file": "AR_RECRUITEDR4/01_HIS-UNCLE-WAS-A-JEDI-MASTER_67s.mp4",
