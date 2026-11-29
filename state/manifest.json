@@ -20407,7 +20407,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261129191248974F448D1614CFA98D00'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261129211254252EE434FEF669B1D5E6'}}"
    },
    "media_tag": "media3",
    "cover": true,
@@ -20423,10 +20423,10 @@
    },
    "caption_at_post": "Kevin Trudeau says one of his memory course students called into a radio show and told this story: he had memorized all 1,500 New York Stock Exchange ticker symbols before a job interview against over 100 other applicants.\n\nHe got the job. Then three promotions. His own words after: \"Everybody thinks I am smart. I am not sure if I am - I just appear to be a genius.\"\n\nComment \"BRAIN\" and I will send you the free training behind the memory technique he used, no course required.\n\n#kevintrudeau #memory #jobinterview #success #mindset #wealth",
    "posted_at": "2026-11-29T07:48",
-   "tt_copy": "2026-11-29T19:12",
+   "tt_copy": "2026-11-29T21:12",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-29T21:12"
+   "tiktok_wait_until": "2026-11-29T23:12"
   },
   {
    "file": "KT_CALCULUS/01_HE-SCORED-100-TEACHER-ACCUSED-HIM_53s.mp4",
