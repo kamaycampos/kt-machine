@@ -6151,5 +6151,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_HIPPOCAMPUSR3__100-MILLION-DOLLAR-BRAIN": {
+  "clip": "KT_HIPPOCAMPUSR3/02_100-MILLION-DOLLAR-BRAIN_70s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOCAMPUSR3__100-MILLION-DOLLAR-BRAIN__V1.mp4",
+    "hook": [
+     "100 million dollars,",
+     "100% bigger brain"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOCAMPUSR3__100-MILLION-DOLLAR-BRAIN__V2.mp4",
+    "hook": [
+     "Your small hippocampus",
+     "keeps you broke"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOCAMPUSR3__100-MILLION-DOLLAR-BRAIN__V3.mp4",
+    "hook": [
+     "Same brain region,",
+     "opposite size entirely"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOCAMPUSR3__100-MILLION-DOLLAR-BRAIN__V4.mp4",
+    "hook": [
+     "Smart brains manifest,",
+     "broke brains just hope"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOCAMPUSR3__100-MILLION-DOLLAR-BRAIN__V5.mp4",
+    "hook": [
+     "$100 million earners",
+     "have bigger brains"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOCAMPUSR3__100-MILLION-DOLLAR-BRAIN__V6.mp4",
+    "hook": [
+     "Kevin Trudeau's brain",
+     "research on millionaires"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOCAMPUSR3__100-MILLION-DOLLAR-BRAIN__V7.mp4",
+    "hook": [
+     "Rich people's brains,",
+     "scientifically, are different"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }
