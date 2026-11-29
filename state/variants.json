@@ -6089,5 +6089,67 @@
    }
   ],
   "posted": "2026-11-29T02:16"
+ },
+ "AR_RECRUITEDR4__HIS-UNCLE-WAS-A-JEDI-MASTER": {
+  "clip": "AR_RECRUITEDR4/01_HIS-UNCLE-WAS-A-JEDI-MASTER_67s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__AR_RECRUITEDR4__HIS-UNCLE-WAS-A-JEDI-MASTER__V1.mp4",
+    "hook": [
+     "Ten minutes a day.",
+     "That's all it took."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECRUITEDR4__HIS-UNCLE-WAS-A-JEDI-MASTER__V2.mp4",
+    "hook": [
+     "The Brotherhood assigned him",
+     "a sponsor."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECRUITEDR4__HIS-UNCLE-WAS-A-JEDI-MASTER__V3.mp4",
+    "hook": [
+     "Not family.",
+     "A trained liaison."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECRUITEDR4__HIS-UNCLE-WAS-A-JEDI-MASTER__V4.mp4",
+    "hook": [
+     "Miss this,",
+     "and the training stays hidden."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECRUITEDR4__HIS-UNCLE-WAS-A-JEDI-MASTER__V5.mp4",
+    "hook": [
+     "Like Star Wars' Jedi.",
+     "He says it's real."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECRUITEDR4__HIS-UNCLE-WAS-A-JEDI-MASTER__V6.mp4",
+    "hook": [
+     "Learn to move energy.",
+     "That was lesson one."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECRUITEDR4__HIS-UNCLE-WAS-A-JEDI-MASTER__V7.mp4",
+    "hook": [
+     "He trained his mind",
+     "like a Jedi apprentice."
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }

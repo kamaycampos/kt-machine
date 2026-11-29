@@ -15681,6 +15681,24 @@
     "Your guru never manifested",
     "$25 billion like this"
    ]
+  },
+  "ar_v6x6fvg_r4/THE-BROTHERHOOD-RUNS-THE-WORLD": {
+   "plan": "ar_v6x6fvg_r4",
+   "source": "v6x6fvg.mp4",
+   "brand": "AR_RECRUITEDR4",
+   "tries": 2,
+   "why": [
+    "drop AR_RECRUITEDR4/THE-BROTHERHOOD-RUNS-THE-WORLD: hook - 1026px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THE-BROTHERHOOD-RUNS-THE-WORLD",
+   "in": 313.0,
+   "out": 360.0,
+   "start_words": "But there are other secret",
+   "end_words": "principles of those organizations",
+   "hook": [
+    "Not politicians.",
+    "A shadow government controls you."
+   ]
   }
  },
  "attempts": {
