@@ -433,7 +433,7 @@
    "error": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
-   "at": "2026-11-29T18:25:16.490195+00:00",
+   "at": "2026-11-29T18:27:27.327608+00:00",
    "platform": "instagram",
    "comment": "17957905107039105",
    "error": "An unknown error has occurred."
@@ -506,6 +506,6 @@
  },
  "tries": {
   "18363785929247473": 3,
-  "17957905107039105": 1
+  "17957905107039105": 2
  }
 }
