@@ -15645,6 +15645,42 @@
     "Why you keep trying",
     "to make a pig sing"
    ]
+  },
+  "ep_v4vdcy0_p8/92-AND-STILL-WORKS-IN-THE-EMPIRE-STATE": {
+   "plan": "ep_v4vdcy0_p8",
+   "source": "v4vdcy0.mp4",
+   "brand": "KT_EMPIRESTATE",
+   "tries": 1,
+   "why": [
+    "drop KT_EMPIRESTATE/92-AND-STILL-WORKS-IN-THE-EMPIRE-STATE: hook - 803px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "92-AND-STILL-WORKS-IN-THE-EMPIRE-STATE",
+   "in": 953.0,
+   "out": 1011.5,
+   "start_words": "There's a fellow there who's",
+   "end_words": "an iconic building like that",
+   "hook": [
+    "Why you should never retire",
+    "a 92-year-old still works"
+   ]
+  },
+  "ep_v4xs1cn_p7/YOUR-GURU-NEVER-MANIFESTED-A-DIME": {
+   "plan": "ep_v4xs1cn_p7",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_PROVEIT",
+   "tries": 1,
+   "why": [
+    "drop KT_PROVEIT/YOUR-GURU-NEVER-MANIFESTED-A-DIME: hook - 782px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "YOUR-GURU-NEVER-MANIFESTED-A-DIME",
+   "in": 171.0,
+   "out": 223.0,
+   "start_words": "A lot of these people",
+   "end_words": "Stop calling me and help me",
+   "hook": [
+    "Your guru never manifested",
+    "$25 billion like this"
+   ]
   }
  },
  "attempts": {
@@ -15748,7 +15784,7 @@
   "ep_v6c74p7_p3": 2,
   "ar_v5cpz6r_r2": 2,
   "ep_v6w8h8e_p2": 2,
-  "ep_v4vdcy0_p8": 1,
-  "ep_v4xs1cn_p7": 1
+  "ep_v4vdcy0_p8": 2,
+  "ep_v4xs1cn_p7": 2
  }
 }
