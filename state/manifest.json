@@ -20345,7 +20345,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202611290055260469CE0D4848907635AA'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261129025554234590D182F7E07C4FAB'}}"
    },
    "media_tag": "media3",
    "cover": true,
@@ -20361,10 +20361,10 @@
    },
    "caption_at_post": "Kevin Trudeau says most people aren't dreamers. They're wishful thinkers, and there's a real difference.\n\nA dream that only exists as a feeling in your head isn't a dream yet, he says. It becomes real the moment it's specific: a number, a date, a result you could write down and hand to someone else.\n\nKevin Trudeau's test: can you quantify it? Can you measure it? Have you actually written it down? If not, you don't have a goal. You have a wish floating in the air, and wishes alone don't build anything.\n\nHave you ever actually written your biggest goal down, in specific numbers?\n\n#kevintrudeau #yourwishisyourcommand #manifestation #goalsetting #mindset #successmindset",
    "posted_at": "2026-11-28T17:37",
-   "tt_copy": "2026-11-29T00:55",
+   "tt_copy": "2026-11-29T02:55",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-11-29T02:55"
+   "tiktok_wait_until": "2026-11-29T04:55"
   },
   {
    "file": "KT_COMEBACK/01_WHY-YOU-SHOULD-FEAR-FAILURE-LESS_60s.mp4",
