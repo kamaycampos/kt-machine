@@ -20402,14 +20402,31 @@
    "hook": "Why you should memorize 1,500 stock symbols",
    "bytes": 23032896,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '2026112912483743C9399DCDFF8A8880FF'}}"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-11-29T07:43",
    "cta_keyword": "BRAIN",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgU3MOMhf6F/",
+    "youtube": "https://youtube.com/shorts/udYTxXwz2i0"
+   },
+   "caption_at_post": "Kevin Trudeau says one of his memory course students called into a radio show and told this story: he had memorized all 1,500 New York Stock Exchange ticker symbols before a job interview against over 100 other applicants.\n\nHe got the job. Then three promotions. His own words after: \"Everybody thinks I am smart. I am not sure if I am - I just appear to be a genius.\"\n\nComment \"BRAIN\" and I will send you the free training behind the memory technique he used, no course required.\n\n#kevintrudeau #memory #jobinterview #success #mindset #wealth",
+   "posted_at": "2026-11-29T07:48",
+   "tt_copy": "2026-11-29T12:48",
+   "tiktok_retry": true,
+   "tiktok_resend": true,
+   "tiktok_wait_until": "2026-11-29T14:48"
   },
   {
    "file": "KT_CALCULUS/01_HE-SCORED-100-TEACHER-ACCUSED-HIM_53s.mp4",
