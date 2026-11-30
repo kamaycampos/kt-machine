@@ -1204,6 +1204,7 @@ def _ffmpeg():
         return None
 
 
+ENDCARD_SECS = 3.5   # factory/endcard.py SECS: the free-ebook card closing a carded WB clip
 TT_COPIES = set()   # clip files whose TikTok copy went into the `tiktok` release this run
 
 
@@ -1265,6 +1266,17 @@ def tiktok_cover_first(path, public_url, clip):
         else:
             graph = f"[0:v]{vbase}[v];[0:a]{abase}[a]"
             ins = ["-i", path]
+        # THE EBOOK END CARD STAYS OFF TIKTOK (30 Nov 2026): it is the last ENDCARD_SECS of a carded clip
+        # (factory/endcard.py) and shows the book's cover; the TikTok copy ends right before it.
+        cut = []
+        if (clip or {}).get("endcard"):
+            pr = subprocess.run([ff, "-hide_banner", "-i", path], capture_output=True, text=True)
+            mm = re.search(r"Duration: (\d+):(\d+):([\d.]+)", pr.stderr or "")
+            if not mm:
+                sys.stderr.write("tiktok: carded clip but its length is unknown - not sent\n")
+                raise RuntimeError("endcard length unknown")
+            d0 = int(mm[1]) * 3600 + int(mm[2]) * 60 + float(mm[3])
+            cut = ["-t", f"{d0 - ENDCARD_SECS - 0.05 + (2 / 30.0 if cover else 0):.3f}"]
         r = subprocess.run([ff, "-y", "-loglevel", "error", *ins,
                             "-filter_complex", graph, "-map", "[v]", "-map", "[a]", "-r", "30", "-fps_mode", "cfr",
                             "-c:v", "libx264", "-profile:v", "high", "-level:v", "4.1", "-preset", "medium",
@@ -1273,7 +1285,7 @@ def tiktok_cover_first(path, public_url, clip):
                             "-pix_fmt", "yuv420p",
                             "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                             "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-ac", "2",
-                            "-movflags", "+faststart", "-shortest", out],
+                            "-movflags", "+faststart", "-shortest", *cut, out],
                            capture_output=True, text=True, timeout=1500)
         if r.returncode or not os.path.exists(out) or os.path.getsize(out) < 0.15 * os.path.getsize(path):
             sys.stderr.write(f"tiktok: safe copy NOT made ({(r.stderr or '')[-160:]}) - the clip goes as it is\n")
@@ -1307,6 +1319,9 @@ def tiktok_cover_first(path, public_url, clip):
 
 def tiktok(path, caption, public_url, clip=None):
     path = tiktok_cover_first(path, public_url, clip)
+    if (clip or {}).get("endcard") and not os.path.basename(str(path)).startswith("tt_"):
+        # the cut copy failed: the original still ends on the ebook card - never send that to TikTok
+        return "not for TikTok - the end card could not be cut off (copy failed)"
     (key, secret, refresh), missing = _cfg(
         "TT_CLIENT_KEY", "TT_CLIENT_SECRET", "TT_REFRESH_TOKEN",
         brand=brand_of(clip))
