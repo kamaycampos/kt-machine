@@ -1,0 +1,27 @@
+{
+ "source": "v5gwj11.mp4",
+ "brand": "KT_HEARSAY",
+ "test": false,
+ "note": "30 Nov 2026 - third pass of 'Tips & Tricks to Improve the Quality of Your Life | The Kevin Trudeau Show | Ep. 52' (Rumble v5gwj11). Same-day refill run, queue at 0. The feng shui/AI-book/self-image/heirloom/Mark Cuban stretch is a word-for-word duplicate of ep_v5hfvrp (KT_LANTERN/KT_LANTERNR2) and is skipped again. One new, clean, self-contained arc survived a full re-read: the restaurant story about trusting your own judgment over secondhand opinions - not evaluated in ep_v5gwj11_p2's note and does not overlap its two used stretches (2515-2671s, 2806-2853s). The rest of the episode (FTC/legal pitch, GIN event close) stays skipped.",
+ "clips": [
+  {
+   "slug": "THREE-BAD-REVIEWS-HE-WENT-ANYWAY",
+   "in": 1505.2,
+   "out": 1573.2,
+   "start_words": "Wouldn't it be better if",
+   "end_words": "forget what other people say",
+   "hook": ["Why you should never", "trust other people's opinions"],
+   "trial_hooks": [
+    ["3 people said no.", "You'd have believed them"],
+    ["Your biggest problem", "is other people's opinions"],
+    ["3 bad reviews.", "Would you still go?"],
+    ["You let strangers", "make your decisions"],
+    ["This is why Kevin", "ignored 3 warnings"],
+    ["The Kevin Trudeau rule", "for ignoring your critics"],
+    ["The worst meal ever.", "Would you order it again?"]
+   ],
+   "send": "A person about to skip a restaurant, a job or an opportunity over one bad review sends this in anger at letting strangers decide for them.",
+   "caption": "Kevin Trudeau says three people warned him off a fancy restaurant in California before he'd even made a reservation. He went anyway, with his friend John Denny.\n\nThe meal turned out to be one of the worst they'd ever had. Kevin still says going was the right call - not because the meal was good, but because he found out himself instead of borrowing someone else's opinion as his own.\n\nMost people build their whole life out of opinions they never tested: a job they didn't apply for, a city they never visited, a method they never tried, all ruled out because somebody else said so.\n\nComment BRAIN and I'll send you more on thinking for yourself.\n\n#kevintrudeau #mindset #selfimage #moneymindset #criticalthinking #wealthmindset"
+  }
+ ]
+}
