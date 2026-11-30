@@ -15699,6 +15699,24 @@
     "Not politicians.",
     "A shadow government controls you."
    ]
+  },
+  "ep_v5gwj11_p3/THREE-BAD-REVIEWS-HE-WENT-ANYWAY": {
+   "plan": "ep_v5gwj11_p3",
+   "source": "v5gwj11.mp4",
+   "brand": "KT_HEARSAY",
+   "tries": 1,
+   "why": [
+    "drop KT_HEARSAY/THREE-BAD-REVIEWS-HE-WENT-ANYWAY: hook - 822px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "THREE-BAD-REVIEWS-HE-WENT-ANYWAY",
+   "in": 1505.2,
+   "out": 1573.2,
+   "start_words": "Wouldn't it be better if",
+   "end_words": "forget what other people say",
+   "hook": [
+    "Why you should never",
+    "trust other people's opinions"
+   ]
   }
  },
  "attempts": {
@@ -15804,6 +15822,6 @@
   "ep_v6w8h8e_p2": 2,
   "ep_v4vdcy0_p8": 2,
   "ep_v4xs1cn_p7": 2,
-  "ep_v5gwj11_p3": 1
+  "ep_v5gwj11_p3": 2
  }
 }
