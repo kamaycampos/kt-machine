@@ -5777,7 +5777,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18082680689724852"
+    "id": "18082680689724852",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_OPTICSR2__THEY-STAGED-HIS-OWN-RAID__V2.mp4",
@@ -5787,7 +5791,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18101437682655327"
+    "id": "18101437682655327",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_OPTICSR2__THEY-STAGED-HIS-OWN-RAID__V3.mp4",
@@ -5797,7 +5805,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18118223810159039"
+    "id": "18118223810159039",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_OPTICSR2__THEY-STAGED-HIS-OWN-RAID__V4.mp4",
@@ -5807,7 +5819,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18083798687399723"
+    "id": "18083798687399723",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_OPTICSR2__THEY-STAGED-HIS-OWN-RAID__V5.mp4",
@@ -5817,7 +5833,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17928988209442970"
+    "id": "17928988209442970",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_OPTICSR2__THEY-STAGED-HIS-OWN-RAID__V6.mp4",
@@ -5827,7 +5847,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18068841875631925"
+    "id": "18068841875631925",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_OPTICSR2__THEY-STAGED-HIS-OWN-RAID__V7.mp4",
@@ -5837,10 +5861,50 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18121622057008833"
+    "id": "18121622057008833",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-11-28T05:13"
+  "posted": "2026-11-28T05:13",
+  "winner": {
+   "hook": [
+    "One word.",
+    "Then machine guns came."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-11-30T05:32"
  },
  "KT_DREAMSUITE__DREAM-BUILDING-10K-A-NIGHT": {
   "clip": "KT_DREAMSUITE/01_DREAM-BUILDING-10K-A-NIGHT_53s.mp4",
