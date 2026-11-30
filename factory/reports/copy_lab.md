@@ -6,23 +6,23 @@ Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before 
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| plain claim hook | 128 | 222 | 1.4 | 7.1 | 17.9 | **26.5** |
+| plain claim hook | 128 | 222 | 1.4 | 7.1 | 17.9 | **26.4** |
 | number in the hook | 85 | 220 | 1.8 | 4.5 | 10.5 | **16.8** |
 
 ## Caption first line
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| 'Kevin Trudeau says' first | 75 | 229 | 1.8 | 8.1 | 17.3 | **27.3** |
+| 'Kevin Trudeau says' first | 75 | 229 | 1.8 | 8.2 | 17.3 | **27.3** |
 | story first | 119 | 220 | 1.2 | 5.3 | 14.7 | **21.2** |
-| keyword first | 16 | 211 | 3.1 | 2.9 | 8.2 | **14.1** |
+| keyword first | 16 | 211 | 3.1 | 2.9 | 8.4 | **14.3** |
 
 ## Keyword
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| WISH | 24 | 214 | 5.4 | 8.5 | 18.6 | **32.6** |
-| BRAIN | 83 | 230 | 1.7 | 6.1 | 16.2 | **24.0** |
+| WISH | 24 | 215 | 5.4 | 8.5 | 18.6 | **32.6** |
+| BRAIN | 83 | 230 | 1.7 | 6.1 | 16.2 | **23.9** |
 | MONEY | 101 | 218 | 0.8 | 5.9 | 14.1 | **20.8** |
 | - | 5 | 181 | 0.0 | 5.8 | 11.6 | **17.3** |
 
