@@ -6629,5 +6629,129 @@
    }
   ],
   "posted": null
+ },
+ "AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH": {
+  "clip": "AR_ETHERWALK/01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V1.mp4",
+    "hook": [
+     "Ten years.",
+     "For printing the truth."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V2.mp4",
+    "hook": [
+     "The government wanted",
+     "him dead."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V3.mp4",
+    "hook": [
+     "Not a lie.",
+     "Just the truth."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V4.mp4",
+    "hook": [
+     "Miss this,",
+     "truth stays buried."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V5.mp4",
+    "hook": [
+     "Assange knew the",
+     "price of truth."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V6.mp4",
+    "hook": [
+     "Stop trusting",
+     "the official story."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V7.mp4",
+    "hook": [
+     "He pleaded guilty",
+     "to journalism."
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
+ },
+ "KT_WITHINREASON__YOUR-FAVORITE-QUOTE-MISSES-3-WORDS": {
+  "clip": "KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_WITHINREASON__YOUR-FAVORITE-QUOTE-MISSES-3-WORDS__V1.mp4",
+    "hook": [
+     "3 missing words",
+     "change everything"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_WITHINREASON__YOUR-FAVORITE-QUOTE-MISSES-3-WORDS__V2.mp4",
+    "hook": [
+     "Stage gurus are",
+     "lying to you"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_WITHINREASON__YOUR-FAVORITE-QUOTE-MISSES-3-WORDS__V3.mp4",
+    "hook": [
+     "2 words save",
+     "your biggest dream"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_WITHINREASON__YOUR-FAVORITE-QUOTE-MISSES-3-WORDS__V4.mp4",
+    "hook": [
+     "This lie is",
+     "keeping you broke"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_WITHINREASON__YOUR-FAVORITE-QUOTE-MISSES-3-WORDS__V5.mp4",
+    "hook": [
+     "Napoleon Hill's real",
+     "quote was edited"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_WITHINREASON__YOUR-FAVORITE-QUOTE-MISSES-3-WORDS__V6.mp4",
+    "hook": [
+     "Kevin Trudeau exposes",
+     "the missing words"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_WITHINREASON__YOUR-FAVORITE-QUOTE-MISSES-3-WORDS__V7.mp4",
+    "hook": [
+     "Publishers deleted 3",
+     "key words"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }

@@ -1,7 +1,25 @@
+## ar_v5h647u_p2: 1 of 2 clip(s) passed every gate
+
+
+## 2026-12-01 04:14
+  note AR_ETHERWALK/GRANDMAS-TRICK-BEAT-STEVE-JOBS: end snapped 2788.99 -> 2788.55s (after 'Get outside and go for a walk')
+  note AR_ETHERWALK/GUILTY-OF-TELLING-THE-TRUTH: end snapped 1126.75 -> 1125.33s (after 'to the American people')
+  note AR_ETHERWALK/GUILTY-OF-TELLING-THE-TRUTH: ending kept on the planner's words 'to the American people' (cuts mid-sentence)
+ar_v5h647u_p2__s0 (AR_ETHERWALK): 2 of 2 passed pre-render gates
+
+RENDER ar_v5h647u_p2__s0
+  WARP 01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4: LLING-THE-TRUTH_78s.mp4                 15 captions vs the sound  median +0.73s  worst-10% 1.72s  | words captioned 100% - re-timing each caption once
+  PASS 01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4  01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4                 16 captions vs the sound  median +0
+       FIRST 5s : All throughout the world, people are being put in prison who | LAST  8s : Because that truth exposed the government for being criminals themselves and lying about it to the American people.
+  FAIL 02_GRANDMAS-TRICK-BEAT-STEVE-JOBS_120s.mp4: ends off the planned words: plan ends 'Get outside and go for a walk', clip ends 'she goes get outside go fo'
+TEST MODE - passing clips NOT uploaded or queued: AR_ETHERWALK
+  test clip kept in previews: TEST_AR_ETHERWALK--01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4
+
+
 ## ep_v4vdcy0_p10: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-01 01:56
+## 2026-12-01 03:47
   note KT_HIPPOGROW/READING-REWIRES-YOUR-BRAIN-FOR-MONEY: end snapped 4416.95 -> 4416.40s (after 'become a money magnet')
 ep_v4vdcy0_p10__s0 (KT_HIPPOGROW): 1 of 1 passed pre-render gates
 
@@ -10,78 +28,12 @@ RENDER ep_v4vdcy0_p10__s0
   FAIL 01_READING-REWIRES-YOUR-BRAIN-FOR-MONEY_37s.mp4: ends off the planned words: plan ends 'become a money magnet', clip ends 'power to become a money magnum'
 
 
-## ep_v4vdcy0_p9: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-01 02:01
-  note KT_RELEASEPT/A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS: end snapped 1283.35 -> 1281.47s (after 'keeping your heart open')
-  note KT_RELEASEPT/A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS: ending kept on the planner's words 'keeping your heart open' (next line completes it)
-ep_v4vdcy0_p9__s0 (KT_RELEASEPT): 1 of 1 passed pre-render gates
-
-RENDER ep_v4vdcy0_p9__s0
-  PASS 01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4  01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4     46 captions vs the sound  median +0
-       FIRST 5s : One of the things that is fascinating to me is when you look at wealthy people, | LAST  8s : It is simply confronting and allowing it to transmute, keeping your heart open.
-TEST MODE - passing clips NOT uploaded or queued: KT_RELEASEPT
-  test clip kept in previews: TEST_KT_RELEASEPT--01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4
-
-
-## ep_v4xs1cn_p8: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-01 02:04
-  note KT_GILDTOUCH/THE-ONE-BLOCK-BLOCKING-YOUR-MONEY: end snapped 4446.15 -> 4446.58s (after 'touch turned to gold')
-  note KT_GILDTOUCH/THE-ONE-BLOCK-BLOCKING-YOUR-MONEY: ending kept on the planner's words 'touch turned to gold' (cuts mid-sentence)
-ep_v4xs1cn_p8__s0 (KT_GILDTOUCH): 1 of 1 passed pre-render gates
-
-RENDER ep_v4xs1cn_p8__s0
-  PASS 01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4  01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4           7 captions vs the sound  median +0.
-       FIRST 5s : I think most importantly, you have to release clear, clear out of your | LAST  8s : Easier than I had ever imagined. Everything I tried to have the Midas touch turned to gold.
-TEST MODE - passing clips NOT uploaded or queued: KT_GILDTOUCH
-  test clip kept in previews: TEST_KT_GILDTOUCH--01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4
-
-
-## ep_v4zs6lu_p4: 2 of 2 clip(s) passed every gate
-
-
-## 2026-12-01 02:32
-  note KT_HARDWARE/WHY-YOU-WERENT-BORN-RICH: ending kept on the planner's words 'very high vibration' (cuts mid-sentence)
-  note KT_HARDWARE/YOUR-BRAIN-HAS-A-POVERTY-WAVE: end snapped 2747.43 -> 2745.85s (after 'presence of winners')
-  note KT_HARDWARE/YOUR-BRAIN-HAS-A-POVERTY-WAVE: ending kept on the planner's words 'presence of winners' (cuts mid-sentence)
-ep_v4zs6lu_p4__s0 (KT_HARDWARE): 2 of 2 passed pre-render gates
-
-RENDER ep_v4zs6lu_p4__s0
-  WARP 01_WHY-YOU-WERENT-BORN-RICH_58s.mp4: NT-BORN-RICH_58s.mp4                    19 captions vs the sound  median +0.11s  worst-10% 0.65s  | words captioned 100% - re-timing each caption once
-  PASS 01_WHY-YOU-WERENT-BORN-RICH_58s.mp4  01_WHY-YOU-WERENT-BORN-RICH_58s.mp4                    19 captions vs the sound  median -0
-       FIRST 5s : Look, 99% of you were not born into rich families. You don't | LAST  8s : What we are going to talk about locally is associating with other brains that are very high vibration.
-  PASS 02_YOUR-BRAIN-HAS-A-POVERTY-WAVE_78s.mp4  02_YOUR-BRAIN-HAS-A-POVERTY-WAVE_78s.mp4               25 captions vs the sound  median +0
-       FIRST 5s : Many of them didn't hang around billionaires when they first started. | LAST  8s : Because it is super genius of gamma by associating with and being in the same physical presence of winners.
-TEST MODE - passing clips NOT uploaded or queued: KT_HARDWARE
-  test clip kept in previews: TEST_KT_HARDWARE--01_WHY-YOU-WERENT-BORN-RICH_58s.mp4
-  test clip kept in previews: TEST_KT_HARDWARE--02_YOUR-BRAIN-HAS-A-POVERTY-WAVE_78s.mp4
-
-
-- **NOT QUEUED** `02_YOUR-BRAIN-HAS-A-POVERTY-WAVE_78s.mp4` - opens mid-sentence on "many of them"
-
-## ep_v53gz1i_p4: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-01 02:40
-  note KT_ROYALCLUB/WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION: end snapped 1920.92 -> 1921.22s (after 'on a regular basis')
-  note KT_ROYALCLUB/WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION: ending kept on the planner's words 'on a regular basis' (next line completes it)
-ep_v53gz1i_p4__s0 (KT_ROYALCLUB): 1 of 1 passed pre-render gates
-
-RENDER ep_v53gz1i_p4__s0
-  WARP 01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4: PLE-NEVER-LOSE-MOTIVATION_107s.mp4      39 captions vs the sound  median +0.11s  worst-10% 0.83s  | words captioned 101% - re-timing each caption once
-  PASS 01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4  01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4      41 captions vs the sound  median -0
-       FIRST 5s : When I was in the Middle East, in the royal palace, I was brought there by a royal family. | LAST  8s : Why not right now? These are the things that inspire and motivate. These are the things that wealthy people do on a regular basis.
-TEST MODE - passing clips NOT uploaded or queued: KT_ROYALCLUB
-  test clip kept in previews: TEST_KT_ROYALCLUB--01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4
-
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
 
 ## ep_v5kg9ip_p7: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-01 02:43
+## 2026-12-01 03:58
   note KT_APERTURER2/THE-2-THINGS-YOUR-REALTOR-HID: end snapped 3584.99 -> 3584.38s (after 'look much more appealing')
   note KT_APERTURER2/THE-2-THINGS-YOUR-REALTOR-HID: ending kept on the planner's words 'look much more appealing' (ends inside a quote)
 ep_v5kg9ip_p7__s0 (KT_APERTURER2): 1 of 1 passed pre-render gates
@@ -90,10 +42,12 @@ RENDER ep_v5kg9ip_p7__s0
   FAIL 01_THE-2-THINGS-YOUR-REALTOR-HID_97s.mp4: ends off the planned words: plan ends 'look much more appealing', clip ends 'i going to do this and'
 
 
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
 ## ep_v6w8h8e_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-01 03:01
+## 2026-12-01 04:13
   note KT_MEASUREUP/WHY-THE-RICH-MEASURE-NOT-TALK: end snapped 864.91 -> 864.24s (after 'success rubs off')
 ep_v6w8h8e_p3__s0 (KT_MEASUREUP): 1 of 1 passed pre-render gates
 
@@ -101,57 +55,64 @@ RENDER ep_v6w8h8e_p3__s0
   FAIL 01_WHY-THE-RICH-MEASURE-NOT-TALK_136s.mp4: not Kevin - his face in only 0 of 8 frames with a face
 
 
-## UPLOAD
-4 clip(s) to add:
-   KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4  (4 MB)
-   KT_HARDWARE/01_WHY-YOU-WERENT-BORN-RICH_58s.mp4  (14 MB)
-   KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4  (26 MB)
-   KT_ROYALCLUB/01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4  (28 MB)
-      + 01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s__ytfull.mp4
-      + 01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s__cover.jpg
-      + 01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s__thumb.jpg
-   added KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4  (release media3)
-      + 01_WHY-YOU-WERENT-BORN-RICH_58s__ytfull.mp4
-      + 01_WHY-YOU-WERENT-BORN-RICH_58s__cover.jpg
-      + 01_WHY-YOU-WERENT-BORN-RICH_58s__thumb.jpg
-   added KT_HARDWARE/01_WHY-YOU-WERENT-BORN-RICH_58s.mp4  (release media3)
-      + 01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s__story.mp4
-      + 01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s__yt59.mp4
-      + 01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s__ytfull.mp4
-      + 01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s__cover.jpg
-      + 01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s__thumb.jpg
-   added KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4  (release media3)
-      + 01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s__story.mp4
-      + 01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s__yt59.mp4
-      + 01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s__ytfull.mp4
-      + 01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s__cover.jpg
-      + 01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s__thumb.jpg
-   added KT_ROYALCLUB/01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4  (release media3)
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
 
-manifest now holds 794 clips
+## ep_v7fa774_p2: 2 of 2 clip(s) passed every gate
+
+
+## 2026-12-01 04:55
+  note KT_WITHINREASON/WHY-YOUR-DEGREE-PROVES-NOTHING: end snapped 2075.72 -> 2076.12s (after 'qualify because I can do it')
+  note KT_WITHINREASON/WHY-YOUR-DEGREE-PROVES-NOTHING: ending kept on the planner's words 'qualify because I can do it' (cuts mid-sentence)
+  note KT_WITHINREASON/YOUR-FAVORITE-QUOTE-MISSES-3-WORDS: end snapped 2843.06 -> 2842.21s (after 'chance of ever achieving')
+ep_v7fa774_p2__s0 (KT_WITHINREASON): 2 of 2 passed pre-render gates
+
+RENDER ep_v7fa774_p2__s0
+  PASS 01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s.mp4  01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s.mp4             156 captions vs the sound (word-ref
+       FIRST 5s : The first training organization I ever launched was the American Memory Institute, which taught people how to | LAST  8s : And if they can't remember 150 people's names, then clearly they don't qualify. I goes, I qualify because I can do it.
+  PASS 02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4  02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4         132 captions vs the sound (word-ref
+       FIRST 5s : If you go back to Napoleon Hill when he wrote the book, Thinking Grow Rich, he said, "Whatever the mind of | LAST  8s : They are lying, and they're keeping people broke because people then are shooting for things that they have no chance of ever achieving.
+TEST MODE - passing clips NOT uploaded or queued: KT_WITHINREASON
+  test clip kept in previews: TEST_KT_WITHINREASON--01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s.mp4
+  test clip kept in previews: TEST_KT_WITHINREASON--02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4
+
+
+## UPLOAD
+3 clip(s) to add:
+   AR_ETHERWALK/01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4  (65 MB)
+   KT_WITHINREASON/01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s.mp4  (29 MB)
+   KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4  (25 MB)
+      + 01_GUILTY-OF-TELLING-THE-TRUTH_78s__story.mp4
+      + 01_GUILTY-OF-TELLING-THE-TRUTH_78s__yt59.mp4
+   added AR_ETHERWALK/01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4  (release media3)
+      + 01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s__story.mp4
+      + 01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s__yt59.mp4
+      + 01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s__ytfull.mp4
+      + 01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s__cover.jpg
+      + 01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s__thumb.jpg
+   added KT_WITHINREASON/01_WHY-YOUR-DEGREE-PROVES-NOTHING_117s.mp4  (release media3)
+      + 02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s__story.mp4
+      + 02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s__yt59.mp4
+      + 02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s__ytfull.mp4
+      + 02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s__cover.jpg
+      + 02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s__thumb.jpg
+   added KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4  (release media3)
+
+manifest now holds 797 clips
 commit and push state/manifest.json to let the machine see them
 
 
-## TRIAL: 2 hook variant(s) of KT_ROYALCLUB/01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4 ready for Instagram Trial Reels
+## TRIAL: 2 hook variant(s) of AR_ETHERWALK/01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 2 hook variant(s) of KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4 ready for Instagram Trial Reels
+## TRIAL: 2 hook variant(s) of KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 2 hook variant(s) of KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4 ready for Instagram Trial Reels
+## TRIAL: 4 hook variant(s) of KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 4 hook variant(s) of KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4 ready for Instagram Trial Reels
+## TRIAL: 4 hook variant(s) of AR_ETHERWALK/01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 4 hook variant(s) of KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4 ready for Instagram Trial Reels
+## TRIAL: 6 hook variant(s) of KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 4 hook variant(s) of KT_ROYALCLUB/01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4 ready for Instagram Trial Reels
+## TRIAL: 6 hook variant(s) of AR_ETHERWALK/01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 6 hook variant(s) of KT_ROYALCLUB/01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4 ready for Instagram Trial Reels
+## TRIAL: 7 hook variant(s) of KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 6 hook variant(s) of KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4 ready for Instagram Trial Reels
-
-## TRIAL: 6 hook variant(s) of KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4 ready for Instagram Trial Reels
-
-## TRIAL: 7 hook variant(s) of KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4 ready for Instagram Trial Reels
-
-## TRIAL: 7 hook variant(s) of KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4 ready for Instagram Trial Reels
-
-## TRIAL: 7 hook variant(s) of KT_ROYALCLUB/01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4 ready for Instagram Trial Reels
+## TRIAL: 7 hook variant(s) of AR_ETHERWALK/01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4 ready for Instagram Trial Reels

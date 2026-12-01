@@ -15735,6 +15735,78 @@
     "Your brain has",
     "a poverty wave"
    ]
+  },
+  "ar_v5h647u_p2/GRANDMAS-TRICK-BEAT-STEVE-JOBS": {
+   "plan": "ar_v5h647u_p2",
+   "source": "v5h647u.mp4",
+   "brand": "AR_ETHERWALK",
+   "tries": 1,
+   "why": [
+    "FAIL 02_GRANDMAS-TRICK-BEAT-STEVE-JOBS_120s.mp4: ends off the planned words: plan ends 'Get outside and go for a walk', clip ends 'she goes get outside go fo'"
+   ],
+   "slug": "GRANDMAS-TRICK-BEAT-STEVE-JOBS",
+   "in": 2667.52,
+   "out": 2788.16,
+   "start_words": "Steven Jobs swore the",
+   "end_words": "Get outside and go for a walk",
+   "hook": [
+    "Your grandmother knew",
+    "what Jobs needed."
+   ]
+  },
+  "ep_v4vdcy0_p10/READING-REWIRES-YOUR-BRAIN-FOR-MONEY": {
+   "plan": "ep_v4vdcy0_p10",
+   "source": "v4vdcy0.mp4",
+   "brand": "KT_HIPPOGROW",
+   "tries": 1,
+   "why": [
+    "FAIL 01_READING-REWIRES-YOUR-BRAIN-FOR-MONEY_37s.mp4: ends off the planned words: plan ends 'become a money magnet', clip ends 'power to become a money magnum'"
+   ],
+   "slug": "READING-REWIRES-YOUR-BRAIN-FOR-MONEY",
+   "in": 4375.16,
+   "out": 4419.2,
+   "start_words": "Books are powerful",
+   "end_words": "become a money magnet",
+   "hook": [
+    "How reading grows",
+    "your money brain"
+   ]
+  },
+  "ep_v5kg9ip_p7/THE-2-THINGS-YOUR-REALTOR-HID": {
+   "plan": "ep_v5kg9ip_p7",
+   "source": "v5kg9ip.mp4",
+   "brand": "KT_APERTURER2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-2-THINGS-YOUR-REALTOR-HID_97s.mp4: ends off the planned words: plan ends 'look much more appealing', clip ends 'i going to do this and'"
+   ],
+   "slug": "THE-2-THINGS-YOUR-REALTOR-HID",
+   "in": 3485.52,
+   "out": 3582.52,
+   "start_words": "I had a guy",
+   "end_words": "look much more appealing",
+   "hook": [
+    "The 2 things",
+    "your realtor hides"
+   ]
+  },
+  "ep_v6w8h8e_p3/WHY-THE-RICH-MEASURE-NOT-TALK": {
+   "plan": "ep_v6w8h8e_p3",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_MEASUREUP",
+   "tries": 2,
+   "why": [
+    "FAIL 01_WHY-THE-RICH-MEASURE-NOT-TALK_136s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "WHY-THE-RICH-MEASURE-NOT-TALK",
+   "in": 726.56,
+   "out": 869.6,
+   "start_words": "I was talking to",
+   "end_words": "success rubs off",
+   "hook": [
+    "Why the rich",
+    "measure, not talk"
+   ]
   }
  },
  "attempts": {
@@ -15841,8 +15913,8 @@
   "ep_v4vdcy0_p8": 2,
   "ep_v4xs1cn_p7": 2,
   "ep_v5gwj11_p3": 2,
-  "ep_v4vdcy0_p10": 1,
-  "ep_v5kg9ip_p7": 1,
-  "ep_v6w8h8e_p3": 1
+  "ep_v4vdcy0_p10": 2,
+  "ep_v5kg9ip_p7": 2,
+  "ep_v6w8h8e_p3": 2
  }
 }
