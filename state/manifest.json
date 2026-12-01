@@ -20688,14 +20688,29 @@
    "hook": "Your favorite quote misses 3 words",
    "bytes": 24652945,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-01T17:25",
    "cta_keyword": "WISH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgbESq_zUro/",
+    "youtube": "https://youtube.com/shorts/WIPGtCaDqfY"
+   },
+   "caption_at_post": "Kevin Trudeau says the most famous line in success literature has been quoted wrong for decades: whatever the mind can conceive and believe, it can achieve, within reason.\n\nThat last part, he says, got edited out of most modern retellings of Think and Grow Rich. Without it, people hear anything is possible and chase goals they have no real shot at, instead of a target they can see and hit.\n\nHe says the people on stage telling you that you can be, do, and have anything you want are lying, and it keeps people broke: they aim at the impossible, miss, and give up.\n\nComment WISH and I will send you more on setting goals you can actually hit.\n\n#kevintrudeau #manifesting #moneymindset #goalsetting #yourwishisyourcommand #wealthmindset",
+   "posted_at": "2026-12-01T17:39",
+   "tt_copy": "2026-12-01T22:39",
+   "tiktok_at": "2026-12-01T22:39"
   },
   {
    "file": "KT_EPISODE/15_THE-1-MILLION-PAYBACK_78s.mp4",
