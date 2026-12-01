@@ -20555,14 +20555,29 @@
    "hook": "Why you weren't born rich",
    "bytes": 13633720,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-01T10:27",
    "cta_keyword": "MONEY",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgaUrJ8B9ql/",
+    "youtube": "https://youtube.com/shorts/-CL5OfXhu1Q"
+   },
+   "caption_at_post": "Kevin Trudeau says 99% of people were never born with the brain the super wealthy were born with, but that brain can still be built.\n\nHe is not talking about intelligence. He means the hardware: the part of the brain that decides what you notice, what you believe is possible, and what you end up attracting into your life. That part, he says, is neuroplastic, it can change at any age.\n\nOne of the fastest ways to change it is who you physically spend time around. A brain next to a higher-vibration brain grows faster than one working alone, the same reason winners stay surrounded by other winners.\n\nComment BRAIN and I will send you more on rebuilding yours.\n\n#kevintrudeau #mindset #brainpower #selfimage #moneymindset #personaldevelopment",
+   "posted_at": "2026-12-01T10:42",
+   "tt_copy": "2026-12-01T15:42",
+   "tiktok_at": "2026-12-01T15:42"
   },
   {
    "file": "KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4",
@@ -20699,14 +20714,29 @@
    "caption": "Most people think the order is: get the money, then feel confident. It is backwards.\n\nHe lays out a sequence most people never hear named: be, do, have. You have to be the person first, from the inside, before anything shows up. That is called beingness. Once the attitude is actually there, the right actions follow naturally, and only then do you attain the result.\n\nMost people wait for the money to arrive before they let themselves feel the attitude. He says that is exactly backwards. The attitude comes first, and the money follows it.\n\nComment RISE and I will send you the rest of this.\n\n#manifestation #mindset #subconscious #awakening #beingness #kevintrudeau",
    "hook": "Money comes last. Not first.",
    "bytes": 42558772,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "look": "classic",
    "scheduled_at": "2026-12-01T10:23",
    "cta_keyword": "LUCKY",
    "cta_variant": 1,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2296141830942700/",
+    "instagram": "https://www.instagram.com/reel/DgaULxkuR7e/",
+    "youtube": "https://youtube.com/shorts/PIuN2Rymhxg"
+   },
+   "caption_at_post": "Most people think the order is: get the money, then feel confident. It is backwards.\n\nHe lays out a sequence most people never hear named: be, do, have. You have to be the person first, from the inside, before anything shows up. That is called beingness. Once the attitude is actually there, the right actions follow naturally, and only then do you attain the result.\n\nMost people wait for the money to arrive before they let themselves feel the attitude. He says that is exactly backwards. The attitude comes first, and the money follows it.\n\nComment RISE and I will send you the rest of this.\n\n#manifestation #mindset #subconscious #awakening #beingness #kevintrudeau",
+   "posted_at": "2026-12-01T10:39",
+   "tiktok_at": "2026-12-01T15:39"
   },
   {
    "file": "AR_FAILSAFER3/01_THEY-NEVER-SHUT-DOWN-REMOTE-VIEWING_37s.mp4",
