@@ -1,0 +1,38 @@
+{
+ "source": "v4zs6lu.mp4",
+ "brand": "KT_HARDWARE",
+ "test": false,
+ "note": "1 Dec 2026 - TikTok takedown replacements for KT_FIREFOCUS (both clips removed within a day of posting on 25-26 Nov). WET-WOOD-BURST-INTO-FLAMES is not re-cut at all: the fire-lit-by-mind claim is the likely reason it was pulled, so this plan drops that story entirely and instead uses the genuinely unused 2492-2604s stretch right after it - the same 'move energy' theme Kevin continues into, but landed on the grounded, actionable half (brain neuroplasticity, 99% not born rich) instead of the supernatural anecdote. BROKE-PEOPLE-WHO-ONLY-HUNG-AROUND-WINNERS is re-cut starting a few seconds later (skipping the 'second best' lead-in and the religious-figures aside at 2604-2663s) with a brainwave-mechanism hook instead of the social-habit hook the old one likely used. retry_of exempts the one clip's own reused minutes.",
+ "clips": [
+  {
+   "slug": "WHY-YOU-WERENT-BORN-RICH",
+   "in": 2540.0,
+   "out": 2604.38,
+   "start_words": "99% of you",
+   "end_words": "very high vibration",
+   "hook": ["Why you weren't", "born rich"],
+   "send": "Someone who feels capped no matter how hard they try sends this in hope that the brain itself, not just effort, can still be changed.",
+   "caption": "Kevin Trudeau says 99% of people were never born with the brain the super wealthy were born with, but that brain can still be built.\n\nHe is not talking about intelligence. He means the hardware: the part of the brain that decides what you notice, what you believe is possible, and what you end up attracting into your life. That part, he says, is neuroplastic, it can change at any age.\n\nOne of the fastest ways to change it is who you physically spend time around. A brain next to a higher-vibration brain grows faster than one working alone, the same reason winners stay surrounded by other winners.\n\nComment BRAIN and I will send you more on rebuilding yours.\n\n#kevintrudeau #mindset #brainpower #selfimage #moneymindset #personaldevelopment"
+  },
+  {
+   "slug": "YOUR-BRAIN-HAS-A-POVERTY-WAVE",
+   "retry_of": "ep_v4zs6lu_p2/BROKE-PEOPLE-WHO-ONLY-HUNG-AROUND-WINNERS",
+   "in": 2673.0,
+   "out": 2743.94,
+   "start_words": "Many of them didn't",
+   "end_words": "presence of winners",
+   "hook": ["Your brain has", "a poverty wave"],
+   "trial_hooks": [
+    ["One brainwave keeps", "you poor"],
+    ["Your broke friends", "are the problem"],
+    ["Broke winners beat", "lonely billionaires"],
+    ["This wave is", "costing you money"],
+    ["Kevin Trudeau's brainwave", "trick for winners"],
+    ["Kevin Trudeau names", "the poverty brainwave"],
+    ["Winners share a", "brainwave literally"]
+   ],
+   "send": "Someone stuck in a broke, unmotivated friend group sends this in anxiety that their circle, not their effort, is what's keeping them poor.",
+   "caption": "Kevin Trudeau says winners do not wait until they are rich to hang around other winners, they do it while they are still broke.\n\nHe says most successful people did not start out around billionaires. They started out around other broke, driven people who were all going for it at the same time. Nobody waited to be invited into the room; they built the room first.\n\nHe claims this is not just social, he says it changes your actual brainwave, moving it off what he calls the poverty wave and onto the frequency winners run on.\n\nComment MONEY and I will send you more on choosing who you associate with.\n\n#kevintrudeau #mindset #moneymindset #networking #successhabits #wealthmindset"
+  }
+ ]
+}
