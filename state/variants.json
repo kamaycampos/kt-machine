@@ -6111,7 +6111,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18025355342926961"
+    "id": "18025355342926961",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PRAYERR3__GOD-ALREADY-PICKED-SOMEONE-BETTER__V2.mp4",
@@ -6121,7 +6125,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18183838765427709"
+    "id": "18183838765427709",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PRAYERR3__GOD-ALREADY-PICKED-SOMEONE-BETTER__V3.mp4",
@@ -6131,7 +6139,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17958672267269715"
+    "id": "17958672267269715",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PRAYERR3__GOD-ALREADY-PICKED-SOMEONE-BETTER__V4.mp4",
@@ -6141,7 +6153,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18645946024008505"
+    "id": "18645946024008505",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PRAYERR3__GOD-ALREADY-PICKED-SOMEONE-BETTER__V5.mp4",
@@ -6151,7 +6167,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18141317809656682"
+    "id": "18141317809656682",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PRAYERR3__GOD-ALREADY-PICKED-SOMEONE-BETTER__V6.mp4",
@@ -6161,7 +6181,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18092707694276453"
+    "id": "18092707694276453",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PRAYERR3__GOD-ALREADY-PICKED-SOMEONE-BETTER__V7.mp4",
@@ -6171,10 +6195,50 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18354252436251434"
+    "id": "18354252436251434",
+    "views": 2,
+    "reach": 2,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-11-29T02:16"
+  "posted": "2026-11-29T02:16",
+  "winner": {
+   "hook": [
+    "The crash saved",
+    "him from debt."
+   ],
+   "views": 2,
+   "shares": 0,
+   "reach": 2,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-01T02:34"
  },
  "AR_RECRUITEDR4__HIS-UNCLE-WAS-A-JEDI-MASTER": {
   "clip": "AR_RECRUITEDR4/01_HIS-UNCLE-WAS-A-JEDI-MASTER_67s.mp4",
