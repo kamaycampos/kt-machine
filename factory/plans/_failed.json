@@ -15897,6 +15897,60 @@
     "Why you need",
     "the mindset behind his $253,000"
    ]
+  },
+  "ep_v4sow6o_p6/PRISON-STUDENT-BUILT-500M": {
+   "plan": "ep_v4sow6o_p6",
+   "source": "v4sow6o.mp4",
+   "brand": "KT_DREAMWEEK",
+   "tries": 1,
+   "why": [
+    "FAIL 01_PRISON-STUDENT-BUILT-500M_39s.mp4: ends off the planned words: plan ends 'an amazing success story', clip ends 'that business for around 500 million'"
+   ],
+   "slug": "PRISON-STUDENT-BUILT-500M",
+   "in": 4213.66,
+   "out": 4255.0,
+   "start_words": "imagine if you're there",
+   "end_words": "an amazing success story",
+   "hook": [
+    "This is why Kevin",
+    "taught him in prison"
+   ]
+  },
+  "ep_v4vdcy0_r10/GAVE-AWAY-80-PERCENT-OF-HIS-PAY": {
+   "plan": "ep_v4vdcy0_r10",
+   "source": "v4vdcy0.mp4",
+   "brand": "KT_SEEDFAITHR3",
+   "tries": 3,
+   "why": [
+    "NOT QUEUED** `01_GAVE-AWAY-80-PERCENT-OF-HIS-PAY_44s.mp4` - the spoken word was on screen in only 4 of 7 moments"
+   ],
+   "slug": "GAVE-AWAY-80-PERCENT-OF-HIS-PAY",
+   "in": 4695.0,
+   "out": 4738.0,
+   "start_words": "Sometimes I got my",
+   "end_words": "can't out-give the universe",
+   "hook": [
+    "Why giving away 80%",
+    "makes you richer"
+   ]
+  },
+  "ep_v6w8h8e_r3/ONE-RULE-THE-RICHEST-MAN-ALIVE": {
+   "plan": "ep_v6w8h8e_r3",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_UNSTUCKR3",
+   "tries": 3,
+   "why": [
+    "FAIL 01_ONE-RULE-THE-RICHEST-MAN-ALIVE_102s.mp4: not Kevin - his face in only 1 of 8 frames with a face"
+   ],
+   "slug": "ONE-RULE-THE-RICHEST-MAN-ALIVE",
+   "in": 389.92,
+   "out": 495.0,
+   "start_words": "Aristotle Onassis said the",
+   "end_words": "It permeates who you are",
+   "hook": [
+    "This is why you",
+    "become who you hang with"
+   ]
   }
  },
  "attempts": {
@@ -16006,7 +16060,9 @@
   "ep_v4vdcy0_p10": 2,
   "ep_v5kg9ip_p7": 2,
   "ep_v6w8h8e_p3": 2,
-  "ep_v4sow6o_p6": 1,
-  "ep_v6w8h8e_r3": 1
+  "ep_v4sow6o_p6": 2,
+  "ep_v6w8h8e_r3": 2,
+  "ep_v4vdcy0_r9": 1,
+  "ep_v62tz85_p3": 1
  }
 }
