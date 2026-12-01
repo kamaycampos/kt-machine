@@ -1,0 +1,28 @@
+{
+ "source": "v6w8h8e.mp4",
+ "brand": "KT_MEASUREUP",
+ "test": false,
+ "note": "1 Dec 2026 - second chance for ep_v6w8h8e_p2/HOW-ARNOLD-MEASURED-WHO-TO-COPY (tries 1; WHY: not Kevin, his face in 0 of 8 frames). Moves the start past the host's question (skipping to Kevin's own 'I was talking to Arnold Schwarzenegger' story) and moves the end earlier, before the host's 'Yeah, Arnold is a perfect example' interjection, which is the likeliest moment the auto face-check sampled a cutaway to the host instead of Kevin. retry_of exempts the shared minutes.",
+ "clips": [
+  {
+   "slug": "WHY-THE-RICH-MEASURE-NOT-TALK",
+   "retry_of": "ep_v6w8h8e_p2/HOW-ARNOLD-MEASURED-WHO-TO-COPY",
+   "in": 726.56,
+   "out": 869.6,
+   "start_words": "I was talking to",
+   "end_words": "success rubs off",
+   "hook": ["Why the rich", "measure, not talk"],
+   "trial_hooks": [
+    ["7x Mr. Olympia's", "one measuring rule"],
+    ["Talk is cheap,", "your income isn't"],
+    ["Arnold wasn't rich,", "so he measured"],
+    ["You're copying the", "wrong people's words"],
+    ["Arnold Schwarzenegger's rule", "for choosing friends"],
+    ["Kevin Trudeau explains", "Arnold's measuring rule"],
+    ["Ray Kroc joined", "a country club"]
+   ],
+   "send": "Someone who talks to a lot of 'successful-sounding' people but isn't getting anywhere sends this in anger at mistaking talk for proof.",
+   "caption": "Kevin Trudeau says Arnold Schwarzenegger never measured who to associate with by how someone talked, he measured by title, by result, by what they could show for it.\n\nWhen Arnold wanted real estate, he did not ask who sounded smart. He found who owned the most property in Beverly Hills, then what club that person belonged to, and joined it. Talk does not show up on a scoreboard. Results do.\n\nRay Kroc did the same thing broke: he joined a country club before he could afford it, just to be close enough to listen to people already living the life he wanted.\n\nComment MONEY and I will send you more on measuring who you actually associate with.\n\n#kevintrudeau #moneymindset #networking #successhabits #wealthmindset #personaldevelopment"
+  }
+ ]
+}
