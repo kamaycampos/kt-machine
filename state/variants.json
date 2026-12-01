@@ -6889,5 +6889,67 @@
    }
   ],
   "posted": null
+ },
+ "AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS": {
+  "clip": "AR_ENGRAMR4/01_YOUR-FEAR-ISNT-YOURS_75s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V1.mp4",
+    "hook": [
+     "It's in your DNA.",
+     "Not your mind."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V2.mp4",
+    "hook": [
+     "An ancestor drowned.",
+     "You fear water."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V3.mp4",
+    "hook": [
+     "You never chose this fear.",
+     "Your blood did."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V4.mp4",
+    "hook": [
+     "Inherit the fear.",
+     "Never the memory."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V5.mp4",
+    "hook": [
+     "Researchers proved this.",
+     "Last year."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V6.mp4",
+    "hook": [
+     "Stop blaming yourself.",
+     "It's not yours."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V7.mp4",
+    "hook": [
+     "Trauma skips a memory.",
+     "Keeps the fear."
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }

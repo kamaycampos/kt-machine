@@ -15951,6 +15951,42 @@
     "This is why you",
     "become who you hang with"
    ]
+  },
+  "ep_v4vdcy0_r9/GRIEVED-5-DAYS-THEN-MOVED-ON": {
+   "plan": "ep_v4vdcy0_r9",
+   "source": "v4vdcy0.mp4",
+   "brand": "KT_EMPIRER4",
+   "tries": 3,
+   "why": [
+    "FAIL 01_GRIEVED-5-DAYS-THEN-MOVED-ON_77s.mp4: [FAIL] 01_GRIEVED-5-DAYS-THEN-MOVED-ON_77s.mp4                23 captions vs the sound  median +0.01s  worst-10% 0.91s  | words captioned 100%"
+   ],
+   "slug": "GRIEVED-5-DAYS-THEN-MOVED-ON",
+   "in": 1038.0,
+   "out": 1116.5,
+   "start_words": "My wife passed away",
+   "end_words": "what you would have wanted",
+   "hook": [
+    "Why you should never",
+    "grieve more than 5 days"
+   ]
+  },
+  "ep_v62tz85_p3/SELL-YOURSELF-FIRST-SALES-101": {
+   "plan": "ep_v62tz85_p3",
+   "source": "v62tz85.mp4",
+   "brand": "KT_RAPPORT",
+   "tries": 1,
+   "why": [
+    "FAIL 01_SELL-YOURSELF-FIRST-SALES-101_53s.mp4: [FAIL] 01_SELL-YOURSELF-FIRST-SALES-101_53s.mp4               19 captions vs the sound  median -0.00s  worst-10% 0.51s  | words captioned 98%"
+   ],
+   "slug": "SELL-YOURSELF-FIRST-SALES-101",
+   "in": 2432.0,
+   "out": 2486.0,
+   "start_words": "Sell yourself first",
+   "end_words": "how much you care",
+   "hook": [
+    "Why most salespeople fail",
+    "and you don't have to"
+   ]
   }
  },
  "attempts": {
@@ -16062,7 +16098,8 @@
   "ep_v6w8h8e_p3": 2,
   "ep_v4sow6o_p6": 2,
   "ep_v6w8h8e_r3": 2,
-  "ep_v4vdcy0_r9": 1,
-  "ep_v62tz85_p3": 1
+  "ep_v4vdcy0_r9": 2,
+  "ep_v62tz85_p3": 2,
+  "ar_v4khs1x_r3": 1
  }
 }
