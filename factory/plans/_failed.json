@@ -15717,6 +15717,24 @@
     "Why you should never",
     "trust other people's opinions"
    ]
+  },
+  "ep_v4zs6lu_p4/YOUR-BRAIN-HAS-A-POVERTY-WAVE": {
+   "plan": "ep_v4zs6lu_p4",
+   "source": "v4zs6lu.mp4",
+   "brand": "KT_HARDWARE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_YOUR-BRAIN-HAS-A-POVERTY-WAVE_78s.mp4` - opens mid-sentence on \"many of them\""
+   ],
+   "slug": "YOUR-BRAIN-HAS-A-POVERTY-WAVE",
+   "in": 2673.0,
+   "out": 2743.94,
+   "start_words": "Many of them didn't",
+   "end_words": "presence of winners",
+   "hook": [
+    "Your brain has",
+    "a poverty wave"
+   ]
   }
  },
  "attempts": {
@@ -15822,6 +15840,9 @@
   "ep_v6w8h8e_p2": 2,
   "ep_v4vdcy0_p8": 2,
   "ep_v4xs1cn_p7": 2,
-  "ep_v5gwj11_p3": 2
+  "ep_v5gwj11_p3": 2,
+  "ep_v4vdcy0_p10": 1,
+  "ep_v5kg9ip_p7": 1,
+  "ep_v6w8h8e_p3": 1
  }
 }
