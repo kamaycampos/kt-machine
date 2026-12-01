@@ -20615,14 +20615,28 @@
    "hook": "Why rich people never lose motivation",
    "bytes": 27897303,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-01T11:40",
    "cta_keyword": "WISH",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgOpjbEhJe4/",
+    "youtube": "https://youtube.com/shorts/ETsaPCzrxt4"
+   },
+   "caption_at_post": "Kevin Trudeau says a Royal family in the Middle East once asked him this: if you already have all the money in the world, what keeps you motivated at all?\n\nThe answer, he says, was a system, the same one he claims the Rockefeller family uses: a support group chasing goals together, so when one person's motivation drops, the group pulls them back up.\n\nOne piece of it is dream building: walk through a mansion you do not own, look up the ten-thousand-dollar-a-night suite, read the menu you cannot afford, just to remind your mind what it is working toward.\n\nComment WISH and I will send you more on building the life you are picturing.\n\n#kevintrudeau #manifesting #moneymindset #wealthmindset #dreambig #yourwishisyourcommand",
+   "posted_at": "2026-12-01T11:57",
+   "tt_copy": "2026-12-01T16:57",
+   "tiktok_at": "2026-12-01T16:57"
   },
   {
    "file": "AR_ETHERWALK/01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4",
