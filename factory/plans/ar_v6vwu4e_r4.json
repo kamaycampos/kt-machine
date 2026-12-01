@@ -1,0 +1,52 @@
+{
+  "source": "v6vwu4e.mp4",
+  "brand": "AR_ENGRAMR4",
+  "test": false,
+  "note": "1 Dec 2026 - last-chance re-cut for 'Kevin Trudeau Exclusive Interview (2025): Wake Up To Who You Really Are!' (Rumble v6vwu4e). Awakened Rise weekly agent. YOUR-FEAR-ISNT-YOURS (ar_v6vwu4e_r2): the gate flagged 'ends mid-thought on our own memory' and 'phrase scrambled around our ancestors on our'. Moved the start past the mother's-side/father's-side enumeration (where 'our ancestors on our' repeats twice in 3 seconds) onto the plainer 'OK, so we know it's in the DNA', and extended the end past the old cutoff through the self-sabotage line, which is where the counter-intention idea actually finishes paying off - both edges moved, which re-times every caption in between (AR_PLANNING.md step 2c) and should also clear the 'drowned So' caption gap the gate named, since that point now sits well inside the re-timed clip rather than at an old edge. TEN-BILLION-DOLLAR-SECRET is dropped: its flagged phrase, 'energy and move energy', is the clip's central teaching line (how he says he was trained to use his mind) sitting in the middle of the story between the recruitment and the dollar figures - there is no edge to move that leaves the lesson intact, so per AR_PLANNING.md step 2c ('if they sit in the middle of the teaching, skip the clip') it is skipped rather than guessed at a third time.",
+  "clips": [
+    {
+      "slug": "YOUR-FEAR-ISNT-YOURS",
+      "retry_of": "ar_v6vwu4e_r2/YOUR-FEAR-ISNT-YOURS",
+      "in": 723.2,
+      "out": 797.88,
+      "start_words": "OK so we know",
+      "end_words": "self sabotage ourselves",
+      "hook": [
+        "Your fear isn't yours",
+        "it's inherited"
+      ],
+      "trial_hooks": [
+        [
+          "It's in your DNA.",
+          "Not your mind."
+        ],
+        [
+          "An ancestor drowned.",
+          "You fear water."
+        ],
+        [
+          "You never chose this fear.",
+          "Your blood did."
+        ],
+        [
+          "Inherit the fear.",
+          "Never the memory."
+        ],
+        [
+          "Researchers proved this.",
+          "Last year."
+        ],
+        [
+          "Stop blaming yourself.",
+          "It's not yours."
+        ],
+        [
+          "Trauma skips a memory.",
+          "Keeps the fear."
+        ]
+      ],
+      "send": "A friend with a fear they can't explain or shake, because this says it was never irrational - it was never even theirs to begin with - relief, unease.",
+      "caption": "Someone who has never been near a lake can still have a crippling fear of water.\n\nGrew up in Iowa. No pool, no bathtub drama, no near-drowning of their own. And yet the phobia is real and total. Researchers have now confirmed it — trauma from an ancestor, in this case one who actually drowned, gets encoded and passed down in the DNA.\n\nThat's what's really meant by a block or a counter-intention. It reactivates on its own, and it's what quietly stops people from moving forward or makes them sabotage themselves — for a fear that was never even theirs.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#subconscious #dna #awakening #spirituality #mindset #kevintrudeau"
+    }
+  ]
+}

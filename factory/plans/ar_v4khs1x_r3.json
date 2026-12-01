@@ -1,0 +1,96 @@
+{
+  "source": "v4khs1x.mp4",
+  "brand": "AR_CLUBHOUSER3",
+  "test": false,
+  "note": "1 Dec 2026 - third-chance re-cut for 'The Globalist Agenda, Immigration, Bitcoin, Donald Trump | The Kevin Trudeau Show - Episode 002' (Rumble v4khs1x). Awakened Rise weekly agent. All three clips in ar_v4khs1x_r2 came back 'no clip came out of the render' a second time with no named gate. I-KNOCKED-ON-THE-ROTHSCHILDS-DOOR: moved the start past the Four Seasons/phone-call setup onto 'Okay. So I went down and it's just gorgeous...' - a different on-camera sentence than either of the first two tries, still reaching the door-knock and Kissinger payoff. YOUR-ENERGY-MOVES-THE-FIELD: moved the start 6s later, past 'What most people want to do...', onto the short direct 'Change yourself first. Work on yourself first in your own life.' - a plainer, nameless on-camera line, keeping the same Serenity-Prayer-to-universal-field payoff and end point. I-TRAINED-POLITICIANS-TO-BE-CONTROLLED is dropped: this is its third try, two different openings (475.5s and 487.5s) have already failed the same unnamed render gate and there is no way to tell from the transcript alone whether a third guess at the opening second would fare any better - AR_PLANNING.md step 2c says skip rather than guess a third time with no visible cause.",
+  "clips": [
+    {
+      "slug": "I-KNOCKED-ON-THE-ROTHSCHILDS-DOOR",
+      "retry_of": "ar_v4khs1x_r2/I-KNOCKED-ON-THE-ROTHSCHILDS-DOOR",
+      "in": 2186.5,
+      "out": 2241.5,
+      "start_words": "Okay so I went",
+      "end_words": "where this is going",
+      "hook": [
+        "I knocked",
+        "on the Rothschilds' door."
+      ],
+      "trial_hooks": [
+        [
+          "One door.",
+          "Eight world leaders."
+        ],
+        [
+          "The Rothschilds owned this.",
+          "Kissinger too."
+        ],
+        [
+          "No sign.",
+          "Real power inside."
+        ],
+        [
+          "You'd walk past it.",
+          "He didn't."
+        ],
+        [
+          "Kissinger was there.",
+          "So was he."
+        ],
+        [
+          "Find that door.",
+          "Good luck."
+        ],
+        [
+          "The Panama Canal Treaty.",
+          "Signed there."
+        ]
+      ],
+      "send": "A friend obsessed with the Rothschilds and secret societies online, because this isn't a theory - he's describing the actual door he walked through - awe, unease.",
+      "caption": "Across the street from the Four Seasons in London sits a building with no sign, no logo, not even a buzzer. It used to belong to the Rothschilds. Now it's a private club nobody talks about by name.\n\nKevin says he was told exactly where to knock. The door opened before his hand came down, a man in a tuxedo already expecting him. Inside: the room where the Panama Canal Treaty was signed, and a small meeting with Henry Kissinger about where the next fifty years were headed.\n\nComment RISE and I'll send you what was actually said in that room.\n\n#brotherhood #secretsocieties #disclosure #bilderberg #awakening #kevintrudeau"
+    },
+    {
+      "slug": "YOUR-ENERGY-MOVES-THE-FIELD",
+      "retry_of": "ar_v4khs1x_r2/YOUR-ENERGY-MOVES-THE-FIELD",
+      "in": 4298.5,
+      "out": 4427.5,
+      "start_words": "Change yourself first work",
+      "end_words": "everything else around you",
+      "hook": [
+        "Your energy",
+        "moves the universal field."
+      ],
+      "trial_hooks": [
+        [
+          "Fifty years.",
+          "Already decided."
+        ],
+        [
+          "The universal field responds.",
+          "To you."
+        ],
+        [
+          "You can't fix them.",
+          "Fix you."
+        ],
+        [
+          "Change yourself first.",
+          "Everything else follows."
+        ],
+        [
+          "Gandhi said this.",
+          "It still works."
+        ],
+        [
+          "Stop changing them.",
+          "Change you instead."
+        ],
+        [
+          "One person.",
+          "A universal field."
+        ]
+      ],
+      "send": "A friend obsessed with fixing everyone else's problems and burning out over it, because this says the only lever that ever actually worked was never them - relief, permission.",
+      "caption": "World War Two started. Once that door opened, nobody could close it again - the only thing left to do was let it play out. Some things really are bigger than any one person pushing against them.\n\nThat's exactly why the Serenity Prayer works: the courage to change what you can, the patience to accept what you can't, the wisdom to know the difference. And the one thing you can always change is yourself. The moment you do, your energy ripples out into what Kevin calls the universal field - and the people and situations around you start to shift, without you lifting a finger to control them directly.\n\nComment RISE and I'll send you how the ripple actually works.\n\n#manifestation #karma #universe #awakening #consciousness #kevintrudeau"
+    }
+  ]
+}
