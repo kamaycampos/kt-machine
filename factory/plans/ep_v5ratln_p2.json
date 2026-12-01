@@ -1,0 +1,14 @@
+{"source": "v5ratln.mp4", "brand": "KT_SALESTALK", "test": false,
+ "note": "1 Dec 2026 - second pass for 'Three Magic Words To Get Whatever You Want | The Kevin Trudeau Show | Ep. 67' (Rumble v5ratln; base ep_v5ratln.json and ep_v5ratln_r2.json already used 404-545s, 2555-2727s, 2961-3103s - the bail/million-dollar story, the conversationalist story and the marlin-photo story). This run's own movie plan (mv_v5ratln_the_1_million_payback.json) also draws on 471-730s. Two new arcs from the sales/communication segment between the existing cuts: Sales 101, and two ears one mouth. Both stop right at 2555s, the exact start of the already-cut conversationalist clip.",
+ "clips": [
+   {"slug": "WHY-YOU-MUST-SELL-YOURSELF-FIRST", "in": 2355.0, "out": 2466.0,
+    "start_words": "Not one person knew", "end_words": "how much you care",
+    "hook": ["Why you must sell", "yourself before anything else"],
+    "caption": "Kevin Trudeau says he asked a room full of career salespeople - car, insurance, real estate - what Sales 101 actually is. Not one of them knew.\n\nEvery great sales trainer he ever studied, Tommy Hopkins, Zig Ziglar, taught the same first rule: sell yourself first. Get the other person to like you before you try to sell them anything.\n\nHis proof, from the book Nuggets of Gold: people don't care how much you know until they first know how much you care.\n\nWho do you actually like doing business with?\n\n#kevintrudeau #sales #communication #peopleskills #successhabits #businesstips",
+    "send": "Someone who's great at their job but never closes sends it to themselves: anger that nobody ever taught them the one rule that actually matters."},
+   {"slug": "NEVER-TALK-MORE-THAN-YOU-LISTEN", "in": 2509.0, "out": 2555.0,
+    "start_words": "How do I make", "end_words": "world's greatest conversationalist",
+    "hook": ["Never talk more", "than you listen"],
+    "caption": "Kevin Trudeau says the real technique for making someone feel important isn't complicated. You have two ears and one mouth - use them proportionately. Listen more than you talk.\n\nDale Carnegie, who wrote the book on this, was known in his own era as the world's greatest conversationalist - at a time when people actually went to each other's homes for dinner parties and conversation was the whole evening.\n\nCarnegie's rule for being remembered: show genuine interest in the other person, and ask questions instead of talking about yourself.\n\nComment WISH and I will send you more of Kevin's communication training, free.\n\n#kevintrudeau #communication #dalecarnegie #peopleskills #listening #successhabits",
+    "send": "A friend who talks over everyone at dinner gets sent this as a nudge: shame at being the loudest person in every room, not the most liked."}
+ ]}
