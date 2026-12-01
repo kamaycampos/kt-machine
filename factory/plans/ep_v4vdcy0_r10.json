@@ -1,0 +1,12 @@
+{"source": "v4vdcy0.mp4", "brand": "KT_SEEDFAITHR3", "test": false,
+ "note": "1 Dec 2026 - 'The Secrets of Happiness & Joy' (Rumble v4vdcy0). Same-day refill run. SECOND CHANCE, tries 2, for the lesson 'GAVE-AWAY-80-PERCENT-OF-HIS-PAY' (r7 WHY: the spoken word was on screen in only 4 of 7 moments - a captions-vs-sound sync issue, not an edge issue). Per PLANNING.md's fix for that category, both edges moved by a few seconds to re-time every caption; same start/end words, same story.",
+ "clips": [
+  {"slug": "GAVE-AWAY-80-PERCENT-OF-HIS-PAY",
+   "in": 4695.0, "out": 4738.0,
+   "start_words": "Sometimes I got my",
+   "end_words": "can't out-give the universe",
+   "hook": ["Why giving away 80%", "makes you richer"],
+   "caption": "Kevin Trudeau says he used to give away 80% of his paycheck - on purpose.\n\nBack in the '80s, as soon as his money came in, he'd cover rent and groceries first. Everything left over, sometimes most of his income, he gave away. Sometimes to his uncle for more training. Sometimes to a stranger at a homeless shelter, cash in an envelope, no name attached.\n\nHe calls it a law, not a theory: you can't out-give the universe.\n\nComment MONEY and I'll send you Kevin's free audios on how giving opens the door to more.\n\n#kevintrudeau #giving #abundance #manifestation #wealthmindset #lawofattraction",
+   "send": "A struggling giver sends this to someone scared to give - the reassurance that generosity never leaves you with less, and awe at the law behind it.",
+   "retry_of": "ep_v4vdcy0_r7/GAVE-AWAY-80-PERCENT-OF-HIS-PAY"}
+ ]}
