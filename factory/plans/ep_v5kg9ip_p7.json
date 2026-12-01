@@ -1,0 +1,28 @@
+{
+ "source": "v5kg9ip.mp4",
+ "brand": "KT_APERTURER2",
+ "test": false,
+ "note": "1 Dec 2026 - TikTok takedown replacement for KT_RUNWAY/REALTOR-SELLS-IN-ONE-WEEK (posted 2026-11-20, gone by 2026-11-20). Same episode, same Josh Altman realtor lesson, but cut to end on the staging/photo payoff instead of the 'sold in one week' line and the sales-script example, so it is a different edit with a different hook (the fix, not the speed). Everything before 3485s is already claimed by KT_APERTURE/LISTING-PHOTOS-COST-3X-THE-OFFERS, so the start matches the old clip's natural sentence boundary; retry_of exempts the shared minutes.",
+ "clips": [
+  {
+   "slug": "THE-2-THINGS-YOUR-REALTOR-HID",
+   "retry_of": "ep_v5kg9ip_p2/REALTOR-SELLS-IN-ONE-WEEK",
+   "in": 3485.52,
+   "out": 3582.52,
+   "start_words": "I had a guy",
+   "end_words": "look much more appealing",
+   "hook": ["The 2 things", "your realtor hides"],
+   "trial_hooks": [
+    ["A $1.5 billion", "realtor's 2 fixes"],
+    ["Your realtor is", "costing you buyers"],
+    ["Six months stuck", "two changes fixed it"],
+    ["Bad photos are", "losing you money"],
+    ["Josh Altman's fix", "for stuck listings"],
+    ["Kevin Trudeau explains", "why listings stall"],
+    ["The $1.5 billion", "real estate secret"]
+   ],
+   "send": "Anyone whose house has sat unsold for months sends this in anger at paying a realtor who never fixed the real problem.",
+   "caption": "Kevin Trudeau says the same house, the same buyer, two very different results. One realtor could not sell it in six months.\n\nJosh Altman, whose company does over a billion and a half dollars a year, changed two things before anything else: the pictures and the staging. New angles, fresh paint, furniture placed to make a room feel lived in.\n\nNobody touched the price. The only thing that changed was how it was presented, and that is the whole gap between a listing that sits and one that sells.\n\nComment MONEY and I will send you more on how the rich actually sell.\n\n#kevintrudeau #realestate #realtor #moneymindset #sellingskills #wealthmindset"
+  }
+ ]
+}
