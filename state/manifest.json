@@ -20525,14 +20525,29 @@
    "hook": "The one block blocking your money",
    "bytes": 3828434,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-01T07:34",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgZ_kUmRPj_/",
+    "youtube": "https://youtube.com/shorts/XATGfyZJnBg"
+   },
+   "caption_at_post": "Kevin Trudeau says there are 33 energetic blocks that stop a person from manifesting money, and he only ever needed to clear the first one.\n\nHe had the process run on himself once, just once, back in the seventies. Within weeks the money was moving faster than he had ever seen it move. Not a new job, not a new skill. The only thing that changed was what was blocking him.\n\nHe calls it the Midas touch: nothing special he did differently, just one block gone, and everything he touched after that started working.\n\nComment WISH and I will send you more on clearing what is blocking your money.\n\n#kevintrudeau #manifesting #moneymindset #lawofattraction #yourwishisyourcommand #wealthmindset",
+   "posted_at": "2026-12-01T07:37",
+   "tt_copy": "2026-12-01T12:37",
+   "tiktok_at": "2026-12-01T12:37"
   },
   {
    "file": "KT_HARDWARE/01_WHY-YOU-WERENT-BORN-RICH_58s.mp4",
