@@ -1,0 +1,30 @@
+{
+ "source": "v6xhs7q.mp4",
+ "brand": "AR_FAILSAFER3",
+ "test": false,
+ "note": "1 Dec 2026 - 'Classified Secret Society File 2: The Truth About The Brotherhood's Hidden Agenda EXPOSED!' (Rumble v6xhs7q). Awakened Rise weekly agent. SECOND CHANCE re-cut (AR_PLANNING.md 2c). ar_v6xhs7q_r2.json (14 Oct 2026) fixed YOU-HAVE-INFINITE-UNLIMITED-POWER but skipped these two, judging their scrambled phrases to sit mid-teaching with no edge to move. Re-examined against work/v6xhs7q.srt: both scrambled phrases actually sit closer to the clip's start than its middle, so moving the START edge past them (not just trimming a few seconds) still leaves a complete, self-contained arc. THEY-NEVER-SHUT-DOWN-REMOTE-VIEWING: dropped the 'billions spent training them and teaching them' setup (the flagged phrase, 120.08-126.08s) and opened instead on the vivid quoted order itself, 'Go into the Kremlin...' (126.08s), straight through to the same payoff ('never shut down... used today... in the KGB'). DISCREDIT-BANKRUPT-PRISON-IN-THAT-ORDER: all three flagged phrases ('their money and their power and their influence...', 955.84-967.28s) sit inside the 'discredit' and 'bankrupt' setup; moving the start past them drops the 'discredit' step and most of 'bankrupt', so the clip and its hook were rebuilt around only what survives - the bankrupt attempt failing on him (no family, no attachment to money) and the 10-year prison sentence that followed. Renamed to match; slug lineage kept via retry_of.",
+ "clips": [
+  {
+   "slug": "THEY-NEVER-SHUT-DOWN-REMOTE-VIEWING",
+   "retry_of": "ar_v6xhs7q/THEY-NEVER-SHUT-DOWN-REMOTE-VIEWING",
+   "in": 126.0,
+   "out": 166.48,
+   "start_words": "Go into the Kremlin",
+   "end_words": "in the KGB",
+   "hook": ["They never shut", "down remote viewing."],
+   "send": "A friend who thinks remote viewing is science fiction, because this is the US government's own declassified program, and it never actually stopped - unease, awe.",
+   "caption": "The U.S. government spent billions training people to sit in a room, close their eyes, and describe what was happening inside the Kremlin from thousands of miles away. It's declassified. It's real.\n\nThen, officially, it was shut down - a waste of money, they said. It wasn't. The documentation was shut down so it wouldn't have to be handed over under a Freedom of Information request. The program itself kept running, and still runs today, inside more than one country's intelligence service.\n\nIt wasn't defunded because it failed. It was buried because it worked.\n\nComment RISE and I'll send you the rest of this.\n\n#disclosure #brotherhood #remoteviewing #truth #esoteric #kevintrudeau"
+  },
+  {
+   "slug": "NO-CRIME-TEN-YEARS-ANYWAY",
+   "retry_of": "ar_v6xhs7q/DISCREDIT-BANKRUPT-PRISON-IN-THAT-ORDER",
+   "in": 967.3,
+   "out": 1051.2,
+   "start_words": "They will crawl",
+   "end_words": "10 years in a federal prison",
+   "hook": ["No crime.", "Ten years in prison."],
+   "send": "A friend who thinks the justice system treats everyone the same, because this is a real contempt-of-court case that drew more years than many violent felonies - anger, disbelief.",
+   "caption": "They couldn't bankrupt him. He had no family and no attachment to the money, so taking it away didn't break him the way it breaks most people who try to fight back.\n\nSo they moved to the next step: prison. Held in contempt of court - not charged with an actual crime, not a felony, not even a misdemeanor - and given ten years. The longest sentence in American history for contempt of court. Longer than plenty of rapists and murderers serve.\n\nFine paid: zero. Because there was nothing to fine him for.\n\nComment RISE and I'll send you the rest of this.\n\n#disclosure #truth #whistleblower #brotherhood #awakening #kevintrudeau"
+  }
+ ]
+}
