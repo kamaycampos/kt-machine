@@ -1,0 +1,8 @@
+{"source": "v4vdcy0.mp4", "brand": "KT_SEEDFAITHR2", "test": false,
+ "note": "1 Dec 2026 - second chance (PLANNING.md step 2c). WHY from the prep: 'FAIL 01_GAVE-AWAY-80-PERCENT-OF-HIS-PAY_46s.mp4 ... UNCAPTIONED SPEECH [(39.6, 41.5)]' - a caption-sync gap roughly 40s into the old cut. Both edges moved a few seconds to re-time the captions and tighten onto the stronger sentences: starts on the concrete detail (the paycheck, the '80s) instead of the vaguer 'In my life I've given my entire life' lead-in, and ends right on the payoff line instead of running into the next, unrelated thought ('so take advantage of that... remember whatever the mind of man can conceive').",
+ "clips": [{"slug": "GAVE-AWAY-80-PERCENT-OF-HIS-PAY", "in": 4698.0, "out": 4742.0,
+            "retry_of": "ep_v4vdcy0_p4/GAVE-AWAY-80-PERCENT-OF-HIS-PAY",
+            "start_words": "Sometimes I got my paycheck", "end_words": "You can't out-give the universe",
+            "hook": ["This is why you", "should give away 80%"],
+            "caption": "Kevin Trudeau says he used to give away as much as 80% of every paycheck.\n\nBack in the 1980s, when a check came in, he covered rent, groceries and gas first. Whatever was left, sometimes most of it, went straight to a church or a homeless shelter, in cash, handed over anonymously.\n\nHe calls it seed faith: give money away expecting nothing back, and the universe gives back more than you handed over.\n\nYou can't out-give the universe, he says.\n\nCould you give away 80% of your next paycheck?\n\n#kevintrudeau #givingback #seedfaith #manifestation #generosity #wealthmindset",
+            "send": "Someone stuck fearing there's never enough sends it to a friend who hoards every dollar, awe at giving away what he couldn't spare."}]}
