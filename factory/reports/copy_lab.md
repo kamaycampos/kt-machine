@@ -13,7 +13,7 @@ Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before 
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| 'Kevin Trudeau says' first | 74 | 229 | 1.9 | 8.1 | 17.2 | **27.2** |
+| 'Kevin Trudeau says' first | 74 | 230 | 1.9 | 8.1 | 17.1 | **27.1** |
 | story first | 117 | 216 | 1.3 | 5.6 | 15.8 | **22.7** |
 | keyword first | 16 | 211 | 3.1 | 2.9 | 8.4 | **14.3** |
 
@@ -21,8 +21,8 @@ Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before 
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| WISH | 24 | 215 | 5.4 | 8.5 | 18.7 | **32.6** |
-| BRAIN | 80 | 228 | 1.9 | 6.7 | 17.6 | **26.2** |
+| WISH | 24 | 216 | 5.4 | 8.5 | 18.7 | **32.6** |
+| BRAIN | 80 | 229 | 1.9 | 6.7 | 17.6 | **26.1** |
 | MONEY | 101 | 218 | 0.8 | 5.9 | 14.1 | **20.8** |
 | - | 5 | 182 | 0.0 | 5.8 | 11.5 | **17.3** |
 
@@ -30,6 +30,6 @@ Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before 
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| over 90 s | 71 | 224 | 2.3 | 6.2 | 16.8 | **25.3** |
-| 90 s or less | 139 | 216 | 1.3 | 6.6 | 15.5 | **23.4** |
+| over 90 s | 71 | 224 | 2.3 | 6.2 | 16.8 | **25.2** |
+| 90 s or less | 139 | 218 | 1.3 | 6.6 | 15.5 | **23.4** |
 
