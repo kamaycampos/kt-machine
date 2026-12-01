@@ -1,0 +1,28 @@
+{
+ "source": "v4vdcy0.mp4",
+ "brand": "KT_HIPPOGROW",
+ "test": false,
+ "note": "1 Dec 2026 - TikTok takedown replacement for KT_BOOKMAGNET/READING-MAKES-YOUR-BRAIN-A-MONEY-MAGNET (posted 2026-11-25, gone next day). Drops the 'decades ago, no YouTube' history preamble the old clip opened on and extends past its old ending into unclaimed minutes about relationships growing the same part of the brain (the GIN/relationships line) - a two-part mechanism (books AND relationships) instead of books alone, with a different hook. retry_of exempts the shared minutes with the removed clip; nothing else touches 4407-4494s on this source.",
+ "clips": [
+  {
+   "slug": "READING-REWIRES-YOUR-BRAIN-FOR-MONEY",
+   "retry_of": "ep_v4vdcy0_p7/READING-MAKES-YOUR-BRAIN-A-MONEY-MAGNET",
+   "in": 4375.16,
+   "out": 4419.2,
+   "start_words": "Books are powerful",
+   "end_words": "become a money magnet",
+   "hook": ["How reading grows", "your money brain"],
+   "trial_hooks": [
+    ["One brain part", "decides your income"],
+    ["Your friends are", "capping your income"],
+    ["Same brain, different", "friends, different income"],
+    ["Wrong friends, smaller", "brain, less money"],
+    ["Kevin Trudeau's trick", "for your brain"],
+    ["Kevin Trudeau explains", "the money magnet"],
+    ["Books grow the", "money magnet brain"]
+   ],
+   "send": "Someone who reads every self-help book but never changes their circle sends this in anxiety that the wrong friends are the real block.",
+   "caption": "Kevin Trudeau says reading does something audios never will: it grows the hippocampus, the part of the brain he says broadcasts the frequency that attracts money.\n\nFor decades, before YouTube or courses existed, a book was the only way an ordinary person could learn what a wealthy person already knew. He ranks reading above listening because of what it does to the brain, not just the ideas it carries.\n\nThe same part of the brain, he says, also grows from the relationships you keep. Change your books, change your circle, change what your brain is built to attract.\n\nComment BRAIN and I will send you more on growing a brain built for money.\n\n#kevintrudeau #mindset #brainpower #moneymindset #selfimage #personaldevelopment"
+  }
+ ]
+}
