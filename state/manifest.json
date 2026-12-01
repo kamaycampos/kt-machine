@@ -20657,7 +20657,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-01T10:09",
+   "cta_keyword": "LUCKY",
+   "cta_variant": 1,
+   "cta_kind": "question"
   },
   {
    "file": "AR_FAILSAFER3/01_THEY-NEVER-SHUT-DOWN-REMOTE-VIEWING_37s.mp4",
@@ -20667,7 +20671,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-01T09:21",
+   "cta_keyword": "RISE",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "AR_FAILSAFER3/02_NO-CRIME-TEN-YEARS-ANYWAY_84s.mp4",
@@ -20677,7 +20685,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-01T12:15",
+   "cta_keyword": "YES",
+   "cta_variant": 2,
+   "cta_kind": "offer"
   }
  ]
 }
