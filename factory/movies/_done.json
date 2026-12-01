@@ -1,5 +1,5 @@
 {
- "next_episode": 15,
+ "next_episode": 16,
  "built": {
   "mv_v6v9urd_too_good_for_the_casino": {
    "file": "KT_EPISODE/03_TOO-GOOD-FOR-THE-CASINO_94s.mp4",
@@ -86,6 +86,13 @@
    "posts": "2026-11-28T12:30",
    "music": null,
    "scenes": 6
+  },
+  "mv_v5ratln_the_1_million_payback": {
+   "file": "KT_EPISODE/15_THE-1-MILLION-PAYBACK_78s.mp4",
+   "episode": 15,
+   "posts": "2026-12-02T12:30",
+   "music": null,
+   "scenes": 5
   }
  },
  "tries": {
@@ -115,6 +122,7 @@
   "movie_ambient_piano_thesilentthunder.mp3",
   null,
   "movie_ambient_piano_thesilentthunder.mp3",
+  null,
   null
  ]
 }
