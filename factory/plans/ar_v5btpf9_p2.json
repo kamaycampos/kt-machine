@@ -1,0 +1,77 @@
+{
+  "source": "v5btpf9.mp4",
+  "brand": "AR_ATTRACTOR",
+  "test": false,
+  "note": "1 Dec 2026 - second pass for 'The Golden Rule Explained & The Power of Your Words | The Kevin Trudeau Show | Ep. 41' (Rumble v5btpf9). Awakened Rise weekly agent. ar_v5btpf9.json already cut 4 clips from the water-crystal/oneness stretch (923-1090s, 1166-1288s, 3114-3172s, 3240-3374s); this pass takes three new, unused arcs: the expanded golden rule (talking and thinking about others the way you'd want them to about you), the matching teaching on self-talk, and the island/ice parable into 'the universe is an illusion' that leads straight into the already-used oneness material without overlapping it. All three sit before the political commentary, the health/supplement tangent, and the Guru Kev book ($1,000) and Global Information Network ($38.95/month) pitches that run through the rest of the episode - none of those are in any clip here.",
+  "clips": [
+    {
+      "slug": "TALK-ABOUT-THEM-TALK-ABOUT-YOU",
+      "in": 1799.0,
+      "out": 1886.0,
+      "start_words": "And the expanded golden",
+      "end_words": "We proved that",
+      "hook": [
+        "Talk about them.",
+        "You're talking about yourself."
+      ],
+      "send": "A friend who talks about people behind their back constantly, because this says every word about someone else is quietly a word about them - unease, self-recognition.",
+      "caption": "The golden rule says treat people the way you want to be treated. There's a version most people skip.\n\nTalk about other people — even when they're not in the room — the way you'd want them talking about you. Think about them the way you'd want to be thought about. The reach of that rule is longer than anyone tells you it is.\n\nYour thoughts carry a frequency. Every one you send out toward someone else moves through you first.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#subconscious #frequency #awakening #manifestation #spirituality #kevintrudeau"
+    },
+    {
+      "slug": "STOP-TALKING-TO-YOURSELF-LIKE-THAT",
+      "in": 1908.0,
+      "out": 1980.0,
+      "start_words": "And the expanded goals",
+      "end_words": "treat yourself with love",
+      "hook": [
+        "Stop talking to yourself",
+        "like your worst enemy."
+      ],
+      "trial_hooks": [
+        [
+          "Never let a friend",
+          "talk to you that way."
+        ],
+        [
+          "Catch the insult.",
+          "Mid-sentence."
+        ],
+        [
+          "Cancel, cancel.",
+          "That's the whole method."
+        ],
+        [
+          "Your own voice",
+          "is doing this to you."
+        ],
+        [
+          "Treat yourself with love.",
+          "Literally, starting today."
+        ],
+        [
+          "The rule you believe.",
+          "Just never aimed at you."
+        ],
+        [
+          "You dummy.",
+          "Hear what you just said."
+        ]
+      ],
+      "send": "A friend with a brutal inner voice who'd never dream of talking to anyone else that way, because this names it as the exact same rule they already live by, just unaimed - recognition, relief.",
+      "caption": "Record one full day of what you say to yourself in your head. Most people would never let a friend talk to them that way.\n\nThere's a version of self-talk that catches the insult mid-sentence — \"you dummy, you...\" — and simply stops it. Cancel, cancel. That was an error. You learned from it. You're better than that.\n\nThat's not positive thinking. That's the same rule you already believe in, finally pointed at yourself.\n\nComment RISE and I'll send you how to catch it the first time.\n\n#selftalk #subconscious #awakening #mindset #manifestation #kevintrudeau"
+    },
+    {
+      "slug": "THIS-UNIVERSE-ISNT-THE-REAL-ONE",
+      "in": 3013.0,
+      "out": 3101.0,
+      "start_words": "In the universe there",
+      "end_words": "became the many",
+      "hook": [
+        "Everything you see",
+        "isn't actually there."
+      ],
+      "send": "A friend deep into physics or philosophy who loves a good simulation-theory argument, because this is the same claim from a 90-year-old self-help author instead of a scientist - awe, curiosity.",
+      "caption": "Picture someone who has never seen ice, never seen snow, never seen a photograph. Try explaining what cold is. They can't get there — not because they're not smart, but because nothing in their life built a doorway for that idea to walk through.\n\nThat's the position every mind is in, trying to grasp what's underneath this world. What looks solid — the people, the distance between you and everyone else — is one layer. Underneath it, every tradition that went looking found the same thing: one awareness, wearing a trillion different faces.\n\nComment RISE and I'll send you what's underneath yours.\n\n#oneness #consciousness #awakening #spirituality #esoteric #kevintrudeau"
+    }
+  ]
+}
