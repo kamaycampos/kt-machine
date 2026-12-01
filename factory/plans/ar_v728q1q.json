@@ -1,0 +1,102 @@
+{
+ "source": "v728q1q.mp4",
+ "brand": "AR_MIND",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'The Brotherhood’s Ancient Mirror Code Revealed' (Rumble v728q1q) was cut in Sept-Oct 2026 from a Mac copy (kt_series mirror_code; 10 clips posted). This file only marks those minutes as USED (+-20 s margin) so her second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "IT-EXPLODED-IN-MY-MIND",
+   "in": 0.0,
+   "out": 42.6,
+   "hook": [
+    "One sentence",
+    "exploded in my mind"
+   ]
+  },
+  {
+   "slug": "THE-WORLD-IS-A-MIRROR",
+   "in": 42.2,
+   "out": 128.9,
+   "hook": [
+    "The world is a mirror.",
+    "You are what it reflects."
+   ]
+  },
+  {
+   "slug": "INDUCTED-AT-SIX",
+   "in": 96.75,
+   "out": 160.5,
+   "hook": [
+    "I was inducted",
+    "at six years old"
+   ]
+  },
+  {
+   "slug": "THE-CHANDELIER-COST-TWO",
+   "in": 170.6,
+   "out": 248.85,
+   "hook": [
+    "The house cost a million.",
+    "The chandelier cost two."
+   ]
+  },
+  {
+   "slug": "I-WAITED-YEARS-FOR-FOUR-WORDS",
+   "in": 299.48,
+   "out": 417.15,
+   "hook": [
+    "The four words that",
+    "changed everything"
+   ]
+  },
+  {
+   "slug": "ITS-NOT-THE-SCREEN",
+   "in": 406.62,
+   "out": 515.82,
+   "hook": [
+    "You are fixing",
+    "the wrong thing"
+   ]
+  },
+  {
+   "slug": "A-THOUGHT-CHANGES-WATER",
+   "in": 734.82,
+   "out": 838.37,
+   "hook": [
+    "A thought",
+    "changes water.",
+    "You are mostly water"
+   ]
+  },
+  {
+   "slug": "BARBADOS-FOR-ONE-LINE",
+   "in": 1039.64,
+   "out": 1159.98,
+   "hook": [
+    "Everything wrong",
+    "in your life",
+    "is your fault"
+   ]
+  },
+  {
+   "slug": "A-DRUNK-HIT-YOUR-CAR",
+   "in": 1099.3,
+   "out": 1227.25,
+   "hook": [
+    "A drunk hit your car.",
+    "That was you."
+   ]
+  },
+  {
+   "slug": "IT-DOESNT-MAKE-YOU-POWERFUL",
+   "in": 1299.39,
+   "out": 1407.24,
+   "hook": [
+    "Blaming them",
+    "feels good.",
+    "It's why you're stuck"
+   ]
+  }
+ ]
+}

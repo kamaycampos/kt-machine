@@ -1,0 +1,90 @@
+{
+ "source": "v74m5mg.mp4",
+ "brand": "AR_RITUAL",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'SECRET SOCIETY: The 3 Ancient Rituals To Create Wealth Revealed' (Rumble v74m5mg) was cut in Sept-Oct 2026 from a Mac copy (kt_series ritual; 9 clips posted). This file only marks those minutes as USED (+-20 s margin) so her second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "JUST-BE-IN-THE-ROOM",
+   "in": 654.84,
+   "out": 750.96,
+   "hook": [
+    "Success rubs off.",
+    "Be in the room."
+   ]
+  },
+  {
+   "slug": "SOMEONE-WALKS-IN-AND-YOU-FEEL-IT",
+   "in": 787.12,
+   "out": 899.8,
+   "hook": [
+    "You feel someone",
+    "before they speak"
+   ]
+  },
+  {
+   "slug": "THE-AVERAGE-OF-YOUR-FIVE-FRIENDS",
+   "in": 1045.84,
+   "out": 1130.57,
+   "hook": [
+    "You earn the average",
+    "of your five friends"
+   ]
+  },
+  {
+   "slug": "TWO-HORSES-PULL-TRIPLE",
+   "in": 1137.0,
+   "out": 1230.6,
+   "hook": [
+    "Two horses pull",
+    "three times the weight"
+   ]
+  },
+  {
+   "slug": "THE-RITUAL-TOO-BORING-FOR-A-MOVIE",
+   "in": 1209.8,
+   "out": 1287.1,
+   "hook": [
+    "The third ritual is",
+    "too boring for a movie"
+   ]
+  },
+  {
+   "slug": "ART-IS-NOT-AN-INVESTMENT",
+   "in": 1314.9,
+   "out": 1389.5,
+   "hook": [
+    "Art is not an investment.",
+    "It is a shield."
+   ]
+  },
+  {
+   "slug": "RIGHT-NOW-IM-BROKE",
+   "in": 1557.55,
+   "out": 1636.0,
+   "hook": [
+    "Right now I'm broke.",
+    "Right now is the point."
+   ]
+  },
+  {
+   "slug": "A-TRINKET-FOR-A-DOLLAR",
+   "in": 1625.84,
+   "out": 1722.1,
+   "hook": [
+    "A dollar trinket",
+    "carries real power"
+   ]
+  },
+  {
+   "slug": "THE-PAST-IS-PAIN-THE-FUTURE-IS-FEAR",
+   "in": 1722.42,
+   "out": 1803.4,
+   "hook": [
+    "Your past is pain.",
+    "Your future is fear."
+   ]
+  }
+ ]
+}

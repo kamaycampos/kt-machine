@@ -1,0 +1,55 @@
+{
+ "source": "v72iprm.mp4",
+ "brand": "AR_KNOW",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'They're Not Hiding Aliens. They're Hiding This.' (Rumble v72iprm) was cut in Sept-Oct 2026 from a Mac copy (kt_series know; 5 clips posted). This file only marks those minutes as USED (+-20 s margin) so her second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "THEY-WANT-YOU-CONFUSED",
+   "in": 48.29,
+   "out": 133.69,
+   "hook": [
+    "They want you confused.",
+    "Confused people obey."
+   ]
+  },
+  {
+   "slug": "THE-ALIEN-STORY-IS-BAIT",
+   "in": 239.85,
+   "out": 329.5,
+   "hook": [
+    "The alien story is bait.",
+    "They leak it on purpose."
+   ]
+  },
+  {
+   "slug": "THEY-TELL-CONGRESS-NOTHING",
+   "in": 310.85,
+   "out": 402.34,
+   "hook": [
+    "The CIA director told me",
+    "they tell Congress nothing"
+   ]
+  },
+  {
+   "slug": "I-DONT-BELIEVE-IT-I-KNOW",
+   "in": 572.85,
+   "out": 635.15,
+   "hook": [
+    "I don't believe it.",
+    "I know it."
+   ]
+  },
+  {
+   "slug": "CURIOSITY-IS-GOOD-NEEDING-TO-KNOW-ISNT",
+   "in": 1485.23,
+   "out": 1616.0,
+   "hook": [
+    "Needing the answer",
+    "is what keeps",
+    "you stuck"
+   ]
+  }
+ ]
+}

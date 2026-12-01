@@ -1,0 +1,100 @@
+{
+ "source": "v768cno.mp4",
+ "brand": "AR_LUCK",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'The Lost Science Of Luck: It’s Not Random' (Rumble v768cno) was cut in Sept-Oct 2026 from a Mac copy (kt_series luck; 10 clips posted). This file only marks those minutes as USED (+-20 s margin) so her second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "PICTURE-NEVER-GETTING-IT",
+   "in": 1313.49,
+   "out": 1432.8,
+   "hook": [
+    "Picturing it",
+    "stops it coming"
+   ]
+  },
+  {
+   "slug": "THEY-CALLED-MY-NAME-AGAIN",
+   "in": 467.9,
+   "out": 589.79,
+   "hook": [
+    "They called my name",
+    "twice in one night"
+   ]
+  },
+  {
+   "slug": "YOU-CAN-NEVER-BE-THAT-SMART",
+   "in": 783.0,
+   "out": 890.02,
+   "hook": [
+    "The smartest people",
+    "are not the luckiest"
+   ]
+  },
+  {
+   "slug": "IF-YOURE-UNLUCKY-YOU-CHOSE-IT",
+   "in": 1450.86,
+   "out": 1558.0,
+   "hook": [
+    "You chose",
+    "to be unlucky"
+   ]
+  },
+  {
+   "slug": "HE-NEVER-ANSWERED-A-QUESTION",
+   "in": 283.89,
+   "out": 369.46,
+   "hook": [
+    "He never answered",
+    "a single question.",
+    "That was the lesson"
+   ]
+  },
+  {
+   "slug": "WANTING-IT-IS-WHY-YOU-DONT-HAVE-IT",
+   "in": 1402.4,
+   "out": 1483.3,
+   "hook": [
+    "Wanting it is why",
+    "you don't have it"
+   ]
+  },
+  {
+   "slug": "THE-LUCK-ISNT-THE-BEST-PART",
+   "in": 1558.8,
+   "out": 1641.23,
+   "hook": [
+    "Winning wasn't",
+    "the prize"
+   ]
+  },
+  {
+   "slug": "I-DIDNT-KNOW-WHY-HE-BROUGHT-ME-THERE",
+   "in": 25.0,
+   "out": 123.23,
+   "hook": [
+    "He brought me there",
+    "and said nothing"
+   ]
+  },
+  {
+   "slug": "LUCK-IS-A-COMBINATION-LOCK",
+   "in": 241.23,
+   "out": 315.74,
+   "hook": [
+    "Luck isn't random.",
+    "It has a combination"
+   ]
+  },
+  {
+   "slug": "I-GAVE-THEM-BOTH-AWAY",
+   "in": 550.16,
+   "out": 680.39,
+   "hook": [
+    "He won twice",
+    "then gave both away"
+   ]
+  }
+ ]
+}

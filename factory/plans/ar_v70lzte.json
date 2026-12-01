@@ -1,0 +1,54 @@
+{
+ "source": "v70lzte.mp4",
+ "brand": "AR_SOUND",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'The Sound Of Control: This Is How They Program You' (Rumble v70lzte) was cut in Sept-Oct 2026 from a Mac copy (kt_series sound; 5 clips posted). This file only marks those minutes as USED (+-20 s margin) so her second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "EVERY-SOUND-IS-TRAINING-YOU",
+   "in": 0.0,
+   "out": 54.96,
+   "hook": [
+    "Every sound you hear",
+    "is training you"
+   ]
+  },
+  {
+   "slug": "EVERYTHING-BEEPS-AT-YOU",
+   "in": 92.15,
+   "out": 174.51,
+   "hook": [
+    "Everything beeps at you.",
+    "That is deliberate."
+   ]
+  },
+  {
+   "slug": "THEY-TRAIN-YOU-LIKE-A-DOG",
+   "in": 146.7,
+   "out": 224.75,
+   "hook": [
+    "They train you",
+    "the way you train a dog"
+   ]
+  },
+  {
+   "slug": "THE-HUM-IN-YOUR-HOUSE",
+   "in": 185.3,
+   "out": 278.84,
+   "hook": [
+    "The hum in your house",
+    "is doing something to you"
+   ]
+  },
+  {
+   "slug": "YOU-STOPPED-HEARING-IT",
+   "in": 1401.45,
+   "out": 1480.03,
+   "hook": [
+    "It never stopped.",
+    "You stopped hearing it."
+   ]
+  }
+ ]
+}
