@@ -141,7 +141,10 @@ def main():
     # deliberate 720p/360p choice: WB's 360p test episode (v4ka7rn) and KT's 720p money
     # shows were never downloaded, and both queues ran low. The factory's gates judge the
     # finished clip; a listed episode only needs to be watchable.
-    hfloor = lambda u: 360 if vid_of(u) in listed else 1080
+    # 720p IS ENOUGH FOR THE AUTOMATIC PICK TOO (1 Dec 2026): every 1080p+ show of 20+ minutes is stocked and
+    # mined, KT and AR sat at 0 clips; Kevin's 57-min "Hollywood Insider" show and the 115-min prayer show are 720p.
+    # The picture sits in a 1080x608 window, and the factory's gates still judge every finished clip.
+    hfloor = lambda u: 360 if vid_of(u) in listed else 720
     pick = [(u, e) for u, e in sorted(cat.items(), key=lambda x: x[1]["date"], reverse=True)
             if not e["short"] and e["dur"] >= floor(u, e) and e["height"] >= hfloor(u)
             and u not in have and (norm(e["title"])[:40] not in used
