@@ -1,0 +1,28 @@
+{
+ "source": "v4xs1cn.mp4",
+ "brand": "KT_GILDTOUCH",
+ "test": false,
+ "note": "1 Dec 2026 - TikTok takedown replacement for KT_MIDAS/STUDIO-APARTMENT-TO-MILLIONAIRE (posted 2026-11-22, gone same day). Same episode, same money-process lesson, but cut to Kevin's own result and the '33 blocks, only need the first one' mechanism, ending on 'turned to gold' - it drops the friend's studio-apartment anecdote entirely for a different angle and a different hook. retry_of exempts the shared minutes with the removed clip; no other plan touches this range.",
+ "clips": [
+  {
+   "slug": "THE-ONE-BLOCK-BLOCKING-YOUR-MONEY",
+   "retry_of": "ep_v4xs1cn_p4/STUDIO-APARTMENT-TO-MILLIONAIRE",
+   "in": 4404.68,
+   "out": 4447.36,
+   "start_words": "I think most importantly",
+   "end_words": "touch turned to gold",
+   "hook": ["The one block", "blocking your money"],
+   "trial_hooks": [
+    ["One process made", "millions in weeks"],
+    ["Your money blocks", "are still there"],
+    ["Broke to millionaire", "with one process"],
+    ["This block is", "costing you money"],
+    ["Kevin Trudeau's own", "millionaire moment"],
+    ["Kevin Trudeau names", "the money block"],
+    ["33 blocks, you", "only need one"]
+   ],
+   "send": "A person who feels stuck no matter how hard they work sends this in hope that one real block, not effort, is the actual problem.",
+   "caption": "Kevin Trudeau says there are 33 energetic blocks that stop a person from manifesting money, and he only ever needed to clear the first one.\n\nHe had the process run on himself once, just once, back in the seventies. Within weeks the money was moving faster than he had ever seen it move. Not a new job, not a new skill. The only thing that changed was what was blocking him.\n\nHe calls it the Midas touch: nothing special he did differently, just one block gone, and everything he touched after that started working.\n\nComment WISH and I will send you more on clearing what is blocking your money.\n\n#kevintrudeau #manifesting #moneymindset #lawofattraction #yourwishisyourcommand #wealthmindset"
+  }
+ ]
+}
