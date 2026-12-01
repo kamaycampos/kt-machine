@@ -15825,6 +15825,78 @@
     "Fifty thousand weekly.",
     "No work required."
    ]
+  },
+  "ep_v4vdcy0_r6/92-AND-STILL-WORKS-IN-THE-EMPIRE-STATE": {
+   "plan": "ep_v4vdcy0_r6",
+   "source": "v4vdcy0.mp4",
+   "brand": "KT_EMPIRESTATER2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_92-AND-STILL-WORKS-IN-THE-EMPIRE-STATE_55s.mp4` - opens mid-sentence on \"who's 92 years\"; two subjects together: \"we you\""
+   ],
+   "slug": "92-AND-STILL-WORKS-IN-THE-EMPIRE-STATE",
+   "in": 953.0,
+   "out": 1011.5,
+   "start_words": "There's a fellow there who's",
+   "end_words": "an iconic building like that",
+   "hook": [
+    "This is why you",
+    "never retire at 92"
+   ]
+  },
+  "ep_v4vdcy0_r7/GAVE-AWAY-80-PERCENT-OF-HIS-PAY": {
+   "plan": "ep_v4vdcy0_r7",
+   "source": "v4vdcy0.mp4",
+   "brand": "KT_SEEDFAITHR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_GAVE-AWAY-80-PERCENT-OF-HIS-PAY_44s.mp4` - the spoken word was on screen in only 4 of 7 moments"
+   ],
+   "slug": "GAVE-AWAY-80-PERCENT-OF-HIS-PAY",
+   "in": 4698.0,
+   "out": 4742.0,
+   "start_words": "Sometimes I got my paycheck",
+   "end_words": "You can't out-give the universe",
+   "hook": [
+    "This is why you",
+    "should give away 80%"
+   ]
+  },
+  "ep_v4vdcy0_r8/CRIED-FIVE-DAYS-THEN-LET-GO": {
+   "plan": "ep_v4vdcy0_r8",
+   "source": "v4vdcy0.mp4",
+   "brand": "KT_EMPIRER3",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_CRIED-FIVE-DAYS-THEN-LET-GO_143s.mp4` - stray full stop: \"life. best\""
+   ],
+   "slug": "CRIED-FIVE-DAYS-THEN-LET-GO",
+   "in": 1004.0,
+   "out": 1149.0,
+   "start_words": "I work in the Empire State Building",
+   "end_words": "He let it go",
+   "hook": [
+    "This is why you",
+    "should let grief go"
+   ]
+  },
+  "ep_v6xt8s2_p2/WHY-253000-SHOWED-UP-WHILE-HE-DID-NOTHING": {
+   "plan": "ep_v6xt8s2_p2",
+   "source": "v6xt8s2.mp4",
+   "brand": "KT_MASTERROOM",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHY-253000-SHOWED-UP-WHILE-HE-DID-NOTHING_38s.mp4: ends off the planned words: plan ends 'this is just the beginning', clip ends 'money than i ever made in'"
+   ],
+   "slug": "WHY-253000-SHOWED-UP-WHILE-HE-DID-NOTHING",
+   "in": 2389.0,
+   "out": 2433.0,
+   "start_words": "when I joined, you know",
+   "end_words": "this is just the beginning",
+   "hook": [
+    "Why you need",
+    "the mindset behind his $253,000"
+   ]
   }
  },
  "attempts": {
@@ -15933,6 +16005,8 @@
   "ep_v5gwj11_p3": 2,
   "ep_v4vdcy0_p10": 2,
   "ep_v5kg9ip_p7": 2,
-  "ep_v6w8h8e_p3": 2
+  "ep_v6w8h8e_p3": 2,
+  "ep_v4sow6o_p6": 1,
+  "ep_v6w8h8e_r3": 1
  }
 }

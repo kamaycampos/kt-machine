@@ -6819,5 +6819,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_HIPPOGROWR2__READING-REWIRES-YOUR-BRAIN-FOR-MONEY": {
+  "clip": "KT_HIPPOGROWR2/01_READING-REWIRES-YOUR-BRAIN-FOR-MONEY_39s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOGROWR2__READING-REWIRES-YOUR-BRAIN-FOR-MONEY__V1.mp4",
+    "hook": [
+     "One brain part",
+     "decides your income"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOGROWR2__READING-REWIRES-YOUR-BRAIN-FOR-MONEY__V2.mp4",
+    "hook": [
+     "Your friends are",
+     "capping your income"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOGROWR2__READING-REWIRES-YOUR-BRAIN-FOR-MONEY__V3.mp4",
+    "hook": [
+     "Same brain, different",
+     "friends, different income"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOGROWR2__READING-REWIRES-YOUR-BRAIN-FOR-MONEY__V4.mp4",
+    "hook": [
+     "Wrong friends, smaller",
+     "brain, less money"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOGROWR2__READING-REWIRES-YOUR-BRAIN-FOR-MONEY__V5.mp4",
+    "hook": [
+     "Kevin Trudeau's trick",
+     "for your brain"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOGROWR2__READING-REWIRES-YOUR-BRAIN-FOR-MONEY__V6.mp4",
+    "hook": [
+     "Kevin Trudeau explains",
+     "the money magnet"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_HIPPOGROWR2__READING-REWIRES-YOUR-BRAIN-FOR-MONEY__V7.mp4",
+    "hook": [
+     "Books grow the",
+     "money magnet brain"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }
