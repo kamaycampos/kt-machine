@@ -119,6 +119,20 @@ def problems(hook, brand=""):
                        "not a sentence")
     if R is None:
         return out
+    # THE BOX HEADLINE FITS ITSELF (30 Nov 2026). Under KT_HEAD=box the renderer draws the hook as typed in
+    # bold serif boxes and shrinks 62px down to 40px until it fits ARCH_SAFE_W. This gate still measured the
+    # OLD all-caps headline at 44px against 780px and dropped hooks the box draws whole ("trust other
+    # people's opinions": 822px old style, fits the box) - 11 KT clips lost while the queue sat at 0.
+    # Measure what is actually drawn: the box font at its smallest size against the box's safe width.
+    if getattr(R, "PROVEN", False):
+        from PIL import ImageFont
+        fp = R.ARCH_BOX_FONT if os.path.exists(R.ARCH_BOX_FONT) else R.ARCH_SERIF
+        f = ImageFont.truetype(fp, 40)
+        widest = max(f.getlength(l.strip()) for l in hook if l.strip())
+        if widest > R.ARCH_SAFE_W:
+            out.append(f"{widest:.0f}px wide at 40px in the box headline - over the {R.ARCH_SAFE_W}px "
+                       f"safe zone, will be cut off on a phone")
+        return out
     lines = [l.upper() for l in hook]
     size = R.fit_size(lines, 92)
     widest = max(R.text_w(l, size) for l in lines)

@@ -1,0 +1,108 @@
+{
+ "source": "v6h8ik7.mp4",
+ "brand": "KT_STUDENT",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'Going Through Tough Times? Watch THIS!' (Rumble v6h8ik7) was cut in Sept-Oct 2026 from a Mac copy (kt_series tough_times, tough_times_2; 10 clips posted). This file only marks those minutes as USED (+-20 s margin, the Mac copy's timing could not be re-checked) so the second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "SEEDS-OF-A-GREATER-BENEFIT",
+   "in": 301.62,
+   "out": 393.76,
+   "hook": [
+    "What rich men do",
+    "the second something",
+    "goes wrong"
+   ]
+  },
+  {
+   "slug": "WINNERS-LIKE-A-FIGHT",
+   "in": 390.62,
+   "out": 514.6,
+   "hook": [
+    "The one reaction that",
+    "separates winners",
+    "from quitters"
+   ]
+  },
+  {
+   "slug": "THE-ONE-LINE-HACK",
+   "in": 1256.71,
+   "out": 1361.89,
+   "hook": [
+    "The one line that",
+    "gets you through",
+    "any hard season"
+   ]
+  },
+  {
+   "slug": "37-MILLION-JUDGMENT",
+   "in": 1754.55,
+   "out": 1947.22,
+   "hook": [
+    "How he rebuilt after",
+    "owing $37 million"
+   ]
+  },
+  {
+   "slug": "WARDEN-TOLD-HIM",
+   "in": 2897.46,
+   "out": 3020.4,
+   "hook": [
+    "What a prison warden",
+    "told him about",
+    "success"
+   ]
+  },
+  {
+   "slug": "LAUGH-NOW",
+   "in": 3018.38,
+   "out": 3112.73,
+   "hook": [
+    "How to kill",
+    "a problem",
+    "in seconds"
+   ]
+  },
+  {
+   "slug": "FOUR-HUNDRED-FIFTY-MILLION",
+   "in": 975.88,
+   "out": 1133.39,
+   "hook": [
+    "How he made $450M",
+    "after losing",
+    "everything"
+   ]
+  },
+  {
+   "slug": "THE-QUALITY-THAT-OVERCOMES",
+   "in": 1084.56,
+   "out": 1295.99,
+   "hook": [
+    "The one quality",
+    "Rockefeller said",
+    "beats talent"
+   ]
+  },
+  {
+   "slug": "SO-I-WROTE-THE-BOOK",
+   "in": 1481.52,
+   "out": 1684.81,
+   "hook": [
+    "How he turned",
+    "a TV ban into",
+    "a bestseller"
+   ]
+  },
+  {
+   "slug": "TWENTY-DEGREES-IN-PAPER",
+   "in": 2435.82,
+   "out": 2652.08,
+   "hook": [
+    "How he survived",
+    "prison in",
+    "paper clothes"
+   ]
+  }
+ ]
+}

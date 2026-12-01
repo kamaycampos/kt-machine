@@ -1,0 +1,67 @@
+{
+ "source": "v7fa774.mp4",
+ "brand": "KT_RICH",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'You’ll NEVER Get Rich THIS Way' (Rumble v7fa774) was cut in Sept-Oct 2026 from a Mac copy (kt_series never_get_rich; 6 clips posted). This file only marks those minutes as USED (+-20 s margin, the Mac copy's timing could not be re-checked) so the second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "01_WHY-NOBODY-TEACHING-IT-GOT-RICH",
+   "in": 166.04,
+   "out": 249.5,
+   "hook": [
+    "Why nobody teaching",
+    "how to get rich",
+    "ever got rich"
+   ]
+  },
+  {
+   "slug": "02_HOW-WEALTHY-PEOPLE-BROADCAST",
+   "in": 231.2,
+   "out": 323.96,
+   "hook": [
+    "How wealthy people",
+    "broadcast on a",
+    "different frequency"
+   ]
+  },
+  {
+   "slug": "03_WHAT-A-ROOM-OF-BROKE-PEOPLE-DOES",
+   "in": 302.2,
+   "out": 378.92,
+   "hook": [
+    "What a room of",
+    "broke people does",
+    "to your brain"
+   ]
+  },
+  {
+   "slug": "04_WHY-YOU-BECOME-THE-ROOM",
+   "in": 347.42,
+   "out": 468.57,
+   "hook": [
+    "Why you become",
+    "the room",
+    "you walk into"
+   ]
+  },
+  {
+   "slug": "05_HOW-EVERY-RICH-PERSON-LEARNED-IT",
+   "in": 456.92,
+   "out": 599.57,
+   "hook": [
+    "How every rich person",
+    "actually learned it"
+   ]
+  },
+  {
+   "slug": "06_WHAT-SEPARATES-A-CHAMPION",
+   "in": 797.0,
+   "out": 939.78,
+   "hook": [
+    "What separates a champion",
+    "from a loser"
+   ]
+  }
+ ]
+}

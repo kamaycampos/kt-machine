@@ -144,7 +144,8 @@ def main():
     hfloor = lambda u: 360 if vid_of(u) in listed else 1080
     pick = [(u, e) for u, e in sorted(cat.items(), key=lambda x: x[1]["date"], reverse=True)
             if not e["short"] and e["dur"] >= floor(u, e) and e["height"] >= hfloor(u)
-            and u not in have and norm(e["title"])[:40] not in used]
+            and u not in have and (norm(e["title"])[:40] not in used
+                                   or f'"{_vid(u)}.mp4"' in planned)]   # a legacy record = its used minutes are known
     # THE MONTH'S LISTS COME FIRST - both of them, alternating, so neither
     # account waits behind the other: Kamay's money lane (source_plan.json) and
     # Yaren's hidden/esoteric lane (ar_source_plan.json). A source is still cut

@@ -1,0 +1,90 @@
+{
+ "source": "v6q4znk.mp4",
+ "brand": "KT_RICH",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'How To Make Your First Million' (Rumble v6q4znk) was cut in Sept-Oct 2026 from a Mac copy (kt_series first_million, first_million_b; 9 clips posted). This file only marks those minutes as USED (+-20 s margin, the Mac copy's timing could not be re-checked) so the second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "THEY-STOLE-HIS-RABBIT",
+   "in": 949.85,
+   "out": 1147.9,
+   "hook": [
+    "How Disney turned",
+    "loss into Mickey"
+   ]
+  },
+  {
+   "slug": "WHAT-RICH-PEOPLE-BUY",
+   "in": 2131.8,
+   "out": 2225.8,
+   "hook": [
+    "What rich people",
+    "buy instead"
+   ]
+  },
+  {
+   "slug": "WHAT-A-MILLION-REALLY-MEANS",
+   "in": 1.1,
+   "out": 150.0,
+   "hook": [
+    "What a millionaire",
+    "really means"
+   ]
+  },
+  {
+   "slug": "BALANCE-IS-A-MYTH",
+   "in": 194.0,
+   "out": 306.8,
+   "hook": [
+    "Why balance keeps",
+    "you broke"
+   ]
+  },
+  {
+   "slug": "MENTALLY-BROKE-AGAIN",
+   "in": 481.6,
+   "out": 686.75,
+   "hook": [
+    "How the rich",
+    "win again"
+   ]
+  },
+  {
+   "slug": "THE-CUP-HOLDER-IDEA",
+   "in": 1301.6,
+   "out": 1521.9,
+   "hook": [
+    "How one idea",
+    "made millions"
+   ]
+  },
+  {
+   "slug": "WHAT-IS-KEEPING-YOU-POOR",
+   "in": 1500.9,
+   "out": 1598.8,
+   "hook": [
+    "What's really",
+    "keeping you poor"
+   ]
+  },
+  {
+   "slug": "PEP-TALKS-WHEN-ALONE",
+   "in": 1894.4,
+   "out": 2005.4,
+   "hook": [
+    "What rich people",
+    "say alone"
+   ]
+  },
+  {
+   "slug": "YOUR-VOICE-ON-A-RECORDING",
+   "in": 1979.2,
+   "out": 2123.7,
+   "hook": [
+    "Why your voice",
+    "sounds different"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "source": "v6s6277.mp4",
+ "brand": "KT_MED",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'The Meditation Myth: EXPOSED' (Rumble v6s6277) was cut in Sept-Oct 2026 from a Mac copy (kt_series meditation_myth; 13 clips posted). This file only marks those minutes as USED (+-20 s margin, the Mac copy's timing could not be re-checked) so the second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "YOU-ARE-NOT-MEDITATING",
+   "in": 114.61,
+   "out": 299.31,
+   "hook": [
+    "Why your meditation",
+    "isn't working"
+   ]
+  },
+  {
+   "slug": "THE-SLAVE-WAVE",
+   "in": 246.87,
+   "out": 426.64,
+   "hook": [
+    "The brainwave that",
+    "keeps you poor"
+   ]
+  },
+  {
+   "slug": "WHAT-IT-IS-NOT",
+   "in": 505.48,
+   "out": 695.3,
+   "hook": [
+    "How to meditate",
+    "properly"
+   ]
+  },
+  {
+   "slug": "WHEN-TO-SIT",
+   "in": 644.9,
+   "out": 845.25,
+   "hook": [
+    "The best time of day",
+    "to meditate"
+   ]
+  },
+  {
+   "slug": "THERE-WAS-NEVER-SILENCE",
+   "in": 1047.91,
+   "out": 1234.02,
+   "hook": [
+    "How to meditate",
+    "in a noisy house"
+   ]
+  },
+  {
+   "slug": "HOW-TO-SIT",
+   "in": 1173.18,
+   "out": 1350.9,
+   "hook": [
+    "The correct posture",
+    "for meditation"
+   ]
+  },
+  {
+   "slug": "IT-REDUCES-CORTISOL",
+   "in": 1581.85,
+   "out": 1761.08,
+   "hook": [
+    "How meditation",
+    "burns belly fat"
+   ]
+  },
+  {
+   "slug": "EINSTEIN-AND-THE-CANDLE",
+   "in": 1710.17,
+   "out": 1891.59,
+   "hook": [
+    "The meditation",
+    "Einstein used"
+   ]
+  },
+  {
+   "slug": "THE-MANTRA-MUST-MEAN-NOTHING",
+   "in": 1984.64,
+   "out": 2165.55,
+   "hook": [
+    "How to choose",
+    "a mantra"
+   ]
+  },
+  {
+   "slug": "MEDITATION-IS-NO-TRY",
+   "in": 2117.99,
+   "out": 2304.0,
+   "hook": [
+    "The mistake that",
+    "ruins meditation"
+   ]
+  },
+  {
+   "slug": "BUBBLES-FROM-THE-OCEAN-FLOOR",
+   "in": 2375.56,
+   "out": 2575.46,
+   "hook": [
+    "What to do when",
+    "thoughts interrupt",
+    "your meditation"
+   ]
+  },
+  {
+   "slug": "JUST-THE-BREATH",
+   "in": 2520.68,
+   "out": 2702.94,
+   "hook": [
+    "The most used",
+    "meditation method",
+    "in the world"
+   ]
+  },
+  {
+   "slug": "THE-UNIVERSAL-FIELD",
+   "in": 2907.13,
+   "out": 3100.82,
+   "hook": [
+    "How Edison got",
+    "his ideas"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "source": "v6qunfi.mp4",
+ "brand": "KT_SECRET",
+ "test": false,
+ "legacy": true,
+ "note": "30 Nov 2026 - LEGACY RECORD, never built. 'From Broke To BILLIONS (Ray Kroc's Secret Sauce Revealed!)' (Rumble v6qunfi) was cut in Sept-Oct 2026 from a Mac copy (kt_series kroc, kroc_b; 8 clips posted). This file only marks those minutes as USED (+-20 s margin, the Mac copy's timing could not be re-checked) so the second pass cuts NEW arcs from the rest of the episode.",
+ "clips": [
+  {
+   "slug": "THE-SAME-RECORDS",
+   "in": 965.6,
+   "out": 1155.25,
+   "hook": [
+    "How repetition",
+    "programs success"
+   ]
+  },
+  {
+   "slug": "THE-DREAM-STEALER",
+   "in": 1352.6,
+   "out": 1552.25,
+   "hook": [
+    "Why your partner",
+    "decides your wealth"
+   ]
+  },
+  {
+   "slug": "SIXTY-AND-BROKE",
+   "in": 2307.1,
+   "out": 2391.45,
+   "hook": [
+    "How Colonel Sanders",
+    "started at 60"
+   ]
+  },
+  {
+   "slug": "BROKE-AT-52",
+   "in": 0.0,
+   "out": 165.95,
+   "hook": [
+    "How he got",
+    "rich at 52"
+   ]
+  },
+  {
+   "slug": "TEN-THOUSAND-WAYS",
+   "in": 509.9,
+   "out": 663.0,
+   "hook": [
+    "Why Edison never",
+    "failed once"
+   ]
+  },
+  {
+   "slug": "THE-WAKE-UP-TAPE",
+   "in": 846.3,
+   "out": 939.8,
+   "hook": [
+    "How I programmed",
+    "my mind daily"
+   ]
+  },
+  {
+   "slug": "NINE-TO-FIVE-BILLIONAIRE",
+   "in": 1789.7,
+   "out": 1950.0,
+   "hook": [
+    "Why 9-to-5",
+    "keeps you broke"
+   ]
+  },
+  {
+   "slug": "NOT-THE-HAMBURGER-BUSINESS",
+   "in": 2092.7,
+   "out": 2256.6,
+   "hook": [
+    "How McDonald's really",
+    "makes money"
+   ]
+  }
+ ]
+}
