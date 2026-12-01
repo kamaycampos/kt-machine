@@ -1,0 +1,52 @@
+{
+  "source": "v76l9y0.mp4",
+  "brand": "AR_CANVASR7",
+  "test": false,
+  "note": "1 Dec 2026 - last-chance re-cut for 'The Success Code Within You (Most Never Unlock It)' (Rumble v76l9y0). Awakened Rise weekly agent. MISSED-MORE-THAN-ANYONE (ar_v76l9y0_r2): the gate flagged two missing-stop caption merges ('ball Because' and 'history But') a few seconds apart, plus 'ends mid-thought on you a loser'. Moved the start 17s later, past the Rose Namajunas aside, onto 'And people say, well, yeah, he's Michael Jordan...' - a different sentence boundary than either prior try, which re-times every caption between the new edges (AR_PLANNING.md step 2c) and should clear both missing-stop points, which now sit well inside the clip instead of near the old start. The end point and payoff (the Lombardi quote) are unchanged. ABRACADABRA-CREATES is dropped: the gate flagged 'phrase scrambled around words So our words' and 'sentence starts with no stop: creative What', both on the clip's central line ('our words are creative... what you say is what you get') sitting between the abracadabra setup and its payoff, plus a third defect at the clip's own ending ('ends mid-thought on You') - too much of the clip's short runtime is damaged to fix by moving an edge without losing the teaching, so per step 2c it is skipped rather than guessed at a seventh time.",
+  "clips": [
+    {
+      "slug": "MISSED-MORE-THAN-ANYONE",
+      "retry_of": "ar_v76l9y0_r2/MISSED-MORE-THAN-ANYONE",
+      "in": 1197.6,
+      "out": 1248.6,
+      "start_words": "And people say well",
+      "end_words": "show you a loser",
+      "hook": [
+        "He missed more shots",
+        "than you'll ever attempt."
+      ],
+      "trial_hooks": [
+        [
+          "Jordan missed more.",
+          "Than anyone in history."
+        ],
+        [
+          "He never had the percentage.",
+          "He had the attitude."
+        ],
+        [
+          "Hate losing.",
+          "Not just want winning."
+        ],
+        [
+          "You're not good enough yet.",
+          "Attitude comes first."
+        ],
+        [
+          "Lombardi said it best.",
+          "A good loser's a loser."
+        ],
+        [
+          "Stop wanting to win.",
+          "Start hating to lose."
+        ],
+        [
+          "He missed most shots.",
+          "He made the most too."
+        ]
+      ],
+      "send": "A friend who keeps playing it safe to avoid looking bad, because the actual difference between them and a champion was never talent - it's permission to fail loudly - awe, challenge.",
+      "caption": "Michael Jordan missed more game-winning shots than any player in history.\n\nNot the highest percentage. Not even close. He just always said the same four words: give me the ball. The attitude came first, every single time, win or miss — and the makes piled up because he never once stopped asking for the shot.\n\nWinning isn't the goal for people like that. Losing is just unacceptable. That's a different engine entirely, and it runs on wanting it more than it runs on being good at it.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#mindset #champion #awakening #success #manifestation #kevintrudeau"
+    }
+  ]
+}
