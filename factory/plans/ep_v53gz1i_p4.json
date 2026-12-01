@@ -1,0 +1,28 @@
+{
+ "source": "v53gz1i.mp4",
+ "brand": "KT_ROYALCLUB",
+ "test": false,
+ "note": "1 Dec 2026 - TikTok takedown replacement for KT_DREAMSUITE/DREAM-BUILDING-10K-A-NIGHT (posted 2026-11-29, gone same day). Shifts the start back into the genuinely unused 1813-1866s stretch (nothing else on this source touches it) that frames dream building inside the Royal family/Rockefeller motivation-system story Kevin tells right before it, instead of opening straight on 'dream building' - a different hook (the rich still need motivation) over the same lesson. retry_of exempts the overlap with the removed clip's own minutes (1866-1921s).",
+ "clips": [
+  {
+   "slug": "WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION",
+   "retry_of": "ep_v53gz1i_p3/DREAM-BUILDING-10K-A-NIGHT",
+   "in": 1813.18,
+   "out": 1921.82,
+   "start_words": "When I was in",
+   "end_words": "on a regular basis",
+   "hook": ["Why rich people", "never lose motivation"],
+   "trial_hooks": [
+    ["A $10,000-a-night", "suite, just to dream"],
+    ["Comfort is the", "real motivation killer"],
+    ["Rich people still", "need this trick"],
+    ["You're losing motivation", "for no reason"],
+    ["A Royal family's", "money motivation secret"],
+    ["Kevin Trudeau learned", "this from royalty"],
+    ["Rockefellers use a", "motivation support group"]
+   ],
+   "send": "Someone who assumes money would fix their motivation forever sends this in awe that even the ultra-rich need a system for it too.",
+   "caption": "Kevin Trudeau says a Royal family in the Middle East once asked him this: if you already have all the money in the world, what keeps you motivated at all?\n\nThe answer, he says, was a system, the same one he claims the Rockefeller family uses: a support group chasing goals together, so when one person's motivation drops, the group pulls them back up.\n\nOne piece of it is dream building: walk through a mansion you do not own, look up the ten-thousand-dollar-a-night suite, read the menu you cannot afford, just to remind your mind what it is working toward.\n\nComment WISH and I will send you more on building the life you are picturing.\n\n#kevintrudeau #manifesting #moneymindset #wealthmindset #dreambig #yourwishisyourcommand"
+  }
+ ]
+}
