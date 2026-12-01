@@ -15807,6 +15807,24 @@
     "Why the rich",
     "measure, not talk"
    ]
+  },
+  "ar_v5183x3_p2/FIFTY-THOUSAND-A-WEEK-NO-WORK": {
+   "plan": "ar_v5183x3_p2",
+   "source": "v5183x3.mp4",
+   "brand": "AR_ALIGNMENT",
+   "tries": 1,
+   "why": [
+    "FAIL 01_FIFTY-THOUSAND-A-WEEK-NO-WORK_159s.mp4: ends off the planned words: plan ends 'actually living that dream', clip ends 'if i was actually living that'"
+   ],
+   "slug": "FIFTY-THOUSAND-A-WEEK-NO-WORK",
+   "in": 941.98,
+   "out": 1100.3,
+   "start_words": "I don't like",
+   "end_words": "actually living that dream",
+   "hook": [
+    "Fifty thousand weekly.",
+    "No work required."
+   ]
   }
  },
  "attempts": {
