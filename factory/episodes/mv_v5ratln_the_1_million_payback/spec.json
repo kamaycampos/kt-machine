@@ -1,0 +1,147 @@
+{
+ "slug": "mv_v5ratln_the_1_million_payback",
+ "vid": "v5ratln",
+ "t_in": 469.5,
+ "t_out": 732.5,
+ "keeps": [
+  [
+   6,
+   33
+  ],
+  [
+   227,
+   246
+  ],
+  [
+   280,
+   333
+  ],
+  [
+   488,
+   498
+  ],
+  [
+   569,
+   593
+  ],
+  [
+   647,
+   682
+  ],
+  [
+   712,
+   764
+  ],
+  [
+   767,
+   791
+  ]
+ ],
+ "scenes": [
+  {
+   "src": {
+    "gen": "A private jet on a runway at night, cabin lights glowing and boarding stairs down, a man in a dark suit walking quickly toward it",
+    "move": "the jet's door swings closed and its engines begin to spool up"
+   },
+   "from": 6,
+   "to": 16,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A county jail release door at night, a man in rumpled clothes stepping out into an empty parking lot holding a few scattered belongings",
+    "move": "the man wipes his eyes with the back of his hand as he walks forward"
+   },
+   "from": 22,
+   "to": 33,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "Close view of two cupped hands lowering a single seed into dark soil at dusk, a small watering can resting on the ground nearby",
+    "move": "the hands press the soil gently closed over the seed"
+   },
+   "from": 230,
+   "to": 239,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A conference room table at night, a large wall screen showing a line graph climbing sharply upward, financial reports stacked beside a laptop",
+    "move": "the line on the graph shoots upward across the screen"
+   },
+   "from": 493,
+   "to": 497,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A man sitting alone in a dim study at night, a phone pressed to his ear, a desk lamp the only light in the room",
+    "move": "the man leans forward slightly as he listens, phone pressed to his ear"
+   },
+   "from": 648,
+   "to": 653,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "Close view of a hand presenting a bank check across a restaurant table, the amount line filled in large handwriting, a pen resting beside it",
+    "move": "a hand slides the check further across the white tablecloth"
+   },
+   "from": 756,
+   "to": 764,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "Two men shaking hands warmly at a restaurant table at night, both smiling, a city skyline faintly visible through the window behind them",
+    "move": "their clasped hands tighten in a warm handshake"
+   },
+   "from": 785,
+   "to": 791,
+   "start": 0.1
+  }
+ ],
+ "voices": {
+  "772": "X",
+  "773": "X",
+  "774": "X",
+  "775": "X",
+  "776": "X",
+  "786": "X",
+  "787": "X",
+  "788": "X",
+  "789": "X",
+  "790": "X",
+  "673": "G",
+  "674": "G",
+  "755": "G",
+  "756": "G@T"
+ },
+ "join": [
+  [
+   673,
+   674
+  ],
+  [
+   755,
+   756
+  ]
+ ],
+ "fix": {},
+ "tighten": 0.85,
+ "cap_y": 800,
+ "end_card": "end_kamay.png",
+ "end_secs": 4.0,
+ "music_db": -27,
+ "fx": false,
+ "fx_db": -31,
+ "post": {
+  "title": "The $1 Million Payback"
+ },
+ "title_top": {
+  "tag": "EPISODE 15",
+  "line": "The $1 Million Payback"
+ },
+ "big_from": 786
+}
