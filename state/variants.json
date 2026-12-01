@@ -5295,7 +5295,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17977002975180631"
+    "id": "17977002975180631",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_UNFIREABLER2__CANT-BE-FIRED-EVEN-DRUNK__V2.mp4",
@@ -5305,7 +5309,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18143254162625043"
+    "id": "18143254162625043",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_UNFIREABLER2__CANT-BE-FIRED-EVEN-DRUNK__V3.mp4",
@@ -5315,7 +5323,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18121640275777238"
+    "id": "18121640275777238",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_UNFIREABLER2__CANT-BE-FIRED-EVEN-DRUNK__V4.mp4",
@@ -5325,7 +5337,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17995388607119945"
+    "id": "17995388607119945",
+    "views": 1,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_UNFIREABLER2__CANT-BE-FIRED-EVEN-DRUNK__V5.mp4",
@@ -5335,7 +5351,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18084437618382405"
+    "id": "18084437618382405",
+    "views": 3,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_UNFIREABLER2__CANT-BE-FIRED-EVEN-DRUNK__V6.mp4",
@@ -5345,7 +5365,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18351917761254603"
+    "id": "18351917761254603",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_UNFIREABLER2__CANT-BE-FIRED-EVEN-DRUNK__V7.mp4",
@@ -5355,10 +5379,50 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18137524480814076"
+    "id": "18137524480814076",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-11-29T09:31"
+  "posted": "2026-11-29T09:31",
+  "winner": {
+   "hook": [
+    "Kevin watched this.",
+    "For years."
+   ],
+   "views": 3,
+   "shares": 0,
+   "reach": 1,
+   "others": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-01T09:34"
  },
  "KT_PAPERTRADE__WHY-ROCKEFELLERS-DRIVE-PAST-MANSIONS": {
   "clip": "KT_PAPERTRADE/01_WHY-ROCKEFELLERS-DRIVE-PAST-MANSIONS_112s.mp4",
