@@ -144,7 +144,7 @@ CINEMA_GRADE = ("eq=contrast=1.07:saturation=0.88:brightness=-0.015,"
                 "colorbalance=rs=0.03:gs=0.0:bs=-0.04,vignette=PI/5,noise=alls=3:allf=t")
 CINEMA_LABEL_Y = 250          # the label sits high, over the background, never on the mouth
 CINEMA_CAP_Y = 1500           # captions in the lower third, clear of the face
-CINEMA_CAP_SIZE = 50
+CINEMA_CAP_SIZE = 64            # 2 Dec 2026: 50 read as a whisper on a phone (Kamay: YouTube hook/words too weak)
 
 
 def cinema_label(lines, path, upper=True, size=66):
@@ -178,6 +178,46 @@ def cinema_label(lines, path, upper=True, size=66):
     out = Image.alpha_composite(sh, img)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     out.save(path)
+    return path, W, hgt
+
+
+def box_label(lines, path):
+    """THE YOUTUBE HOOK IN BOXES (2 Dec 2026, Kamay: "for youtube clips we need a far more strong hook,
+    it is very weak"). The full-screen YouTube copy drew the hook as thin white serif capitals over
+    Kevin's shirt, gone after the hook seconds. Now the winners' headline (white rounded boxes, bold
+    black serif, as written) sized for a full-screen phone: 74px down to 48px inside W-160.
+    CINEMA_BOX=off brings the old serif label back."""
+    from PIL import Image, ImageDraw, ImageFont
+    font = os.path.join(_ASSETS, "proven_serif_bold.ttf")
+    if not os.path.exists(font):
+        font = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "factory", "assets", "proven_serif_bold.ttf")
+    if not os.path.exists(font):
+        print("      WARNING: proven_serif_bold.ttf missing - YouTube hook falls back to the serif label")
+        return cinema_label(lines, path)
+    text = [l.strip() for l in lines if l.strip()][:3]
+    if len(text) == 1 and len(text[0]) > 22 and " " in text[0]:
+        ws_ = text[0].split()
+        k_ = min(range(1, len(ws_)), key=lambda i: abs(len(" ".join(ws_[:i])) - len(" ".join(ws_[i:]))))
+        text = [" ".join(ws_[:k_]), " ".join(ws_[k_:])]
+    size = 74
+    f = ImageFont.truetype(font, size)
+    while size > 48 and max(f.getlength(t) for t in text) > W - 160:
+        size -= 2
+        f = ImageFont.truetype(font, size)
+    padx, pady = 28, 14
+    asc, desc = f.getmetrics()
+    box_h = asc + desc + 2 * pady
+    step = box_h - 8
+    hgt = step * (len(text) - 1) + box_h + 8
+    img = Image.new("RGBA", (W, hgt), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    for i, t in enumerate(text):
+        wt = f.getlength(t); x = (W - wt) / 2
+        d.rounded_rectangle((x - padx, i * step, x + wt + padx, i * step + box_h), radius=20, fill=(255, 255, 255, 255))
+    for i, t in enumerate(text):
+        d.text(((W - f.getlength(t)) / 2, i * step + pady), t, font=f, fill=(12, 12, 12, 255))
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    img.save(path)
     return path, W, hgt
 
 
@@ -2244,7 +2284,10 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
     # placement above already does that job. A hook that cannot be read at
     # thumbnail size is not a hook.
     if CINEMA or WORD:             # the quiet serif label, high, no box (1 Nov 2026); bigger, as written, for E
-        card, _cw, _ch = cinema_label(hlines, cpath, upper=not WORD, size=WORD_HOOK_SIZE if WORD else 66)
+        if CINEMA and os.environ.get("CINEMA_BOX", "on") != "off":
+            card, _cw, _ch = box_label(hlines, cpath)
+        else:
+            card, _cw, _ch = cinema_label(hlines, cpath, upper=not WORD, size=WORD_HOOK_SIZE if WORD else 66)
         cy_px = cinema_label_y(src, t_in, _ch)
     elif arch:                     # the headline, hairlines, book line and caption shade: one still layer
         card, _cw, _ch = archive_overlay(hlines, cpath, arch["cap_y"])
