@@ -20940,7 +20940,7 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-02T09:24",
+   "scheduled_at": "2026-12-02T19:00",
    "cta_keyword": "WISH",
    "cta_variant": 1,
    "cta_kind": "offer"
@@ -21052,14 +21052,29 @@
    "caption": "Michael Jordan missed more game-winning shots than any player in history.\n\nNot the highest percentage. Not even close. He just always said the same four words: give me the ball. The attitude came first, every single time, win or miss \u2014 and the makes piled up because he never once stopped asking for the shot.\n\nWinning isn't the goal for people like that. Losing is just unacceptable. That's a different engine entirely, and it runs on wanting it more than it runs on being good at it.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#mindset #champion #awakening #success #manifestation #kevintrudeau",
    "hook": "He missed more shots than you'll ever attempt.",
    "bytes": 26726680,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "look": "classic",
    "scheduled_at": "2026-12-02T09:35",
    "cta_keyword": "LUCKY",
    "cta_variant": 1,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1449701467330270/",
+    "instagram": "https://www.instagram.com/reel/DgcyTYLu_Hz/",
+    "youtube": "https://youtube.com/shorts/G_1ZnfuLcc0"
+   },
+   "caption_at_post": "Michael Jordan missed more game-winning shots than any player in history.\n\nNot the highest percentage. Not even close. He just always said the same four words: give me the ball. The attitude came first, every single time, win or miss \u2014 and the makes piled up because he never once stopped asking for the shot.\n\nWinning isn't the goal for people like that. Losing is just unacceptable. That's a different engine entirely, and it runs on wanting it more than it runs on being good at it.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#mindset #champion #awakening #success #manifestation #kevintrudeau",
+   "posted_at": "2026-12-02T09:40",
+   "tiktok_at": "2026-12-02T14:40"
   }
  ]
 }
