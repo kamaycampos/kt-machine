@@ -20876,14 +20876,29 @@
    "hook": "This is why you need a Forbes 400 club",
    "bytes": 36293471,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-02T08:24",
    "cta_keyword": "BRAIN",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgcrbhqiGpy/",
+    "youtube": "https://youtube.com/shorts/zgByTOeh9Fw"
+   },
+   "caption_at_post": "Kevin Trudeau says every single person on the Forbes 400 belongs to some kind of club: Skull and Bones, Bohemian Grove, Bilderberg, or just the local chamber of commerce.\n\nNapoleon Hill called it the mastermind - he learned it from Carnegie, Ford, Morgan and Rockefeller. Surround yourself with people who have more money and more success habits than you, and it rubs off.\n\nMost people will never get that invitation. Kevin says that's the real gap, not talent.\n\nWhat's the one room you wish you could walk into?\n\n#kevintrudeau #mastermind #successhabits #wealthmindset #networking #thinkandgrowrich",
+   "posted_at": "2026-12-02T08:41",
+   "tt_copy": "2026-12-02T13:41",
+   "tiktok_at": "2026-12-02T13:41"
   },
   {
    "file": "KT_MASTERROOM/02_HOW-TO-STOP-ANYONE-PUSHING-YOUR-BUTTONS_126s.mp4",
