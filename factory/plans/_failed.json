@@ -16041,6 +16041,24 @@
     "Talk about them.",
     "You're talking about yourself."
    ]
+  },
+  "ep_v5d9snl_p2/HE-NEGOTIATED-THE-NO-SMOKING-RULE": {
+   "plan": "ep_v5d9snl_p2",
+   "source": "v5d9snl.mp4",
+   "brand": "KT_NEGOTIATOR",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HE-NEGOTIATED-THE-NO-SMOKING-RULE_47s.mp4` - the spoken word was on screen in only 5 of 7 moments"
+   ],
+   "slug": "HE-NEGOTIATED-THE-NO-SMOKING-RULE",
+   "in": 964.0,
+   "out": 1014.0,
+   "start_words": "A guy named Herb Cohen",
+   "end_words": "care, but not that much",
+   "hook": [
+    "How to get what",
+    "you want: care less"
+   ]
   }
  },
  "attempts": {
@@ -16154,6 +16172,7 @@
   "ep_v6w8h8e_r3": 2,
   "ep_v4vdcy0_r9": 2,
   "ep_v62tz85_p3": 2,
-  "ar_v4khs1x_r3": 2
+  "ar_v4khs1x_r3": 2,
+  "ep_v5kg9ip_p8": 1
  }
 }
