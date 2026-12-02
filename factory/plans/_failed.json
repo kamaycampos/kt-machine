@@ -15987,6 +15987,60 @@
     "Why most salespeople fail",
     "and you don't have to"
    ]
+  },
+  "ar_v4khs1x_r3/I-KNOCKED-ON-THE-ROTHSCHILDS-DOOR": {
+   "plan": "ar_v4khs1x_r3",
+   "source": "v4khs1x.mp4",
+   "brand": "AR_CLUBHOUSER3",
+   "tries": 3,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "I-KNOCKED-ON-THE-ROTHSCHILDS-DOOR",
+   "in": 2186.5,
+   "out": 2241.5,
+   "start_words": "Okay so I went",
+   "end_words": "where this is going",
+   "hook": [
+    "I knocked",
+    "on the Rothschilds' door."
+   ]
+  },
+  "ar_v4khs1x_r3/YOUR-ENERGY-MOVES-THE-FIELD": {
+   "plan": "ar_v4khs1x_r3",
+   "source": "v4khs1x.mp4",
+   "brand": "AR_CLUBHOUSER3",
+   "tries": 3,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "YOUR-ENERGY-MOVES-THE-FIELD",
+   "in": 4298.5,
+   "out": 4427.5,
+   "start_words": "Change yourself first work",
+   "end_words": "everything else around you",
+   "hook": [
+    "Your energy",
+    "moves the universal field."
+   ]
+  },
+  "ar_v5btpf9_p2/TALK-ABOUT-THEM-TALK-ABOUT-YOU": {
+   "plan": "ar_v5btpf9_p2",
+   "source": "v5btpf9.mp4",
+   "brand": "AR_ATTRACTOR",
+   "tries": 1,
+   "why": [
+    "drop AR_ATTRACTOR/TALK-ABOUT-THEM-TALK-ABOUT-YOU: hook - 856px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "TALK-ABOUT-THEM-TALK-ABOUT-YOU",
+   "in": 1799.0,
+   "out": 1886.0,
+   "start_words": "And the expanded golden",
+   "end_words": "We proved that",
+   "hook": [
+    "Talk about them.",
+    "You're talking about yourself."
+   ]
   }
  },
  "attempts": {
@@ -16100,6 +16154,6 @@
   "ep_v6w8h8e_r3": 2,
   "ep_v4vdcy0_r9": 2,
   "ep_v62tz85_p3": 2,
-  "ar_v4khs1x_r3": 1
+  "ar_v4khs1x_r3": 2
  }
 }

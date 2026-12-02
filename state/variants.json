@@ -6953,5 +6953,129 @@
    }
   ],
   "posted": null
+ },
+ "AR_CANVASR7__MISSED-MORE-THAN-ANYONE": {
+  "clip": "AR_CANVASR7/01_MISSED-MORE-THAN-ANYONE_47s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V1.mp4",
+    "hook": [
+     "Jordan missed more.",
+     "Than anyone in history."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V2.mp4",
+    "hook": [
+     "He never had the percentage.",
+     "He had the attitude."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V3.mp4",
+    "hook": [
+     "Hate losing.",
+     "Not just want winning."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V4.mp4",
+    "hook": [
+     "You're not good enough yet.",
+     "Attitude comes first."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V5.mp4",
+    "hook": [
+     "Lombardi said it best.",
+     "A good loser's a loser."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V6.mp4",
+    "hook": [
+     "Stop wanting to win.",
+     "Start hating to lose."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V7.mp4",
+    "hook": [
+     "He missed most shots.",
+     "He made the most too."
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
+ },
+ "AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT": {
+  "clip": "AR_ATTRACTOR/01_STOP-TALKING-TO-YOURSELF-LIKE-THAT_70s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V1.mp4",
+    "hook": [
+     "Never let a friend",
+     "talk to you that way."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V2.mp4",
+    "hook": [
+     "Catch the insult.",
+     "Mid-sentence."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V3.mp4",
+    "hook": [
+     "Cancel, cancel.",
+     "That's the whole method."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V4.mp4",
+    "hook": [
+     "Your own voice",
+     "is doing this to you."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V5.mp4",
+    "hook": [
+     "Treat yourself with love.",
+     "Literally, starting today."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V6.mp4",
+    "hook": [
+     "The rule you believe.",
+     "Just never aimed at you."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V7.mp4",
+    "hook": [
+     "You dummy.",
+     "Hear what you just said."
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }
