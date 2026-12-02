@@ -20673,14 +20673,29 @@
    "hook": "Why your degree proves nothing",
    "bytes": 28899940,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-01T19:27",
    "cta_keyword": "BRAIN",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgbSjSts3pA/",
+    "youtube": "https://youtube.com/shorts/VMWCcuEYdss"
+   },
+   "caption_at_post": "Kevin Trudeau says a reporter with two journalism degrees from Columbia once told him he was not qualified to teach a class on memory because he never finished college.\n\nHe had just walked into a room of 300 people, met 150 of them before the meeting started, then called every one of them out by name from memory. The room was stunned. Everyone bought his course on the spot.\n\nWhen the reporter pushed back on his credentials, he did not argue the degree. He said, I qualify because I can do it. Einstein flunked math. Tesla had no degree either.\n\nComment BRAIN and I will send you more on proving it instead of explaining it.\n\n#kevintrudeau #mindset #memory #selfimage #moneymindset #personaldevelopment",
+   "posted_at": "2026-12-01T19:44",
+   "tt_copy": "2026-12-02T00:44",
+   "tiktok_at": "2026-12-02T00:44"
   },
   {
    "file": "KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4",
@@ -20950,14 +20965,29 @@
    "caption": "Someone who has never been near a lake can still have a crippling fear of water.\n\nGrew up in Iowa. No pool, no bathtub drama, no near-drowning of their own. And yet the phobia is real and total. Researchers have now confirmed it \u2014 trauma from an ancestor, in this case one who actually drowned, gets encoded and passed down in the DNA.\n\nThat's what's really meant by a block or a counter-intention. It reactivates on its own, and it's what quietly stops people from moving forward or makes them sabotage themselves \u2014 for a fear that was never even theirs.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#subconscious #dna #awakening #spirituality #mindset #kevintrudeau",
    "hook": "Your fear isn't yours it's inherited",
    "bytes": 57899937,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "look": "classic",
    "scheduled_at": "2026-12-01T19:21",
    "cta_keyword": "RISE",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1694378522242983/",
+    "instagram": "https://www.instagram.com/reel/DgbSDcmC3KR/",
+    "youtube": "https://youtube.com/shorts/XQ9PjbJ26ww"
+   },
+   "caption_at_post": "Someone who has never been near a lake can still have a crippling fear of water.\n\nGrew up in Iowa. No pool, no bathtub drama, no near-drowning of their own. And yet the phobia is real and total. Researchers have now confirmed it \u2014 trauma from an ancestor, in this case one who actually drowned, gets encoded and passed down in the DNA.\n\nThat's what's really meant by a block or a counter-intention. It reactivates on its own, and it's what quietly stops people from moving forward or makes them sabotage themselves \u2014 for a fear that was never even theirs.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#subconscious #dna #awakening #spirituality #mindset #kevintrudeau",
+   "posted_at": "2026-12-01T19:40",
+   "tiktok_at": "2026-12-02T00:40"
   },
   {
    "file": "AR_ATTRACTOR/01_STOP-TALKING-TO-YOURSELF-LIKE-THAT_70s.mp4",
