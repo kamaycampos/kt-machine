@@ -1,13 +1,23 @@
 {
- "at": "2026-12-02T03:16",
+ "at": "2026-12-02T03:30",
  "account": "what_do_you_wan7t",
  "profile": {
   "follower_count": 511,
   "following_count": 2,
-  "likes_count": 11494,
-  "video_count": 145
+  "likes_count": 11498,
+  "video_count": 146
  },
  "videos": {
+  "KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4": {
+   "id": "7714540617786854669",
+   "view_count": 25,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7714540617786854669?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 131,
+   "posted": "2026-12-02T03:17"
+  },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
    "view_count": 276,
@@ -540,7 +550,7 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 62865,
+   "view_count": 62870,
    "like_count": 2662,
    "comment_count": 89,
    "share_count": 265,
@@ -560,7 +570,7 @@
   },
   "KT_FORGER2/01_SAME-RECESSION-ONE-BANKRUPT-ONE-RICH_127s.mp4": {
    "id": "7707989412906306846",
-   "view_count": 4547,
+   "view_count": 4549,
    "like_count": 251,
    "comment_count": 6,
    "share_count": 137,
@@ -570,7 +580,7 @@
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 12005,
+   "view_count": 12006,
    "like_count": 203,
    "comment_count": 2,
    "share_count": 12,
