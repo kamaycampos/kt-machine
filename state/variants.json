@@ -5971,7 +5971,8 @@
    }
   ],
   "posted": "2026-11-30T13:53",
-  "expired": "clip posted over 72 h before its trial could run"
+  "expired": "clip posted over 72 h before its trial could run",
+  "scored": "2026-12-02T13:56"
  },
  "AR_OPTICSR2__THEY-STAGED-HIS-OWN-RAID": {
   "clip": "AR_OPTICSR2/01_THEY-STAGED-HIS-OWN-RAID_184s.mp4",
@@ -7243,7 +7244,9 @@
      "Never let a friend",
      "talk to you that way."
     ],
-    "media_tag": "media3"
+    "media_tag": "media3",
+    "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
+    "id": "18110624951343316"
    },
    {
     "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V2.mp4",
