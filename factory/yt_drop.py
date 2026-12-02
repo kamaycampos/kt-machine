@@ -45,7 +45,11 @@ def main():
     idx = json.load(open(os.path.join(tmp, "sources_index.json")))
     have_yt = {e.get("youtube") for e in idx.values() if e.get("youtube")}
     titles = {norm(e.get("title")) for e in idx.values()}
-    titles |= {norm(e["title"]) for e in json.load(open(os.path.join(HERE, "rumble_catalog.json"))).values()}
+    _cat = json.load(open(os.path.join(HERE, "rumble_catalog.json"))).values()
+    titles |= {norm(e["title"]) for e in _cat}
+    # THE SAME VIDEO UNDER ANOTHER TITLE (Kevin retitles between Rumble and YouTube: "Want to Get Rich? Read
+    # These 10 Books First" = "Why Millionaires Read These 10 Books"). Same length within 3 s = same video.
+    durs = [int(e.get("dur") or 0) for e in _cat if not e.get("short")] + [int(e.get("duration") or 0) for e in idx.values()]
     titles |= {norm(s.get("source", "").replace("_", " ")) for s in json.load(open(os.path.join(HERE, "kt_series.json"))).values()}
     if sh(GH, "release", "view", "inbox", "-R", REPO).returncode:
         sh(GH, "release", "create", "inbox", "-R", REPO, "--title", "inbox",
@@ -58,7 +62,8 @@ def main():
         if len(p) == 4 and p[1] not in ("NA", ""):
             rows.append((p[0], int(float(p[1])), int(p[2]) if p[2].isdigit() else 0, p[3]))
     pick = [r for r in rows if r[1] >= 600 and r[0] not in have_yt and vid_of(r[0]) not in idx
-            and vid_of(r[0]) not in waiting and norm(r[3]) not in titles]
+            and vid_of(r[0]) not in waiting and norm(r[3]) not in titles
+            and not any(abs(r[1] - d) <= 3 for d in durs)]
     pick.sort(key=lambda r: -r[2])
     print(f"channel {len(rows)} videos; {len(pick)} new 10+ min; sending {min(MAX, len(pick))}")
     sent = 0
