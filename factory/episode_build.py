@@ -42,7 +42,13 @@ FF = os.path.join(K, "bin", "ffmpeg") if os.path.exists(os.path.join(K, "bin", "
 os.makedirs(OUT, exist_ok=True)
 TMP = os.path.join(OUT, f"_ep_{slug}")
 os.makedirs(TMP, exist_ok=True)
-W, H = 1920, 1080
+# FULL-SCREEN UPRIGHT EPISODES (2 Dec 2026, Kamay: "the episodes are not guud, I dont like how are they
+# comming. the frame"). The film was built wide and then shrunk into a 720-pixel strip with a blurred copy
+# above and below. kevins_apprentice (the model) fills the whole phone: scenes full screen, Kevin filling the
+# frame, big words in the middle. EP_UPRIGHT=on (default) builds the film at 1080x1920 from the start;
+# EP_UPRIGHT=off brings back the wide film + blurred fill.
+UPRIGHT = os.environ.get("EP_UPRIGHT", "on") != "off"
+W, H = (1080, 1920) if UPRIGHT else (1920, 1080)
 a, b = float(SP["t_in"]), float(SP["t_out"])
 
 
@@ -191,8 +197,9 @@ VOICE = {            # font file, size, look, capitals. Re-measured frame by fra
 # WHERE THE WORDS SIT (14 Nov 2026, Kamay on the Episode 2 draft: captions "off Kevin's face").
 # In the centre (560) a line lies across his chin and mouth whenever he fills the picture.
 # "cap_y" moves the centre line; 800 is his chest in every framing measured so far.
-_CY = int(SP.get("cap_y", 560))
-POS = {"C": (W // 2, _CY), "L": (330, 560), "R": (1590, 560), "B": (W // 2, 870), "T": (W // 2, 250),
+_CY = 1240 if UPRIGHT else int(SP.get("cap_y", 560))     # upright: under his chin, the middle of the phone
+POS = {"C": (W // 2, _CY), "L": ((W // 2, _CY) if UPRIGHT else (330, 560)), "R": ((W // 2, _CY) if UPRIGHT else (1590, 560)),
+       "B": (W // 2, 1500 if UPRIGHT else 870), "T": (W // 2, 330 if UPRIGHT else 250),
        "C-": (W // 2, _CY - 90), "C+": (W // 2, _CY + 80)}
 _fonts = {}
 
@@ -445,7 +452,7 @@ for k_, (s0, e0, o, i0, i1) in enumerate(segs):
     # on GitHub's 16 GB server; the first automatic movie clip (about 105 s) was killed there.
     # Now each piece is read on its own, in turn, and nothing waits.
     seg_inputs += ["-ss", f"{a + s0:.3f}", "-t", f"{e0 - s0:.3f}", "-i", src]
-    graph += (f"[{k_}:v]setpts=PTS-STARTPTS,{KCROP}scale={W}:{H}:flags=lanczos,setsar=1,fps=30,"
+    graph += (f"[{k_}:v]setpts=PTS-STARTPTS,{KCROP}" + (f"scale=-2:{H}:flags=lanczos,crop={W}:{H}," if UPRIGHT else f"scale={W}:{H}:flags=lanczos,") + "setsar=1,fps=30,"
               f"trim=duration={e0 - s0:.3f}[v{k_}];"
               f"[{k_}:a]atrim=duration={e0 - s0:.3f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:st=0:d=0.02,afade=t=out:st={max(0, e0 - s0 - (0.25 if k_ == len(segs) - 1 else 0.03)):.3f}"
@@ -514,7 +521,8 @@ for k_, sc in enumerate(SP.get("scenes") or []):
         x = {"in": "iw/2-(iw/zoom/2)", "out": "iw/2-(iw/zoom/2)",
              "left": f"(iw-iw/zoom)*(1-on/{N})", "right": f"(iw-iw/zoom)*on/{N}"}[mv]
         inputs += ["-loop", "1", "-framerate", "30", "-t", f"{d_ + 0.3:.2f}", "-i", path]
-        chain = (f"scale=3840:2160:flags=lanczos,zoompan=z='{z}':x='{x}':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30,"
+        chain = ((f"scale=2160:3840:force_original_aspect_ratio=increase:flags=lanczos,crop=2160:3840," if UPRIGHT
+                  else f"scale=3840:2160:flags=lanczos,") + f"zoompan=z='{z}':x='{x}':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps=30,"
                  f"noise=alls=5:allf=t")
     graph += (f"[{n_in}:v]{chain},setsar=1,format=yuv420p,setpts=PTS-STARTPTS+{t0:.3f}/TB[s{k_}];"
               f"[{last}][s{k_}]overlay=0:0:eof_action=pass:enable='between(t,{t0:.3f},{t1:.3f})'[b{k_}];")
@@ -532,7 +540,8 @@ end_secs = float(SP.get("end_secs", 0))
 if SP.get("end_card") and end_secs > 0:
     inputs += ["-loop", "1", "-framerate", "30", "-t", f"{end_secs:.2f}", "-i", os.path.join(EDIR, SP["end_card"]),
                "-f", "lavfi", "-t", f"{end_secs:.2f}", "-i", "anullsrc=r=48000:cl=stereo"]
-    graph += (f"[{n_in}:v]scale={W}:{H},setsar=1,fps=30,format=yuv420p[ev];"
+    _evs = (f"scale={W}:-2,pad={W}:{H}:0:(oh-ih)/2:black" if UPRIGHT else f"scale={W}:{H}")
+    graph += (f"[{n_in}:v]{_evs},setsar=1,fps=30,format=yuv420p[ev];"
               f"[abase]aresample=48000,aformat=channel_layouts=stereo[am];"
               f"[vmain][am][ev][{n_in + 1}:a]concat=n=2:v=1:a=1[v][avoice];")
     n_in += 2
@@ -600,7 +609,10 @@ sh(FF, "-y", "-loglevel", "error", "-ss", "0.10", "-i", dst, "-frames:v", "1", "
 _ph = 720
 FILL = ("[0:v]split=2[bg0][fg0];[bg0]scale=-2:1920:flags=bicubic,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18,setsar=1[bg];"
         f"[fg0]scale=1080:{_ph}:flags=lanczos,setsar=1[fg];[bg][fg]overlay=0:(H-h)/2,setsar=1")
-if os.environ.get("EP_FILL") == "black":
+if UPRIGHT:                                # already full-screen: nothing to fill, no title band
+    FILL = "[0:v]null"
+    SP.pop("title_top", None)
+elif os.environ.get("EP_FILL") == "black":
     FILL = "[0:v]scale=1080:608:flags=lanczos,setsar=1,pad=1080:1920:0:(oh-ih)/2:black,setsar=1"
 _tt = SP.get("title_top")
 # THE COSMOS LOOK (25 Nov 2026, factory/cosmos.py). Kamay: "more futuristic, modern, esoteric, universe
