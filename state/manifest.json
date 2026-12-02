@@ -20910,7 +20910,7 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-02T10:22",
+   "scheduled_at": "2026-12-02T21:00",
    "cta_keyword": "BRAIN",
    "cta_variant": 2,
    "cta_kind": "question"
@@ -21038,14 +21038,29 @@
    "caption": "Picture someone who has never seen ice, never seen snow, never seen a photograph. Try explaining what cold is. They can't get there \u2014 not because they're not smart, but because nothing in their life built a doorway for that idea to walk through.\n\nThat's the position every mind is in, trying to grasp what's underneath this world. What looks solid \u2014 the people, the distance between you and everyone else \u2014 is one layer. Underneath it, every tradition that went looking found the same thing: one awareness, wearing a trillion different faces.\n\nComment RISE and I'll send you what's underneath yours.\n\n#oneness #consciousness #awakening #spirituality #esoteric #kevintrudeau",
    "hook": "Everything you see isn't actually there.",
    "bytes": 51238917,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "look": "classic",
    "scheduled_at": "2026-12-02T10:25",
    "cta_keyword": "YES",
    "cta_variant": 2,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4075948272709716/",
+    "instagram": "https://www.instagram.com/reel/Dgc5PxPoNwc/",
+    "youtube": "https://youtube.com/shorts/jRba4r_PsYg"
+   },
+   "caption_at_post": "Picture someone who has never seen ice, never seen snow, never seen a photograph. Try explaining what cold is. They can't get there \u2014 not because they're not smart, but because nothing in their life built a doorway for that idea to walk through.\n\nThat's the position every mind is in, trying to grasp what's underneath this world. What looks solid \u2014 the people, the distance between you and everyone else \u2014 is one layer. Underneath it, every tradition that went looking found the same thing: one awareness, wearing a trillion different faces.\n\nComment RISE and I'll send you what's underneath yours.\n\n#oneness #consciousness #awakening #spirituality #esoteric #kevintrudeau",
+   "posted_at": "2026-12-02T10:43",
+   "tiktok_at": "2026-12-02T15:43"
   },
   {
    "file": "AR_CANVASR7/01_MISSED-MORE-THAN-ANYONE_47s.mp4",
