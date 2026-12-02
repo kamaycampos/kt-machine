@@ -307,12 +307,6 @@
  },
  "errors": [
   {
-   "at": "2026-10-14T19:43:28.735968+00:00",
-   "platform": "instagram",
-   "comment": "17913914424531684",
-   "error": "(#230) Requires instagram_manage_messages permission to manage the object"
-  },
-  {
    "at": "2026-10-16T06:14:48.067416+00:00",
    "platform": "instagram",
    "error": "Response ended prematurely"
@@ -458,6 +452,11 @@
    "platform": "instagram",
    "comment": "17957905107039105",
    "error": "An unknown error has occurred."
+  },
+  {
+   "at": "2026-12-02T19:20:47.434179+00:00",
+   "platform": "instagram",
+   "error": "An unexpected error has occurred. Please retry your request later."
   }
  ],
  "withheld": {
