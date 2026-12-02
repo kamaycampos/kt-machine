@@ -20733,7 +20733,12 @@
    "hook": "He gave $250,000 away. $1 million came back.",
    "bytes": 38633544,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post",
+    "instagram": "yours to post with Instagram music until 21:00 - after that it posts by itself, voice only"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "movie",
@@ -20751,7 +20756,17 @@
    "movie": "mv_v5ratln_the_1_million_payback",
    "music": null,
    "ig_hand": true,
-   "scheduled_at": "2026-12-02T12:30"
+   "scheduled_at": "2026-12-02T12:30",
+   "posting": false,
+   "links": {
+    "youtube": "https://youtube.com/shorts/gio0C0h2uWw"
+   },
+   "ig_hand_from": "2026-12-02T17:39:17",
+   "ig_hand_due": "2026-12-02T21:00",
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's 14 Your Wish Is Your Command audios. Free.\n\nKevin Trudeau says a friend needed $250,000 in cash, fast, to post bail. Kevin flew down that night and paid it, no strings attached - and never expected to see a dollar of it again.\n\nHe calls it planting a seed. Years went by. The money never came back the way he gave it.\n\nThen one phone call changed that completely.\n\nEpisode 15: The $1 Million Payback.\n\nThe 14 audios are Kevin teaching the same principle: what you give without expecting a return is what the universe decides to multiply.\n\nMost people will scroll past this story. A few will comment \"WISH\" and start tonight.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.\n\n#kevintrudeau #yourwishisyourcommand #manifestation #giving #lawofattraction #abundance",
+   "posted_at": "2026-12-02T12:39",
+   "tt_copy": "2026-12-02T17:39",
+   "tiktok_at": "2026-12-02T17:39"
   },
   {
    "file": "AR_ALIGNMENT/02_MONEY-COMES-LAST-NOT-FIRST_44s.mp4",
