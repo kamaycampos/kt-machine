@@ -438,6 +438,9 @@ _PLAY_BIG = re.compile(r"[$%]|\d|^(million|billion|trillion|thousand|hundred|mon
                        r"millionaire|billionaire|debt|cash|gold|bank|banks|no|yes|stop)s?$", re.I)
 
 
+PV_SIZE = 60                          # proven-look caption size (was 40 until 2 Dec 2026)
+
+
 def proven_ass(words, path, arch, dur=None):
     """The winners' captions (27 Nov 2026): small capitals on his chest, two or three words at a
     time, the word he is saying in yellow. Returns (subtitles filter, [(a, b, text)] shown)."""
@@ -461,13 +464,18 @@ def proven_ass(words, path, arch, dur=None):
                 continue
             line = " ".join(("{\\c&H00E6FF&}" + t.upper() + "{\\c&HFFFFFF&}") if j == k else t.upper()
                             for j, t in enumerate(text))
-            ev.append(f"Dialogue: 0,{_ts(st)},{_ts(en)},Pv,,0,0,0,,{{\\an5\\pos({W // 2},{cap_y})}}{line}")
+            # BIGGER (2 Dec 2026, Kamay on THE-ONE-BLOCK-BLOCKING-YOUR-MONEY: "posted so bad"). At 40px the
+            # words were a thin strip on his chest, unreadable on a phone. 60px, shrunk only when the group
+            # would run past the 980px line (Montserrat Black capitals ~0.68 em a character).
+            _n = len(" ".join(text))
+            _fs = max(40, min(PV_SIZE, int(980 / (0.68 * max(_n, 1)))))
+            ev.append(f"Dialogue: 0,{_ts(st)},{_ts(en)},Pv,,0,0,0,,{{\\an5\\pos({W // 2},{cap_y})\\fs{_fs}}}{line}")
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n"
             "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, "
             "BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, "
             "Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
-            "Style: Pv,Montserrat Black,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,"
-            "1,3,1,5,40,40,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, "
+            f"Style: Pv,Montserrat Black,{PV_SIZE},&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,"
+            "1,4,1,5,40,40,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, "
             "Effect, Text\n")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     open(path, "w").write(head + "\n".join(ev) + "\n")
