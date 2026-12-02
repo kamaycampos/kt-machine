@@ -41,6 +41,9 @@ jobs:
       - uses: actions/cache@v4
         with: { path: ~/wcache, key: whisper-2ca53bb-small-en-v2-portable }
       - run: bash factory/setup.sh
+      - name: Kevin's YouTube videos the Mac dropped (factory/yt_drop.py -> inbox -> sources, 2 Dec 2026)
+        env: { MAC_DROP_KEY: "${{ secrets.MAC_DROP_KEY }}" }
+        run: python factory/inbox_import.py || echo "inbox import failed - Rumble stocking goes on"
       - name: Stock the month's HD episodes from Rumble (factory/source_plan.json first)
         run: |
           pip install -q -U "yt-dlp[default,curl-cffi]" curl_cffi
