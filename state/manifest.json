@@ -20876,14 +20876,29 @@
    "hook": "Never ask the universe how, only what",
    "bytes": 22026225,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "cta_kind": "offer",
    "look": "archive",
    "scheduled_at": "2026-12-02T16:41",
    "cta_keyword": "WISH",
-   "cta_variant": 4
+   "cta_variant": 4,
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dgdksc7hCEu/",
+    "youtube": "https://youtube.com/shorts/ZToRtR8WCX0"
+   },
+   "caption_at_post": "Kevin Trudeau is coaching someone live, and he catches the one mistake almost everyone makes.\n\nShe asks him how to get what she wants. Kevin stops her: the moment you ask for the how, he says, you stop manifesting it.\n\nHis fix: don't solve it, just define it. Say what you want - a smoother relationship, a specific partner, the exact thing - and stop there. The how is never your job.\n\nHe says the universe starts building toward whatever you decide your ideal scene actually is, the second you stop trying to engineer the path there yourself.\n\nComment WISH and I will send you the full Your Wish Is Your Command training, free.\n\n#kevintrudeau #yourwishisyourcommand #manifestation #lawofattraction #mindset #idealscene",
+   "posted_at": "2026-12-02T17:01",
+   "tt_copy": "2026-12-02T22:01",
+   "tiktok_at": "2026-12-02T22:01"
   },
   {
    "file": "KT_MASTERROOM/01_WHY-EVERY-FORBES-400-MEMBER-JOINED-A-CLUB_117s.mp4",
