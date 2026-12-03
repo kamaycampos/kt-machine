@@ -1,74 +1,118 @@
-## ep_v53gz1i_p6: 0 of 1 clip(s) passed every gate
+## ar_v4zcvll_p2: 2 of 2 clip(s) passed every gate
 
 
-## 2026-12-03 01:00
-  note KT_TORNPAPER/HE-KNOCKED-OUT-THE-SCHOOL-BULLY: end snapped 3896.71 -> 3896.52s (after 'the money processes are about')
-  note KT_TORNPAPER/HE-KNOCKED-OUT-THE-SCHOOL-BULLY: ending kept on the planner's words 'the money processes are about' (ends on 'about', introduces, does not claim)
-ep_v53gz1i_p6__s0 (KT_TORNPAPER): 1 of 1 passed pre-render gates
+## 2026-12-03 11:56
+  note AR_RECIPE/YOUR-RELIGION-WAS-NEVER-THE-POINT: end snapped 3065.67 -> 3065.82s (after 'God or universal consciousness')
+ar_v4zcvll_p2__s0 (AR_RECIPE): 2 of 2 passed pre-render gates
 
-RENDER ep_v53gz1i_p6__s0
-  FAIL 01_HE-KNOCKED-OUT-THE-SCHOOL-BULLY_135s.mp4: ends off the planned words: plan ends 'the money processes are about', clip ends 'it that what the money process'
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v59sdnh_p3: 0 of 2 clip(s) passed every gate
-
-
-## 2026-12-03 01:36
-  note KT_TWOEARS/TWO-EARS-ONE-MOUTH: end snapped 2352.43 -> 2351.67s (after 'Use them proportionally')
-  note KT_TWOEARS/TWO-EARS-ONE-MOUTH: ending kept on the planner's words 'Use them proportionally' (next line completes it)
-  note KT_TWOEARS/THREATENED-OR-CHALLENGED: end snapped 2603.07 -> 2602.96s (after 'have a confidence level')
-  note KT_TWOEARS/THREATENED-OR-CHALLENGED: ending kept on the planner's words 'have a confidence level' (introduces, does not claim)
-ep_v59sdnh_p3__s0 (KT_TWOEARS): 2 of 2 passed pre-render gates
-
-RENDER ep_v59sdnh_p3__s0
-  FAIL 01_TWO-EARS-ONE-MOUTH_115s.mp4: [FAIL] 01_TWO-EARS-ONE-MOUTH_115s.mp4                         43 captions vs the sound  median +0.12s  worst-10% 1.18s  | words captioned 100%  UNCAPTIONED SPEECH [(4.3, 6.5)]
-  WARP 02_THREATENED-OR-CHALLENGED_51s.mp4: OR-CHALLENGED_51s.mp4                    15 captions vs the sound  median +0.17s  worst-10% 0.73s  | words captioned 94% - re-timing each caption once
-  FAIL 02_THREATENED-OR-CHALLENGED_51s.mp4: [FAIL] 02_THREATENED-OR-CHALLENGED_51s.mp4                    15 captions vs the sound  median -0.00s  worst-10% 0.18s  | words captioned 94%  UNCAPTIONED SPEECH [(47.1, 49.2)]
+RENDER ar_v4zcvll_p2__s0
+  PASS 01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4  01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4                  14 captions vs the sound  median -0
+       FIRST 5s : And I ask a couple of basic questions, such as, tell me exactly | LAST  8s : No. Stop. You're not following the recipe. So the first reason why people don't manifest goals, dreams, and desires is they're not following the recipe.
+  WARP 02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4: N-WAS-NEVER-THE-POINT_116s.mp4          33 captions vs the sound  median +0.04s  worst-10% 0.76s  | words captioned 100% - re-timing each caption once
+  PASS 02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4  02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4          33 captions vs the sound  median -0
+       FIRST 5s : I'm not here to preach, and I'm not here to try to convert you, and nor am I here to try to change your religion. | LAST  8s : Do you believe in living your standard of living, your quantum way of life, and most importantly, increase your connectedness to God or universal consciousness?
+TEST MODE - passing clips NOT uploaded or queued: AR_RECIPE
+  test clip kept in previews: TEST_AR_RECIPE--01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4
+  test clip kept in previews: TEST_AR_RECIPE--02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v7iwclg_r4: 2 of 4 clip(s) passed every gate
+## ar_v5btpf9_p2_r2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-03 02:24
-  note KT_ASCENT/THE-10-MILLION-DEBT-FREE-GOAL-2: ending kept on the planner's words 'how that's going to happen' (cuts mid-sentence)
-  note KT_ASCENT/CREATING-IS-NOT-WORK-2: end snapped 1391.51 -> 1391.37s (after 'office and create something')
-  note KT_ASCENT/CREATING-IS-NOT-WORK-2: ending kept on the planner's words 'office and create something' (next line completes it)
-ep_v7iwclg_r4__s0 (KT_ASCENT): 2 of 2 passed pre-render gates
+## 2026-12-03 11:32
+  note AR_ATTRACTORR2/TALK-ABOUT-THEM-TALK-ABOUT-YOU: end snapped 1889.99 -> 1889.86s (after 'We proved that')
+ar_v5btpf9_p2_r2__s0 (AR_ATTRACTORR2): 1 of 1 passed pre-render gates
 
-RENDER ep_v7iwclg_r4__s0
-  WARP 01_THE-10-MILLION-DEBT-FREE-GOAL-2_112s.mp4:     127 captions vs the sound (word-referenced: no clear pauses)  median +0.26s  worst-10% 1.02s  | words captioned 103% - re-timing each caption once
-  PASS 01_THE-10-MILLION-DEBT-FREE-GOAL-2_112s.mp4  01_THE-10-MILLION-DEBT-FREE-GOAL-2_112s.mp4            130 captions vs the sound (word-ref
-       FIRST 5s : I got to clearly define it. There was a movie where the guy said, "I want to be rich, okay?" | LAST  8s : It's fine. So this is what you write down. And you say, OK, universe, I have no idea how that's going to happen.
-  PASS 02_CREATING-IS-NOT-WORK-2_91s.mp4  02_CREATING-IS-NOT-WORK-2_91s.mp4                      101 captions vs the sound (word-ref
-       FIRST 5s : The one thing that you have to not think about now is the how. Everybody focuses on that. | LAST  8s : I am going to lounge by the pool. People ask, "Why don't you relax and lounge by the pool?" That is torture. I want to go to the office and create something.
-TEST MODE - passing clips NOT uploaded or queued: KT_ASCENT
-  test clip kept in previews: TEST_KT_ASCENT--01_THE-10-MILLION-DEBT-FREE-GOAL-2_112s.mp4
-  test clip kept in previews: TEST_KT_ASCENT--02_CREATING-IS-NOT-WORK-2_91s.mp4
+RENDER ar_v5btpf9_p2_r2__s0
+  PASS 01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4  01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4              25 captions vs the sound  median +0
+       FIRST 5s : And the expanded golden rule, remember the golden rule says do unto others as you want | LAST  8s : As you wish they would think about you. How are you thinking about people? Thoughts are energy and frequency. We prove that.
+TEST MODE - passing clips NOT uploaded or queued: AR_ATTRACTORR2
+  test clip kept in previews: TEST_AR_ATTRACTORR2--01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4
 
 
-- **NOT QUEUED** `01_THE-10-MILLION-DEBT-FREE-GOAL-2_112s.mp4` - the spoken word was on screen in only 7 of 10 moments
+## ar_v5btpf9_r2: 1 of 1 clip(s) passed every gate
+
+
+## 2026-12-03 11:40
+  note AR_WATERWORDSR2/A-SCIENTIST-FROZE-YOUR-WORDS: end snapped 1059.31 -> 1060.83s (after 'what it does to water')
+ar_v5btpf9_r2__s0 (AR_WATERWORDSR2): 1 of 1 passed pre-render gates
+
+RENDER ar_v5btpf9_r2__s0
+  WARP 01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4: FROZE-YOUR-WORDS_137s.mp4               47 captions vs the sound  median +0.06s  worst-10% 0.51s  | words captioned 100% - re-timing each caption once
+  PASS 01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4  01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4               47 captions vs the sound  median -0
+       FIRST 5s : So whether he put "thank you" on the beaker in writing, regardless of the language, | LAST  8s : If you thought or spoken words, you make me sick. Look at the word "evil," what it does to water.
+TEST MODE - passing clips NOT uploaded or queued: AR_WATERWORDSR2
+  test clip kept in previews: TEST_AR_WATERWORDSR2--01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4
+
+
+## ar_v70c41q_r3: 2 of 2 clip(s) passed every gate
+
+
+## 2026-12-03 11:41
+  note AR_PRISONR3/SHE-CALLED-HERSELF-A-ROCK-STAR: end snapped 1032.09 -> 1032.92s (after 'and then have')
+  note AR_PRISONR3/SHE-CALLED-HERSELF-A-ROCK-STAR: ending kept on the planner's words 'and then have' (ends on 'have')
+ar_v70c41q_r3__s0 (AR_PRISONR3): 2 of 2 passed pre-render gates
+
+RENDER ar_v70c41q_r3__s0
+  PASS 01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4  01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4            16 captions vs the sound  median +0
+       FIRST 5s : And the third reason is when a person is putting out that frequency or vibration, you know, they're using the law of | LAST  8s : You can get into that correct frequency band so that you can broadcast what you want and then manifest it. And this is not foo-foo.
+  WARP 02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4: ERSELF-A-ROCK-STAR_58s.mp4              15 captions vs the sound  median +0.09s  worst-10% 0.74s  | words captioned 103% - re-timing each caption once
+  PASS 02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4  02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4              15 captions vs the sound  median -0
+       FIRST 5s : I remember seeing Stevie Nicks in MasterClass. | LAST  8s : She already was embodying that she was that. Be first, then do, and then have.
+TEST MODE - passing clips NOT uploaded or queued: AR_PRISONR3
+  test clip kept in previews: TEST_AR_PRISONR3--01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4
+  test clip kept in previews: TEST_AR_PRISONR3--02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4
+
+  drop AR_PRISONR3/RICH-PEOPLE-BROADCAST-DIFFERENT: end words 'and this is not foo foo' dropped - ending moved off them
+
+
+## ar_v779sqa_r3: 1 of 1 clip(s) passed every gate
+
+
+## 2026-12-03 11:25
+  note AR_CAVER3/YOU-CANT-STAND-SILENCE: end snapped 243.91 -> 243.78s (after 'really don't like ourselves')
+ar_v779sqa_r3__s0 (AR_CAVER3): 1 of 1 passed pre-render gates
+
+RENDER ar_v779sqa_r3__s0
+  PASS 01_YOU-CANT-STAND-SILENCE_49s.mp4  01_YOU-CANT-STAND-SILENCE_49s.mp4                      20 captions vs the sound  median +0
+       FIRST 5s : When you're in a home and you think it's silent, there's all | LAST  8s : In some religions, they call them sins, and we don't like ourselves. We can't confront ourselves. We really don't like ourselves.
+TEST MODE - passing clips NOT uploaded or queued: AR_CAVER3
+  test clip kept in previews: TEST_AR_CAVER3--01_YOU-CANT-STAND-SILENCE_49s.mp4
+
 
 ## UPLOAD
-1 clip(s) to add:
-   KT_ASCENT/02_CREATING-IS-NOT-WORK-2_91s.mp4  (23 MB)
-      + 02_CREATING-IS-NOT-WORK-2_91s__story.mp4
-      + 02_CREATING-IS-NOT-WORK-2_91s__ytfull.mp4
-      + 02_CREATING-IS-NOT-WORK-2_91s__cover.jpg
-      + 02_CREATING-IS-NOT-WORK-2_91s__thumb.jpg
-   added KT_ASCENT/02_CREATING-IS-NOT-WORK-2_91s.mp4  (release media3)
+7 clip(s) to add:
+   AR_ATTRACTORR2/01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4  (74 MB)
+   AR_CAVER3/01_YOU-CANT-STAND-SILENCE_49s.mp4  (43 MB)
+   AR_PRISONR3/01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4  (110 MB)
+   AR_PRISONR3/02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4  (49 MB)
+   AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4  (46 MB)
+   AR_RECIPE/02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4  (102 MB)
+   AR_WATERWORDSR2/01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4  (109 MB)
+      + 01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s__story.mp4
+      + 01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s__yt59.mp4
+   added AR_ATTRACTORR2/01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4  (release media3)
+   added AR_CAVER3/01_YOU-CANT-STAND-SILENCE_49s.mp4  (release media3)
+      + 01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s__story.mp4
+      + 01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s__yt59.mp4
+   added AR_PRISONR3/01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4  (release media3)
+   added AR_PRISONR3/02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4  (release media3)
+   added AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4  (release media3)
+      + 02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s__story.mp4
+      + 02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s__yt59.mp4
+   added AR_RECIPE/02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4  (release media3)
+      + 01_A-SCIENTIST-FROZE-YOUR-WORDS_137s__story.mp4
+      + 01_A-SCIENTIST-FROZE-YOUR-WORDS_137s__yt59.mp4
+   added AR_WATERWORDSR2/01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4  (release media3)
 
-manifest now holds 820 clips
+manifest now holds 827 clips
 commit and push state/manifest.json to let the machine see them
 
 
-## TRIAL: 2 hook variant(s) of KT_ASCENT/02_CREATING-IS-NOT-WORK-2_91s.mp4 ready for Instagram Trial Reels
+## TRIAL: 2 hook variant(s) of AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 4 hook variant(s) of KT_ASCENT/02_CREATING-IS-NOT-WORK-2_91s.mp4 ready for Instagram Trial Reels
+## TRIAL: 4 hook variant(s) of AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 6 hook variant(s) of KT_ASCENT/02_CREATING-IS-NOT-WORK-2_91s.mp4 ready for Instagram Trial Reels
+## TRIAL: 6 hook variant(s) of AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 7 hook variant(s) of KT_ASCENT/02_CREATING-IS-NOT-WORK-2_91s.mp4 ready for Instagram Trial Reels
+## TRIAL: 7 hook variant(s) of AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4 ready for Instagram Trial Reels

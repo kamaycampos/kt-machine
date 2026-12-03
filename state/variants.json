@@ -7755,5 +7755,67 @@
    }
   ],
   "posted": null
+ },
+ "AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS": {
+  "clip": "AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V1.mp4",
+    "hook": [
+     "One question",
+     "exposed the whole problem."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V2.mp4",
+    "hook": [
+     "Manifesting has only",
+     "one exact formula."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V3.mp4",
+    "hook": [
+     "More money",
+     "isn't a real wish."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V4.mp4",
+    "hook": [
+     "Without this,",
+     "your wish goes nowhere."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V5.mp4",
+    "hook": [
+     "Napoleon Hill knew:",
+     "vague wishes fail."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V6.mp4",
+    "hook": [
+     "Define your dream",
+     "or stay stuck."
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V7.mp4",
+    "hook": [
+     "An expert begged",
+     "Kevin for help."
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }
