@@ -171,7 +171,7 @@ def F(name):
 VOICE = {            # font file, size, look, capitals. Re-measured frame by frame, 12 Nov evening:
     # their big words are a Futura-style heavy face (Jost is its open twin), "of $dollars" a light
     # one, the small joining words a round bold sans, the flag words a chunky display face.
-    "s": ("poppins700.ttf", 64, "plain", False),      # smaller (15 Nov): theirs are tiny beside the big word
+    "s": ("poppins700.ttf", 84 if UPRIGHT else 64, "plain", False),      # smaller (15 Nov): theirs are tiny beside the big word; 84 full-screen (2 Dec)
     # COLOUR AND PLACE (15 Nov 2026, Kamay: "ours are more poor and less powerful than theirs").
     # Looked at again frame by frame: the THING he names is written across the picture in a
     # heavy italic filled with colour ("Challenger 350" red into gold, "a Gulfstream" blue,
@@ -540,7 +540,9 @@ end_secs = float(SP.get("end_secs", 0))
 if SP.get("end_card") and end_secs > 0:
     inputs += ["-loop", "1", "-framerate", "30", "-t", f"{end_secs:.2f}", "-i", os.path.join(EDIR, SP["end_card"]),
                "-f", "lavfi", "-t", f"{end_secs:.2f}", "-i", "anullsrc=r=48000:cl=stereo"]
-    _evs = (f"scale={W}:-2,pad={W}:{H}:0:(oh-ih)/2:black" if UPRIGHT else f"scale={W}:{H}")
+    # upright: the wide end card sits sharp in the middle over a blurred, darkened copy of itself (2 Dec 2026)
+    _evs = (f"split=2[ecb][ecf];[ecb]scale=-2:{H},crop={W}:{H},boxblur=30:2,eq=brightness=-0.25[ecb2];"
+            f"[ecf]scale={W}:-2[ecf2];[ecb2][ecf2]overlay=0:(H-h)/2" if UPRIGHT else f"scale={W}:{H}")
     graph += (f"[{n_in}:v]{_evs},setsar=1,fps=30,format=yuv420p[ev];"
               f"[abase]aresample=48000,aformat=channel_layouts=stereo[am];"
               f"[vmain][am][ev][{n_in + 1}:a]concat=n=2:v=1:a=1[v][avoice];")
