@@ -1,0 +1,36 @@
+{
+  "source": "v70c41q.mp4",
+  "brand": "AR_PRISONR3",
+  "test": false,
+  "note": "3 Dec 2026 - 'From Prison to Power: Kevin Trudeau on Manifesting Anything' (Rumble v70c41q). Awakened Rise weekly agent. SECOND CHANCE re-cut (tries 2, last chance): both clips ended off the planned words. RICH-PEOPLE-BROADCAST-DIFFERENT actually lands on a complete sentence a beat later than planned - end_words corrected to match it. SHE-CALLED-HERSELF-A-ROCK-STAR was being cut short mid-formula - out moved later to actually reach 'and then have.'",
+  "clips": [
+    {
+      "slug": "RICH-PEOPLE-BROADCAST-DIFFERENT",
+      "in": 736.0,
+      "out": 858.6,
+      "start_words": "And the third",
+      "end_words": "and this is not foo foo",
+      "hook": [
+        "Rich people broadcast",
+        "a different frequency"
+      ],
+      "send": "Sends it to a friend who thinks manifesting is new-age nonsense - curiosity mixed with 'wait, there's actual research on this?'",
+      "caption": "Wealthy people's brains have been measured, and they're different.\n\nStudies now show rich people broadcast on the alpha-theta brainwave, and their hippocampus is bigger and more active than the average person's. Most people run on beta - what researchers call the poverty wave. It isn't a metaphor. It's a frequency, and you can't receive a signal you're not tuned to, the same way you can't hear rock and roll on a station still playing classical.\n\nThe good news: frequency can be trained. That's the actual missing piece.\n\nComment RISE and I'll send you the rest.\n\n#awakening #manifestation #consciousness #frequency #lawofattraction #kevintrudeau",
+      "retry_of": "ar_v70c41q_r2/RICH-PEOPLE-BROADCAST-DIFFERENT"
+    },
+    {
+      "slug": "SHE-CALLED-HERSELF-A-ROCK-STAR",
+      "in": 975.28,
+      "out": 1036.0,
+      "start_words": "I remember seeing",
+      "end_words": "and then have",
+      "hook": [
+        "She called herself",
+        "a rock star"
+      ],
+      "send": "Sends it to a friend chasing a new identity through achievement first - a little challenged, mostly inspired to flip the order.",
+      "caption": "Stevie Nicks called herself a rock star before she'd ever performed a single show.\n\nSeventeen years old, thrift-store clothes, walking through campus thinking, \"don't you people know who I am?\" She wasn't delusional. She was being first. Be, then do, then have - not the other way around, the way almost everyone tries it. She embodied the identity before the world had any evidence for it, and the evidence came later.\n\nComment RISE and I'll send you the rest of this.\n\n#awakening #manifestation #identity #mindset #lawofattraction #kevintrudeau",
+      "retry_of": "ar_v70c41q_r2/SHE-CALLED-HERSELF-A-ROCK-STAR"
+    }
+  ]
+}
