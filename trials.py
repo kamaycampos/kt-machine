@@ -139,6 +139,12 @@ def step(engine, poster, media_url, log=print):
             changed = True
             continue
         brand = key.split("_", 1)[0]
+        # KT TRIALS OFF (3 Dec 2026, Kamay: "both IG accounts are shadowbanned"). @kevin_trudeau_student is
+        # limited until 25 Sep 2027 - not shown to non-followers, which is ALL a trial reel reaches - and
+        # Instagram answered "throttled" 11 times in a row; every refused attempt is one more "too many
+        # actions" mark on that account. Brands in TRIAL_OFF (repo variable, default "KT") never try.
+        if brand in {x.strip() for x in os.environ.get("TRIAL_OFF", "KT").split(",") if x.strip()}:
+            continue
         _bs = bstate.get(brand) or {}
         if _bs.get("fails", 0) >= 3 and _bs.get("at") and \
                 now - dt.datetime.fromisoformat(_bs["at"]) < dt.timedelta(hours=24):
