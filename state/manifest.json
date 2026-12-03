@@ -20943,7 +20943,7 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-02T22:03",
+   "scheduled_at": "2026-12-03T01:19",
    "cta_keyword": "BRAIN",
    "cta_variant": 2,
    "cta_kind": "question"
@@ -21238,7 +21238,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-04T12:07",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
