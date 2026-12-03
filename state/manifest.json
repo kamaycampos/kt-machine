@@ -20869,7 +20869,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261203105910E112828C1A63E50308DF'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261203131943566B042ED08D4B01156B'}}"
    },
    "media_tag": "media3",
    "cover": true,
@@ -20885,10 +20885,10 @@
    },
    "caption_at_post": "Kevin Trudeau says reading does something audios never will: it grows the hippocampus, the part of the brain he says broadcasts the frequency that attracts money.\n\nFor decades, before YouTube or courses existed, a book was the only way an ordinary person could learn what a wealthy person already knew. He ranks reading above listening because of what it does to the brain, not just the ideas it carries.\n\nThe same part of the brain, he says, also grows from the relationships you keep. Change your books, change your circle, change what your brain is built to attract.\n\nComment BRAIN and I will send you more on growing a brain built for money.\n\n#kevintrudeau #mindset #brainpower #moneymindset #selfimage #personaldevelopment",
    "posted_at": "2026-12-03T03:40",
-   "tt_copy": "2026-12-03T10:59",
+   "tt_copy": "2026-12-03T13:19",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-12-03T12:59"
+   "tiktok_wait_until": "2026-12-03T15:19"
   },
   {
    "file": "KT_IDEALSCENE/01_NEVER-ASK-THE-UNIVERSE-HOW_87s.mp4",
@@ -21400,7 +21400,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-04T17:25",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_ALGORITHM/02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s.mp4",
@@ -21411,7 +21415,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-05T10:10",
+   "cta_keyword": "MONEY",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_ALGORITHM/02_ROCKEFELLER-DO-IT-NOW_47s.mp4",
@@ -21422,7 +21430,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-05T08:38",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_ALGORITHM/02_YOUR-INCOME-EQUALS-5-FRIENDS_43s.mp4",
@@ -21433,7 +21445,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-05T08:08",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_FOUNTAIN/01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s.mp4",
@@ -21444,7 +21460,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-04T19:39",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
