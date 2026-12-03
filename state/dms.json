@@ -338,11 +338,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-03T11:38:29.552961+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
-  {
    "at": "2026-12-03T11:58:25.040789+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
@@ -484,6 +479,11 @@
   },
   {
    "at": "2026-12-03T21:19:16.451420+00:00",
+   "platform": "facebook",
+   "error": "(#200) Missing Permissions"
+  },
+  {
+   "at": "2026-12-03T21:39:16.862281+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
   }
