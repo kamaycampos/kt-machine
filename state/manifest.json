@@ -20869,7 +20869,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261203131943566B042ED08D4B01156B'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261203151934FB46A7A780697E069563'}}"
    },
    "media_tag": "media3",
    "cover": true,
@@ -20885,10 +20885,10 @@
    },
    "caption_at_post": "Kevin Trudeau says reading does something audios never will: it grows the hippocampus, the part of the brain he says broadcasts the frequency that attracts money.\n\nFor decades, before YouTube or courses existed, a book was the only way an ordinary person could learn what a wealthy person already knew. He ranks reading above listening because of what it does to the brain, not just the ideas it carries.\n\nThe same part of the brain, he says, also grows from the relationships you keep. Change your books, change your circle, change what your brain is built to attract.\n\nComment BRAIN and I will send you more on growing a brain built for money.\n\n#kevintrudeau #mindset #brainpower #moneymindset #selfimage #personaldevelopment",
    "posted_at": "2026-12-03T03:40",
-   "tt_copy": "2026-12-03T13:19",
+   "tt_copy": "2026-12-03T15:19",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-12-03T15:19"
+   "tiktok_wait_until": "2026-12-03T17:19"
   },
   {
    "file": "KT_IDEALSCENE/01_NEVER-ASK-THE-UNIVERSE-HOW_87s.mp4",
@@ -21078,14 +21078,31 @@
    "hook": "Stop chasing the money He never took a dime",
    "bytes": 27015579,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202612031523168D42727016650E060E25'}}"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-03T10:09",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dgfb98jzEzj/",
+    "youtube": "https://youtube.com/shorts/PuxzsRRFXSA"
+   },
+   "caption_at_post": "Kevin Trudeau says his book Natural Cures They Don't Want You To Know About sat at number one on the New York Times list for 26 weeks straight - and he never collected a single dollar of royalties on it.\n\nHe never set a goal to be a bestseller. He wasn't chasing the awards, the talk shows or the plaque. He wrote it to change people's lives, and gave every dollar of profit to charity.\n\nKevin's rule: when the goal is you, the business often stalls. When the goal is the person you're serving, the results take care of themselves.\n\nComment MONEY and I'll send you Kevin's free audios on building something bigger than yourself.\n\n#kevintrudeau #naturalcures #entrepreneur #mindset #success #giving",
+   "posted_at": "2026-12-03T10:23",
+   "tt_copy": "2026-12-03T15:23",
+   "tiktok_retry": true,
+   "tiktok_resend": true,
+   "tiktok_wait_until": "2026-12-03T17:23"
   },
   {
    "file": "AR_ENGRAMR4/01_YOUR-FEAR-ISNT-YOURS_75s.mp4",
