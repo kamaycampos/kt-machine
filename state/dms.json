@@ -308,11 +308,6 @@
  "errors": [
   {
    "at": "2026-11-24T23:48:03.334873+00:00",
-   "platform": "instagram",
-   "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-  },
-  {
-   "at": "2026-11-24T23:48:03.334873+00:00",
    "platform": "facebook",
    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
@@ -455,6 +450,11 @@
   },
   {
    "at": "2026-12-03T07:17:53.486460+00:00",
+   "platform": "facebook",
+   "error": "(#200) Missing Permissions"
+  },
+  {
+   "at": "2026-12-03T07:38:42.913900+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
   }
