@@ -20991,7 +20991,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261203154015DBDAE5A09C209407A9ED'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202612031800057710765E1906550E4065'}}"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21007,10 +21007,10 @@
    },
    "caption_at_post": "Kevin Trudeau says he asked a room full of career salespeople - car, insurance, real estate - what Sales 101 actually is. Not one of them knew.\n\nEvery great sales trainer he ever studied, Tommy Hopkins, Zig Ziglar, taught the same first rule: sell yourself first. Get the other person to like you before you try to sell them anything.\n\nHis proof, from the book Nuggets of Gold: people don't care how much you know until they first know how much you care.\n\nWho do you actually like doing business with?\n\n#kevintrudeau #sales #communication #peopleskills #successhabits #businesstips",
    "posted_at": "2026-12-03T08:01",
-   "tt_copy": "2026-12-03T15:40",
+   "tt_copy": "2026-12-03T18:00",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-12-03T17:40"
+   "tiktok_wait_until": "2026-12-03T20:00"
   },
   {
    "file": "KT_SALESTALK/02_NEVER-TALK-MORE-THAN-YOU-LISTEN_46s.mp4",
