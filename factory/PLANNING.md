@@ -1,5 +1,25 @@
 # Weekly clip planning - the playbook (for the scheduled cloud agent)
 
+> **THE HOOK FORMULA - THIS OVERRIDES EVERY OTHER HOOK NOTE BELOW (3 Dec 2026, Kamay: "the hooks ... are nonsense
+> and weak ... not taking full use of what is certain to work ... go and prove it yourself").** Proved by reading
+> the on-screen hook of the 16 most-watched videos of the two biggest Kevin TikTok accounts (median 32,500 and
+> 26,550 views a video; ours ~300). Every winner = ONE FIXED PLAIN OPENER + ONE CONCRETE THING, 5-10 words, no
+> wordplay, no riddle, no story teaser, no names:
+> | Opener | Their proof | Our version |
+> |---|---|---|
+> | The secret to ... | "The secret to increasing your credit score" 2.9M | "The secret to never being broke again" |
+> | This is why you should ... | "This is why you should write in cursive" 1.6M | "This is why you should read before 9 a.m." |
+> | All wealthy/healthy people ... | "All wealthy people have this in their homes" 1.3M | "All wealthy people read these 3 books" |
+> | Be careful / Never / Stop ... | "Be careful with who you associate with" 772K | "Never tell anyone your goals" |
+> | Billionaire reveals the ONLY N ... | "...the ONLY 3 books you need to get rich" 655K | "The only 3 habits you need to get rich" |
+> | Do these things if you want ... | "Do these things if you want to be wealthy" 589K | "Do these 3 things if you want to be rich" |
+> | How to ... (+ a number) | "How to manifest $50k/week" 494K | "How to manifest $10,000 this month" |
+> | The rich / Rich people ... | "The rich see what you don't" 370K | "Rich people never do this with money" |
+> | Did we / Do you ...? | "Did we ACTUALLY land on the moon in 1969?" 537K | "Do you know why the rich don't pay taxes?" |
+> check_plan.py REFUSES a hook that does not start with one of these openers. Write the hook FIRST from the
+> moment Kevin gives - if no opener fits his words honestly, that moment is not a clip. The clip must pay the hook.
+
+
 > **WHAT HITS ON KT TIKTOK - MEASURED 2 DEC 2026 (126 of our TikToks; median 303).** The four that broke out
 > share three shapes - pick and hook by them first:
 > 1. **A claim against what everyone believes, with hard numbers** - 63,035 views: "the Forbes 400 list is not

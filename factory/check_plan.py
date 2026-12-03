@@ -81,11 +81,27 @@ STAKES = re.compile(
     r"\bmanifest)", re.I)
 
 
+# THE WINNERS' OPENERS (3 Dec 2026, Kamay: "the hooks in all brands ... are nonsense and weak ... go and prove
+# it yourself"). Read off the screen of the 16 most-watched videos of the two biggest Kevin TikTok accounts
+# (kevintrudeau_student median 32,500 a video, trudeaumanifesting 26,550; ours ~300): "The secret to increasing
+# your credit score" 2.9M, "This is why you should write in cursive" 1.6M, "All wealthy people have this in their
+# homes" 1.3M, "Be careful with who you associate with" 772K, "Billionaire reveals the ONLY 3 books you need to
+# get rich" 655K, "Do these things if you want to be wealthy" 589K, "Did we ACTUALLY land on the moon in 1969?"
+# 537K, "How to manifest $50k/week" 494K, "The rich see what you don't" 370K. Every one = a fixed plain opener +
+# one concrete thing. Ours on 3 Dec: 15 of 77 KT hooks and 3 of 82 WB hooks fitted. A hook must now START with
+# one of these openers (the old rule only needed "you" somewhere, and story teasers walked through it).
 PROVEN = re.compile(
-    r"(\byou\b|\byour\b|\byou'?re\b|\byourself\b|"
-    r"^(how to|this is (why|how)|do |don'?t|do not|never|stop|be careful|avoid|watch|learn|write|read|"
-    r"say|tell|ask|check|eat|drink|buy|use|try|quit|start)\b|"
-    r"^((how|why|what) )?(the )?(rich|wealthy|smart|successful|broke|poor|healthy|most)( people)?\b)", re.I)
+    r"^(the secret (to|of)|the secrets? (rich|wealthy|healthy)|this is (why|how|what)|why you should|"
+    r"why (you|your)\b|you should|you need|you'?re|if you (want|feel|wake|can'?t|eat|drink)|"
+    r"all (wealthy|rich|successful|healthy|smart|happy) (people|men|women)|"
+    r"(rich|wealthy|successful|healthy|smart|happy|broke|poor) people|the (rich|wealthy|healthiest)|"
+    r"(millionaires?|billionaires?|doctors|athletes)( reveals?| use| do| never| always| eat| read| know)?|"
+    r"do (these|this|that)|do this|don'?t|never|stop|avoid|be careful|always|"
+    r"how (to|i|he|she|you|rich|wealthy|healthy)|how [a-z]+ (is|are|can|will|make|made)\\b|what (is|are) the best|what (rich|wealthy|healthy|successful) people|"
+    r"the (only|#1|number one|best|worst|real|truth about|one thing|biggest)|"
+    r"(\d+|two|three|four|five|six|seven|ten) (things|books|habits|ways|words|rules|foods|signs|steps|minutes|"
+    r"secrets|mistakes|drinks|vitamins|questions|seconds)|"
+    r"(did|do|does|is|are|can|could|would|should) (you|we|your|they|it|this)\b)", re.I)
 
 
 def no_stakes(h, b):
@@ -232,9 +248,10 @@ for path in sys.argv[1:]:
         if fam != "AR":
             _ht = " ".join(str(x) for x in (c.get("hook") or [])).strip()
             if not PROVEN.search(_ht):
-                _pm = ("not said to the viewer. Write one plain sentence a person would say to a friend: "
-                       "\"This is why you should ...\", \"How to ...\", \"Never ... if you ...\", "
-                       "\"Do this before you ...\", \"Why you ...\". Not a headline about someone else")
+                _pm = ("does not open like the winners (PLANNING.md 'THE HOOK FORMULA'). Start with: \"The secret to ...\", "
+                       "\"This is why you should ...\", \"All wealthy people ...\", \"Do these things if you want ...\", "
+                       "\"How to ...\", \"Never ...\", \"3 books/habits/foods ...\", \"The rich ...\". One concrete thing. "
+                       "No story teaser, no riddle, no name")
                 if STAKES_WARN: print(f"   ~ {s}: hook - {_pm}")
                 else: errs.append(f"{s}: hook - {_pm}")
         ns = no_stakes(c.get("hook") or [], b)
