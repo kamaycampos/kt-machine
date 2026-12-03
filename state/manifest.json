@@ -21048,14 +21048,29 @@
    "hook": "This is why happiness fades but your joy won't",
    "bytes": 11700882,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-03T09:18",
    "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgfVCAxhG0p/",
+    "youtube": "https://youtube.com/shorts/rC5gJ9ltGMo"
+   },
+   "caption_at_post": "Kevin Trudeau says most people chase happiness their whole life without knowing it's designed to disappear.\n\nHappiness comes from the outside - a raise, a gift, a win. It feels amazing, and then it's gone, so you go chasing the next hit of it.\n\nJoy is different. Kevin says it doesn't come from what happens to you, it comes from inside, and once you connect to it, nothing outside you can take it away.\n\nComment WISH and I'll send you Kevin's free audios on building real, lasting joy.\n\n#kevintrudeau #joy #manifestation #mindset #innerpeace #lawofattraction",
+   "posted_at": "2026-12-03T09:22",
+   "tt_copy": "2026-12-03T14:22",
+   "tiktok_at": "2026-12-03T14:22"
   },
   {
    "file": "KT_PURPOSEDRIVE/01_STOP-CHASING-THE-MONEY-HE-DID_110s.mp4",
