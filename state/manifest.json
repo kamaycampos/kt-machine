@@ -21083,7 +21083,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202612031523168D42727016650E060E25'}}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21099,10 +21099,10 @@
    },
    "caption_at_post": "Kevin Trudeau says his book Natural Cures They Don't Want You To Know About sat at number one on the New York Times list for 26 weeks straight - and he never collected a single dollar of royalties on it.\n\nHe never set a goal to be a bestseller. He wasn't chasing the awards, the talk shows or the plaque. He wrote it to change people's lives, and gave every dollar of profit to charity.\n\nKevin's rule: when the goal is you, the business often stalls. When the goal is the person you're serving, the results take care of themselves.\n\nComment MONEY and I'll send you Kevin's free audios on building something bigger than yourself.\n\n#kevintrudeau #naturalcures #entrepreneur #mindset #success #giving",
    "posted_at": "2026-12-03T10:23",
-   "tt_copy": "2026-12-03T15:23",
-   "tiktok_retry": true,
+   "tt_copy": "2026-12-03T17:40",
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-12-03T17:23"
+   "tiktok_at": "2026-12-03T17:40",
+   "tiktok_tries": 1
   },
   {
    "file": "AR_ENGRAMR4/01_YOUR-FEAR-ISNT-YOURS_75s.mp4",
