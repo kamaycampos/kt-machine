@@ -20939,14 +20939,29 @@
    "hook": "How to stop anyone from pushing your buttons",
    "bytes": 41690352,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-03T01:19",
    "cta_keyword": "BRAIN",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgegT42hk-u/",
+    "youtube": "https://youtube.com/shorts/Z_4X4zaLACM"
+   },
+   "caption_at_post": "Kevin Trudeau says if someone can push your buttons, they have more control over you than you think.\n\nHe calls it an energetic imprint - an old memory with emotion still attached to it, lying dormant until something triggers it. One woman he worked with couldn't even think about her brother, who had been murdered in South Africa, without bursting into tears.\n\nKevin says they cleared the charge from that memory in two minutes. The memory stayed. The pain attached to it didn't.\n\nShe can talk about it now, fully, with no reaction at all.\n\nComment WISH and I will send you more on clearing what still controls you, free.\n\n#kevintrudeau #mindset #emotionalhealing #selfmastery #manifestation #personaldevelopment",
+   "posted_at": "2026-12-03T01:42",
+   "tt_copy": "2026-12-03T06:42",
+   "tiktok_at": "2026-12-03T06:42"
   },
   {
    "file": "KT_SALESTALK/01_WHY-YOU-MUST-SELL-YOURSELF-FIRST_109s.mp4",
