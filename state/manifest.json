@@ -20966,14 +20966,29 @@
    "hook": "Never talk more than you listen",
    "bytes": 11107106,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-02T19:00",
    "cta_keyword": "WISH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dgd0yAvhktI/",
+    "youtube": "https://youtube.com/shorts/kjkYAayJksA"
+   },
+   "caption_at_post": "Kevin Trudeau says the real technique for making someone feel important isn't complicated. You have two ears and one mouth - use them proportionately. Listen more than you talk.\n\nDale Carnegie, who wrote the book on this, was known in his own era as the world's greatest conversationalist - at a time when people actually went to each other's homes for dinner parties and conversation was the whole evening.\n\nCarnegie's rule for being remembered: show genuine interest in the other person, and ask questions instead of talking about yourself.\n\nComment WISH and I will send you more of Kevin's communication training, free.\n\n#kevintrudeau #communication #dalecarnegie #peopleskills #listening #successhabits",
+   "posted_at": "2026-12-02T19:20",
+   "tt_copy": "2026-12-03T00:20",
+   "tiktok_at": "2026-12-03T00:20"
   },
   {
    "file": "KT_JOYWELL/01_HAPPINESS-FADES-JOY-DOESNT_54s.mp4",
