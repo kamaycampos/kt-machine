@@ -327,11 +327,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-03T07:38:42.913900+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
-  {
    "at": "2026-12-03T07:58:24.324430+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
@@ -475,6 +470,11 @@
    "at": "2026-12-03T17:19:00.659088+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
+  },
+  {
+   "at": "2026-12-03T17:38:56.040328+00:00",
+   "platform": "facebook",
+   "error": "(#200) Missing Permissions"
   }
  ],
  "withheld": {
@@ -542,8 +542,8 @@
    "noticed": "2026-11-29T08:28"
   },
   "18016829372762837": {
-   "hidden": 7,
-   "counts": 8,
+   "hidden": 8,
+   "counts": 9,
    "link": "https://www.instagram.com/reel/DgZ_kUmRPj_/",
    "posted": "2026-12-01T12:36",
    "noticed": "2026-12-01T14:11"
