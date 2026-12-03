@@ -21273,14 +21273,29 @@
    "hook": "A $406,000 check proves this works for you",
    "bytes": 12645448,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-03T17:00",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DggL_rLBqNM/",
+    "youtube": "https://youtube.com/shorts/-bPWyhpsxng"
+   },
+   "caption_at_post": "Kevin Trudeau says most people doing everything right to manifest money still hit a wall - not because the law of attraction fails, but because of what he calls the 33 money blocks sitting in the way.\n\nClear the first one, he says, and the rest loosen on their own. You get motivated, inspired, free of the counter-intention that was quietly cancelling your own effort.\n\nHe reads letters from people who went through it. One line stuck with him: in 24 hours, the person had a check for $406,000.\n\nWhat would change for you if the block, not the effort, was the thing actually in the way?\n\nComment MONEY and I'll send you more on clearing it.\n\n#kevintrudeau #manifestation #lawofattraction #moneymindset #wealthmindset #yourwishisyourcommand",
+   "posted_at": "2026-12-03T17:22",
+   "tt_copy": "2026-12-03T22:22",
+   "tiktok_at": "2026-12-03T22:22"
   },
   {
    "file": "KT_ENERGETICBLOCK/01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4",
