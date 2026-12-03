@@ -267,6 +267,15 @@
    "sent_at": "2026-11-30T02:32:13.469638+00:00",
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI4NzQwODIyNTY4MDExNDAyMzozMzEzMDQ2MjIzNzkzNjgzMTY1ODMzNTAxOTkwMDg2MjQ2NAZDZD",
    "public_reply": "ok"
+  },
+  "18121895260811286": {
+   "platform": "instagram",
+   "post": "18457388794121208",
+   "keyword": "BRAIN",
+   "comment_at": "2026-12-03T12:36:19+0000",
+   "sent_at": "2026-12-03T12:38:26.698696+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTk0Mzc3MjkwNDYzODcxNzozMzEzNTkxNDYwMTkxNjI0MzQ3MzM0MTIwOTU4MDE0MjU5MgZDZD",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -303,14 +312,10 @@
   "17930084490433996": "2026-12-02T23:37:19.001096+00:00",
   "18363785929247473": "2026-12-03T09:38:29.231411+00:00",
   "18643640074010027": "2026-12-03T09:38:29.231411+00:00",
-  "18662122534018531": "2026-12-03T11:38:29.552961+00:00"
+  "18662122534018531": "2026-12-03T11:38:29.552961+00:00",
+  "18121895260811286": "2026-12-03T12:38:26.698696+00:00"
  },
  "errors": [
-  {
-   "at": "2026-12-03T02:37:54.192939+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
   {
    "at": "2026-12-03T02:57:55.338089+00:00",
    "platform": "facebook",
@@ -453,6 +458,11 @@
   },
   {
    "at": "2026-12-03T12:18:24.518346+00:00",
+   "platform": "facebook",
+   "error": "(#200) Missing Permissions"
+  },
+  {
+   "at": "2026-12-03T12:38:26.698696+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
   }
