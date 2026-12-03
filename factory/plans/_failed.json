@@ -16311,6 +16311,186 @@
     "Write your dream",
     "in blue ink"
    ]
+  },
+  "ep_vy060c934e/THE-10000-SQUARE-FOOT-WINNING-DAY": {
+   "plan": "ep_vy060c934e",
+   "source": "vy060c934e.mp4",
+   "brand": "KT_SUNDIAL",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-10000-SQUARE-FOOT-WINNING-DAY",
+   "in": 139.04,
+   "out": 190.4,
+   "start_words": "Would you like to",
+   "end_words": "missing one of them",
+   "hook": [
+    "This is why you",
+    "can have a winning day"
+   ]
+  },
+  "ep_vy060c934e/YOU-DONT-NEED-AN-HOUR-TO-MEDITATE": {
+   "plan": "ep_vy060c934e",
+   "source": "vy060c934e.mp4",
+   "brand": "KT_SUNDIAL",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "YOU-DONT-NEED-AN-HOUR-TO-MEDITATE",
+   "in": 333.68,
+   "out": 375.52,
+   "start_words": "The ideal is 20",
+   "end_words": "minimum of 1 minute",
+   "hook": [
+    "You don't need an hour,",
+    "one minute works"
+   ]
+  },
+  "ep_vy060c934e/SEINFELD-MEDITATED-IN-THE-BACK-OF-A-CAB": {
+   "plan": "ep_vy060c934e",
+   "source": "vy060c934e.mp4",
+   "brand": "KT_SUNDIAL",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "SEINFELD-MEDITATED-IN-THE-BACK-OF-A-CAB",
+   "in": 399.28,
+   "out": 463.2,
+   "start_words": "Jerry Seinfeld said that",
+   "end_words": "you can meditate anywhere",
+   "hook": [
+    "You don't need silence",
+    "to meditate like Seinfeld"
+   ]
+  },
+  "ep_vy060c934e/YOUR-THOUGHTS-ARE-BUBBLES-UNDERWATER": {
+   "plan": "ep_vy060c934e",
+   "source": "vy060c934e.mp4",
+   "brand": "KT_SUNDIAL",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "YOUR-THOUGHTS-ARE-BUBBLES-UNDERWATER",
+   "in": 914.4,
+   "out": 972.0,
+   "start_words": "Imagine that this is",
+   "end_words": "releasing these bubbles",
+   "hook": [
+    "Your old thoughts are",
+    "trapped like bubbles underwater"
+   ]
+  },
+  "ep_vy11645459/35-MILLION-MANSION-NO-IDEA-WHY": {
+   "plan": "ep_vy11645459",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITION",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "35-MILLION-MANSION-NO-IDEA-WHY",
+   "in": 646.8,
+   "out": 693.2,
+   "start_words": "I remember I was",
+   "end_words": "are what is required",
+   "hook": [
+    "He had $35 million.",
+    "You wouldn't guess why"
+   ]
+  },
+  "ep_vy11645459/HE-THREW-A-NOTEPAD-AT-200-MILLION": {
+   "plan": "ep_vy11645459",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITION",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "HE-THREW-A-NOTEPAD-AT-200-MILLION",
+   "in": 2270.48,
+   "out": 2355.04,
+   "start_words": "I was with a guy",
+   "end_words": "That creates a win",
+   "hook": [
+    "Never promise $200 million",
+    "you can't beat"
+   ]
+  },
+  "ep_vy11645459/WHY-A-GOOGLE-FOUNDER-WASNT-HAPPIER": {
+   "plan": "ep_vy11645459",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITION",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "WHY-A-GOOGLE-FOUNDER-WASNT-HAPPIER",
+   "in": 2949.2,
+   "out": 2994.16,
+   "start_words": "They didn't have two",
+   "end_words": "all the stress and pressure",
+   "hook": [
+    "Your first dollar won't",
+    "make you happier"
+   ]
+  },
+  "ep_vy11645459/A-UPS-DRIVER-BECAME-A-MULTIMILLIONAIRE": {
+   "plan": "ep_vy11645459",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITION",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "A-UPS-DRIVER-BECAME-A-MULTIMILLIONAIRE",
+   "in": 467.36,
+   "out": 511.44,
+   "start_words": "Some of the people",
+   "end_words": "when you apply them",
+   "hook": [
+    "A UPS driver became",
+    "a multimillionaire. Can you?"
+   ]
+  },
+  "ep_vy11645459/HE-WROTE-20-GOALS-THEN-FORGOT-THEM": {
+   "plan": "ep_vy11645459",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITION",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "HE-WROTE-20-GOALS-THEN-FORGOT-THEM",
+   "in": 1530.64,
+   "out": 1581.68,
+   "start_words": "I was just talking",
+   "end_words": "it manifested anyway",
+   "hook": [
+    "Write your 20 goals,",
+    "then forget them completely"
+   ]
+  },
+  "ep_vy11645459/TOUCH-THE-CAR-BEFORE-YOU-OWN-IT": {
+   "plan": "ep_vy11645459",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITION",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "TOUCH-THE-CAR-BEFORE-YOU-OWN-IT",
+   "in": 1624.96,
+   "out": 1676.64,
+   "start_words": "Dream building is where",
+   "end_words": "your life much faster",
+   "hook": [
+    "You touch the car",
+    "before you can afford it"
+   ]
   }
  },
  "attempts": {
@@ -16428,7 +16608,7 @@
   "ep_v5kg9ip_p8": 2,
   "ep_v53gz1i_p6": 2,
   "ep_v59sdnh_p3": 2,
-  "ep_vy060c934e": 1,
-  "ep_vy11645459": 1
+  "ep_vy060c934e": 2,
+  "ep_vy11645459": 2
  }
 }
