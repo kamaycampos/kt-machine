@@ -16149,6 +16149,114 @@
     "Beat 500 rivals using",
     "one thing you remember"
    ]
+  },
+  "ep_v53gz1i_p6/HE-KNOCKED-OUT-THE-SCHOOL-BULLY": {
+   "plan": "ep_v53gz1i_p6",
+   "source": "v53gz1i.mp4",
+   "brand": "KT_TORNPAPER",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HE-KNOCKED-OUT-THE-SCHOOL-BULLY_135s.mp4: ends off the planned words: plan ends 'the money processes are about', clip ends 'it that what the money process'"
+   ],
+   "slug": "HE-KNOCKED-OUT-THE-SCHOOL-BULLY",
+   "in": 3758.0,
+   "out": 3894.0,
+   "start_words": "There was this big bully",
+   "end_words": "the money processes are about",
+   "hook": [
+    "Why rich kids never",
+    "fear losing what they have"
+   ]
+  },
+  "ep_v59sdnh_p3/TWO-EARS-ONE-MOUTH": {
+   "plan": "ep_v59sdnh_p3",
+   "source": "v59sdnh.mp4",
+   "brand": "KT_TWOEARS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_TWO-EARS-ONE-MOUTH_115s.mp4: [FAIL] 01_TWO-EARS-ONE-MOUTH_115s.mp4                         43 captions vs the sound  median +0.12s  worst-10% 1.18s  | words captioned 100%  UNCAPTIONED SPEECH [(4.3, 6.5)]"
+   ],
+   "slug": "TWO-EARS-ONE-MOUTH",
+   "in": 2235.0,
+   "out": 2351.0,
+   "start_words": "highly intelligent people don't",
+   "end_words": "Use them proportionally",
+   "hook": [
+    "Two ears, one mouth.",
+    "Are you using them right"
+   ]
+  },
+  "ep_v59sdnh_p3/THREATENED-OR-CHALLENGED": {
+   "plan": "ep_v59sdnh_p3",
+   "source": "v59sdnh.mp4",
+   "brand": "KT_TWOEARS",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THREATENED-OR-CHALLENGED_51s.mp4: [FAIL] 02_THREATENED-OR-CHALLENGED_51s.mp4                    15 captions vs the sound  median -0.00s  worst-10% 0.18s  | words captioned 94%  UNCAPTIONED SPEECH [(47.1, 49.2)]"
+   ],
+   "slug": "THREATENED-OR-CHALLENGED",
+   "in": 2549.0,
+   "out": 2602.0,
+   "start_words": "Intelligent people feel challenged",
+   "end_words": "have a confidence level",
+   "hook": [
+    "Why new ideas threaten",
+    "you instead of challenging you"
+   ]
+  },
+  "ep_v7iwclg_r4/THE-10-MILLION-DEBT-FREE-GOAL-2": {
+   "plan": "ep_v7iwclg_r4",
+   "source": "v7iwclg.mp4",
+   "brand": "KT_ASCENT",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_THE-10-MILLION-DEBT-FREE-GOAL-2_112s.mp4` - the spoken word was on screen in only 7 of 10 moments"
+   ],
+   "slug": "THE-10-MILLION-DEBT-FREE-GOAL-2",
+   "in": 442.0,
+   "out": 553.0,
+   "start_words": "There was a movie",
+   "end_words": "how that's going to happen",
+   "hook": [
+    "Why $10 million debt-free",
+    "actually frees you"
+   ]
+  },
+  "ep_v7iwclg_r4/THREE-PILLARS-OF-WEALTHY-THINKING-2": {
+   "plan": "ep_v7iwclg_r4",
+   "source": "v7iwclg.mp4",
+   "brand": "KT_ASCENT",
+   "tries": 2,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THREE-PILLARS-OF-WEALTHY-THINKING-2",
+   "in": 1138.0,
+   "out": 1265.0,
+   "start_words": "There are three pillars",
+   "end_words": "having these things",
+   "hook": [
+    "Three beliefs rich people",
+    "have that you don't"
+   ]
+  },
+  "ep_v7iwclg_r4/THE-MONEY-BLOCK-RELEASE-2": {
+   "plan": "ep_v7iwclg_r4",
+   "source": "v7iwclg.mp4",
+   "brand": "KT_ASCENT",
+   "tries": 2,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-MONEY-BLOCK-RELEASE-2",
+   "in": 1560.0,
+   "out": 1705.0,
+   "start_words": "People feel free for",
+   "end_words": "go bigger than before Whoa",
+   "hook": [
+    "How to double",
+    "your dream number"
+   ]
   }
  },
  "attempts": {
@@ -16264,7 +16372,7 @@
   "ep_v62tz85_p3": 2,
   "ar_v4khs1x_r3": 2,
   "ep_v5kg9ip_p8": 2,
-  "ep_v53gz1i_p6": 1,
-  "ep_v59sdnh_p3": 1
+  "ep_v53gz1i_p6": 2,
+  "ep_v59sdnh_p3": 2
  }
 }

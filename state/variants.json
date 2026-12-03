@@ -7683,5 +7683,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_ASCENT__CREATING-IS-NOT-WORK-2": {
+  "clip": "KT_ASCENT/02_CREATING-IS-NOT-WORK-2_91s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_ASCENT__CREATING-IS-NOT-WORK-2__V1.mp4",
+    "hook": [
+     "It never feels like",
+     "work when you love it"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ASCENT__CREATING-IS-NOT-WORK-2__V2.mp4",
+    "hook": [
+     "Calling it 'work' is",
+     "what kills your drive"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ASCENT__CREATING-IS-NOT-WORK-2__V3.mp4",
+    "hook": [
+     "Lounging by the pool",
+     "sounds like torture to him"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ASCENT__CREATING-IS-NOT-WORK-2__V4.mp4",
+    "hook": [
+     "Why you dread Mondays",
+     "and he never does"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ASCENT__CREATING-IS-NOT-WORK-2__V5.mp4",
+    "hook": [
+     "A kid building sandcastles",
+     "never calls it work"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ASCENT__CREATING-IS-NOT-WORK-2__V6.mp4",
+    "hook": [
+     "Kevin Trudeau never calls",
+     "it work. Here's why"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ASCENT__CREATING-IS-NOT-WORK-2__V7.mp4",
+    "hook": [
+     "The rich never retire.",
+     "They just keep creating"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }
