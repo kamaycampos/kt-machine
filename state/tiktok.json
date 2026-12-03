@@ -1,11 +1,11 @@
 {
- "at": "2026-12-03T07:38",
+ "at": "2026-12-03T08:12",
  "account": "what_do_you_wan7t",
  "profile": {
-  "likes_count": 11772,
-  "video_count": 150,
   "follower_count": 520,
-  "following_count": 2
+  "following_count": 2,
+  "likes_count": 11774,
+  "video_count": 150
  },
  "videos": {
   "KT_MASTERROOM/01_WHY-EVERY-FORBES-400-MEMBER-JOINED-A-CLUB_117s.mp4": {
@@ -440,7 +440,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 3631,
+   "view_count": 3632,
    "like_count": 299,
    "comment_count": 7,
    "share_count": 24,
@@ -570,8 +570,8 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 5964,
-   "like_count": 427,
+   "view_count": 5965,
+   "like_count": 428,
    "comment_count": 15,
    "share_count": 73,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708240192460606751?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -580,7 +580,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 13622,
+   "view_count": 13623,
    "like_count": 1489,
    "comment_count": 25,
    "share_count": 69,
@@ -590,7 +590,7 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 63178,
+   "view_count": 63182,
    "like_count": 2682,
    "comment_count": 89,
    "share_count": 268,
@@ -610,7 +610,7 @@
   },
   "KT_FORGER2/01_SAME-RECESSION-ONE-BANKRUPT-ONE-RICH_127s.mp4": {
    "id": "7707989412906306846",
-   "view_count": 4640,
+   "view_count": 4641,
    "like_count": 254,
    "comment_count": 6,
    "share_count": 138,
@@ -620,7 +620,7 @@
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 12192,
+   "view_count": 12195,
    "like_count": 205,
    "comment_count": 2,
    "share_count": 12,
@@ -970,7 +970,7 @@
   },
   "KT_ADVERSITYR2R2/01_THE-BOOK-THAT-SOLD-50-MILLION-COPIES_62s.mp4": {
    "id": "7703549510210850079",
-   "view_count": 3594,
+   "view_count": 3595,
    "like_count": 323,
    "comment_count": 4,
    "share_count": 60,
