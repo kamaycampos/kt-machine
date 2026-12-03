@@ -21226,14 +21226,31 @@
    "hook": "Read 10 pages daily. It reprograms your brain",
    "bytes": 8946676,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '2026120316423796BC8344AC57A0094F97'}}"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-03T11:38",
    "cta_keyword": "BRAIN",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgflJ9VMo8-/",
+    "youtube": "https://youtube.com/shorts/p13ZGwXloLE"
+   },
+   "caption_at_post": "Kevin Trudeau recommends a small, made-up book called The Greatest Salesman In The World. He's clear it's fiction - that's not the point.\n\nIt has 10 scrolls. You read one scroll, 10 pages, every single day for 30 days before moving to the next. Each scroll is built to install one concept into you, on repeat, until it sticks.\n\nHis point: you don't change your brain by reading something once. You change it by reading the same short thing daily until it's simply how you think.\n\nWhat's the one belief you'd actually reprogram if you gave it 30 days?\n\nComment BRAIN and I'll send you more on how repetition rewires you.\n\n#kevintrudeau #mindset #selfimprovement #personaldevelopment #successhabits #wealthmindset",
+   "posted_at": "2026-12-03T11:42",
+   "tt_copy": "2026-12-03T16:42",
+   "tiktok_retry": true,
+   "tiktok_resend": true,
+   "tiktok_wait_until": "2026-12-03T18:42"
   },
   {
    "file": "KT_REWIRE/02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4",
@@ -21463,7 +21480,7 @@
    "status": {},
    "media_tag": "media3",
    "look": "classic",
-   "scheduled_at": "2026-12-03T11:37",
+   "scheduled_at": "2026-12-03T11:52",
    "cta_keyword": "RISE",
    "cta_variant": 3,
    "cta_kind": "question"
