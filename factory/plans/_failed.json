@@ -16257,6 +16257,60 @@
     "How to double",
     "your dream number"
    ]
+  },
+  "ep_vy0915c430/WHY-HE-COULDNT-THROW-AWAY-BOTTLE-CAPS": {
+   "plan": "ep_vy0915c430",
+   "source": "vy0915c430.mp4",
+   "brand": "KT_FOUNTAIN",
+   "tries": 1,
+   "why": [
+    "FAIL 02_WHY-HE-COULDNT-THROW-AWAY-BOTTLE-CAPS_64s.mp4: ends off the planned words: plan ends 'a few of his fingers', clip ends 'even sell it for scrap metal'"
+   ],
+   "slug": "WHY-HE-COULDNT-THROW-AWAY-BOTTLE-CAPS",
+   "in": 466.4,
+   "out": 530.72,
+   "start_words": "There was a show",
+   "end_words": "a few of his fingers",
+   "hook": [
+    "Why you can't throw",
+    "away worthless things"
+   ]
+  },
+  "ep_vy31b1421e/BILLIONAIRES-DREAM-IN-300-MILLION": {
+   "plan": "ep_vy31b1421e",
+   "source": "vy31b1421e.mp4",
+   "brand": "KT_ALGORITHM",
+   "tries": 1,
+   "why": [
+    "FAIL 01_BILLIONAIRES-DREAM-IN-300-MILLION_117s.mp4: [FAIL] 01_BILLIONAIRES-DREAM-IN-300-MILLION_117s.mp4          34 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 100%"
+   ],
+   "slug": "BILLIONAIRES-DREAM-IN-300-MILLION",
+   "in": 350.8,
+   "out": 465.76,
+   "start_words": "I want you to imagine",
+   "end_words": "dream big when they're broke",
+   "hook": [
+    "Why the rich dream",
+    "in millions"
+   ]
+  },
+  "ep_vy31b1421e/WRITE-YOUR-GOALS-IN-BLUE-INK": {
+   "plan": "ep_vy31b1421e",
+   "source": "vy31b1421e.mp4",
+   "brand": "KT_ALGORITHM",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WRITE-YOUR-GOALS-IN-BLUE-INK_40s.mp4` - opens mid-sentence on \"write\""
+   ],
+   "slug": "WRITE-YOUR-GOALS-IN-BLUE-INK",
+   "in": 1962.08,
+   "out": 2006.0,
+   "start_words": "Write down what you want",
+   "end_words": "your goals and dreams",
+   "hook": [
+    "Write your dream",
+    "in blue ink"
+   ]
   }
  },
  "attempts": {
@@ -16373,6 +16427,8 @@
   "ar_v4khs1x_r3": 2,
   "ep_v5kg9ip_p8": 2,
   "ep_v53gz1i_p6": 2,
-  "ep_v59sdnh_p3": 2
+  "ep_v59sdnh_p3": 2,
+  "ep_vy060c934e": 1,
+  "ep_vy11645459": 1
  }
 }

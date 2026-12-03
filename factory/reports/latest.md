@@ -1,118 +1,106 @@
-## ar_v4zcvll_p2: 2 of 2 clip(s) passed every gate
+## ep_vy060c934e: 0 of 4 clip(s) passed every gate
+
+## ep_vy0915c430: 1 of 2 clip(s) passed every gate
 
 
-## 2026-12-03 11:56
-  note AR_RECIPE/YOUR-RELIGION-WAS-NEVER-THE-POINT: end snapped 3065.67 -> 3065.82s (after 'God or universal consciousness')
-ar_v4zcvll_p2__s0 (AR_RECIPE): 2 of 2 passed pre-render gates
+## 2026-12-03 12:44
+  note KT_FOUNTAIN/THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED: end snapped 428.83 -> 428.06s (after 'because I'm not attached to it')
+  note KT_FOUNTAIN/THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED: ending kept on the planner's words 'because I'm not attached to it' (cuts mid-sentence)
+ep_vy0915c430__s0 (KT_FOUNTAIN): 2 of 2 passed pre-render gates
 
-RENDER ar_v4zcvll_p2__s0
-  PASS 01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4  01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4                  14 captions vs the sound  median -0
-       FIRST 5s : And I ask a couple of basic questions, such as, tell me exactly | LAST  8s : No. Stop. You're not following the recipe. So the first reason why people don't manifest goals, dreams, and desires is they're not following the recipe.
-  WARP 02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4: N-WAS-NEVER-THE-POINT_116s.mp4          33 captions vs the sound  median +0.04s  worst-10% 0.76s  | words captioned 100% - re-timing each caption once
-  PASS 02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4  02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4          33 captions vs the sound  median -0
-       FIRST 5s : I'm not here to preach, and I'm not here to try to convert you, and nor am I here to try to change your religion. | LAST  8s : Do you believe in living your standard of living, your quantum way of life, and most importantly, increase your connectedness to God or universal consciousness?
-TEST MODE - passing clips NOT uploaded or queued: AR_RECIPE
-  test clip kept in previews: TEST_AR_RECIPE--01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4
-  test clip kept in previews: TEST_AR_RECIPE--02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4
-
-
-## ar_v5btpf9_p2_r2: 1 of 1 clip(s) passed every gate
+RENDER ep_vy0915c430__s0
+  PASS 01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s.mp4  01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s.mp4     23 captions vs the sound  median +0
+       FIRST 5s : In my particular life, I had acquired a lot of stuff. | LAST  8s : And quite frankly, it's somebody else's turn to enjoy it. I'll get some other stuff, because I'm not attached to it.
+  WARP 02_WHY-HE-COULDNT-THROW-AWAY-BOTTLE-CAPS_64s.mp4: NT-THROW-AWAY-BOTTLE-CAPS_64s.mp4       28 captions vs the sound  median +0.07s  worst-10% 0.62s  | words captioned 100% - re-timing each caption once
+  FAIL 02_WHY-HE-COULDNT-THROW-AWAY-BOTTLE-CAPS_64s.mp4: ends off the planned words: plan ends 'a few of his fingers', clip ends 'even sell it for scrap metal'
+TEST MODE - passing clips NOT uploaded or queued: KT_FOUNTAIN
+  test clip kept in previews: TEST_KT_FOUNTAIN--01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s.mp4
 
 
-## 2026-12-03 11:32
-  note AR_ATTRACTORR2/TALK-ABOUT-THEM-TALK-ABOUT-YOU: end snapped 1889.99 -> 1889.86s (after 'We proved that')
-ar_v5btpf9_p2_r2__s0 (AR_ATTRACTORR2): 1 of 1 passed pre-render gates
+## ep_vy11645459: 0 of 6 clip(s) passed every gate
 
-RENDER ar_v5btpf9_p2_r2__s0
-  PASS 01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4  01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4              25 captions vs the sound  median +0
-       FIRST 5s : And the expanded golden rule, remember the golden rule says do unto others as you want | LAST  8s : As you wish they would think about you. How are you thinking about people? Thoughts are energy and frequency. We prove that.
-TEST MODE - passing clips NOT uploaded or queued: AR_ATTRACTORR2
-  test clip kept in previews: TEST_AR_ATTRACTORR2--01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4
+## ep_vy31b1421e: 5 of 6 clip(s) passed every gate
 
 
-## ar_v5btpf9_r2: 1 of 1 clip(s) passed every gate
+## 2026-12-03 12:50
+  note KT_ALGORITHM/BILLIONAIRES-DREAM-IN-300-MILLION: end snapped 466.33 -> 467.01s (after 'dream big when they're broke')
+ep_vy31b1421e__s0 (KT_ALGORITHM): 2 of 2 passed pre-render gates
+
+RENDER ep_vy31b1421e__s0
+  WARP 01_BILLIONAIRES-DREAM-IN-300-MILLION_117s.mp4: -DREAM-IN-300-MILLION_117s.mp4          35 captions vs the sound  median +0.65s  worst-10% 1.27s  | words captioned 102% - re-timing each caption once
+  FAIL 01_BILLIONAIRES-DREAM-IN-300-MILLION_117s.mp4: [FAIL] 01_BILLIONAIRES-DREAM-IN-300-MILLION_117s.mp4          34 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 100%
+  PASS 02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s.mp4  02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s.mp4              21 captions vs the sound  median +0
+       FIRST 5s : I had a guy one time who was resisting what I was saying, and I wasn't trying to force him. He was asking me questions. | LAST  8s : Maybe you want to listen. Think about it. Listen to people have what you want and bend with who you are. Number two, be teachable.
+TEST MODE - passing clips NOT uploaded or queued: KT_ALGORITHM
+  test clip kept in previews: TEST_KT_ALGORITHM--02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s.mp4
+
+  drop KT_ALGORITHM/HE-ARGUED-THEN-DROVE-A-GREMLIN: end words 'maybe you want to listen' dropped - ending moved off them
 
 
-## 2026-12-03 11:40
-  note AR_WATERWORDSR2/A-SCIENTIST-FROZE-YOUR-WORDS: end snapped 1059.31 -> 1060.83s (after 'what it does to water')
-ar_v5btpf9_r2__s0 (AR_WATERWORDSR2): 1 of 1 passed pre-render gates
 
-RENDER ar_v5btpf9_r2__s0
-  WARP 01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4: FROZE-YOUR-WORDS_137s.mp4               47 captions vs the sound  median +0.06s  worst-10% 0.51s  | words captioned 100% - re-timing each caption once
-  PASS 01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4  01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4               47 captions vs the sound  median -0
-       FIRST 5s : So whether he put "thank you" on the beaker in writing, regardless of the language, | LAST  8s : If you thought or spoken words, you make me sick. Look at the word "evil," what it does to water.
-TEST MODE - passing clips NOT uploaded or queued: AR_WATERWORDSR2
-  test clip kept in previews: TEST_AR_WATERWORDSR2--01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4
+## 2026-12-03 12:30
+  note KT_ALGORITHM/ROCKEFELLER-DO-IT-NOW: end snapped 3624.66 -> 3624.23s (after 'massive and immediate action')
+  note KT_ALGORITHM/ROCKEFELLER-DO-IT-NOW: ending kept on the planner's words 'massive and immediate action' (cuts mid-sentence)
+ep_vy31b1421e__s2 (KT_ALGORITHM): 2 of 2 passed pre-render gates
 
-
-## ar_v70c41q_r3: 2 of 2 clip(s) passed every gate
-
-
-## 2026-12-03 11:41
-  note AR_PRISONR3/SHE-CALLED-HERSELF-A-ROCK-STAR: end snapped 1032.09 -> 1032.92s (after 'and then have')
-  note AR_PRISONR3/SHE-CALLED-HERSELF-A-ROCK-STAR: ending kept on the planner's words 'and then have' (ends on 'have')
-ar_v70c41q_r3__s0 (AR_PRISONR3): 2 of 2 passed pre-render gates
-
-RENDER ar_v70c41q_r3__s0
-  PASS 01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4  01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4            16 captions vs the sound  median +0
-       FIRST 5s : And the third reason is when a person is putting out that frequency or vibration, you know, they're using the law of | LAST  8s : You can get into that correct frequency band so that you can broadcast what you want and then manifest it. And this is not foo-foo.
-  WARP 02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4: ERSELF-A-ROCK-STAR_58s.mp4              15 captions vs the sound  median +0.09s  worst-10% 0.74s  | words captioned 103% - re-timing each caption once
-  PASS 02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4  02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4              15 captions vs the sound  median -0
-       FIRST 5s : I remember seeing Stevie Nicks in MasterClass. | LAST  8s : She already was embodying that she was that. Be first, then do, and then have.
-TEST MODE - passing clips NOT uploaded or queued: AR_PRISONR3
-  test clip kept in previews: TEST_AR_PRISONR3--01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4
-  test clip kept in previews: TEST_AR_PRISONR3--02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4
-
-  drop AR_PRISONR3/RICH-PEOPLE-BROADCAST-DIFFERENT: end words 'and this is not foo foo' dropped - ending moved off them
+RENDER ep_vy31b1421e__s2
+  PASS 01_WRITE-YOUR-GOALS-IN-BLUE-INK_40s.mp4  01_WRITE-YOUR-GOALS-IN-BLUE-INK_40s.mp4                18 captions vs the sound  median +0
+       FIRST 5s : Write down what you want. It has to be written down. | LAST  8s : Net worth is $100,000. Do you write down your goals and dreams? Huh? Huh?
+  PASS 02_ROCKEFELLER-DO-IT-NOW_47s.mp4  02_ROCKEFELLER-DO-IT-NOW_47s.mp4                       18 captions vs the sound  median +0
+       FIRST 5s : There's a book by J.D. Rockefeller, arguably the richest man I've ever lived. | LAST  8s : Creating energy in the universe. If you were here as a fly in the wall, you'd see it. So have a do-it-now attitude, take massive immediate action.
+TEST MODE - passing clips NOT uploaded or queued: KT_ALGORITHM
+  test clip kept in previews: TEST_KT_ALGORITHM--01_WRITE-YOUR-GOALS-IN-BLUE-INK_40s.mp4
+  test clip kept in previews: TEST_KT_ALGORITHM--02_ROCKEFELLER-DO-IT-NOW_47s.mp4
 
 
-## ar_v779sqa_r3: 1 of 1 clip(s) passed every gate
+
+## 2026-12-03 12:31
+  note KT_ALGORITHM/BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS: end snapped 2485.10 -> 2484.61s (after 'apartment and get mad')
+  note KT_ALGORITHM/BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS: ending kept on the planner's words 'apartment and get mad' (cuts mid-sentence)
+  note KT_ALGORITHM/YOUR-INCOME-EQUALS-5-FRIENDS: end snapped 2688.67 -> 2687.98s (after 'Because we think different')
+ep_vy31b1421e__s1 (KT_ALGORITHM): 2 of 2 passed pre-render gates
+
+RENDER ep_vy31b1421e__s1
+  PASS 01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s.mp4  01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s.mp4   10 captions vs the sound  median +0
+       FIRST 5s : Physically go to car dealerships instead of the cars that you are dreaming of. | LAST  8s : We had no money. And the dream motivated us, and it made us look at our little crappy one-bedroom apartment and get mad.
+  PASS 02_YOUR-INCOME-EQUALS-5-FRIENDS_43s.mp4  02_YOUR-INCOME-EQUALS-5-FRIENDS_43s.mp4                15 captions vs the sound  median +0
+       FIRST 5s : Your income is going to be the average of your five best friends. You must associate with winners. | LAST  8s : You would think these conversations are completely different than the conversations I have with my family and friends. That's exactly right, because we think di
+TEST MODE - passing clips NOT uploaded or queued: KT_ALGORITHM
+  test clip kept in previews: TEST_KT_ALGORITHM--01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s.mp4
+  test clip kept in previews: TEST_KT_ALGORITHM--02_YOUR-INCOME-EQUALS-5-FRIENDS_43s.mp4
 
 
-## 2026-12-03 11:25
-  note AR_CAVER3/YOU-CANT-STAND-SILENCE: end snapped 243.91 -> 243.78s (after 'really don't like ourselves')
-ar_v779sqa_r3__s0 (AR_CAVER3): 1 of 1 passed pre-render gates
-
-RENDER ar_v779sqa_r3__s0
-  PASS 01_YOU-CANT-STAND-SILENCE_49s.mp4  01_YOU-CANT-STAND-SILENCE_49s.mp4                      20 captions vs the sound  median +0
-       FIRST 5s : When you're in a home and you think it's silent, there's all | LAST  8s : In some religions, they call them sins, and we don't like ourselves. We can't confront ourselves. We really don't like ourselves.
-TEST MODE - passing clips NOT uploaded or queued: AR_CAVER3
-  test clip kept in previews: TEST_AR_CAVER3--01_YOU-CANT-STAND-SILENCE_49s.mp4
-
+- **NOT QUEUED** `01_WRITE-YOUR-GOALS-IN-BLUE-INK_40s.mp4` - opens mid-sentence on "write"
 
 ## UPLOAD
-7 clip(s) to add:
-   AR_ATTRACTORR2/01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4  (74 MB)
-   AR_CAVER3/01_YOU-CANT-STAND-SILENCE_49s.mp4  (43 MB)
-   AR_PRISONR3/01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4  (110 MB)
-   AR_PRISONR3/02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4  (49 MB)
-   AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4  (46 MB)
-   AR_RECIPE/02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4  (102 MB)
-   AR_WATERWORDSR2/01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4  (109 MB)
-      + 01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s__story.mp4
-      + 01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s__yt59.mp4
-   added AR_ATTRACTORR2/01_TALK-ABOUT-THEM-TALK-ABOUT-YOU_90s.mp4  (release media3)
-   added AR_CAVER3/01_YOU-CANT-STAND-SILENCE_49s.mp4  (release media3)
-      + 01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s__story.mp4
-      + 01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s__yt59.mp4
-   added AR_PRISONR3/01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4  (release media3)
-   added AR_PRISONR3/02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4  (release media3)
-   added AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4  (release media3)
-      + 02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s__story.mp4
-      + 02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s__yt59.mp4
-   added AR_RECIPE/02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4  (release media3)
-      + 01_A-SCIENTIST-FROZE-YOUR-WORDS_137s__story.mp4
-      + 01_A-SCIENTIST-FROZE-YOUR-WORDS_137s__yt59.mp4
-   added AR_WATERWORDSR2/01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4  (release media3)
+5 clip(s) to add:
+   KT_ALGORITHM/01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s.mp4  (8 MB)
+   KT_ALGORITHM/02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s.mp4  (10 MB)
+   KT_ALGORITHM/02_ROCKEFELLER-DO-IT-NOW_47s.mp4  (9 MB)
+   KT_ALGORITHM/02_YOUR-INCOME-EQUALS-5-FRIENDS_43s.mp4  (8 MB)
+   KT_FOUNTAIN/01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s.mp4  (14 MB)
+      + 01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s__ytfull.mp4
+      + 01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s__cover.jpg
+      + 01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s__thumb.jpg
+   added KT_ALGORITHM/01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s.mp4  (release media3)
+      + 02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s__ytfull.mp4
+      + 02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s__cover.jpg
+      + 02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s__thumb.jpg
+   added KT_ALGORITHM/02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s.mp4  (release media3)
+      + 02_ROCKEFELLER-DO-IT-NOW_47s__ytfull.mp4
+      + 02_ROCKEFELLER-DO-IT-NOW_47s__cover.jpg
+      + 02_ROCKEFELLER-DO-IT-NOW_47s__thumb.jpg
+   added KT_ALGORITHM/02_ROCKEFELLER-DO-IT-NOW_47s.mp4  (release media3)
+      + 02_YOUR-INCOME-EQUALS-5-FRIENDS_43s__ytfull.mp4
+      + 02_YOUR-INCOME-EQUALS-5-FRIENDS_43s__cover.jpg
+      + 02_YOUR-INCOME-EQUALS-5-FRIENDS_43s__thumb.jpg
+   added KT_ALGORITHM/02_YOUR-INCOME-EQUALS-5-FRIENDS_43s.mp4  (release media3)
+      + 01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s__story.mp4
+      + 01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s__yt59.mp4
+      + 01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s__ytfull.mp4
+      + 01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s__cover.jpg
+      + 01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s__thumb.jpg
+   added KT_FOUNTAIN/01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s.mp4  (release media3)
 
-manifest now holds 827 clips
+manifest now holds 832 clips
 commit and push state/manifest.json to let the machine see them
-
-
-## TRIAL: 2 hook variant(s) of AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4 ready for Instagram Trial Reels
-
-## TRIAL: 4 hook variant(s) of AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4 ready for Instagram Trial Reels
-
-## TRIAL: 6 hook variant(s) of AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4 ready for Instagram Trial Reels
-
-## TRIAL: 7 hook variant(s) of AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4 ready for Instagram Trial Reels
