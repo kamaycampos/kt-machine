@@ -307,12 +307,6 @@
  },
  "errors": [
   {
-   "at": "2026-11-25T09:34:38.654636+00:00",
-   "platform": "instagram",
-   "comment": "18363785929247473",
-   "error": "Invalid message id"
-  },
-  {
    "at": "2026-11-26T05:29:51.656522+00:00",
    "platform": "facebook",
    "error": "Please reduce the amount of data you're asking for, then retry your request"
@@ -455,6 +449,11 @@
   },
   {
    "at": "2026-12-03T09:58:24.701076+00:00",
+   "platform": "facebook",
+   "error": "(#200) Missing Permissions"
+  },
+  {
+   "at": "2026-12-03T10:18:24.807058+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
   }
