@@ -1,0 +1,25 @@
+{
+ "source": "v7iwclg.mp4",
+ "brand": "KT_ASCENTH",
+ "test": false,
+ "note": "3 Dec 2026 - HOOK REBUILD: same cut, same caption; the hook rewritten in the winners' opener formula (PLANNING.md 'THE HOOK FORMULA'; Kamay: 'the hooks ... are nonsense and weak'). Replaces the queued file in its slot.",
+ "replaces": {
+  "CREATING-IS-NOT-WORK-2": "KT_ASCENT/02_CREATING-IS-NOT-WORK-2_91s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "CREATING-IS-NOT-WORK-2",
+   "retry_of": "ep_v7iwclg/CREATING-IS-NOT-WORK",
+   "in": 1300.0,
+   "out": 1392.0,
+   "start_words": "The one thing that",
+   "end_words": "office and create something",
+   "hook": [
+    "Rich people never",
+    "call it work"
+   ],
+   "send": "A burned-out worker sends this in awe at the idea work could feel like play",
+   "caption": "Kevin Trudeau says the most successful people never call what they do \"work.\" They call it creating - the one thing humans do purely because it feels good, the way a kid builds a sandcastle for hours and never complains.\n\nThe act of creating is what gives you the joy. The journey is the reward, as long as you are doing it by choice, not because someone is forcing you.\n\nThat is why he says lounging by the pool all day sounds like torture. He would rather go create something.\n\nComment BRAIN and I'll send you more on this.\n\n#kevintrudeau #mindset #entrepreneurmindset #successmindset #wealthhabits #selfimprovement"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "source": "v4xs1cn.mp4",
+ "brand": "KT_WINDFALLH",
+ "test": false,
+ "note": "3 Dec 2026 - HOOK REBUILD: same cut, same caption; the hook rewritten in the winners' opener formula (PLANNING.md 'THE HOOK FORMULA'; Kamay: 'the hooks ... are nonsense and weak'). Replaces the queued file in its slot.",
+ "replaces": {
+  "THE-406K-CHECK-IN-24-HOURS": "KT_WINDFALL/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "THE-406K-CHECK-IN-24-HOURS",
+   "in": 4125.0,
+   "out": 4181.0,
+   "start_words": "These are the 33 blocks",
+   "end_words": "got to check for $406,000",
+   "hook": [
+    "The secret to clearing",
+    "your money blocks"
+   ],
+   "send": "Someone who feels stuck no matter how hard they work sends this in awe at the idea one blocked habit, not effort, is the real problem",
+   "caption": "Kevin Trudeau says most people doing everything right to manifest money still hit a wall - not because the law of attraction fails, but because of what he calls the 33 money blocks sitting in the way.\n\nClear the first one, he says, and the rest loosen on their own. You get motivated, inspired, free of the counter-intention that was quietly cancelling your own effort.\n\nHe reads letters from people who went through it. One line stuck with him: in 24 hours, the person had a check for $406,000.\n\nWhat would change for you if the block, not the effort, was the thing actually in the way?\n\nComment MONEY and I'll send you more on clearing it.\n\n#kevintrudeau #manifestation #lawofattraction #moneymindset #wealthmindset #yourwishisyourcommand"
+  }
+ ]
+}

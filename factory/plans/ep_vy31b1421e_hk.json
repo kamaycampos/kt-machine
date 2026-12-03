@@ -1,0 +1,38 @@
+{
+ "source": "vy31b1421e.mp4",
+ "brand": "KT_ALGORITHMH",
+ "test": false,
+ "note": "3 Dec 2026 - HOOK REBUILD: same cut, same caption; the hook rewritten in the winners' opener formula (PLANNING.md 'THE HOOK FORMULA'; Kamay: 'the hooks ... are nonsense and weak'). Replaces the queued file in its slot.",
+ "replaces": {
+  "BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS": "KT_ALGORITHM/01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s.mp4",
+  "YOUR-INCOME-EQUALS-5-FRIENDS": "KT_ALGORITHM/02_YOUR-INCOME-EQUALS-5-FRIENDS_43s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS",
+   "in": 2439.52,
+   "out": 2488.4,
+   "start_words": "Physically go to car",
+   "end_words": "apartment and get mad",
+   "hook": [
+    "Do this every Sunday",
+    "if you want a mansion"
+   ],
+   "send": "Someone stuck in a cramped apartment sends this to a friend chasing the same dream, as proof that broke people who stay broke dream too small, not too big",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says two brothers he knew in California, broke, in debt, upside down on everything, had one habit that kept them going: every Sunday they drove around and toured mansions worth $10, $15, $20 million.\n\nHe asked them why. They said if they didn't keep dreaming, the cramped one-bedroom apartment they were stuck in would have crushed them. Looking at mansions made them furious at their own four walls instead - and that anger pushed them to build the business that got them out.\n\nWhat's the one thing you're afraid to go look at because you can't afford it yet?\n\n#kevintrudeau #wealthmindset #manifestation #successstory #richmindset #yourwishisyourcommand"
+  },
+  {
+   "slug": "YOUR-INCOME-EQUALS-5-FRIENDS",
+   "in": 2642.08,
+   "out": 2689.76,
+   "start_words": "Your income is going",
+   "end_words": "Because we think different",
+   "hook": [
+    "Be careful who",
+    "your five best friends are"
+   ],
+   "send": "A person whose friend group keeps dragging on them sends this as a wake-up call, equal parts awe at how direct the math is and anxiety about who they've been sitting with",
+   "caption": "Comment \"MONEY\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says your income will be the average of your five best friends - a pattern he says holds at every income level he has sat at.\n\nHe describes a dinner table in Florida, six or eight people around it. The poorest person there had $10 million cash in the bank. He says if you were a fly on the wall, the conversation would sound nothing like the one you have with your own family, because those people think differently, out loud, by habit, every day.\n\nWho are your five closest friends, and what's the average of their income?\n\n#kevintrudeau #wealthmindset #successmindset #richmindset #money #motivation"
+  }
+ ]
+}
