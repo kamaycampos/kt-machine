@@ -7493,5 +7493,191 @@
    }
   ],
   "posted": null
+ },
+ "KT_ENERGETICBLOCK__HE-PAID-5000-FOR-ZERO-PROOF": {
+  "clip": "KT_ENERGETICBLOCK/01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__HE-PAID-5000-FOR-ZERO-PROOF__V1.mp4",
+    "hook": [
+     "$5,000. Zero results.",
+     "He paid anyway"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__HE-PAID-5000-FOR-ZERO-PROOF__V2.mp4",
+    "hook": [
+     "No results for a",
+     "month. He paid $5,000 anyway"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__HE-PAID-5000-FOR-ZERO-PROOF__V3.mp4",
+    "hook": [
+     "Paid before it worked.",
+     "Not after"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__HE-PAID-5000-FOR-ZERO-PROOF__V4.mp4",
+    "hook": [
+     "Why you want results",
+     "before you'll ever pay"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__HE-PAID-5000-FOR-ZERO-PROOF__V5.mp4",
+    "hook": [
+     "His uncle's rule: pay",
+     "first, results come after"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__HE-PAID-5000-FOR-ZERO-PROOF__V6.mp4",
+    "hook": [
+     "Kevin Trudeau's $5,000 bet",
+     "on a failed ad"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__HE-PAID-5000-FOR-ZERO-PROOF__V7.mp4",
+    "hook": [
+     "Zero orders. $5,000 paid.",
+     "Then everything changed"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
+ },
+ "KT_ENERGETICBLOCK__SAME-SEED-DIFFERENT-SOIL": {
+  "clip": "KT_ENERGETICBLOCK/02_SAME-SEED-DIFFERENT-SOIL_52s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__SAME-SEED-DIFFERENT-SOIL__V1.mp4",
+    "hook": [
+     "Same seed. Different soil.",
+     "One grows. One dies"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__SAME-SEED-DIFFERENT-SOIL__V2.mp4",
+    "hook": [
+     "Counter intention is the",
+     "desert killing your seed"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__SAME-SEED-DIFFERENT-SOIL__V3.mp4",
+    "hook": [
+     "Same seed, same effort.",
+     "Totally different harvest"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__SAME-SEED-DIFFERENT-SOIL__V4.mp4",
+    "hook": [
+     "Why your seed keeps",
+     "dying in the wrong soil"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__SAME-SEED-DIFFERENT-SOIL__V5.mp4",
+    "hook": [
+     "The rich plant in",
+     "soil. You plant in desert"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__SAME-SEED-DIFFERENT-SOIL__V6.mp4",
+    "hook": [
+     "Kevin Trudeau's seed metaphor",
+     "explains why effort isn't enough"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__SAME-SEED-DIFFERENT-SOIL__V7.mp4",
+    "hook": [
+     "Birds eat the seed.",
+     "Wind kills it. Still planted"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
+ },
+ "KT_ENERGETICBLOCK__MORE-MONEY-WONT-FIX-THAT-FEELING": {
+  "clip": "KT_ENERGETICBLOCK/01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__MORE-MONEY-WONT-FIX-THAT-FEELING__V1.mp4",
+    "hook": [
+     "The Rolex won't fix",
+     "how you feel inside"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__MORE-MONEY-WONT-FIX-THAT-FEELING__V2.mp4",
+    "hook": [
+     "Feeling unworthy is the",
+     "real reason you stay broke"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__MORE-MONEY-WONT-FIX-THAT-FEELING__V3.mp4",
+    "hook": [
+     "Got the money. The",
+     "feeling never changed"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__MORE-MONEY-WONT-FIX-THAT-FEELING__V4.mp4",
+    "hook": [
+     "Why you think money",
+     "will finally fix everything"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__MORE-MONEY-WONT-FIX-THAT-FEELING__V5.mp4",
+    "hook": [
+     "Rich people feel unworthy",
+     "too. Nobody tells you that"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__MORE-MONEY-WONT-FIX-THAT-FEELING__V6.mp4",
+    "hook": [
+     "Kevin Trudeau's warning: money",
+     "won't fix your self-worth"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ENERGETICBLOCK__MORE-MONEY-WONT-FIX-THAT-FEELING__V7.mp4",
+    "hook": [
+     "A Ferrari can't fix",
+     "feeling like you're not enough"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }

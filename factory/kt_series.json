@@ -13586,7 +13586,8 @@
      "how, only what"
     ],
     "caption": "Kevin Trudeau is coaching someone live, and he catches the one mistake almost everyone makes.\n\nShe asks him how to get what she wants. Kevin stops her: the moment you ask for the how, he says, you stop manifesting it.\n\nHis fix: don't solve it, just define it. Say what you want - a smoother relationship, a specific partner, the exact thing - and stop there. The how is never your job.\n\nHe says the universe starts building toward whatever you decide your ideal scene actually is, the second you stop trying to engineer the path there yourself.\n\nComment WISH and I will send you the full Your Wish Is Your Command training, free.\n\n#kevintrudeau #yourwishisyourcommand #manifestation #lawofattraction #mindset #idealscene",
-    "cta_kind": "offer"
+    "cta_kind": "offer",
+    "locked": true
    }
   ]
  },
@@ -13798,6 +13799,55 @@
   "source": "v5d9snl.mp4",
   "brand": "KT_NEGOTIATOR",
   "note": "2 Dec 2026 - 'Success Habits: How To Feel Hopeful' (Rumble v5d9snl). Replacement for KT_EPISODE/05_HE-SPOTTED-THE-BRAINWASHING_56s.mp4 (taken down by TikTok 20 Nov): same lesson (spotting a real persuasion tactic in the wild), a different moment and angle - Herb Cohen's live negotiation, not the Aspen motivational-speaker story already used by the movie clip.",
+  "clips": []
+ },
+ "ep_v4zs6lu_p5": {
+  "source": "v4zs6lu.mp4",
+  "brand": "KT_ONEINCH",
+  "note": "2 Dec 2026 - 'Success Is In The Genes' (Rumble v4zs6lu). Replacement for KT_FIREFOCUS/01_WET-WOOD-BURST-INTO-FLAMES_73s.mp4 (taken down by TikTok 25 Nov): same lesson (focused energy overriding what physics predicts), a different moment and angle - his own Shaolin master's one-inch punch and spear demonstration, not the wet-wood fire story already cut. Could not find a clean replacement for KT_FIREFOCUS/02_BROKE-PEOPLE-WHO-ONLY-HUNG-AROUND-WINNERS_80s.mp4 in this episode: the only other 'who you surround yourself with' passage (2824-2886s) is wrapped in a paid Global Information Network event pitch (named speakers, 'the event') that cannot be cut clean of the sell - skipped per PLANNING.md's rule against planning sales pitches for paid programs.",
+  "clips": []
+ },
+ "ep_v5dm94d_p3": {
+  "source": "v5dm94d.mp4",
+  "brand": "KT_ENERGETICBLOCK",
+  "note": "2 Dec 2026 - 'How To Make Money By Following These Simple Steps' (Rumble v5dm94d). Second pass, new arcs: his own 1979 direct-mail story in two beats (pay first, then the same ad works), between the already-cut ONE-BLOCK clip (ends 1002s) and 12-5M clip (starts 2122s). Ends both clips before the current-day 'email moneyprocesses@' sales pitch that starts at 1710s.",
+  "clips": [
+   {
+    "slug": "HE-PAID-5000-FOR-ZERO-PROOF",
+    "in": 1270.36,
+    "out": 1422.29,
+    "hook": [
+     "$5,000 with zero proof.",
+     "Would you risk it"
+    ],
+    "caption": "Kevin Trudeau says back in the late 1970s he put a small ad in the National Enquirer for a $35 report. He paid for the printing, paid for the ads, and got zero orders. A month in, nothing.\n\nHe went to his mentor and said something felt blocked. His mentor agreed, and said he could clear it - for $5,000. Kevin didn't have it. The answer: go figure it out, and come back when you do.\n\nHis rule: you pay first, before any proof it'll work. Try to pay after, and he says the universe calls you a joke and sends you packing.\n\nWould you pay $5,000 for a result nobody could promise you?\n\n#kevintrudeau #mindset #moneymindset #manifestation #wealthmindset #success"
+   },
+   {
+    "slug": "SAME-SEED-DIFFERENT-SOIL",
+    "in": 2750.54,
+    "out": 2803.0,
+    "hook": [
+     "The desert kills it.",
+     "Are you in rich soil"
+    ],
+    "caption": "Kevin Trudeau says picture planting the exact same seed in two different places.\n\nThrow it in the desert - wind, no rain, blazing sun, birds picking at it - and it barely survives, let alone grows. Plant that same seed in rich, fertile soil with gentle rain and the right climate, and it explodes into something massive.\n\nHis point: that's the difference between you and someone wealthy. Same seed, same effort, same intention to succeed. But if you're planting it into soil poisoned by counter intention, it was never going to manifest, no matter how hard you worked.\n\nIs your effort landing in the right soil, or the desert?\n\n#kevintrudeau #manifestation #moneymindset #wealthmindset #mindset #lawofattraction"
+   },
+   {
+    "slug": "MORE-MONEY-WONT-FIX-THAT-FEELING",
+    "in": 179.44,
+    "out": 249.63,
+    "hook": [
+     "Why more money won't",
+     "fix how you feel"
+    ],
+    "caption": "Kevin Trudeau says almost everyone believes the same thing: if I just had more money, everything in life would get better.\n\nUnderneath that, he says, is a quieter belief most people never say out loud - I'm not worthy, I'm not good enough, I don't deserve success. So the plan becomes: get the Rolex, the Ferrari, the mansion, and people will finally treat me differently. I'll finally feel better about myself.\n\nHis point: that's backwards. The toys don't fix the underlying feeling - they just sit on top of it, waiting for it to leak through anyway.\n\nBe honest - are you chasing money to build something, or to finally feel like enough?\n\n#kevintrudeau #mindset #moneymindset #wealthmindset #selfimprovement #manifestation"
+   }
+  ]
+ },
+ "ep_v5gavi4_p3": {
+  "source": "v5gavi4.mp4",
+  "brand": "KT_ROBETOO",
+  "note": "2 Dec 2026 - 'You Hold The Power to This Secret to Success' (Rumble v5gavi4). Second pass, new arc: the $37 million lawsuit/receiver story, between the already-cut giving story (ends 1864s) and the fig-tree story (starts 2278s). Most of this episode's reading is a fan-club/Legal Defense Fund or GIN event pitch - skipped per PLANNING.md.",
   "clips": []
  }
 }

@@ -16059,6 +16059,96 @@
     "How to get what",
     "you want: care less"
    ]
+  },
+  "ep_v4zs6lu_p5/ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT": {
+   "plan": "ep_v4zs6lu_p5",
+   "source": "v4zs6lu.mp4",
+   "brand": "KT_ONEINCH",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT_103s.mp4` - phrase scrambled around \"Bruce Lee by Bruce\""
+   ],
+   "slug": "ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT",
+   "in": 2125.0,
+   "out": 2234.0,
+   "start_words": "If you take a heavyweight",
+   "end_words": "It's an invisible energy force",
+   "hook": [
+    "160 pounds hit harder",
+    "than your strongest heavyweight punch"
+   ]
+  },
+  "ep_v5dm94d_p3/SAME-AD-1000-A-DAY": {
+   "plan": "ep_v5dm94d_p3",
+   "source": "v5dm94d.mp4",
+   "brand": "KT_ENERGETICBLOCK",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_SAME-AD-1000-A-DAY_103s.mp4` - word repeated after one: \"dollars thousand dollars\""
+   ],
+   "slug": "SAME-AD-1000-A-DAY",
+   "in": 1441.0,
+   "out": 1544.0,
+   "start_words": "It took less than an hour",
+   "end_words": "block was released",
+   "hook": [
+    "Same ad. Then $1,000",
+    "a day. You could too"
+   ]
+  },
+  "ep_v5gavi4_p3/SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL": {
+   "plan": "ep_v5gavi4_p3",
+   "source": "v5gavi4.mp4",
+   "brand": "KT_ROBETOO",
+   "tries": 1,
+   "why": [
+    "FAIL 02_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_104s.mp4: ends off the planned words: plan ends 'attached to material things', clip ends 'if you attached to material fix'"
+   ],
+   "slug": "SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL",
+   "in": 1995.0,
+   "out": 2100.0,
+   "start_words": "They were trying to take",
+   "end_words": "attached to material things",
+   "hook": [
+    "Sued for $37 million.",
+    "Would you give it away"
+   ]
+  },
+  "ep_v5gavi4_p3/HE-RODE-3-DAYS-TO-DELIVER-ONE-MESSAGE": {
+   "plan": "ep_v5gavi4_p3",
+   "source": "v5gavi4.mp4",
+   "brand": "KT_ROBETOO",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HE-RODE-3-DAYS-TO-DELIVER-ONE-MESSAGE_126s.mp4` - sentence starts with no stop: \"that Well,\""
+   ],
+   "slug": "HE-RODE-3-DAYS-TO-DELIVER-ONE-MESSAGE",
+   "in": 520.0,
+   "out": 647.0,
+   "start_words": "You get a group",
+   "end_words": "communication happened",
+   "hook": [
+    "He rode 3 days.",
+    "Could you remember the message"
+   ]
+  },
+  "ep_v5kg9ip_p8/BEAT-500-RIVALS-FOR-THE-JOB": {
+   "plan": "ep_v5kg9ip_p8",
+   "source": "v5kg9ip.mp4",
+   "brand": "KT_LISTING",
+   "tries": 1,
+   "why": [
+    "FAIL 01_BEAT-500-RIVALS-FOR-THE-JOB_58s.mp4: ends off the planned words: plan ends 'everyone thinks I'm smart', clip ends 'it important it'"
+   ],
+   "slug": "BEAT-500-RIVALS-FOR-THE-JOB",
+   "in": 2983.0,
+   "out": 3041.0,
+   "start_words": "The problem was 500",
+   "end_words": "everyone thinks I'm smart",
+   "hook": [
+    "Beat 500 rivals using",
+    "one thing you remember"
+   ]
   }
  },
  "attempts": {
@@ -16173,6 +16263,8 @@
   "ep_v4vdcy0_r9": 2,
   "ep_v62tz85_p3": 2,
   "ar_v4khs1x_r3": 2,
-  "ep_v5kg9ip_p8": 1
+  "ep_v5kg9ip_p8": 2,
+  "ep_v53gz1i_p6": 1,
+  "ep_v59sdnh_p3": 1
  }
 }

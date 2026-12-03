@@ -1,59 +1,113 @@
-## ep_v4vdcy0_p12: 2 of 2 clip(s) passed every gate
+## ep_v4zs6lu_p5: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-02 19:43
-  note KT_REWIRE/LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU: end snapped 2903.83 -> 2903.34s (after 'You can be free')
-  note KT_REWIRE/LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU: ending kept on the planner's words 'You can be free' (cuts mid-sentence)
-  note KT_REWIRE/THE-30-DAY-SCROLL-REPROGRAM: end snapped 2563.67 -> 2562.90s (after 'every day for 30 days')
-  note KT_REWIRE/THE-30-DAY-SCROLL-REPROGRAM: ending kept on the planner's words 'every day for 30 days' (cuts mid-sentence)
-ep_v4vdcy0_p12__s0 (KT_REWIRE): 2 of 2 passed pre-render gates
+## 2026-12-02 20:53
+  note KT_ONEINCH/ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT: end snapped 2232.91 -> 2232.06s (after 'It's an invisible energy force')
+ep_v4zs6lu_p5__s0 (KT_ONEINCH): 1 of 1 passed pre-render gates
 
-RENDER ep_v4vdcy0_p12__s0
-  PASS 01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4  01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4                 12 captions vs the sound  median +0
-       FIRST 5s : It was a book written years ago by Aug Mendino called The Greatest Salesman in the World. | LAST  8s : To program yourself and really get it in is to read this little scroll, you know, 10 pages, every day for 30 days.
-  PASS 02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4  02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4        34 captions vs the sound  median +0
-       FIRST 5s : The attitude is life doesn't do things to you. | LAST  8s : Success have uncontrollable and irrational emotions. You can be liberated. You can be free.
-TEST MODE - passing clips NOT uploaded or queued: KT_REWIRE
-  test clip kept in previews: TEST_KT_REWIRE--01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4
-  test clip kept in previews: TEST_KT_REWIRE--02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4
+RENDER ep_v4zs6lu_p5__s0
+  WARP 01_ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT_103s.mp4: CH-BEATS-A-HEAVYWEIGHT_103s.mp4         34 captions vs the sound  median +0.07s  worst-10% 0.96s  | words captioned 100% - re-timing each caption once
+  PASS 01_ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT_103s.mp4  01_ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT_103s.mp4         34 captions vs the sound  median -0
+       FIRST 5s : If you take a heavyweight boxer, that boxer, a heavyweight. | LAST  8s : But he explained that the chi energy below the skin was coming out and stopping it. It's an invisible energy force.
+TEST MODE - passing clips NOT uploaded or queued: KT_ONEINCH
+  test clip kept in previews: TEST_KT_ONEINCH--01_ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT_103s.mp4
 
 
-## ep_v4xs1cn_p9: 1 of 1 clip(s) passed every gate
+- **NOT QUEUED** `01_ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT_103s.mp4` - phrase scrambled around "Bruce Lee by Bruce"
+
+## ep_v53gz1i_p6: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-02 19:34
-  note KT_WINDFALL/THE-406K-CHECK-IN-24-HOURS: ending kept on the planner's words 'got to check for $406,000' (cuts mid-sentence)
-ep_v4xs1cn_p9__s0 (KT_WINDFALL): 1 of 1 passed pre-render gates
+## 2026-12-02 20:48
+  note KT_TORNPAPER/HE-KNOCKED-OUT-THE-SCHOOL-BULLY: end snapped 3896.71 -> 3896.52s (after 'the money processes are about')
+  note KT_TORNPAPER/HE-KNOCKED-OUT-THE-SCHOOL-BULLY: ending kept on the planner's words 'the money processes are about' (ends on 'about', introduces, does not claim)
+ep_v53gz1i_p6__s0 (KT_TORNPAPER): 1 of 1 passed pre-render gates
 
-RENDER ep_v4xs1cn_p9__s0
-  PASS 01_THE-406K-CHECK-IN-24-HOURS_51s.mp4  01_THE-406K-CHECK-IN-24-HOURS_51s.mp4                  56 captions vs the sound (word-refe
-       FIRST 5s : These are the 33 blocks called the money processes, and this is the magic. | LAST  8s : I've gone through 10 money processes, or I've gone through one money process, and in 24 hours, I've got to check for $406,000.
-TEST MODE - passing clips NOT uploaded or queued: KT_WINDFALL
-  test clip kept in previews: TEST_KT_WINDFALL--01_THE-406K-CHECK-IN-24-HOURS_51s.mp4
+RENDER ep_v53gz1i_p6__s0
+  FAIL 01_HE-KNOCKED-OUT-THE-SCHOOL-BULLY_135s.mp4: ends off the planned words: plan ends 'the money processes are about', clip ends 'it that what the money process'
 
 
-## ep_v5d9snl_p2: 1 of 1 clip(s) passed every gate
+## ep_v59sdnh_p3: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-02 19:48
-  note KT_NEGOTIATOR/HE-NEGOTIATED-THE-NO-SMOKING-RULE: end snapped 1014.15 -> 1014.27s (after 'care, but not that much')
-  note KT_NEGOTIATOR/HE-NEGOTIATED-THE-NO-SMOKING-RULE: ending kept on the planner's words 'care, but not that much' (cuts mid-sentence)
-ep_v5d9snl_p2__s0 (KT_NEGOTIATOR): 1 of 1 passed pre-render gates
+## 2026-12-02 21:19
+  note KT_TWOEARS/TWO-EARS-ONE-MOUTH: end snapped 2352.43 -> 2351.67s (after 'Use them proportionally')
+  note KT_TWOEARS/TWO-EARS-ONE-MOUTH: ending kept on the planner's words 'Use them proportionally' (next line completes it)
+  note KT_TWOEARS/THREATENED-OR-CHALLENGED: end snapped 2603.07 -> 2602.96s (after 'have a confidence level')
+  note KT_TWOEARS/THREATENED-OR-CHALLENGED: ending kept on the planner's words 'have a confidence level' (introduces, does not claim)
+ep_v59sdnh_p3__s0 (KT_TWOEARS): 2 of 2 passed pre-render gates
 
-RENDER ep_v5d9snl_p2__s0
-  WARP 01_HE-NEGOTIATED-THE-NO-SMOKING-RULE_47s.mp4: D-THE-NO-SMOKING-RULE_47s.mp4           14 captions vs the sound  median +0.05s  worst-10% 0.70s  | words captioned 103% - re-timing each caption once
-  PASS 01_HE-NEGOTIATED-THE-NO-SMOKING-RULE_47s.mp4  01_HE-NEGOTIATED-THE-NO-SMOKING-RULE_47s.mp4           14 captions vs the sound  median +0
-       FIRST 5s : Who is the big guy, the negotiator? | LAST  8s : In negotiation seminar, he was brilliant. He would say, "In negotiation, you have to care." But not that much.
-TEST MODE - passing clips NOT uploaded or queued: KT_NEGOTIATOR
-  test clip kept in previews: TEST_KT_NEGOTIATOR--01_HE-NEGOTIATED-THE-NO-SMOKING-RULE_47s.mp4
+RENDER ep_v59sdnh_p3__s0
+  FAIL 01_TWO-EARS-ONE-MOUTH_115s.mp4: [FAIL] 01_TWO-EARS-ONE-MOUTH_115s.mp4                         43 captions vs the sound  median +0.12s  worst-10% 1.18s  | words captioned 100%  UNCAPTIONED SPEECH [(4.3, 6.5)]
+  WARP 02_THREATENED-OR-CHALLENGED_51s.mp4: OR-CHALLENGED_51s.mp4                    15 captions vs the sound  median +0.17s  worst-10% 0.73s  | words captioned 94% - re-timing each caption once
+  FAIL 02_THREATENED-OR-CHALLENGED_51s.mp4: [FAIL] 02_THREATENED-OR-CHALLENGED_51s.mp4                    15 captions vs the sound  median -0.00s  worst-10% 0.18s  | words captioned 94%  UNCAPTIONED SPEECH [(47.1, 49.2)]
 
 
-- **NOT QUEUED** `01_HE-NEGOTIATED-THE-NO-SMOKING-RULE_47s.mp4` - the spoken word was on screen in only 5 of 7 moments
+## ep_v5dm94d_p3: 4 of 4 clip(s) passed every gate
+
+
+## 2026-12-02 21:35
+  note KT_ENERGETICBLOCK/SAME-SEED-DIFFERENT-SOIL: end snapped 2803.00 -> 2802.82s (after 'never going to manifest')
+  note KT_ENERGETICBLOCK/SAME-SEED-DIFFERENT-SOIL: ending kept on the planner's words 'never going to manifest' (cuts mid-sentence)
+  note KT_ENERGETICBLOCK/MORE-MONEY-WONT-FIX-THAT-FEELING: end snapped 249.63 -> 249.56s (after 'more control over my life')
+ep_v5dm94d_p3__s1 (KT_ENERGETICBLOCK): 2 of 2 passed pre-render gates
+
+RENDER ep_v5dm94d_p3__s1
+  PASS 01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4  01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4            18 captions vs the sound  median +0
+       FIRST 5s : That if we have more money, everything in life will get better. | LAST  8s : I'll have power. I'll be able to feel like I have more control over my life.
+  PASS 02_SAME-SEED-DIFFERENT-SOIL_52s.mp4  02_SAME-SEED-DIFFERENT-SOIL_52s.mp4                    20 captions vs the sound  median +0
+       FIRST 5s : Think about planting that seed. You put that seed out in | LAST  8s : You're a wealthy person. You both have the same seed. But you're planting it. We have all this counter-intention. It's never going to manifest.
+TEST MODE - passing clips NOT uploaded or queued: KT_ENERGETICBLOCK
+  test clip kept in previews: TEST_KT_ENERGETICBLOCK--01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4
+  test clip kept in previews: TEST_KT_ENERGETICBLOCK--02_SAME-SEED-DIFFERENT-SOIL_52s.mp4
+
+
+
+## 2026-12-02 22:09
+  note KT_ENERGETICBLOCK/HE-PAID-5000-FOR-ZERO-PROOF: end snapped 1422.29 -> 1422.59s (after 'That's how it works')
+  note KT_ENERGETICBLOCK/HE-PAID-5000-FOR-ZERO-PROOF: ending kept on the planner's words 'That's how it works' (ends inside a quote)
+  note KT_ENERGETICBLOCK/SAME-AD-1000-A-DAY: end snapped 1544.62 -> 1544.05s (after 'block was released')
+  note KT_ENERGETICBLOCK/SAME-AD-1000-A-DAY: ending kept on the planner's words 'block was released' (introduces, does not claim)
+ep_v5dm94d_p3__s0 (KT_ENERGETICBLOCK): 2 of 2 passed pre-render gates
+
+RENDER ep_v5dm94d_p3__s0
+  WARP 01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4: -FOR-ZERO-PROOF_152s.mp4                49 captions vs the sound  median +0.05s  worst-10% 0.68s  | words captioned 100% - re-timing each caption once
+  PASS 01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4  01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4                49 captions vs the sound  median -0
+       FIRST 5s : I started in direct mail, and I put a little ad in the National Enquirer. | LAST  8s : And if you're not willing to do that, then the universe is going to say, "You're not serious. You're a joke." Hit the road. That's how it works.
+  WARP 02_SAME-AD-1000-A-DAY_103s.mp4: -A-DAY_103s.mp4                         28 captions vs the sound  median +0.18s  worst-10% 0.82s  | words captioned 100% - re-timing each caption once
+  PASS 02_SAME-AD-1000-A-DAY_103s.mp4  02_SAME-AD-1000-A-DAY_103s.mp4                         28 captions vs the sound  median -0
+       FIRST 5s : So, he ran this process on me. It took less than an hour. | LAST  8s : Whether you're coming in, whether I worked or not. It was unbelievable. All because one processor was run, one energetic block was released.
+TEST MODE - passing clips NOT uploaded or queued: KT_ENERGETICBLOCK
+  test clip kept in previews: TEST_KT_ENERGETICBLOCK--01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4
+  test clip kept in previews: TEST_KT_ENERGETICBLOCK--02_SAME-AD-1000-A-DAY_103s.mp4
+
+
+- **NOT QUEUED** `02_SAME-AD-1000-A-DAY_103s.mp4` - word repeated after one: "dollars thousand dollars"
+
+## ep_v5gavi4_p3: 1 of 2 clip(s) passed every gate
+
+
+## 2026-12-02 22:37
+  note KT_ROBETOO/SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL: ending kept on the planner's words 'attached to material things' (cuts mid-sentence)
+  note KT_ROBETOO/HE-RODE-3-DAYS-TO-DELIVER-ONE-MESSAGE: end snapped 647.89 -> 647.49s (after 'communication happened')
+  note KT_ROBETOO/HE-RODE-3-DAYS-TO-DELIVER-ONE-MESSAGE: ending kept on the planner's words 'communication happened' (next line completes it)
+ep_v5gavi4_p3__s0 (KT_ROBETOO): 2 of 2 passed pre-render gates
+
+RENDER ep_v5gavi4_p3__s0
+  PASS 01_HE-RODE-3-DAYS-TO-DELIVER-ONE-MESSAGE_126s.mp4  01_HE-RODE-3-DAYS-TO-DELIVER-ONE-MESSAGE_126s.mp4      43 captions vs the sound  median +0
+       FIRST 5s : Because you get a group of people, maybe five or six or seven people, and I whisper. | LAST  8s : We submitted it to memory verbatim, rode his horse for three days, and then delivered the message verbatim to the next person. That's how communication happened
+  WARP 02_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_104s.mp4: MILLION-HE-SAID-TAKE-IT-ALL_104s.mp4    39 captions vs the sound  median +0.05s  worst-10% 0.74s  | words captioned 101% - re-timing each caption once
+  FAIL 02_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_104s.mp4: ends off the planned words: plan ends 'attached to material things', clip ends 'if you attached to material fix'
+TEST MODE - passing clips NOT uploaded or queued: KT_ROBETOO
+  test clip kept in previews: TEST_KT_ROBETOO--01_HE-RODE-3-DAYS-TO-DELIVER-ONE-MESSAGE_126s.mp4
+
+
+- **NOT QUEUED** `01_HE-RODE-3-DAYS-TO-DELIVER-ONE-MESSAGE_126s.mp4` - sentence starts with no stop: "that Well,"
 
 ## ep_v5kg9ip_p8: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-02 20:05
+## 2026-12-02 22:28
   note KT_LISTING/BEAT-500-RIVALS-FOR-THE-JOB: end snapped 3043.34 -> 3043.59s (after 'everyone thinks I'm smart')
   note KT_LISTING/BEAT-500-RIVALS-FOR-THE-JOB: ending kept on the planner's words 'everyone thinks I'm smart' (cuts mid-sentence)
 ep_v5kg9ip_p8__s0 (KT_LISTING): 1 of 1 passed pre-render gates
@@ -62,50 +116,54 @@ RENDER ep_v5kg9ip_p8__s0
   FAIL 01_BEAT-500-RIVALS-FOR-THE-JOB_58s.mp4: ends off the planned words: plan ends 'everyone thinks I'm smart', clip ends 'it important it'
 
 
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
 ## UPLOAD
 3 clip(s) to add:
-   KT_REWIRE/01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4  (9 MB)
-   KT_REWIRE/02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4  (25 MB)
-   KT_WINDFALL/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4  (13 MB)
-      + 01_THE-30-DAY-SCROLL-REPROGRAM_43s__ytfull.mp4
-      + 01_THE-30-DAY-SCROLL-REPROGRAM_43s__cover.jpg
-      + 01_THE-30-DAY-SCROLL-REPROGRAM_43s__thumb.jpg
-   added KT_REWIRE/01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4  (release media3)
-      + 02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s__story.mp4
-      + 02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s__yt59.mp4
-      + 02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s__ytfull.mp4
-      + 02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s__cover.jpg
-      + 02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s__thumb.jpg
-   added KT_REWIRE/02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4  (release media3)
-      + 01_THE-406K-CHECK-IN-24-HOURS_51s__ytfull.mp4
-      + 01_THE-406K-CHECK-IN-24-HOURS_51s__cover.jpg
-      + 01_THE-406K-CHECK-IN-24-HOURS_51s__thumb.jpg
-   added KT_WINDFALL/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4  (release media3)
+   KT_ENERGETICBLOCK/01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4  (38 MB)
+   KT_ENERGETICBLOCK/01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4  (18 MB)
+   KT_ENERGETICBLOCK/02_SAME-SEED-DIFFERENT-SOIL_52s.mp4  (12 MB)
+      + 01_HE-PAID-5000-FOR-ZERO-PROOF_152s__story.mp4
+      + 01_HE-PAID-5000-FOR-ZERO-PROOF_152s__yt59.mp4
+      + 01_HE-PAID-5000-FOR-ZERO-PROOF_152s__ytfull.mp4
+      + 01_HE-PAID-5000-FOR-ZERO-PROOF_152s__cover.jpg
+      + 01_HE-PAID-5000-FOR-ZERO-PROOF_152s__thumb.jpg
+   added KT_ENERGETICBLOCK/01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4  (release media3)
+      + 01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s__story.mp4
+      + 01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s__yt59.mp4
+      + 01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s__ytfull.mp4
+      + 01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s__cover.jpg
+      + 01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s__thumb.jpg
+   added KT_ENERGETICBLOCK/01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4  (release media3)
+      + 02_SAME-SEED-DIFFERENT-SOIL_52s__ytfull.mp4
+      + 02_SAME-SEED-DIFFERENT-SOIL_52s__cover.jpg
+      + 02_SAME-SEED-DIFFERENT-SOIL_52s__thumb.jpg
+   added KT_ENERGETICBLOCK/02_SAME-SEED-DIFFERENT-SOIL_52s.mp4  (release media3)
 
-manifest now holds 816 clips
+manifest now holds 819 clips
 commit and push state/manifest.json to let the machine see them
 
 
-## TRIAL: 2 hook variant(s) of KT_REWIRE/02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4 ready for Instagram Trial Reels
+## TRIAL: 2 hook variant(s) of KT_ENERGETICBLOCK/01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 2 hook variant(s) of KT_WINDFALL/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4 ready for Instagram Trial Reels
+## TRIAL: 4 hook variant(s) of KT_ENERGETICBLOCK/01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 4 hook variant(s) of KT_WINDFALL/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4 ready for Instagram Trial Reels
+## TRIAL: 6 hook variant(s) of KT_ENERGETICBLOCK/01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 4 hook variant(s) of KT_REWIRE/02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4 ready for Instagram Trial Reels
+## TRIAL: 7 hook variant(s) of KT_ENERGETICBLOCK/01_HE-PAID-5000-FOR-ZERO-PROOF_152s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 6 hook variant(s) of KT_WINDFALL/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4 ready for Instagram Trial Reels
+## TRIAL: 2 hook variant(s) of KT_ENERGETICBLOCK/02_SAME-SEED-DIFFERENT-SOIL_52s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 6 hook variant(s) of KT_REWIRE/02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4 ready for Instagram Trial Reels
+## TRIAL: 4 hook variant(s) of KT_ENERGETICBLOCK/02_SAME-SEED-DIFFERENT-SOIL_52s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 7 hook variant(s) of KT_WINDFALL/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4 ready for Instagram Trial Reels
+## TRIAL: 6 hook variant(s) of KT_ENERGETICBLOCK/02_SAME-SEED-DIFFERENT-SOIL_52s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 7 hook variant(s) of KT_REWIRE/02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4 ready for Instagram Trial Reels
+## TRIAL: 7 hook variant(s) of KT_ENERGETICBLOCK/02_SAME-SEED-DIFFERENT-SOIL_52s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 2 hook variant(s) of KT_REWIRE/01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4 ready for Instagram Trial Reels
+## TRIAL: 2 hook variant(s) of KT_ENERGETICBLOCK/01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 4 hook variant(s) of KT_REWIRE/01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4 ready for Instagram Trial Reels
+## TRIAL: 4 hook variant(s) of KT_ENERGETICBLOCK/01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 6 hook variant(s) of KT_REWIRE/01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4 ready for Instagram Trial Reels
+## TRIAL: 6 hook variant(s) of KT_ENERGETICBLOCK/01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4 ready for Instagram Trial Reels
 
-## TRIAL: 7 hook variant(s) of KT_REWIRE/01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4 ready for Instagram Trial Reels
+## TRIAL: 7 hook variant(s) of KT_ENERGETICBLOCK/01_MORE-MONEY-WONT-FIX-THAT-FEELING_70s.mp4 ready for Instagram Trial Reels
