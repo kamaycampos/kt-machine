@@ -21284,7 +21284,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-04T07:50",
+   "cta_keyword": "RISE",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "AR_CAVER3/01_YOU-CANT-STAND-SILENCE_49s.mp4",
@@ -21294,7 +21298,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-03T16:59",
+   "cta_keyword": "LUCKY",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "AR_PRISONR3/01_RICH-PEOPLE-BROADCAST-DIFFERENT_127s.mp4",
@@ -21304,7 +21312,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-03T10:43",
+   "cta_keyword": "YES",
+   "cta_variant": 2,
+   "cta_kind": "offer"
   },
   {
    "file": "AR_PRISONR3/02_SHE-CALLED-HERSELF-A-ROCK-STAR_58s.mp4",
@@ -21314,7 +21326,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-03T08:30",
+   "cta_keyword": "RISE",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "AR_RECIPE/01_SAY-IT-EXACTLY-OR-IT-FAILS_56s.mp4",
@@ -21324,7 +21340,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-03T08:54",
+   "cta_keyword": "LUCKY",
+   "cta_variant": 1,
+   "cta_kind": "question"
   },
   {
    "file": "AR_RECIPE/02_YOUR-RELIGION-WAS-NEVER-THE-POINT_116s.mp4",
@@ -21334,7 +21354,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-03T20:05",
+   "cta_keyword": "YES",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "AR_WATERWORDSR2/01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4",
@@ -21344,7 +21368,11 @@
    "done": false,
    "status": {},
    "media_tag": "media3",
-   "look": "classic"
+   "look": "classic",
+   "scheduled_at": "2026-12-03T11:37",
+   "cta_keyword": "RISE",
+   "cta_variant": 3,
+   "cta_kind": "question"
   }
  ]
 }
