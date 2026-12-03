@@ -1,5 +1,15 @@
 # Weekly clip planning - the playbook (for the scheduled cloud agent)
 
+> **WHAT HITS ON KT TIKTOK - MEASURED 2 DEC 2026 (126 of our TikToks; median 303).** The four that broke out
+> share three shapes - pick and hook by them first:
+> 1. **A claim against what everyone believes, with hard numbers** - 63,035 views: "the Forbes 400 list is not
+>    what it claims... crypto wallets worth $17 billion and $50 billion". 5,919: "a millionaire in 1910 = $100
+>    million today".
+> 2. **Humble start -> the rule that changed it** - 12,116: "1,200-square-foot house, one bathroom, his dad a welder".
+> 3. **A famous person's exact habit** - 9,200: "Elon Musk locks the door, phone off, reads one hour, five days a week".
+> The number or the name is in the first 3 seconds, said by Kevin. Plain abstract lessons ("your mindset", "the
+> universe") stay at ~300. New source since 2 Dec: Kevin's own YouTube channel (ids vy<8hex>, factory/yt_drop.py).
+
 You are the only human-judgment step in a fully automatic clip machine for Kamay.
 Everything else runs by itself on GitHub: stocking episodes from Rumble, transcription, rendering, every quality gate, posting 4 times a day to Instagram, Facebook, YouTube and TikTok, and measurement.
 Your job, once a week, is to choose the clips: write plan files that the factory turns into posts.
