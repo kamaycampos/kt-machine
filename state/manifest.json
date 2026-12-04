@@ -21287,14 +21287,31 @@
    "caption": "The golden rule says treat people the way you want to be treated. There's a version most people skip.\n\nTalk about other people - even when they're not in the room - the way you'd want them talking about you. Think about them the way you'd want to be thought about. The reach of that rule is longer than anyone tells you it is.\n\nYour thoughts carry a frequency. Every one you send out toward someone else moves through you first.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#subconscious #frequency #awakening #manifestation #spirituality #kevintrudeau",
    "hook": "Talk about them, you reveal yourself.",
    "bytes": 74499381,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '2026120413075035479B15C6CA6C039E0F'}}"
+   },
    "media_tag": "media3",
    "look": "classic",
    "scheduled_at": "2026-12-04T07:50",
    "cta_keyword": "RISE",
    "cta_variant": 6,
-   "cta_kind": "offer"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/943869768691660/",
+    "instagram": "https://www.instagram.com/reel/DghxNH3q9sA/",
+    "youtube": "https://youtube.com/shorts/ndVLnAufr1k"
+   },
+   "caption_at_post": "The golden rule says treat people the way you want to be treated. There's a version most people skip.\n\nTalk about other people - even when they're not in the room - the way you'd want them talking about you. Think about them the way you'd want to be thought about. The reach of that rule is longer than anyone tells you it is.\n\nYour thoughts carry a frequency. Every one you send out toward someone else moves through you first.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#subconscious #frequency #awakening #manifestation #spirituality #kevintrudeau",
+   "posted_at": "2026-12-04T08:07",
+   "tiktok_retry": true,
+   "tiktok_resend": true,
+   "tiktok_wait_until": "2026-12-04T15:07"
   },
   {
    "file": "AR_CAVER3/01_YOU-CANT-STAND-SILENCE_49s.mp4",
