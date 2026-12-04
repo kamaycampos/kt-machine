@@ -16581,6 +16581,96 @@
     "This is why 99 million",
     "makes you the worst"
    ]
+  },
+  "ar_v794yks_r3/SAY-I-LOVE-YOU-SILENTLY": {
+   "plan": "ar_v794yks_r3",
+   "source": "v794yks.mp4",
+   "brand": "AR_INWARDR3",
+   "tries": 3,
+   "why": [
+    "FAIL 01_SAY-I-LOVE-YOU-SILENTLY_75s.mp4: [FAIL] 01_SAY-I-LOVE-YOU-SILENTLY_75s.mp4                     30 captions vs the sound  median -0.01s  worst-10% 0.59s  | words captioned 100%"
+   ],
+   "slug": "SAY-I-LOVE-YOU-SILENTLY",
+   "in": 122.32,
+   "out": 203.6,
+   "start_words": "It was in a book",
+   "end_words": "you have a right to be happy",
+   "hook": [
+    "Say \"I love you.\"",
+    "To everyone."
+   ]
+  },
+  "ep_vy699677e3/MILLIONAIRE-MEANT-100-MILLION-IN-1910": {
+   "plan": "ep_vy699677e3",
+   "source": "vy699677e3.mp4",
+   "brand": "KT_CENTURYCASH",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "MILLIONAIRE-MEANT-100-MILLION-IN-1910",
+   "in": 86.0,
+   "out": 223.0,
+   "start_words": "A millionaire started as an",
+   "end_words": "financial independence and freedom means",
+   "hook": [
+    "This is why a millionaire",
+    "meant $100M back then"
+   ]
+  },
+  "ep_vy699677e3/THE-87500-A-DAY-PHONE-CALL": {
+   "plan": "ep_vy699677e3",
+   "source": "vy699677e3.mp4",
+   "brand": "KT_CENTURYCASH",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-87500-A-DAY-PHONE-CALL",
+   "in": 235.0,
+   "out": 286.0,
+   "start_words": "Back in my day, I'd",
+   "end_words": "financial freedom and independence",
+   "hook": [
+    "This is why $87,500",
+    "showed up without him working"
+   ]
+  },
+  "ep_vy8eeada0b/LUCK-NOT-SKILL-MADE-HIM-183500": {
+   "plan": "ep_vy8eeada0b",
+   "source": "vy8eeada0b.mp4",
+   "brand": "KT_LUCKYEDGE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_LUCK-NOT-SKILL-MADE-HIM-183500_155s.mp4: [FAIL] 01_LUCK-NOT-SKILL-MADE-HIM-183500_155s.mp4             54 captions vs the sound  median -0.00s  worst-10% 0.64s  | words captioned 99%"
+   ],
+   "slug": "LUCK-NOT-SKILL-MADE-HIM-183500",
+   "in": 131.0,
+   "out": 285.0,
+   "start_words": "We were in Vegas",
+   "end_words": "That's what lucky means",
+   "hook": [
+    "Never confuse luck with skill",
+    "it made him $183,500"
+   ]
+  },
+  "ep_vy8eeada0b/WHY-A-NOSE-PAYS-50-TIMES-MORE": {
+   "plan": "ep_vy8eeada0b",
+   "source": "vy8eeada0b.mp4",
+   "brand": "KT_LUCKYEDGE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_WHY-A-NOSE-PAYS-50-TIMES-MORE_74s.mp4: [FAIL] 02_WHY-A-NOSE-PAYS-50-TIMES-MORE_74s.mp4               29 captions vs the sound  median -0.00s  worst-10% 0.63s  | words captioned 99%"
+   ],
+   "slug": "WHY-A-NOSE-PAYS-50-TIMES-MORE",
+   "in": 545.0,
+   "out": 612.0,
+   "start_words": "If you want to get",
+   "end_words": "That's what luck is",
+   "hook": [
+    "This is why a nose",
+    "pays 50 times more"
+   ]
   }
  },
  "attempts": {
@@ -16701,8 +16791,8 @@
   "ep_vy060c934e": 2,
   "ep_vy11645459": 2,
   "ep_v7j9ofw": 2,
-  "ar_v794yks_r3": 1,
-  "ep_vy699677e3": 1,
-  "ep_vy8eeada0b": 1
+  "ar_v794yks_r3": 2,
+  "ep_vy699677e3": 2,
+  "ep_vy8eeada0b": 2
  }
 }
