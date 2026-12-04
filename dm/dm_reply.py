@@ -308,7 +308,10 @@ def run(dry=False):
         # 14 Oct 2026: the Instagram token saw 5 comments in a week and missed a real
         # "Money" - it was never granted comment access.
         sources.append(("instagram", lambda: instagram_comments(ig, ftok or itok), ftok or itok))
-    if page and ftok and not FAST:
+    # FACEBOOK SWITCHED OFF = NOT READ (4 Dec 2026). KT_PLATFORMS_OFF=facebook since 29 Oct; the pass still
+    # read the old Page and logged "(#200) Missing Permissions" every 20 min after the 2 Dec page move.
+    _off = {p.strip() for p in os.environ.get((BRAND.rstrip('_') or 'KT') + '_PLATFORMS_OFF', '').split(',')}
+    if page and ftok and not FAST and 'facebook' not in _off:
         sources.append(("facebook", lambda: facebook_comments(page, ftok), ftok))
     if not sources:
         print("comment -> DM needs Instagram/Facebook connected (type `post` in Claude)")
