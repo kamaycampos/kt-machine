@@ -16491,6 +16491,96 @@
     "You touch the car",
     "before you can afford it"
    ]
+  },
+  "ep_v59sdnh_p2_r2/3-SIGNS-YOURE-SECRETLY-BRILLIANT": {
+   "plan": "ep_v59sdnh_p2_r2",
+   "source": "v59sdnh.mp4",
+   "brand": "KT_BRILLIANTTESTR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_3-SIGNS-YOURE-SECRETLY-BRILLIANT_147s.mp4` - word repeated after one: \"Even something Even\""
+   ],
+   "slug": "3-SIGNS-YOURE-SECRETLY-BRILLIANT",
+   "in": 1569.0,
+   "out": 1719.0,
+   "start_words": "Hey Charlie, want to build",
+   "end_words": "more money in your pocket",
+   "hook": [
+    "3 signs you're",
+    "secretly brilliant"
+   ]
+  },
+  "ep_v59sdnh_p3_r2/THREATENED-OR-CHALLENGED": {
+   "plan": "ep_v59sdnh_p3_r2",
+   "source": "v59sdnh.mp4",
+   "brand": "KT_TWOEARSR2",
+   "tries": 2,
+   "why": [
+    "FAIL 02_THREATENED-OR-CHALLENGED_57s.mp4: [FAIL] 02_THREATENED-OR-CHALLENGED_57s.mp4                    15 captions vs the sound  median -0.01s  worst-10% 0.18s  | words captioned 94%  UNCAPTIONED SPEECH [(47.1, 49.5)]"
+   ],
+   "slug": "THREATENED-OR-CHALLENGED",
+   "in": 2549.0,
+   "out": 2609.0,
+   "start_words": "Intelligent people feel challenged",
+   "end_words": "sign of an enlightened person",
+   "hook": [
+    "Never feel threatened",
+    "by a new idea again"
+   ]
+  },
+  "ep_v59sdnh_r2/THE-EINSTEIN-TRICK-FOR-SIMPLE-ANSWERS": {
+   "plan": "ep_v59sdnh_r2",
+   "source": "v59sdnh.mp4",
+   "brand": "KT_CRUNCHR2",
+   "tries": 2,
+   "why": [
+    "FAIL 02_THE-EINSTEIN-TRICK-FOR-SIMPLE-ANSWERS_153s.mp4: [FAIL] 02_THE-EINSTEIN-TRICK-FOR-SIMPLE-ANSWERS_153s.mp4      53 captions vs the sound  median +0.00s  worst-10% 0.56s  | words captioned 100%"
+   ],
+   "slug": "THE-EINSTEIN-TRICK-FOR-SIMPLE-ANSWERS",
+   "in": 2058.0,
+   "out": 2210.0,
+   "start_words": "If you think you're",
+   "end_words": "down in very simple terms",
+   "hook": [
+    "This is why Einstein",
+    "rewrote ideas ten times"
+   ]
+  },
+  "ep_v7j9ofw/EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES": {
+   "plan": "ep_v7j9ofw",
+   "source": "v7j9ofw.mp4",
+   "brand": "KT_IRONAGE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES_132s.mp4: [FAIL] 01_EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES_132s   59 captions vs the sound  median -0.00s  worst-10% 0.55s  | words captioned 99%"
+   ],
+   "slug": "EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES",
+   "in": 3220.28,
+   "out": 3350.24,
+   "start_words": "there's always been these massive",
+   "end_words": "the satellite became gazillionaires",
+   "hook": [
+    "The rich get richer",
+    "every time tech changes"
+   ]
+  },
+  "ep_vy8de6f5dc/99-MILLION-MAKES-YOU-THE-WORST-PERSON": {
+   "plan": "ep_vy8de6f5dc",
+   "source": "vy8de6f5dc.mp4",
+   "brand": "KT_LASERFOCUS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_99-MILLION-MAKES-YOU-THE-WORST-PERSON_109s.mp4` - opens mid-sentence on \"ago,\""
+   ],
+   "slug": "99-MILLION-MAKES-YOU-THE-WORST-PERSON",
+   "in": 723.0,
+   "out": 832.0,
+   "start_words": "A few years ago, when",
+   "end_words": "because you need to have wins",
+   "hook": [
+    "This is why 99 million",
+    "makes you the worst"
+   ]
   }
  },
  "attempts": {
@@ -16610,6 +16700,9 @@
   "ep_v59sdnh_p3": 2,
   "ep_vy060c934e": 2,
   "ep_vy11645459": 2,
-  "ep_v7j9ofw": 1
+  "ep_v7j9ofw": 2,
+  "ar_v794yks_r3": 1,
+  "ep_vy699677e3": 1,
+  "ep_vy8eeada0b": 1
  }
 }

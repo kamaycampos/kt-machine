@@ -7845,5 +7845,67 @@
    }
   ],
   "posted": "2026-12-04T04:22"
+ },
+ "KT_LASERFOCUS__THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES": {
+  "clip": "KT_LASERFOCUS/01_THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES_105s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_LASERFOCUS__THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES__V1.mp4",
+    "hook": [
+     "$100 million company,",
+     "one chief aim fixed it"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_LASERFOCUS__THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES__V2.mp4",
+    "hook": [
+     "Scattered focus keeps you",
+     "stuck for years"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_LASERFOCUS__THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES__V3.mp4",
+    "hook": [
+     "Flat sales for years,",
+     "then tripled in 60 days"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_LASERFOCUS__THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES__V4.mp4",
+    "hook": [
+     "Why your attention is",
+     "worth more than your effort"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_LASERFOCUS__THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES__V5.mp4",
+    "hook": [
+     "Kevin Trudeau calls himself",
+     "a human magnifying glass"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_LASERFOCUS__THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES__V6.mp4",
+    "hook": [
+     "Kevin Trudeau tripled a",
+     "stranger's sales in 60 days"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_LASERFOCUS__THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES__V7.mp4",
+    "hook": [
+     "One chief aim lit",
+     "a dead business on fire"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }
