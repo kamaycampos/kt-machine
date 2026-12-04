@@ -21440,7 +21440,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202612041104342D19FB1DA3765E042F12'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '2026120413250666FB54791C6112047B84'}}"
    },
    "media_tag": "media3",
    "look": "classic",
@@ -21458,7 +21458,7 @@
    "posted_at": "2026-12-03T20:27",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-12-04T13:04"
+   "tiktok_wait_until": "2026-12-04T15:25"
   },
   {
    "file": "AR_WATERWORDSR2/01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4",
@@ -21626,11 +21626,28 @@
    "hook": "This is why bad days happen for you",
    "bytes": 25233101,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261204132845BC472CD7D1036604C359'}}"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-04T08:17"
+   "scheduled_at": "2026-12-04T08:17",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DghznfThNWn/",
+    "youtube": "https://youtube.com/shorts/qBrPz58gC0E"
+   },
+   "caption_at_post": "Kevin Trudeau says the attitude that changes everything is simple: life doesn't do things to you, it does things for you.\n\nSo when something negative happens, his method is to use it. Let the bad feeling show you exactly what you do want instead. Feel as if you already have it. Then release your grip on the outcome by telling yourself, \"But if it never happens, that's okay too.\"\n\nThat one sentence, he says, is what actually frees you - not forcing positivity, just letting go of the white-knuckle grip on how things turn out.\n\nWhat outcome are you gripping too tightly right now?\n\n#kevintrudeau #mindset #letitgo #manifestation #selfimprovement #yourwishisyourcommand",
+   "posted_at": "2026-12-04T08:28",
+   "tt_copy": "2026-12-04T13:28",
+   "tiktok_retry": true,
+   "tiktok_resend": true,
+   "tiktok_wait_until": "2026-12-04T15:28"
   },
   {
    "file": "KT_WINDFALLH/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4",
