@@ -21231,7 +21231,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '2026120412233049B10F156302AA01F27E'}}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21247,10 +21247,10 @@
    },
    "caption_at_post": "Kevin Trudeau recommends a small, made-up book called The Greatest Salesman In The World. He's clear it's fiction - that's not the point.\n\nIt has 10 scrolls. You read one scroll, 10 pages, every single day for 30 days before moving to the next. Each scroll is built to install one concept into you, on repeat, until it sticks.\n\nHis point: you don't change your brain by reading something once. You change it by reading the same short thing daily until it's simply how you think.\n\nWhat's the one belief you'd actually reprogram if you gave it 30 days?\n\nComment BRAIN and I'll send you more on how repetition rewires you.\n\n#kevintrudeau #mindset #selfimprovement #personaldevelopment #successhabits #wealthmindset",
    "posted_at": "2026-12-03T11:42",
-   "tt_copy": "2026-12-04T12:23",
-   "tiktok_retry": true,
+   "tt_copy": "2026-12-04T14:23",
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-12-04T14:23"
+   "tiktok_at": "2026-12-04T14:23",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_WINDFALL/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4",
@@ -21561,11 +21561,28 @@
    "hook": "This is why more money won't fix you",
    "bytes": 18549295,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '2026120414262716BF4A0C39C85D073D24'}}"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-04T09:13"
+   "scheduled_at": "2026-12-04T09:13",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dgh6WfPz0Gq/",
+    "youtube": "https://youtube.com/shorts/ANRLfm8xo98"
+   },
+   "caption_at_post": "Kevin Trudeau says almost everyone believes the same thing: if I just had more money, everything in life would get better.\n\nUnderneath that, he says, is a quieter belief most people never say out loud - I'm not worthy, I'm not good enough, I don't deserve success. So the plan becomes: get the Rolex, the Ferrari, the mansion, and people will finally treat me differently. I'll finally feel better about myself.\n\nHis point: that's backwards. The toys don't fix the underlying feeling - they just sit on top of it, waiting for it to leak through anyway.\n\nBe honest - are you chasing money to build something, or to finally feel like enough?\n\n#kevintrudeau #mindset #moneymindset #wealthmindset #selfimprovement #manifestation",
+   "posted_at": "2026-12-04T09:26",
+   "tt_copy": "2026-12-04T14:26",
+   "tiktok_retry": true,
+   "tiktok_resend": true,
+   "tiktok_wait_until": "2026-12-04T16:26"
   },
   {
    "file": "KT_ENERGETICBLOCKH/01_SAME-SEED-DIFFERENT-SOIL_52s.mp4",
