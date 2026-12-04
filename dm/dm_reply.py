@@ -253,6 +253,12 @@ def facebook_comments(page, tok):
     return out
 
 
+def _safe(e):
+    """An error text with every access token blanked: requests puts the full URL,
+    token included, in its errors, and state/ + the Actions log are public (3 Dec 2026)."""
+    return re.sub(r"(access_token=)[^&\s'\"\\]+", r"\1REDACTED", str(e))
+
+
 def private_reply(page, tok, comment_id, text):
     """Meta's Private Replies: one message to the person who left the comment.
     The same call, with the Page token, answers an Instagram comment (the account
@@ -315,8 +321,8 @@ def run(dry=False):
         try:
             comments = fetch()
         except Exception as e:
-            d["errors"].append({"at": now.isoformat(), "platform": platform, "error": str(e)})
-            print(f"{platform}: could not read comments - {e}")
+            d["errors"].append({"at": now.isoformat(), "platform": platform, "error": _safe(e)})
+            print(f"{platform}: could not read comments - {_safe(e)}")
             continue
         for cid, body, when, post, author, repliers in comments:
             if blocked:
@@ -374,7 +380,7 @@ def run(dry=False):
             except Exception as e:
                 d["errors"] = [x for x in d["errors"] if x.get("error") != str(e) or x.get("platform") != platform]
                 d["errors"].append({"at": now.isoformat(), "platform": platform,
-                                    "comment": cid, "error": str(e)})
+                                    "comment": cid, "error": _safe(e)})
                 # THE KEY CANNOT SEND AT ALL (2 Nov 2026: Awakened Rise's key had no
                 # instagram_manage_messages). That is not this viewer's failure: spending
                 # their 3 tries would drop them before the key is fixed. Leave every keyword
