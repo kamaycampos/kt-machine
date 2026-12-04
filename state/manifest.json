@@ -21423,7 +21423,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261204012718C8D117ABCA6DD22A5398'}}"
+    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '202612040403303CFCA94CE7E61201831B'}}"
    },
    "media_tag": "media3",
    "look": "classic",
@@ -21441,7 +21441,7 @@
    "posted_at": "2026-12-03T20:27",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-12-04T03:27"
+   "tiktok_wait_until": "2026-12-04T06:03"
   },
   {
    "file": "AR_WATERWORDSR2/01_A-SCIENTIST-FROZE-YOUR-WORDS_137s.mp4",
