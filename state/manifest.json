@@ -21682,7 +21682,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "init failed 400: {'error': {'code': 'spam_risk_too_many_pending_share', 'message': 'spam_risk_too_many_pending_share', 'log_id': '20261204152950C8938D896A06C40A0864'}}"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21695,10 +21695,10 @@
    },
    "caption_at_post": "Kevin Trudeau says the attitude that changes everything is simple: life doesn't do things to you, it does things for you.\n\nSo when something negative happens, his method is to use it. Let the bad feeling show you exactly what you do want instead. Feel as if you already have it. Then release your grip on the outcome by telling yourself, \"But if it never happens, that's okay too.\"\n\nThat one sentence, he says, is what actually frees you - not forcing positivity, just letting go of the white-knuckle grip on how things turn out.\n\nWhat outcome are you gripping too tightly right now?\n\n#kevintrudeau #mindset #letitgo #manifestation #selfimprovement #yourwishisyourcommand",
    "posted_at": "2026-12-04T08:28",
-   "tt_copy": "2026-12-04T15:29",
-   "tiktok_retry": true,
+   "tt_copy": "2026-12-04T17:45",
    "tiktok_resend": true,
-   "tiktok_wait_until": "2026-12-04T17:29"
+   "tiktok_at": "2026-12-04T17:45",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_WINDFALLH/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4",
