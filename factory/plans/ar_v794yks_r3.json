@@ -1,0 +1,22 @@
+{
+ "source": "v794yks.mp4",
+ "brand": "AR_INWARDR3",
+ "test": false,
+ "note": "4 Dec 2026 - third chance for 'You're Not Who You Think You Are - This Is The Missing Piece' (Rumble v794yks). Awakened Rise weekly agent, last try (tries 2) per AR_PLANNING.md 2c. SAY-I-LOVE-YOU-SILENTLY failed with 'no clip came out of the render' and no further detail. The planned in/out (122.0-204.0) do not land on the transcript's own cue boundaries: the cue for the intended opening line 'It was in a book...' actually starts at 122.32, so the old in=122.0 pulled in the last 0.32s of the PRIOR sentence ('...is this.'); the cue for the closing line ends at 203.60, so the old out=204.0 pulled in the first 0.4s of the NEXT sentence ('And if I greet...'). Snapped both edges to the exact cue boundaries (122.32 / 203.60) so the clip opens and closes clean, with no stray fragment of the neighbouring sentences; start_words/end_words, hook and caption are unchanged, since the words inside the clip did not change. Also added the 'send' field the original plan (14 Oct 2026, before that rule existed) never carried. NOT-A-BODY-A-SPIRITUAL-BEING stays skipped - its flagged phrase ('We're happiest when we're') sits inside a real run of repeated 'we're not happy / we're happiest' lines in the middle of the teaching, not at a moveable edge (AR_PLANNING.md 2c: if the damaged words sit in the middle of the teaching, skip the clip).",
+ "clips": [
+  {
+   "slug": "SAY-I-LOVE-YOU-SILENTLY",
+   "in": 122.32,
+   "out": 203.60,
+   "start_words": "It was in a book",
+   "end_words": "you have a right to be happy",
+   "hook": [
+    "Say \"I love you.\"",
+    "To everyone."
+   ],
+   "send": "To a friend who's shut people out after getting hurt - a way back in that costs nothing, and quiet awe at how simple it is.",
+   "caption": "There's a line from an old book that sounds too simple to work: greet everyone you meet with love in your heart, and silently say to them, \"I love you.\"\n\nYou don't say it out loud. You don't act differently. You just hold it internally, even for someone who hasn't earned it yet. If love feels like too much, compassion works too - simply deciding that this person, like you, has a right to be happy.\n\nSay it enough times and the one it ends up changing is you.\n\nComment RISE and I'll send you the rest of the teaching.\n\n#awakening #compassion #spirituality #innerwork #consciousness #kevintrudeau",
+   "retry_of": "ar_v794yks/SAY-I-LOVE-YOU-SILENTLY"
+  }
+ ]
+}
