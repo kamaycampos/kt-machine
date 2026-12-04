@@ -1,0 +1,20 @@
+{"source": "v59sdnh.mp4", "brand": "KT_BRILLIANTTESTR2", "test": false,
+ "note": "4 Dec 2026 - second chance (PLANNING.md step 2c), re-cut of ep_v59sdnh_p2/KT_BRILLIANTTEST. WHY was a 47-caption drift with UNCAPTIONED SPEECH at relative 137.3s, i.e. absolute 1697.3s - inside the one continuous sentence that ends on the clip's money payoff, so the end edge is kept. Moved the start 9s later, onto the vivid barn-building exchange instead of the drier lead-in, which re-times every caption in the clip and keeps the full three-part list and its payoff intact.",
+ "clips": [
+   {"slug": "3-SIGNS-YOURE-SECRETLY-BRILLIANT", "in": 1569.0, "out": 1719.0,
+    "retry_of": "ep_v59sdnh_p2/3-SIGNS-YOURE-SECRETLY-BRILLIANT",
+    "start_words": "Hey Charlie, want to build",
+    "end_words": "more money in your pocket",
+    "hook": ["3 signs you're", "secretly brilliant"],
+    "trial_hooks": [
+      ["3 quick tests,", "one verdict"],
+      ["Fake confidence fails", "every test"],
+      ["Dumb people guess.", "Smart people don't"],
+      ["Why you fake", "knowing everything"],
+      ["Geniuses attack problems", "from odd angles"],
+      ["Kevin Trudeau's 3-part", "intelligence test"],
+      ["One answer makes", "you more money"]
+    ],
+    "send": "A know-it-all coworker gets sent this by a friend: shame - real intelligence sounds like 'I don't know,' not a bluff.",
+    "caption": "Kevin Trudeau reads a study on the subtle signs that show you're actually intelligent - test yourself as you go.\n\nSign one: are you confident saying 'I don't know'? If someone asks you to help build a barn and you've never built one, the smart answer is 'I don't know how, but I'll help.' Not a bluff.\n\nSign two: do you solve problems from the right angle, not just the obvious one?\n\nSign three: can you hold two opposing ideas in your head at once? Kevin Trudeau says people who can do that are seen as more interesting, more likable - and that is worth real money.\n\nWhich one of the three did you fail?\n\n#kevintrudeau #intelligence #successmindset #mindset #selfimprovement #wealthhabits"}
+ ]}

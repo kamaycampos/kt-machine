@@ -1,0 +1,18 @@
+{"source": "v59sdnh.mp4", "brand": "KT_TWOEARSR2", "test": false,
+ "note": "4 Dec 2026 - second chance (PLANNING.md step 2c), re-cut of ep_v59sdnh_p3/KT_TWOEARS. TWO-EARS-ONE-MOUTH: WHY was UNCAPTIONED SPEECH at relative 4.3-6.5s - a ~2s gap right near the old start (2235s). Moved the start 13s earlier to a clean lead-in sentence, pushing that gap deeper into the clip and re-timing every caption; the ending, already clean, is unchanged. THREATENED-OR-CHALLENGED: WHY was UNCAPTIONED SPEECH at relative 47.1-49.2s, i.e. right near the old end (2602s). Moved the end 7s later onto the next full sentence, so the gap is no longer in the final seconds of the clip. Hooks rewritten to the 3 Dec 'THE HOOK FORMULA'; cuts otherwise kept.",
+ "clips": [
+   {"slug": "TWO-EARS-ONE-MOUTH", "in": 2222.0, "out": 2351.0,
+    "retry_of": "ep_v59sdnh_p3/TWO-EARS-ONE-MOUTH",
+    "start_words": "notice that they often use",
+    "end_words": "Use them proportionally",
+    "hook": ["Never talk in absolutes", "that's what intelligence sounds like"],
+    "send": "A chronic over-talker sends this to a friend, in mild shame recognizing they do all the talking in every conversation",
+    "caption": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on becoming a better listener.\n\nKevin Trudeau says one sign of real intelligence is how someone talks, not just what they know.\n\nSmart people rarely speak in absolutes. They say \"it appears,\" \"it could be,\" \"based on what I know so far\" - not flat declarations, because they know there is almost always more to learn.\n\nThe bigger sign, he says, is simpler: do you ask good questions and actually listen, or are you just waiting for your turn to talk?\n\nYou have two ears and one mouth. Use them in that proportion.\n\n#kevintrudeau #success #mindset #selfimprovement #intelligence #successhabits"},
+   {"slug": "THREATENED-OR-CHALLENGED", "in": 2549.0, "out": 2609.0,
+    "retry_of": "ep_v59sdnh_p3/THREATENED-OR-CHALLENGED",
+    "start_words": "Intelligent people feel challenged",
+    "end_words": "sign of an enlightened person",
+    "hook": ["Never feel threatened", "by a new idea again"],
+    "send": "Someone who gets defensive about every new idea at work sends this to themselves, in quiet shame recognizing the pattern",
+    "caption": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on telling the two apart.\n\nKevin Trudeau says there is a simple test for real intelligence: when something new shows up - an idea, a new technology, a change you did not ask for - do you feel threatened, or challenged?\n\nIntelligent people get challenged. They might not agree with the new thing right away, but it excites them rather than scares them. Everyone else digs in and feels threatened instead.\n\nThe other sign, he says: intelligent people do not need to keep telling people how smart they are. They already know it.\n\n#kevintrudeau #success #mindset #selfimprovement #intelligence #successhabits"}
+ ]}

@@ -1,0 +1,18 @@
+{"source": "v59sdnh.mp4", "brand": "KT_CRUNCHR2", "test": false,
+ "note": "4 Dec 2026 - second chance (PLANNING.md step 2c), re-cut of ep_v59sdnh/KT_CRUNCH. WHY-ASKING-WHY-MAKES-YOU-SMARTER: WHY was 'phrase scrambled around \"green pens with green\"' - that phrase sat right at the old start (1801s); moved the start 44s later, past it, to the supervisor's own line, which still carries the whole story and keeps the same payoff. THE-EINSTEIN-TRICK-FOR-SIMPLE-ANSWERS: WHY was caption drift (19 captions vs the sound, median +0.47s) with no single named gap - moved the start 6s earlier to the question that leads into the story, re-timing every caption as PLANNING.md's fix describes; the ending, already a clean sentence, is unchanged. Hooks rewritten to the 3 Dec 'THE HOOK FORMULA'; cuts otherwise kept.",
+ "clips": [
+   {"slug": "WHY-ASKING-WHY-MAKES-YOU-SMARTER", "in": 1845.0, "out": 1897.0,
+    "retry_of": "ep_v59sdnh/WHY-ASKING-WHY-MAKES-YOU-SMARTER",
+    "start_words": "The supervisor comes over",
+    "end_words": "Don't be stupid",
+    "hook": ["Never just follow a rule", "ask why first"],
+    "send": "Someone who just rubber-stamped a dumb rule at work sends this to a coworker, half amused and half annoyed that nobody around them ever asks why",
+    "caption": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on asking better questions.\n\nKevin Trudeau says he found out who was \"the smart one\" in a federal prison business office over a pen.\n\nEveryone just grabbed a pen and filled out the form, no questions asked. Kevin picked a green one, and a supervisor stopped him: \"you have to use black ink.\"\n\nHe asked why. The supervisor could not answer. The form was going into a filing cabinet nobody had opened in years.\n\nMost people just follow the rule. Intelligent people ask why the rule exists in the first place.\n\n#kevintrudeau #mindset #intelligence #success #motivation #selfimprovement"},
+   {"slug": "THE-EINSTEIN-TRICK-FOR-SIMPLE-ANSWERS", "in": 2058.0, "out": 2210.0,
+    "retry_of": "ep_v59sdnh/THE-EINSTEIN-TRICK-FOR-SIMPLE-ANSWERS",
+    "start_words": "If you think you're",
+    "end_words": "down in very simple terms",
+    "hook": ["This is why Einstein", "rewrote ideas ten times"],
+    "send": "Someone who just sat through a rambling 20-minute explanation sends this to the person who gave it, as a nudge that being able to simplify is the real flex, not length",
+    "caption": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on explaining anything simply.\n\nKevin Trudeau says a legendary marketer gave him one of the best compliments of his life, almost by accident.\n\nHe was at dinner with Jay Abraham, a hugely respected marketing mind, who talked for a full 18 minutes explaining one concept.\n\nKevin listened the whole time, then summed up everything Jay said in a single sentence. The table went quiet - then Jay told him he had \"the ungodly ability\" to take something complicated and simplify it.\n\nKevin says Einstein did the same thing on purpose, rewriting an idea again and again until a thousand pages became a hundred.\n\n#kevintrudeau #mindset #success #business #motivation #intelligence"}
+ ]}
