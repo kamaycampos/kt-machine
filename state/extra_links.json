@@ -54,8 +54,8 @@
   }
  ],
  "instagram": {
-  "always": [
-   "Kevin Trudeau's full shows are free to watch right now - the \"original videos\" link in my bio."
-  ]
+  "always": [],
+  "_note": "3 Dec 2026: KT bio has NO links (links.fans flagged by Instagram for recommendations; he removed both). Add a line here only when a link is back in the bio.",
+  "bio_has_link": false
  }
 }

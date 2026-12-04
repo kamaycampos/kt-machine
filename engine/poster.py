@@ -391,6 +391,13 @@ DEFAULT_OFFER = "https://links.fans/wealthfrequency"
 _EXTRA = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "extra_links.json")
 
 
+def _bio_has_link():
+    try:
+        return bool((json.load(open(_EXTRA)).get("instagram") or {}).get("bio_has_link", True))
+    except (OSError, ValueError):
+        return True
+
+
 def extra_link_lines(platform, seed="", lead=False):
     try:
         d = json.load(open(_EXTRA))
@@ -558,7 +565,9 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
             # free bs". Only point at the bio if there IS something in it, and
             # only on Instagram - "link in my bio" means nothing on a Facebook
             # page. Yaren's bio has no link at all; she delivers by DM.
-            if url and platform == "instagram":
+            # 3 Dec 2026: KT's bio has NO link (Instagram flagged links.fans; he removed both).
+            # state/extra_links.json instagram.bio_has_link says whether the bio holds one.
+            if url and platform == "instagram" and _bio_has_link():
                 cta = f"Comment {kw} to get access \u2014 or tap the link in my bio."
             else:
                 cta = f"Comment {kw} and I\u2019ll send it to you."
