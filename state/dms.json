@@ -341,11 +341,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-04T09:53:37.112917+00:00",
-   "platform": "instagram",
-   "error": "An unexpected error has occurred. Please retry your request later."
-  },
-  {
    "at": "2026-12-04T10:02:35.885807+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
@@ -487,6 +482,11 @@
   },
   {
    "at": "2026-12-04T19:03:13.460706+00:00",
+   "platform": "facebook",
+   "error": "(#200) Missing Permissions"
+  },
+  {
+   "at": "2026-12-04T19:23:13.287559+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
   }
