@@ -341,11 +341,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-04T09:42:36.235511+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
-  {
    "at": "2026-12-04T09:53:37.112917+00:00",
    "platform": "instagram",
    "error": "An unexpected error has occurred. Please retry your request later."
@@ -489,6 +484,11 @@
    "at": "2026-12-04T18:43:15.271307+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
+  },
+  {
+   "at": "2026-12-04T19:03:13.460706+00:00",
+   "platform": "facebook",
+   "error": "(#200) Missing Permissions"
   }
  ],
  "withheld": {
@@ -568,6 +568,13 @@
    "link": "https://www.instagram.com/reel/DggL_rLBqNM/",
    "posted": "2026-12-03T22:20",
    "noticed": "2026-12-04T10:54"
+  },
+  "17900819010683215": {
+   "hidden": 1,
+   "counts": 1,
+   "link": "https://www.instagram.com/reel/Dgh6WfPz0Gq/",
+   "posted": "2026-12-04T14:24",
+   "noticed": "2026-12-04T19:03"
   }
  },
  "tries": {
