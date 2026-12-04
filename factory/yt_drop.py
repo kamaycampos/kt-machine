@@ -13,7 +13,10 @@ to the release "inbox" with a small .json beside it. The factory's stock job
 and the planners take it from there. The id is "vy" + 8 hex of the YouTube id (check_plan wants
 v[a-z0-9]+).
 
-    python3 factory/yt_drop.py [--max 10] [--dry]
+    python3 factory/yt_drop.py [--max 10] [--dry] [--newest]
+
+--newest = channel order (newest upload first) instead of most-watched first. The Mac's Wednesday job
+(launchd com.kamay.ktweekly, 4 Dec 2026) runs `--newest --max 3`: rule "newest Kevin upload first".
 """
 import hashlib, json, os, re, subprocess, sys, tempfile
 
@@ -29,6 +32,7 @@ CHANNEL = "https://www.youtube.com/channel/UCWAo7e1AIGrBXdqRf_oGOOg/videos"
 PART = 1900 * 1024 * 1024
 MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 10
 DRY = "--dry" in sys.argv
+NEWEST = "--newest" in sys.argv
 norm = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())[:30]
 vid_of = lambda yt: "vy" + hashlib.sha1(yt.encode()).hexdigest()[:8]
 
@@ -64,7 +68,8 @@ def main():
     pick = [r for r in rows if r[1] >= 600 and r[0] not in have_yt and vid_of(r[0]) not in idx
             and vid_of(r[0]) not in waiting and norm(r[3]) not in titles
             and not any(abs(r[1] - d) <= 3 for d in durs)]
-    pick.sort(key=lambda r: -r[2])
+    if not NEWEST:                          # rows are in channel order = newest first
+        pick.sort(key=lambda r: -r[2])
     print(f"channel {len(rows)} videos; {len(pick)} new 10+ min; sending {min(MAX, len(pick))}")
     sent = 0
     for yt, dur, views, title in pick:
