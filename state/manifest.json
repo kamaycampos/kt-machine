@@ -21558,7 +21558,10 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-05T08:08"
+   "scheduled_at": "2026-12-05T08:08",
+   "cta_keyword": "MONEY",
+   "cta_kind": "offer",
+   "cta_variant": 0
   },
   {
    "file": "KT_ASCENTH/01_CREATING-IS-NOT-WORK-2_91s.mp4",
@@ -21686,7 +21689,10 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-04T19:39"
+   "scheduled_at": "2026-12-04T19:39",
+   "cta_keyword": "MONEY",
+   "cta_kind": "offer",
+   "cta_variant": 0
   },
   {
    "file": "KT_REWIREH/01_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4",
