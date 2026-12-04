@@ -334,6 +334,23 @@ def plan(man):
         if c.get("done") or c.get("scheduled_at") or c.get("posted_at"):
             continue
         pool.setdefault(poster.account_key(brand_of(c)), []).append(i)
+    # A SCHEDULED CLIP WITH NO ASK (4 Dec 2026). A clip that got its slot some other way (a rebuild
+    # replacing a queued clip in factory/queue.py) never passed the keyword step below, so it posted
+    # with no keyword of its own. Give it the word that fits it, before it posts.
+    for c in man["clips"]:
+        if c.get("scheduled_at") and not c.get("posted_at") and not c.get("posting") \
+                and not any((c.get("status") or {}).values()) and not c.get("cta_keyword"):
+            kws = poster.keywords_for(brand_of(c))
+            if not kws:
+                continue
+            if poster.cred_prefix(brand_of(c)) in poster.FALLBACK_BRANDS:
+                c["cta_keyword"] = poster.keyword_for_clip(c, kws, None)
+                if not c.get("cta_kind"):
+                    c["cta_kind"] = "offer"
+            else:
+                c["cta_keyword"] = kws[0]
+            if c.get("cta_variant") is None:
+                c["cta_variant"] = 0
     if not pool:
         return 0
 

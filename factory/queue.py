@@ -187,6 +187,11 @@ if brands:
             continue
         if old.get("scheduled_at"):
             new["scheduled_at"] = old["scheduled_at"]
+        # THE ASK GOES WITH THE SLOT (4 Dec 2026). Only the time was copied, so the 3 Dec hook
+        # rebuilds (KT_*H) posted with no keyword, kind or variant: no rotation, every one "MONEY".
+        for k in ("cta_keyword", "cta_kind", "cta_variant"):
+            if old.get(k) is not None and new.get(k) is None:
+                new[k] = old[k]
         man["clips"].remove(old)
         report.append(f"- REPLACED `{old_file}` with `{new['file']}` in its slot {new.get('scheduled_at')}")
         print(f"  REPLACED {old_file} -> {new['file']}", flush=True)
