@@ -1,0 +1,18 @@
+{"source": "v7j9ofw.mp4", "brand": "KT_IRONAGER2", "test": false,
+ "note": "5 Dec 2026 - second chance re-cut of ep_v7j9ofw/EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES (tries 1). WHY: captions vs the sound, median -0.00s, worst-10% 0.55s. The likely cause: the old out-point ran through a rapid two-line cross-talk ('- Especially if they're early on. - If they're early on.') right after the clip's content, which a word-alignment pass can mis-time. Moved both edges to new sentence boundaries: start one sentence later (drop the vaguer 'there's always been these massive jumps' lead-in, open straight on the railroad/iron example) and end right after the first, cleanest 'became gazillionaires' payoff (Carnegie/steel), before the cross-talk. Same hook/caption/send - the facts kept (railroad, oil-to-electricity, steel/Carnegie) are unchanged; only satellite and computers (now outside the trimmed edges) are dropped, and the caption never mentioned them anyway.",
+ "clips": [{"slug": "EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES", "in": 3226.52, "out": 3320.40,
+            "retry_of": "ep_v7j9ofw/EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES",
+            "start_words": "If we look at the railroad",
+            "end_words": "replaced another technology became gazillionaires",
+            "hook": ["The rich get richer", "every time tech changes"],
+            "trial_hooks": [
+              ["History's richest man ever", "got there through steel"],
+              ["Whale oil lit your home", "until it got replaced"],
+              ["Electricity beat oil", "and made two men rich"],
+              ["Why you keep missing", "every new technology wave"],
+              ["Andrew Carnegie rode steel", "to the top of history"],
+              ["Horse lost to cars", "made new men rich"],
+              ["Every dead industry minted", "a brand new millionaire class"]
+            ],
+            "send": "A person who got into something early sends this to a friend still watching from the sidelines, half awe at the pattern repeating and half anxiety about missing the next one",
+            "caption": "Kevin Trudeau says history keeps repeating one pattern: a new technology breaks an old one, and whoever gets in early becomes stupidly rich.\n\nOil replaced whale blubber for light, and new fortunes followed. Electricity replaced oil, and he says JP Morgan and Edison became gazillionaires from it. Steel replaced iron, and Andrew Carnegie became the richest man in history because he controlled it.\n\nEvery time, the cautious ones missed the fortune, and the early ones never worked again.\n\nComment \"BRAIN\" and I will send you the free training on spotting the next shift before everyone else does.\n\n#kevintrudeau #wealthmindset #history #investing #money #richmindset"}]}
