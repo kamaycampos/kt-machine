@@ -7198,7 +7198,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18122482081787119"
+    "id": "18122482081787119",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V2.mp4",
@@ -7208,7 +7212,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18137457325814088"
+    "id": "18137457325814088",
+    "views": 1,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V3.mp4",
@@ -7218,7 +7226,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18112292009624132"
+    "id": "18112292009624132",
+    "views": 1,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V4.mp4",
@@ -7228,7 +7240,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18652667785045062"
+    "id": "18652667785045062",
+    "views": 1,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V5.mp4",
@@ -7238,7 +7254,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18350597008249979"
+    "id": "18350597008249979",
+    "views": 1,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V6.mp4",
@@ -7248,7 +7268,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18137114344794310"
+    "id": "18137114344794310",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_CANVASR7__MISSED-MORE-THAN-ANYONE__V7.mp4",
@@ -7258,10 +7282,50 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17999267811050558"
+    "id": "17999267811050558",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-12-03T04:38"
+  "posted": "2026-12-03T04:38",
+  "winner": {
+   "hook": [
+    "He never had the percentage.",
+    "He had the attitude."
+   ],
+   "views": 1,
+   "shares": 0,
+   "reach": 1,
+   "others": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-05T04:43"
  },
  "AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT": {
   "clip": "AR_ATTRACTOR/01_STOP-TALKING-TO-YOURSELF-LIKE-THAT_70s.mp4",
