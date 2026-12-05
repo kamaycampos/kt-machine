@@ -21690,7 +21690,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21706,8 +21706,10 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says he once owned dozens of cars worth millions, homes in Zurich, mansions in Sydney, New York, Chicago, Dallas and Beverly Hills, several at once, staffed, full of antiques and fine art.\n\nThen the government took it all away. People asked how he was coping with losing everything he owned. His answer: \"I don't feel anything, because I'm not attached to any of that stuff. I've just been enjoying it, and it's somebody else's turn to enjoy it now.\"\n\nWhen you're not attached to something, losing it doesn't touch you.\n\nWhat's the one thing you're most afraid to lose?\n\n#kevintrudeau #mindset #wealthmindset #money #motivation #manifestation",
    "posted_at": "2026-12-04T19:45",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-05T01:05",
+   "tiktok_at": "2026-12-05T01:05",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_REWIREH/01_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4",
