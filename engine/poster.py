@@ -1417,12 +1417,11 @@ def tiktok_via_buffer(path, caption, clip=None):
     if not (key and chan and org):
         print("  buffer: TIKTOK_VIA=buffer but key/channel/org missing - drafts as before", flush=True)
         return None
+    # FEW CALLS (5 Dec 2026): Buffer's free plan allows 1,000 API calls a month PER CHANNEL (developers.buffer.com,
+    # api-limits). 5 TikToks a day = 150 posts a month, so a post may cost ~6 calls: no separate daily-limit
+    # question (a full day makes createPost refuse, and that falls back to the drafts), one never-twice check,
+    # one createPost, and a read-back once a minute for 4 minutes (was every 15 s: up to 19 calls a post).
     try:
-        lim = _buffer_gql(key, "query($c:[ChannelId!]!){ dailyPostingLimits(input:{channelIds:$c}){ isAtLimit limit } }",
-                          {"c": [chan]})
-        if any(x.get("isAtLimit") for x in (lim.get("data") or {}).get("dailyPostingLimits") or []):
-            print("  buffer: TikTok daily limit reached on Buffer - drafts as before", flush=True)
-            return None
         # NEVER TWICE: a clip whose caption opens like one Buffer already sent is that clip (the 4 Dec test
         # clip was still queued for 5 Dec). Same rule as already_on_instagram.
         need = (body_lines(caption) or [""])[0][:45].lower()
@@ -1446,9 +1445,8 @@ def tiktok_via_buffer(path, caption, clip=None):
         import time as _t
         q = """query($o:OrganizationId!,$c:ChannelId!){ posts(first:10, input:{ organizationId:$o
                filter:{ channelIds:[$c] } }) { edges { node { id status externalLink error { message } } } } }"""
-        deadline = _t.time() + 240
-        while _t.time() < deadline:
-            _t.sleep(15)
+        for _ in range(4):
+            _t.sleep(60)
             for e in ((_buffer_gql(key, q, {"o": org, "c": chan}).get("data") or {}).get("posts") or {}).get("edges", []):
                 n = e["node"]
                 if n["id"] != post["id"]:
