@@ -21829,7 +21829,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21845,8 +21845,10 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on asking better questions.\n\nKevin Trudeau says he found out who was \"the smart one\" in a federal prison business office over a pen.\n\nEveryone just grabbed a pen and filled out the form, no questions asked. Kevin picked a green one, and a supervisor stopped him: \"you have to use black ink.\"\n\nHe asked why. The supervisor could not answer. The form was going into a filing cabinet nobody had opened in years.\n\nMost people just follow the rule. Intelligent people ask why the rule exists in the first place.\n\n#kevintrudeau #mindset #intelligence #success #motivation #selfimprovement",
    "posted_at": "2026-12-05T16:46",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-05T22:28",
+   "tiktok_buffer_at": "2026-12-05T22:28",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_LASERFOCUS/01_THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES_105s.mp4",
