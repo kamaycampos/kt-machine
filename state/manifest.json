@@ -21805,14 +21805,29 @@
    "caption": "Barack Obama was a community organizer. Nobody outside Chicago knew his name.\n\nThen he was invited to one meeting - the Bilderberg Group, a private gathering of the people Kevin Trudeau says actually run things. He came out of that room, and within a few years he was a senator, then president, before he'd even finished his first term.\n\nKevin says he watched the same pattern with Bill Clinton: a nobody, last in the polls, until one invitation changed everything.\n\nYou don't elect the people in charge. Something else decides first.\n\nComment RISE and I'll send you what happens inside that room.\n\n#brotherhood #bilderberg #disclosure #awakening #consciousness #kevintrudeau",
    "hook": "One Bilderberg meeting. Made him President.",
    "bytes": 44764487,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "in your TikTok inbox - open TikTok and tap post"
+   },
    "media_tag": "media3",
    "look": "classic",
    "scheduled_at": "2026-12-05T07:40",
    "cta_keyword": "RISE",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1475129630693854/",
+    "instagram": "https://www.instagram.com/reel/DgkT0O3R8YW/",
+    "youtube": "https://youtube.com/shorts/bIJQt1lscTc"
+   },
+   "caption_at_post": "Barack Obama was a community organizer. Nobody outside Chicago knew his name.\n\nThen he was invited to one meeting - the Bilderberg Group, a private gathering of the people Kevin Trudeau says actually run things. He came out of that room, and within a few years he was a senator, then president, before he'd even finished his first term.\n\nKevin says he watched the same pattern with Bill Clinton: a nobody, last in the polls, until one invitation changed everything.\n\nYou don't elect the people in charge. Something else decides first.\n\nComment RISE and I'll send you what happens inside that room.\n\n#brotherhood #bilderberg #disclosure #awakening #consciousness #kevintrudeau",
+   "posted_at": "2026-12-05T07:48",
+   "tiktok_at": "2026-12-05T12:48"
   },
   {
    "file": "KT_RIDER/01_RIGHT-HORSE-WRONG-RIDER_108s.mp4",
@@ -21823,7 +21838,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-06T08:39",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_RIDER/02_SLEPT-AT-MOTEL-6-WORTH-3-BILLION_127s.mp4",
@@ -21834,7 +21853,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-06T12:01",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_SIDEGIG/01_PIZZA-COOK-TO-150-MILLION-A-YEAR_55s.mp4",
@@ -21845,7 +21868,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-06T10:00",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
