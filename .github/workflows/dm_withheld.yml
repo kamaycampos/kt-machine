@@ -1,0 +1,41 @@
+# ANSWER WITHHELD COMMENTS BY ID (5 Dec 2026). Instagram counts some keyword comments but leaves them out
+# of the list the DM bot reads. Their ids are on the post itself; this answers them with the bot's own
+# DM + public reply (dm/answer_ids.py). send=false only reads them. Writes state/dms_withheld.json.
+name: dm-withheld
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: comment ids, space separated
+        required: true
+      send:
+        description: send the DM (false = read only)
+        default: "false"
+permissions:
+  contents: write
+jobs:
+  answer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    env:
+      DM_TEXT: ${{ vars.DM_TEXT }}
+      OFFER_URL: ${{ secrets.OFFER_URL }}
+      KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q requests
+      - run: python dm/answer_ids.py ${{ inputs.send == 'true' && '--send' || '' }} ${{ inputs.ids }}
+      - name: Save what was sent
+        if: inputs.send == 'true'
+        run: |
+          git config user.name kt-machine; git config user.email noreply@github.com
+          git add state/dms_withheld.json 2>/dev/null || exit 0
+          git diff --staged --quiet && exit 0
+          git commit -q -m "dms withheld: $(date -u +%FT%TZ)"
+          for k in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 3; done

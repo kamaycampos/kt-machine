@@ -37,6 +37,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # on her AR_* keys with her own link and its own state file - never Kevin's text or link.
 BRAND = os.environ.get("DM_BRAND", "")
 STATE = os.path.join(ROOT, "state", "dms_ar.json" if BRAND == "AR_" else "dms.json")
+WITHHELD_SENT = STATE.replace(".json", "_withheld.json")
 # ANSWERED BY HAND BEFORE THE BOT COULD (3 Nov 2026, Yaren: "i already manually sent
 # messages to the people who commented"). A DM sent by hand leaves no public reply, so the
 # bot cannot see it: everything older than this is hers, never DMed a second time.
@@ -142,6 +143,13 @@ def load():
     d.setdefault("sent", {})
     d.setdefault("seen", {})
     d.setdefault("errors", [])
+    # WITHHELD COMMENTS ANSWERED BY ID (5 Dec 2026, dm/answer_ids.py) are written to their own file, so
+    # the heartbeat stays the only writer of this one; they join "sent" here and are never DMed twice.
+    try:
+        for k, v in json.load(open(WITHHELD_SENT)).get("sent", {}).items():
+            d["sent"].setdefault(k, v)
+    except (OSError, ValueError):
+        pass
     return d
 
 
