@@ -8036,5 +8036,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_RIDER__SLEPT-AT-MOTEL-6-WORTH-3-BILLION": {
+  "clip": "KT_RIDER/02_SLEPT-AT-MOTEL-6-WORTH-3-BILLION_127s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_RIDER__SLEPT-AT-MOTEL-6-WORTH-3-BILLION__V1.mp4",
+    "hook": [
+     "$50,000 became a",
+     "$3 billion stake"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_RIDER__SLEPT-AT-MOTEL-6-WORTH-3-BILLION__V2.mp4",
+    "hook": [
+     "Spending to look rich",
+     "keeps you broke forever"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_RIDER__SLEPT-AT-MOTEL-6-WORTH-3-BILLION__V3.mp4",
+    "hook": [
+     "He slept at Motel 6",
+     "and became a billionaire"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_RIDER__SLEPT-AT-MOTEL-6-WORTH-3-BILLION__V4.mp4",
+    "hook": [
+     "Spending it now",
+     "is costing you millions later"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_RIDER__SLEPT-AT-MOTEL-6-WORTH-3-BILLION__V5.mp4",
+    "hook": [
+     "Madonna had the suite",
+     "his friend had Motel 6"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_RIDER__SLEPT-AT-MOTEL-6-WORTH-3-BILLION__V6.mp4",
+    "hook": [
+     "Kevin Trudeau stayed in",
+     "the suite Madonna used"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_RIDER__SLEPT-AT-MOTEL-6-WORTH-3-BILLION__V7.mp4",
+    "hook": [
+     "Skipped the suite",
+     "to keep his $3 billion"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }

@@ -16689,6 +16689,25 @@
     "Bilderberg. Bohemian Grove.",
     "They program your mind."
    ]
+  },
+  "ep_v7j9ofw_r2/EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES": {
+   "plan": "ep_v7j9ofw_r2",
+   "source": "v7j9ofw.mp4",
+   "brand": "KT_IRONAGER2",
+   "tries": 2,
+   "why": [
+    "drop KT_IRONAGER2/EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES: end words 'replaced another technology became gazillionaires' dropped - ending moved off them",
+    "NOT QUEUED** `01_EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES_110s.mp4` - sentence starts with no stop: \"the People\""
+   ],
+   "slug": "EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES",
+   "in": 3226.52,
+   "out": 3320.4,
+   "start_words": "If we look at the railroad",
+   "end_words": "replaced another technology became gazillionaires",
+   "hook": [
+    "The rich get richer",
+    "every time tech changes"
+   ]
   }
  },
  "attempts": {
