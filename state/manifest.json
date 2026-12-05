@@ -21797,7 +21797,7 @@
     "facebook": "off for this account",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21813,8 +21813,10 @@
    },
    "caption_at_post": "Kevin Trudeau says most people doing everything right to manifest money still hit a wall - not because the law of attraction fails, but because of what he calls the 33 money blocks sitting in the way.\n\nClear the first one, he says, and the rest loosen on their own. You get motivated, inspired, free of the counter-intention that was quietly cancelling your own effort.\n\nHe reads letters from people who went through it. One line stuck with him: in 24 hours, the person had a check for $406,000.\n\nWhat would change for you if the block, not the effort, was the thing actually in the way?\n\nComment MONEY and I'll send you more on clearing it.\n\n#kevintrudeau #manifestation #lawofattraction #moneymindset #wealthmindset #yourwishisyourcommand",
    "posted_at": "2026-12-05T12:25",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-05T18:04",
+   "tiktok_buffer_at": "2026-12-05T18:04",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_CRUNCHR2/01_WHY-ASKING-WHY-MAKES-YOU-SMARTER_50s.mp4",
