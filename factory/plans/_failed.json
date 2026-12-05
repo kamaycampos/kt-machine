@@ -16671,6 +16671,24 @@
     "This is why a nose",
     "pays 50 times more"
    ]
+  },
+  "ar_v5cg1y5_p3/BILDERBERG-PROGRAMS-YOUR-MIND": {
+   "plan": "ar_v5cg1y5_p3",
+   "source": "v5cg1y5.mp4",
+   "brand": "AR_PUPPET",
+   "tries": 1,
+   "why": [
+    "drop AR_PUPPET/BILDERBERG-PROGRAMS-YOUR-MIND: hook - 790px wide at 44px - over the 780px safe zone, will be cut off on a phone"
+   ],
+   "slug": "BILDERBERG-PROGRAMS-YOUR-MIND",
+   "in": 676.0,
+   "out": 754.0,
+   "start_words": "It was prophetic",
+   "end_words": "think a certain way",
+   "hook": [
+    "Bilderberg. Bohemian Grove.",
+    "They program your mind."
+   ]
   }
  },
  "attempts": {

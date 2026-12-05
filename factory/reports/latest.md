@@ -1,36 +1,32 @@
-## ar_v794yks_r3: 0 of 1 clip(s) passed every gate
+## ar_v5cg1y5_p3: 1 of 2 clip(s) passed every gate
 
 
-## 2026-12-04 16:42
-  note AR_INWARDR3/SAY-I-LOVE-YOU-SILENTLY: end snapped 202.09 -> 201.19s (after 'you have a right to be happy')
-  note AR_INWARDR3/SAY-I-LOVE-YOU-SILENTLY: ending kept on the planner's words 'you have a right to be happy' (cuts mid-sentence)
-ar_v794yks_r3__s0 (AR_INWARDR3): 1 of 1 passed pre-render gates
+## 2026-12-05 11:22
+  note AR_PUPPET/ONE-BILDERBERG-MEETING: end snapped 1208.07 -> 1207.74s (after 'controlled like a puppet')
+  note AR_PUPPET/ONE-BILDERBERG-MEETING: ending kept on the planner's words 'controlled like a puppet' (introduces, does not claim)
+  drop AR_PUPPET/BILDERBERG-PROGRAMS-YOUR-MIND: hook - 790px wide at 44px - over the 780px safe zone, will be cut off on a phone
+ar_v5cg1y5_p3__s0 (AR_PUPPET): 1 of 2 passed pre-render gates
 
-RENDER ar_v794yks_r3__s0
-  WARP 01_SAY-I-LOVE-YOU-SILENTLY_75s.mp4: OU-SILENTLY_75s.mp4                     30 captions vs the sound  median -0.01s  worst-10% 0.62s  | words captioned 100% - re-timing each caption once
-  FAIL 01_SAY-I-LOVE-YOU-SILENTLY_75s.mp4: [FAIL] 01_SAY-I-LOVE-YOU-SILENTLY_75s.mp4                     30 captions vs the sound  median -0.01s  worst-10% 0.59s  | words captioned 100%
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_vy699677e3: 0 of 2 clip(s) passed every gate
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_vy8eeada0b: 0 of 2 clip(s) passed every gate
+RENDER ar_v5cg1y5_p3__s0
+  PASS 01_ONE-BILDERBERG-MEETING_42s.mp4  01_ONE-BILDERBERG-MEETING_42s.mp4                      10 captions vs the sound  median +0
+       FIRST 5s : Presidential candidates are not elected, they're selected. | LAST  8s : First-year senator hasn't even finished his term, and he's elected president. He was selected, completely controlled like a puppet.
+TEST MODE - passing clips NOT uploaded or queued: AR_PUPPET
+  test clip kept in previews: TEST_AR_PUPPET--01_ONE-BILDERBERG-MEETING_42s.mp4
 
 
-## 2026-12-04 17:05
-  note KT_LUCKYEDGE/LUCK-NOT-SKILL-MADE-HIM-183500: end snapped 285.56 -> 285.31s (after 'That's what lucky means')
-  note KT_LUCKYEDGE/LUCK-NOT-SKILL-MADE-HIM-183500: ending kept on the planner's words 'That's what lucky means' (next line completes it)
-  note KT_LUCKYEDGE/WHY-A-NOSE-PAYS-50-TIMES-MORE: ending kept on the planner's words 'That's what luck is' (ends on 'is', introduces, does not claim)
-ep_vy8eeada0b__s0 (KT_LUCKYEDGE): 2 of 2 passed pre-render gates
+## UPLOAD
+1 clip(s) to add:
+   AR_PUPPET/01_ONE-BILDERBERG-MEETING_42s.mp4  (45 MB)
+   added AR_PUPPET/01_ONE-BILDERBERG-MEETING_42s.mp4  (release media3)
 
-RENDER ep_vy8eeada0b__s0
-  WARP 01_LUCK-NOT-SKILL-MADE-HIM-183500_155s.mp4: ILL-MADE-HIM-183500_155s.mp4             53 captions vs the sound  median +0.32s  worst-10% 1.19s  | words captioned 99% - re-timing each caption once
-  FAIL 01_LUCK-NOT-SKILL-MADE-HIM-183500_155s.mp4: [FAIL] 01_LUCK-NOT-SKILL-MADE-HIM-183500_155s.mp4             54 captions vs the sound  median -0.00s  worst-10% 0.64s  | words captioned 99%
-  WARP 02_WHY-A-NOSE-PAYS-50-TIMES-MORE_74s.mp4: PAYS-50-TIMES-MORE_74s.mp4               27 captions vs the sound  median +0.06s  worst-10% 0.51s  | words captioned 99% - re-timing each caption once
-  FAIL 02_WHY-A-NOSE-PAYS-50-TIMES-MORE_74s.mp4: [FAIL] 02_WHY-A-NOSE-PAYS-50-TIMES-MORE_74s.mp4               29 captions vs the sound  median -0.00s  worst-10% 0.63s  | words captioned 99%
+manifest now holds 837 clips
+commit and push state/manifest.json to let the machine see them
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+## TRIAL: 2 hook variant(s) of AR_PUPPET/01_ONE-BILDERBERG-MEETING_42s.mp4 ready for Instagram Trial Reels
+
+## TRIAL: 4 hook variant(s) of AR_PUPPET/01_ONE-BILDERBERG-MEETING_42s.mp4 ready for Instagram Trial Reels
+
+## TRIAL: 6 hook variant(s) of AR_PUPPET/01_ONE-BILDERBERG-MEETING_42s.mp4 ready for Instagram Trial Reels
+
+## TRIAL: 7 hook variant(s) of AR_PUPPET/01_ONE-BILDERBERG-MEETING_42s.mp4 ready for Instagram Trial Reels
