@@ -25,6 +25,7 @@ import json
 import os
 import sys
 import time
+from datetime import timedelta as _td
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "engine"))
@@ -50,6 +51,24 @@ def log(msg):
 # one API call, no merge, no rebase - and read at the start of every run, so a
 # lost commit can no longer cause a second post.
 LOG_ASSET = "posted_log.txt"
+
+
+# TIKTOK TAKES 5 API UPLOADS PER ACCOUNT IN ANY 24 HOURS (4 Dec 2026, TikTok's upload docs: "at most 5
+# pending shares within any 24-hour period"; the refusal is spam_risk_too_many_pending_share - it is NOT
+# his drafts being full). KT posts 6 a day, so one was always refused, re-sent 2 h later, and took the
+# NEXT day's slot: on 4 Dec all 5 slots went to 3 Dec clips and 4 of 6 new clips were refused. Kamay's
+# rule is 3-5 a day on KT TikTok (18 Nov). Now: count before sending, freshest clips first, and a
+# refused clip that is more than 36 h old is let go instead of eating tomorrow.
+TT_DAY = int(os.environ.get("TT_DAY_MAX", "5"))
+TT_STALE_H = int(os.environ.get("TT_STALE_HOURS", "36"))
+
+
+def tt_used(man, acct):
+    """TikTok uploads that reached this account's inbox in the last 24 h (tiktok_at is runner UTC)."""
+    import poster                                           # noqa: E402 (engine/ is on the path by now)
+    since = time.strftime("%Y-%m-%dT%H:%M", time.gmtime(time.time() - 86400))
+    return sum(1 for c in man["clips"] if (c.get("tiktok_at") or "") >= since
+               and poster.cred_prefix(poster.brand_of(c)) == acct)
 
 
 def tiktok_failed(status):
@@ -172,7 +191,7 @@ def main():
     # again. A platform that fails alone is now retried alone, on the next run,
     # without republishing anywhere else.
     if not dry:
-        for c in man["clips"]:
+        for c in sorted(man["clips"], key=lambda x: x.get("posted_at") or "", reverse=True):
             # `done` means the clip finished its posting life, which is true of
             # EVERY clip that could need this - the first version of this guard
             # skipped exactly the set it was written for. What must never be
@@ -182,8 +201,18 @@ def main():
             # A FULL INBOX IS A WAIT, NOT A FAILURE (24 Nov 2026). Re-sending the drafts TikTok broke, TikTok
             # may answer "too many pending" while he has many drafts waiting. That clip waits 2 hours and
             # tries again; it never loses its turn and never counts as a try.
+            if c.get("tiktok_resend") and c["posted_at"] < (engine.now_local() - _td(hours=TT_STALE_H)).strftime("%Y-%m-%dT%H:%M"):
+                c.pop("tiktok_retry", None); c.pop("tiktok_wait_until", None)
+                st = dict(c.get("status") or {})
+                st["tiktok"] = "not sent - TikTok takes 5 API uploads a day; newer clips went first"
+                c["status"] = st
+                log(f"tiktok let go (older than {TT_STALE_H} h, newer clips first): {c['file']}")
+                engine.save(man)
+                continue
             if c.get("tiktok_wait_until") and time.strftime("%Y-%m-%dT%H:%M", time.gmtime()) < c["tiktok_wait_until"]:
                 continue
+            if tt_used(man, poster.cred_prefix(poster.brand_of(c))) >= TT_DAY:
+                continue                  # this account's 5 for the day are used; never knock on TikTok's door
             if c.get("tiktok_tries", 0) >= 3:
                 c.pop("tiktok_retry", None)
                 log(f"tiktok gave up after 3 tries: {c['file']}")
@@ -338,8 +367,14 @@ def main():
                     os.remove(_ytf)
                 if "404" not in str(e):
                     log(f"  youtube full-screen copy not fetched: {e}")
+        _only = engine.only_for(clip)
+        _tt_held = False
+        if "tiktok" in (_only or poster.ENABLED) and tt_used(m1, poster.cred_prefix(poster.brand_of(clip))) >= TT_DAY:
+            _only = [p for p in (_only or poster.ENABLED) if p != "tiktok"]
+            _tt_held = True
+            log(f"  tiktok held: {TT_DAY} uploads in 24 h already - sent when a slot frees")
         result, links = poster.publish(
-            clip, path, media_url(clip["file"]), only=engine.only_for(clip))
+            clip, path, media_url(clip["file"]), only=_only)
         if any(v == "posted" for v in (result or {}).values()):
             posted_log_add(clip["file"], time.strftime("%Y-%m-%dT%H:%M"))
         m2 = engine.load()
@@ -348,7 +383,13 @@ def main():
             m2["clips"][i]["tt_copy"] = time.strftime("%Y-%m-%dT%H:%M", time.gmtime())   # the board links this file
         if any(k in str((result or {}).get("tiktok", "")) for k in ("inbox", "processing")):
             m2["clips"][i]["tiktok_at"] = time.strftime("%Y-%m-%dT%H:%M")
-        if tiktok_failed((result or {}).get("tiktok", "")):
+        if _tt_held:
+            m2["clips"][i]["tiktok_retry"] = True
+            m2["clips"][i]["tiktok_resend"] = True
+            st = dict(m2["clips"][i].get("status") or {})
+            st["tiktok"] = "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+            m2["clips"][i]["status"] = st
+        elif tiktok_failed((result or {}).get("tiktok", "")):
             m2["clips"][i]["tiktok_retry"] = True
             log(f"  tiktok will be retried next run: {(result or {}).get('tiktok')}")
         elif "spam_risk" in str((result or {}).get("tiktok", "")):
