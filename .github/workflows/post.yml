@@ -118,6 +118,11 @@ jobs:
           TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
           TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
           TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+          # KT TikTok through Buffer (5 Dec 2026): publishes by itself; any failure falls back to the drafts
+          TIKTOK_VIA: ${{ vars.TIKTOK_VIA }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_TIKTOK_CHANNEL: ${{ vars.BUFFER_TIKTOK_CHANNEL }}
+          BUFFER_ORG_ID: ${{ vars.BUFFER_ORG_ID }}
           AR_IG_USER_ID: ${{ secrets.AR_IG_USER_ID }}
           AR_IG_ACCESS_TOKEN: ${{ secrets.AR_IG_ACCESS_TOKEN }}
           AR_FB_PAGE_ID: ${{ secrets.AR_FB_PAGE_ID }}
