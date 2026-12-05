@@ -21554,14 +21554,29 @@
    "hook": "Be careful who your five best friends are",
    "bytes": 7570170,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-05T08:08",
    "cta_keyword": "MONEY",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgkYXCaAHYP/",
+    "youtube": "https://youtube.com/shorts/8tmuZ_VTG5k"
+   },
+   "caption_at_post": "Comment \"MONEY\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says your income will be the average of your five best friends - a pattern he says holds at every income level he has sat at.\n\nHe describes a dinner table in Florida, six or eight people around it. The poorest person there had $10 million cash in the bank. He says if you were a fly on the wall, the conversation would sound nothing like the one you have with your own family, because those people think differently, out loud, by habit, every day.\n\nWho are your five closest friends, and what's the average of their income?\n\n#kevintrudeau #wealthmindset #successmindset #richmindset #money #motivation",
+   "posted_at": "2026-12-05T08:26",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_ASCENTH/01_CREATING-IS-NOT-WORK-2_91s.mp4",
