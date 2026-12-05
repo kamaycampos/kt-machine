@@ -133,6 +133,11 @@ jobs:
           AR_TT_CLIENT_KEY: ${{ secrets.AR_TT_CLIENT_KEY }}
           AR_TT_CLIENT_SECRET: ${{ secrets.AR_TT_CLIENT_SECRET }}
           AR_TT_REFRESH_TOKEN: ${{ secrets.AR_TT_REFRESH_TOKEN }}
+          # AR (Yaren) TikTok through HER OWN Buffer, once she connects it (5 Dec 2026); unset = drafts as now
+          AR_TIKTOK_VIA: ${{ vars.AR_TIKTOK_VIA }}
+          AR_BUFFER_API_KEY: ${{ secrets.AR_BUFFER_API_KEY }}
+          AR_BUFFER_TIKTOK_CHANNEL: ${{ vars.AR_BUFFER_TIKTOK_CHANNEL }}
+          AR_BUFFER_ORG_ID: ${{ vars.AR_BUFFER_ORG_ID }}
           GH_TOKEN: ${{ github.token }}          # to append the posted log in the release
         run: python run_once.py
 

@@ -1217,9 +1217,16 @@ ENDCARD_SECS = 3.5   # factory/endcard.py SECS: the free-ebook card closing a ca
 TT_COPIES = set()   # clip files whose TikTok copy went into the `tiktok` release this run
 
 
-def _own_brand(clip):
-    """True for Kamay's brands (the ones allowed the bare TikTok keys), never AR/Yaren's."""
-    return brand_of(clip).split("_")[0] in FALLBACK_BRANDS
+def _buf_prefix(clip):
+    """Whose Buffer a clip uses (5 Dec 2026). Kamay's brands (FALLBACK_BRANDS) read the bare TIKTOK_VIA /
+    BUFFER_*; any other brand ONLY its own (AR -> AR_TIKTOK_VIA, AR_BUFFER_API_KEY, AR_BUFFER_TIKTOK_CHANNEL,
+    AR_BUFFER_ORG_ID) - never borrowed, so an AR clip can never land on Kevin's TikTok (see _cfg, 30 Aug)."""
+    p = cred_prefix(brand_of(clip))
+    return "" if p in FALLBACK_BRANDS else p + "_"
+
+
+def _buffer_on(clip):
+    return os.environ.get(_buf_prefix(clip) + "TIKTOK_VIA", "").lower() == "buffer"
 
 
 def _tt_hq(clip=None):
@@ -1229,7 +1236,7 @@ def _tt_hq(clip=None):
     The 3 Mb/s cap below was made 25 Nov for DRAFTS his phone must pull over slow internet; a clip that
     Buffer publishes never touches his phone (KT: same rule, its own brands only - AR keeps the draft copy), so it goes at the factory's own quality (crf 17, 12 Mb/s
     ceiling, 192k sound - the shared engine's export standard, 16 Nov)."""
-    return os.environ.get("TIKTOK_VIA", "").lower() == "buffer" and _own_brand(clip)
+    return _buffer_on(clip)
 
 
 def _tt_rate(clip=None):
@@ -1400,12 +1407,13 @@ def _buffer_upload(key, org, path):
     return last.json()["id"]
 
 
-def tiktok_via_buffer(path, caption):
+def tiktok_via_buffer(path, caption, clip=None):
     """Publish on TikTok through Buffer. Returns ("posted", link), a "processing via Buffer" status, or
     None when Buffer is off or failed (the caller then sends the clip to the drafts as before)."""
-    if os.environ.get("TIKTOK_VIA", "").lower() != "buffer":
+    if not _buffer_on(clip):
         return None
-    key, chan, org = (os.environ.get(k, "").strip() for k in ("BUFFER_API_KEY", "BUFFER_TIKTOK_CHANNEL", "BUFFER_ORG_ID"))
+    _p = _buf_prefix(clip)
+    key, chan, org = (os.environ.get(_p + k, "").strip() for k in ("BUFFER_API_KEY", "BUFFER_TIKTOK_CHANNEL", "BUFFER_ORG_ID"))
     if not (key and chan and org):
         print("  buffer: TIKTOK_VIA=buffer but key/channel/org missing - drafts as before", flush=True)
         return None
@@ -1464,7 +1472,7 @@ def tiktok(path, caption, public_url, clip=None):
         return "not for TikTok - the end card could not be cut off (copy failed)"
     # 5 Dec 2026: KT TikTok connected in Buffer (publishes by itself). ONLY Kamay's own brands: the Buffer
     # channel is KT's TikTok, and an AR clip sent there would land on Kevin's account (see _cfg, 30 Aug).
-    _bf = tiktok_via_buffer(path, caption) if _own_brand(clip) else None
+    _bf = tiktok_via_buffer(path, caption, clip)
     if _bf:
         return _bf
     (key, secret, refresh), missing = _cfg(
