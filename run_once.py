@@ -67,7 +67,8 @@ def tt_used(man, acct):
     """TikTok uploads that reached this account's inbox in the last 24 h (tiktok_at is runner UTC)."""
     import poster                                           # noqa: E402 (engine/ is on the path by now)
     since = time.strftime("%Y-%m-%dT%H:%M", time.gmtime(time.time() - 86400))
-    return sum(1 for c in man["clips"] if (c.get("tiktok_at") or "") >= since
+    # Buffer posts count too (tiktok_buffer_at, 5 Dec 2026): Kamay's rule is 3-5 KT TikToks a day, whatever the route
+    return sum(1 for c in man["clips"] if max(c.get("tiktok_at") or "", c.get("tiktok_buffer_at") or "") >= since
                and poster.cred_prefix(poster.brand_of(c)) == acct)
 
 
@@ -237,6 +238,8 @@ def main():
                 c["tt_copy"] = time.strftime("%Y-%m-%dT%H:%M", time.gmtime())   # the board links this file
             if "inbox" in str(tt) or "processing" in str(tt):
                 c["tiktok_at"] = time.strftime("%Y-%m-%dT%H:%M")  # when the draft reached him: the board sorts by it
+            if str(tt) == "posted":                              # published through Buffer (5 Dec 2026)
+                c["tiktok_buffer_at"] = time.strftime("%Y-%m-%dT%H:%M")
             if "spam_risk" in str(tt):
                 c["tiktok_wait_until"] = time.strftime("%Y-%m-%dT%H:%M", time.gmtime(time.time() + 7200))
                 log(f"  tiktok inbox full - {c['file']} waits until {c['tiktok_wait_until']} UTC")
@@ -385,6 +388,8 @@ def main():
             m2["clips"][i]["tt_copy"] = time.strftime("%Y-%m-%dT%H:%M", time.gmtime())   # the board links this file
         if any(k in str((result or {}).get("tiktok", "")) for k in ("inbox", "processing")):
             m2["clips"][i]["tiktok_at"] = time.strftime("%Y-%m-%dT%H:%M")
+        if str((result or {}).get("tiktok", "")) == "posted":   # published through Buffer: not a draft for the board
+            m2["clips"][i]["tiktok_buffer_at"] = time.strftime("%Y-%m-%dT%H:%M")
         if _tt_held:
             m2["clips"][i]["tiktok_retry"] = True
             m2["clips"][i]["tiktok_resend"] = True
