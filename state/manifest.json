@@ -21824,14 +21824,29 @@
    "hook": "Never just follow a rule ask why first",
    "bytes": 12549038,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-05T16:43",
    "cta_keyword": "BRAIN",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DglRpj1Jrnt/",
+    "youtube": "https://youtube.com/shorts/Ujag5y2r2fQ"
+   },
+   "caption_at_post": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on asking better questions.\n\nKevin Trudeau says he found out who was \"the smart one\" in a federal prison business office over a pen.\n\nEveryone just grabbed a pen and filled out the form, no questions asked. Kevin picked a green one, and a supervisor stopped him: \"you have to use black ink.\"\n\nHe asked why. The supervisor could not answer. The form was going into a filing cabinet nobody had opened in years.\n\nMost people just follow the rule. Intelligent people ask why the rule exists in the first place.\n\n#kevintrudeau #mindset #intelligence #success #motivation #selfimprovement",
+   "posted_at": "2026-12-05T16:46",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_LASERFOCUS/01_THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES_105s.mp4",
