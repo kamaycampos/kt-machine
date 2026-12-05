@@ -21495,14 +21495,29 @@
    "hook": "Stop arguing with people already rich",
    "bytes": 9598597,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "off for this account",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-05T10:10",
    "cta_keyword": "MONEY",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DgkmGkwq4ja/",
+    "youtube": "https://youtube.com/shorts/FIsPj7GN1SM"
+   },
+   "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau says a man once sat arguing with every answer Kevin gave him. Kevin stopped talking - \"I'm not going to try to make a pig sing, you just waste your time and annoy the pig\" - and walked out.\n\nKevin got into his brand-new Rolls-Royce. The man who wouldn't listen got into a 1979 AMC Gremlin, two-tone beige and rust.\n\nHis rule: listen to people who already have what you want. Arguing with their advice costs nothing to say and everything to keep.\n\nWhose advice have you been arguing with instead of using?\n\n#kevintrudeau #mindset #success #wealthmindset #richmindset #motivation",
+   "posted_at": "2026-12-05T10:27",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_ALGORITHM/02_ROCKEFELLER-DO-IT-NOW_47s.mp4",
