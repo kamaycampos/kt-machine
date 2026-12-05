@@ -1,16 +1,26 @@
 {
- "at": "2026-12-05T16:25",
+ "at": "2026-12-05T20:52",
  "account": "what_do_you_wan7t",
  "profile": {
-  "video_count": 159,
-  "follower_count": 536,
   "following_count": 2,
-  "likes_count": 12169
+  "likes_count": 12201,
+  "video_count": 160,
+  "follower_count": 537
  },
  "videos": {
+  "KT_WINDFALLH/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4": {
+   "id": "7715881740232969485",
+   "view_count": 155,
+   "like_count": 7,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7715881740232969485?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 51,
+   "posted": "2026-12-05T18:02"
+  },
   "KT_ALGORITHMH/02_YOUR-INCOME-EQUALS-5-FRIENDS_43s.mp4": {
    "id": "7715825898003385614",
-   "view_count": 125,
+   "view_count": 151,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +30,7 @@
   },
   "KT_ALGORITHMH/01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s.mp4": {
    "id": "7715707199749688589",
-   "view_count": 290,
+   "view_count": 291,
    "like_count": 26,
    "comment_count": 0,
    "share_count": 2,
@@ -50,7 +60,7 @@
   },
   "KT_MASTERROOM/02_HOW-TO-STOP-ANYONE-PUSHING-YOUR-BUTTONS_126s.mp4": {
    "id": "7715445402740296991",
-   "view_count": 910,
+   "view_count": 914,
    "like_count": 53,
    "comment_count": 6,
    "share_count": 3,
@@ -80,7 +90,7 @@
   },
   "KT_EPISODE/15_THE-1-MILLION-PAYBACK_78s.mp4": {
    "id": "7715179084036197663",
-   "view_count": 34,
+   "view_count": 36,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -110,7 +120,7 @@
   },
   "KT_ROYALCLUB/01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4": {
    "id": "7714771929130863903",
-   "view_count": 323,
+   "view_count": 324,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 0,
@@ -131,7 +141,7 @@
   "KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4": {
    "id": "7714540617786854669",
    "view_count": 286,
-   "like_count": 29,
+   "like_count": 30,
    "comment_count": 0,
    "share_count": 6,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7714540617786854669?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -140,8 +150,8 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 304,
-   "like_count": 21,
+   "view_count": 310,
+   "like_count": 22,
    "comment_count": 4,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7714336396340661534?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -230,7 +240,7 @@
   },
   "KT_JETSTREAM/01_NOT-QUITTING-NEW-INFORMATION_83s.mp4": {
    "id": "7713266766436207903",
-   "view_count": 559,
+   "view_count": 561,
    "like_count": 37,
    "comment_count": 3,
    "share_count": 4,
@@ -280,7 +290,7 @@
   },
   "KT_EARDRUM/01_TWO-EARS-ONE-MOUTH_53s.mp4": {
    "id": "7712823023149092126",
-   "view_count": 44,
+   "view_count": 45,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -470,8 +480,8 @@
   },
   "KT_DREAMWORLDR2/01_THE-1948-BOOK-GURUS-COPY_82s.mp4": {
    "id": "7710368198218075406",
-   "view_count": 541,
-   "like_count": 48,
+   "view_count": 542,
+   "like_count": 49,
    "comment_count": 0,
    "share_count": 5,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7710368198218075406?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -520,7 +530,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 3787,
+   "view_count": 3795,
    "like_count": 311,
    "comment_count": 7,
    "share_count": 26,
@@ -650,8 +660,8 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 6114,
-   "like_count": 441,
+   "view_count": 6131,
+   "like_count": 446,
    "comment_count": 15,
    "share_count": 75,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708240192460606751?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -660,7 +670,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 13766,
+   "view_count": 13775,
    "like_count": 1507,
    "comment_count": 25,
    "share_count": 71,
@@ -670,8 +680,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 63523,
-   "like_count": 2707,
+   "view_count": 63539,
+   "like_count": 2710,
    "comment_count": 89,
    "share_count": 271,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -690,7 +700,7 @@
   },
   "KT_FORGER2/01_SAME-RECESSION-ONE-BANKRUPT-ONE-RICH_127s.mp4": {
    "id": "7707989412906306846",
-   "view_count": 4942,
+   "view_count": 4969,
    "like_count": 269,
    "comment_count": 6,
    "share_count": 151,
@@ -700,8 +710,8 @@
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 12448,
-   "like_count": 208,
+   "view_count": 12469,
+   "like_count": 209,
    "comment_count": 2,
    "share_count": 12,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7707879220852149535?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -790,8 +800,8 @@
   },
   "KT_TIMBER/01_87500-IN-ONE-DAY_52s.mp4": {
    "id": "7707036868591865118",
-   "view_count": 2179,
-   "like_count": 78,
+   "view_count": 2188,
+   "like_count": 80,
    "comment_count": 0,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7707036868591865118?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -880,7 +890,7 @@
   },
   "KT_UNDERTOWR2/01_FIVE-FRIENDS-YOUR-INCOME_165s.mp4": {
    "id": "7706143189014416670",
-   "view_count": 683,
+   "view_count": 684,
    "like_count": 63,
    "comment_count": 5,
    "share_count": 19,
@@ -1050,7 +1060,7 @@
   },
   "KT_ADVERSITYR2R2/01_THE-BOOK-THAT-SOLD-50-MILLION-COPIES_62s.mp4": {
    "id": "7703549510210850079",
-   "view_count": 3656,
+   "view_count": 3660,
    "like_count": 328,
    "comment_count": 4,
    "share_count": 60,
@@ -1280,7 +1290,7 @@
   },
   "KT_ELITE/01_WHY-YOURE-NOT-A-WARRIOR-YET_45s.mp4": {
    "id": "7697355558776605965",
-   "view_count": 143,
+   "view_count": 144,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
