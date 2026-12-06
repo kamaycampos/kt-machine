@@ -1,5 +1,5 @@
 {
- "next_episode": 16,
+ "next_episode": 17,
  "built": {
   "mv_v6v9urd_too_good_for_the_casino": {
    "file": "KT_EPISODE/03_TOO-GOOD-FOR-THE-CASINO_94s.mp4",
@@ -93,6 +93,13 @@
    "posts": "2026-12-02T12:30",
    "music": null,
    "scenes": 5
+  },
+  "mv_vyaa94faa9_the_1500_firebird": {
+   "file": "KT_EPISODE/16_THE-1-500-FIREBIRD_95s.mp4",
+   "episode": 16,
+   "posts": "2026-12-06T12:30",
+   "music": null,
+   "scenes": 7
   }
  },
  "tries": {
@@ -123,6 +130,7 @@
   "movie_ambient_piano_thesilentthunder.mp3",
   null,
   "movie_ambient_piano_thesilentthunder.mp3",
+  null,
   null,
   null
  ]
