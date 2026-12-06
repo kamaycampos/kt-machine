@@ -1,5 +1,5 @@
 {
- "next_episode": 17,
+ "next_episode": 18,
  "built": {
   "mv_v6v9urd_too_good_for_the_casino": {
    "file": "KT_EPISODE/03_TOO-GOOD-FOR-THE-CASINO_94s.mp4",
@@ -100,6 +100,13 @@
    "posts": "2026-12-06T12:30",
    "music": null,
    "scenes": 7
+  },
+  "mv_vya0ea55db_the_block_that_cost_5000": {
+   "file": "KT_EPISODE/17_THE-5-000-ENERGY-FIX_97s.mp4",
+   "episode": 17,
+   "posts": "2026-12-07T12:30",
+   "music": null,
+   "scenes": 5
   }
  },
  "tries": {
@@ -131,6 +138,7 @@
   "movie_ambient_piano_thesilentthunder.mp3",
   null,
   "movie_ambient_piano_thesilentthunder.mp3",
+  null,
   null,
   null,
   null
