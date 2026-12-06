@@ -21944,15 +21944,31 @@
    "caption": "Kevin Trudeau says a billionaire friend had a 100% success rate picking stocks before their IPOs, since the 1960s.\n\nOne day the friend flew him out on a private jet to tour a company he was thinking of backing. They toured the floor and met every executive.\n\nBack on the plane, Kevin asked about the numbers. His friend said the numbers were fine - that wasn't the question. The real question was whether this team could pull it off.\n\nHis answer: right horse, wrong guy riding it. They passed on the deal.\n\nMost people only check the numbers. What would you check first - the opportunity, or the person running it?\n\n#kevintrudeau #investing #wealthmindset #money #businesslessons #richmindset",
    "hook": "Rich people check the team not just the numbers",
    "bytes": 25496691,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-06T08:39",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1694407062404095/",
+    "instagram": "https://www.instagram.com/reel/DgnA1MsNYtU/",
+    "youtube": "https://youtube.com/shorts/FVimOKiChio"
+   },
+   "caption_at_post": "Kevin Trudeau says a billionaire friend had a 100% success rate picking stocks before their IPOs, since the 1960s.\n\nOne day the friend flew him out on a private jet to tour a company he was thinking of backing. They toured the floor and met every executive.\n\nBack on the plane, Kevin asked about the numbers. His friend said the numbers were fine - that wasn't the question. The real question was whether this team could pull it off.\n\nHis answer: right horse, wrong guy riding it. They passed on the deal.\n\nMost people only check the numbers. What would you check first - the opportunity, or the person running it?\n\n#kevintrudeau #investing #wealthmindset #money #businesslessons #richmindset",
+   "posted_at": "2026-12-06T08:59",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_RIDER/02_SLEPT-AT-MOTEL-6-WORTH-3-BILLION_127s.mp4",
