@@ -71,7 +71,6 @@ jobs:
           dm_pass() {   # $1 = how many recent posts to read
             git pull -q --rebase --autostash || git rebase --abort 2>/dev/null || true
             DM_RECENT_POSTS=$1 timeout 240 python dm/dm_reply.py || echo "DM pass failed - next in 150 s"
-            DM_BRAND=AR_ DM_RECENT_POSTS=$1 timeout 240 python dm/dm_reply.py || echo "AR DM pass failed - next in 150 s"
             git add state/dms.json 2>/dev/null || true
             git add state/dms_ar.json 2>/dev/null || true
             git diff --staged --quiet && return 0
@@ -84,7 +83,6 @@ jobs:
           }
           dm_fast() {   # the newest 100 posts every 15 s: one call unless a comment count moved (dm_reply DM_FAST)
             DM_FAST=1 DM_RECENT_POSTS=100 timeout 60 python dm/dm_reply.py > /tmp/dmf.log 2>&1 || true
-            DM_BRAND=AR_ DM_FAST=1 DM_RECENT_POSTS=100 timeout 60 python dm/dm_reply.py >> /tmp/dmf.log 2>&1 || true
             git diff --quiet -- state/dms.json state/dms_ar.json && return 0
             cat /tmp/dmf.log
             git add state/dms.json 2>/dev/null || true
