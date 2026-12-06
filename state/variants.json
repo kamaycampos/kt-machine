@@ -7848,7 +7848,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18359355622301850"
+    "id": "18359355622301850",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V2.mp4",
@@ -7858,7 +7862,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18113844656235874"
+    "id": "18113844656235874",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V3.mp4",
@@ -7868,7 +7876,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17956348332342923"
+    "id": "17956348332342923",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V4.mp4",
@@ -7878,7 +7890,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18123678683052180"
+    "id": "18123678683052180",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V5.mp4",
@@ -7888,7 +7904,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17962714689014967"
+    "id": "17962714689014967",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V6.mp4",
@@ -7898,7 +7918,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17973120503965628"
+    "id": "17973120503965628",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_RECIPE__SAY-IT-EXACTLY-OR-IT-FAILS__V7.mp4",
@@ -7908,10 +7932,50 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18194337181416348"
+    "id": "18194337181416348",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-12-04T04:22"
+  "posted": "2026-12-04T04:22",
+  "winner": {
+   "hook": [
+    "One question",
+    "exposed the whole problem."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-06T04:35"
  },
  "KT_LASERFOCUS__THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES": {
   "clip": "KT_LASERFOCUS/01_THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES_105s.mp4",
