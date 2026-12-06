@@ -554,7 +554,7 @@
    "error": "(#100) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the"
   },
   {
-   "at": "2026-12-06T02:46:56.737425+00:00",
+   "at": "2026-12-06T02:49:37.579651+00:00",
    "platform": "facebook",
    "comment": "122116771143530817_1813721713177787",
    "error": "This user cant reply to this activity"
@@ -663,7 +663,7 @@
  "tries": {
   "18363785929247473": 3,
   "17957905107039105": 3,
-  "122116996443530817_3487728008067925": 1,
-  "122116771143530817_1813721713177787": 1
+  "122116996443530817_3487728008067925": 2,
+  "122116771143530817_1813721713177787": 2
  }
 }
