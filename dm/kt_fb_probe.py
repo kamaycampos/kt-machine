@@ -41,3 +41,21 @@ for v in r.get("data", []):
         print(f"reel {v['id']} {v.get('created_time','')[:16]} fields[{f.count(',')+1}]:",
               f"{len(c['data'])} comments, from present on {sum(1 for x in c['data'] if x.get('from'))}" if "data" in c
               else f"ERR code {err.get('code')} {str(err.get('message'))[:90]}")
+# 6 Dec 2026: read back the bot's Facebook answers + what kind of account the refused commenters are.
+import json as _j
+try:
+    _d = _j.load(open("state/dms.json"))
+except Exception:
+    _d = {"sent": {}, "tries": {}}
+for cid, rec in _d.get("sent", {}).items():
+    if rec.get("platform") == "facebook":
+        rr = get(f"{cid}/comments", fields="id,from", limit=10)
+        print("sent", cid[-6:], "public replies under it by the page:",
+              sum(1 for x in rr.get("data", []) if (x.get("from") or {}).get("id") == page), (rr.get("error") or {}).get("message"))
+for cid in [k for k in _d.get("tries", {}) if "_" in k]:
+    a = get(cid, fields="id,from{id}")
+    b = get(cid, fields="id,can_reply_privately,message")
+    print("refused", cid[-6:], "from readable:", "from" in a, "err:", str((a.get("error") or {}).get("message"))[:60],
+          "| can_reply_privately:", b.get("can_reply_privately"), str((b.get("error") or {}).get("message"))[:60])
+c = get(f"{page}/conversations", limit=5, fields="updated_time,message_count")
+print("page inbox conversations:", [(x.get("updated_time", "")[:16], x.get("message_count")) for x in c.get("data", [])], (c.get("error") or {}).get("message"))
