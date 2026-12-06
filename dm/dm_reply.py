@@ -256,10 +256,16 @@ def facebook_comments(page, tok):
     # some commenters' names). Each reel is read on its own, and the plain read (no `from`) fills in
     # what the named read left out. A comment without a name is still a viewer: the private reply
     # goes by comment id, never by name.
+    # WHO ALREADY ANSWERED (6 Dec 2026, before Meta's own comment rule goes on for KT Facebook). The read
+    # returned repliers=set() for every Facebook comment, so the bot could not see Meta's public "Just sent
+    # it to you" under a comment and would answer it again. Each comment now brings its replies; one whose
+    # text reads like the automatic answer (_is_auto_reply) from the Page itself counts as answered.
     out, errs = [], []
     for v in reels:
         got = {}
-        for fields in ("id,message,created_time,from", "id,message,created_time"):
+        for fields in ("id,message,created_time,from,comments.limit(25){from,message}",
+                       "id,message,created_time,comments.limit(25){from,message}",
+                       "id,message,created_time"):
             try:
                 cs = _get(f"{G}/{v['id']}/comments", {"fields": fields, "limit": 50, "filter": "stream",
                                                       "access_token": tok}).get("data", [])
@@ -267,9 +273,13 @@ def facebook_comments(page, tok):
                 errs.append(e)
                 continue
             for c in cs:
+                who = {(r.get("from") or {}).get("id", "") for r in (c.get("comments") or {}).get("data", [])
+                       if _is_auto_reply(r.get("message"))} - {""}
                 if c["id"] not in got:
                     got[c["id"]] = (c["id"], c.get("message", ""), c["created_time"], v["id"],
-                                    (c.get("from") or {}).get("id", ""), set())
+                                    (c.get("from") or {}).get("id", ""), who)
+                else:
+                    got[c["id"]][5].update(who)
         out += list(got.values())
     if errs and not out and len(errs) >= 2 * len(reels):
         raise errs[0]                    # nothing readable at all: the key, not one reel
@@ -368,7 +378,7 @@ def run(dry=False):
                 d["seen"][cid] = now.isoformat()
                 tally["already answered"] += matched(body, kws) is not None
                 continue
-            if WAIT and platform == "instagram" and now - _ts(when) < WAIT and matched(body, kws):
+            if WAIT and now - _ts(when) < WAIT and matched(body, kws):      # FB too since 6 Dec (Meta rule on FB)
                 tally["left to Meta's own rule for now"] = tally.get("left to Meta's own rule for now", 0) + 1
                 continue                 # not marked seen: a later pass answers it if Meta's rule did not
             d["seen"][cid] = now.isoformat()
@@ -423,6 +433,13 @@ def run(dry=False):
                 # pass stops, every waiting comment stays unanswered-and-unseen, and the next pass
                 # (15 s later) carries on. Nobody is dropped for asking at a busy moment.
                 _es = str(e).lower()
+                # META'S RULE GOT THERE FIRST (6 Dec 2026). Meta takes ONE private reply per comment: when its
+                # built-in rule already sent the link, ours is refused. That comment is answered - mark it
+                # handled, no retry, no public reply of ours on top.
+                if "already" in _es and ("repl" in _es or "sent" in _es):
+                    d["seen"][cid] = now.isoformat()
+                    tally["already answered"] += 1
+                    continue
                 if any(k in _es for k in ("rate limit", "too many", "limit reached", "(#4)", "(#17)", "(#32)", "(#613)",
                                           "80002", "80006", "reduce the amount")):
                     d["seen"].pop(cid, None)

@@ -58,7 +58,10 @@ def get(url, params=None, timeout=None):
     if url.endswith("/V1/comments"):
         return R({"data": [
             {"id": "f1", "message": "MONEY", "created_time": iso(timedelta(hours=3)), "from": {"id": "u9"}},
-            {"id": "f2", "message": "money", "created_time": iso(timedelta(hours=3)), "from": {"id": "PG"}}]})
+            {"id": "f2", "message": "money", "created_time": iso(timedelta(hours=3)), "from": {"id": "PG"}},
+            # 6 Dec 2026: Meta's own rule answered this one on Facebook (its public reply under it, from the Page)
+            {"id": "f3", "message": "WISH money", "created_time": iso(timedelta(hours=3)), "from": {"id": "u8"},
+             "comments": {"data": [{"from": {"id": "PG"}, "message": "Just sent it to you - check your messages"}]}}]})
     raise AssertionError(url)
 
 
@@ -126,7 +129,7 @@ m.run()
 assert sent == [], sent
 # 16 Nov 2026: on her Instagram Meta's own rule answers first. A fresh keyword comment is left
 # alone (and not marked seen); once the wait is over and the account still has not replied, the
-# bot answers it. Facebook is not held back.
+# bot answers it. Facebook waits the same way since 6 Dec (f1 is 3 h old, past the wait).
 sent.clear()
 m.SINCE = ""
 m.STATE = os.path.join(tempfile.mkdtemp(), "dms_ar.json")
