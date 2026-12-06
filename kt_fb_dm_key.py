@@ -93,5 +93,15 @@ else:
 subprocess.run([GH, "variable", "set", "KT_FB_DM", "-R", REPO, "--body", "on"], check=True, capture_output=True)
 print("  Facebook comment -> DM switched ON (KT_FB_DM=on)")
 subprocess.run([GH, "workflow", "run", "check_keys.yml", "-R", REPO], capture_output=True)
+# A RUNNING JOB KEEPS THE KEY IT STARTED WITH (6 Dec 2026): the comment reader (pulse, ~6 h per run) held the
+# old key + KT_FB_DM=off for hours after this script ran. Restart it so the new key works now.
+import json as _json
+_r = subprocess.run([GH, "run", "list", "-R", REPO, "-w", "pulse.yml", "-s", "in_progress", "--json", "databaseId"],
+                    capture_output=True, text=True)
+for _x in (_json.loads(_r.stdout or "[]") if _r.returncode == 0 else []):
+    subprocess.run([GH, "run", "cancel", str(_x["databaseId"]), "-R", REPO], capture_output=True)
+import time as _time; _time.sleep(20)
+subprocess.run([GH, "workflow", "run", "pulse.yml", "-R", REPO], capture_output=True)
+print("  Comment reader restarted with the new key")
 subprocess.run(["pbcopy"], input=b"")
 print("\n  DONE. Clipboard cleared. Proof: GitHub -> kt-machine -> Actions -> check_keys (running now).\n")
