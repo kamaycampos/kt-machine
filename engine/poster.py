@@ -435,6 +435,19 @@ def _fb_off(brand):
     return "facebook" in {p.strip() for p in os.environ.get(acct + "_PLATFORMS_OFF", "").split(",")}
 
 
+def _fb_no_dm(brand):
+    """True when this brand's Facebook posts but nothing can answer a comment there by DM.
+
+    5 Dec 2026: KT's Facebook goes automatic on the Page "What do you want?", but its Page key
+    has no pages_messaging / pages_read_user_content (debug_token, kt-fb-probe), so a "Comment X"
+    on Facebook would be a dead ask. <ACCOUNT>_FB_DM=off -> Instagram keeps every keyword ask and
+    Facebook closes on the question, exactly as when Facebook is off. Delete the variable once
+    the key carries those permissions."""
+    acct = cred_prefix(brand)
+    acct = "KT" if acct in FALLBACK_BRANDS or not acct else acct
+    return _fb_off(brand) or os.environ.get(acct + "_FB_DM", "").lower() == "off"
+
+
 def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     """The caption rewritten for ONE platform's link rules.
 
@@ -527,8 +540,9 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
             pass
         elif platform == "tiktok" or (
                 platform in ("instagram", "facebook")
+                and not (platform == "facebook" and _fb_no_dm(brand))
                 and ((platform == "instagram") == (v % 2 == 0)
-                     or (platform == "instagram" and _fb_off(brand)))):
+                     or (platform == "instagram" and _fb_no_dm(brand)))):
             cta = f"{cta}\n\nComment {kw} to get access."
     elif cred_prefix(brand) == "AR":
         cta = ar_ask("\n".join(body), kw, url, platform, variant)
@@ -554,8 +568,10 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         # the keyword ask to Facebook: read on Instagram itself, CATALYST (v1) and BELLAGIO (v3)
         # went out as "offer" posts with no "Comment ..." line anywhere. Half of KT's offer posts
         # asked nobody for anything.
-        if platform == "instagram" and _fb_off(brand):
+        if platform == "instagram" and _fb_no_dm(brand):
             mine = True
+        if platform == "facebook" and _fb_no_dm(brand):
+            mine = False       # no dead "Comment X" where nothing answers (5 Dec 2026)
         if not mine:
             cta = ASK_LINES[0] if platform == "instagram" else ASK_LINES[1]
         else:

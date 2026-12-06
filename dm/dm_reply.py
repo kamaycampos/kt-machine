@@ -37,7 +37,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # on her AR_* keys with her own link and its own state file - never Kevin's text or link.
 BRAND = os.environ.get("DM_BRAND", "")
 STATE = os.path.join(ROOT, "state", "dms_ar.json" if BRAND == "AR_" else "dms.json")
-WITHHELD_SENT = STATE.replace(".json", "_withheld.json")
 # ANSWERED BY HAND BEFORE THE BOT COULD (3 Nov 2026, Yaren: "i already manually sent
 # messages to the people who commented"). A DM sent by hand leaves no public reply, so the
 # bot cannot see it: everything older than this is hers, never DMed a second time.
@@ -146,7 +145,7 @@ def load():
     # WITHHELD COMMENTS ANSWERED BY ID (5 Dec 2026, dm/answer_ids.py) are written to their own file, so
     # the heartbeat stays the only writer of this one; they join "sent" here and are never DMed twice.
     try:
-        for k, v in json.load(open(WITHHELD_SENT)).get("sent", {}).items():
+        for k, v in json.load(open(STATE.replace(".json", "_withheld.json"))).get("sent", {}).items():
             d["sent"].setdefault(k, v)
     except (OSError, ValueError):
         pass
@@ -319,7 +318,9 @@ def run(dry=False):
     # FACEBOOK SWITCHED OFF = NOT READ (4 Dec 2026). KT_PLATFORMS_OFF=facebook since 29 Oct; the pass still
     # read the old Page and logged "(#200) Missing Permissions" every 20 min after the 2 Dec page move.
     _off = {p.strip() for p in os.environ.get((BRAND.rstrip('_') or 'KT') + '_PLATFORMS_OFF', '').split(',')}
-    if page and ftok and not FAST and 'facebook' not in _off:
+    # FACEBOOK POSTS BUT CANNOT DM (5 Dec 2026): KT_FB_DM=off while the Page key lacks pages_messaging.
+    _nodm = os.environ.get((BRAND.rstrip('_') or 'KT') + '_FB_DM', '').lower() == 'off'
+    if page and ftok and not FAST and 'facebook' not in _off and not _nodm:
         sources.append(("facebook", lambda: facebook_comments(page, ftok), ftok))
     if not sources:
         print("comment -> DM needs Instagram/Facebook connected (type `post` in Claude)")

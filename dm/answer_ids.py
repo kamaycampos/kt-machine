@@ -34,7 +34,7 @@ def main(argv):
     text = (m.env("DM_TEXT") or m.DEFAULT_TEXT).format(link=link, disclosure="").strip()
     kws, d, now = m.keywords(), m.load(), datetime.now(timezone.utc)
     try:
-        mine = json.load(open(m.WITHHELD_SENT))
+        mine = json.load(open(m.STATE.replace(".json", "_withheld.json")))
     except (OSError, ValueError):
         mine = {}
     mine.setdefault("sent", {})
@@ -72,7 +72,7 @@ def main(argv):
         except Exception as e:
             print(f"  send FAILED - {m._safe(e)}")
     if send and done:
-        json.dump(mine, open(m.WITHHELD_SENT, "w"), indent=1)
+        json.dump(mine, open(m.STATE.replace(".json", "_withheld.json"), "w"), indent=1)
     print(f"answer_ids: {done} sent of {len(ids)}")
     return 0
 

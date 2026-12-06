@@ -47,6 +47,7 @@ jobs:
       FB_POST_ACCESS_TOKEN: ${{ secrets.FB_POST_ACCESS_TOKEN }}
       # 4 Dec 2026: KT's Facebook is off -> the DM pass stops reading it ("(#200) Missing Permissions" every 20 min)
       KT_PLATFORMS_OFF: ${{ vars.KT_PLATFORMS_OFF }}
+      KT_FB_DM: ${{ vars.KT_FB_DM }}            # off = Facebook posts, Instagram keeps every keyword ask (5 Dec 2026)
       AR_PLATFORMS_OFF: ${{ vars.AR_PLATFORMS_OFF }}
       # Awakened Rise (2 Nov 2026): the same bot on her keys, her words, her link.
       AR_DM_TEXT: ${{ vars.AR_DM_TEXT }}

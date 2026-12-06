@@ -101,6 +101,7 @@ jobs:
           AR_SLOTS: ${{ secrets.AR_SLOTS }}
           KT_PLATFORMS: ${{ secrets.KT_PLATFORMS }}
           KT_PLATFORMS_OFF: ${{ vars.KT_PLATFORMS_OFF }}
+          KT_FB_DM: ${{ vars.KT_FB_DM }}            # off = Facebook posts, Instagram keeps every keyword ask (5 Dec 2026)
           AR_PLATFORMS_OFF: ${{ vars.AR_PLATFORMS_OFF }}
           KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
           AR_CTA_KEYWORDS: ${{ secrets.AR_CTA_KEYWORDS }}
