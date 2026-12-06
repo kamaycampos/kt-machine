@@ -56,10 +56,10 @@ d = get("debug_token", input_token=p["access_token"], access_token=p["access_tok
 if d.get("expires_at"):
     sys.exit("  This key would expire within hours. Click Extend Access Token first, then run this again.")
 for k, v in (("FB_POST_PAGE_ID", p["id"]), ("FB_POST_ACCESS_TOKEN", p["access_token"])):
-    subprocess.run(["gh", "secret", "set", k, "-R", REPO], input=v.encode(), check=True)
-off = subprocess.run(["gh", "variable", "get", "KT_PLATFORMS_OFF", "-R", REPO], capture_output=True, text=True).stdout.strip()
+    subprocess.run([os.path.expanduser("~/Kamay/bin/gh"), "secret", "set", k, "-R", REPO], input=v.encode(), check=True)
+off = subprocess.run([os.path.expanduser("~/Kamay/bin/gh"), "variable", "get", "KT_PLATFORMS_OFF", "-R", REPO], capture_output=True, text=True).stdout.strip()
 left = ",".join(x for x in off.split(",") if x.strip() and x.strip() != "facebook")
-subprocess.run(["gh", "variable", "set", "KT_PLATFORMS_OFF", "-R", REPO, "--body", left or " "], check=True)
-subprocess.run(["gh", "workflow", "run", "check_keys.yml", "-R", REPO], check=False)
+subprocess.run([os.path.expanduser("~/Kamay/bin/gh"), "variable", "set", "KT_PLATFORMS_OFF", "-R", REPO, "--body", left or " "], check=True)
+subprocess.run([os.path.expanduser("~/Kamay/bin/gh"), "workflow", "run", "check_keys.yml", "-R", REPO], check=False)
 print(f"\n  Done. Kamay's clips now post to Facebook: {p['name']} (never expires).")
 print(f"  Still off for Kamay: {left or 'nothing'}. Proof: Actions -> check_keys (running now).")
