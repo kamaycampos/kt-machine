@@ -1,0 +1,138 @@
+{
+ "slug": "mv_vyaa94faa9_the_1500_firebird",
+ "vid": "vyaa94faa9",
+ "t_in": 282.3,
+ "t_out": 457.6,
+ "keeps": [
+  [
+   4,
+   20
+  ],
+  [
+   38,
+   74
+  ],
+  [
+   94,
+   122
+  ],
+  [
+   181,
+   204
+  ],
+  [
+   218,
+   278
+  ],
+  [
+   331,
+   362
+  ],
+  [
+   374,
+   468
+  ]
+ ],
+ "scenes": [
+  {
+   "src": {
+    "gen": "A teenage boy in 1970s clothes stands in a modest driveway at dusk, gazing at a glossy car magazine open to a convertible",
+    "move": "he turns the magazine page slowly while staring at the convertible photo"
+   },
+   "from": 4,
+   "to": 15,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A teenage boy sits alone at a small desk in a dim bedroom at night, eyes closed, concentrating with both hands resting flat on the desk",
+    "move": "he slowly opens his eyes as if finishing a thought"
+   },
+   "from": 38,
+   "to": 55,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A teenage boy sits at a kitchen table under a lamp, scanning a folded newspaper classified section with a pencil circling one small ad",
+    "move": "he circles the car ad with a pencil and taps it twice"
+   },
+   "from": 94,
+   "to": 107,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A teenage boy holds an old rotary telephone receiver to his ear in a 1970s kitchen, a folded newspaper ad open on the counter beside him",
+    "move": "he nods into the phone and sets the receiver back down"
+   },
+   "from": 181,
+   "to": 194,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "An elderly woman in a housedress pulls open a creaking wooden garage door, revealing a car-shaped form draped under a grey cloth with thick cobwebs hanging from the rafters",
+    "move": "she slowly pulls the heavy garage door open as dust drifts down through the light"
+   },
+   "from": 218,
+   "to": 224,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A spotless dark blue 1967 Firebird convertible sits revealed under a bare workshop bulb, its chrome gleaming as a grey dust cover slides off the hood",
+    "move": "the grey dust cover slides off the hood revealing the glossy convertible underneath"
+   },
+   "from": 331,
+   "to": 343,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A faded soldier's photograph leans against the dashboard of the gleaming convertible, parked inside the now open garage in daylight",
+    "move": "sunlight shifts slowly across the photograph and the car's hood"
+   },
+   "from": 381,
+   "to": 387,
+   "start": 0.1
+  }
+ ],
+ "voices": {
+  "463": "X",
+  "464": "X",
+  "465": "X",
+  "466": "X",
+  "467": "X",
+  "468": "X",
+  "111": "G",
+  "122": "G",
+  "351": "G",
+  "447": "G",
+  "108": "N:gold",
+  "109": "N:gold",
+  "110": "N:gold"
+ },
+ "join": [
+  [
+   108,
+   110
+  ]
+ ],
+ "fix": {},
+ "tighten": 0.85,
+ "cap_y": 800,
+ "end_card": "end_kamay.png",
+ "end_secs": 4.0,
+ "music_db": -27,
+ "fx": false,
+ "fx_db": -31,
+ "post": {
+  "title": "The $1,500 Firebird"
+ },
+ "title_top": {
+  "tag": "EPISODE 16",
+  "line": "The $1,500 Firebird"
+ },
+ "big_from": 463
+}
