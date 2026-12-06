@@ -41,6 +41,11 @@ jobs:
           if e.get("FB_PAGE_ID"):
               r = get(f"{G}/{e['FB_PAGE_ID']}?fields=name&access_token={e['FB_ACCESS_TOKEN']}")
               print("Facebook:", r.get("name") or f"FAILED {r}"); ok &= "name" in r
+              d = get(f"{G}/debug_token?input_token={e['FB_ACCESS_TOKEN']}&access_token={e['FB_ACCESS_TOKEN']}").get("data", {})
+              sc = set(d.get("scopes") or [])
+              want = ["pages_manage_posts", "pages_read_engagement", "pages_messaging", "pages_read_user_content", "pages_manage_engagement", "instagram_manage_comments", "instagram_manage_messages", "instagram_content_publish"]
+              print("Facebook key permissions:", "all present" if all(w in sc for w in want) else "MISSING " + ", ".join(w for w in want if w not in sc))
+              print("Facebook key expires:", "never" if not d.get("expires_at") else d.get("expires_at"))
           if e.get("FB_POST_PAGE_ID"):
               r = get(f"{G}/{e['FB_POST_PAGE_ID']}?fields=name&access_token={e['FB_POST_ACCESS_TOKEN']}")
               print("Facebook (posts go here):", r.get("name") or f"FAILED {r}"); ok &= "name" in r
