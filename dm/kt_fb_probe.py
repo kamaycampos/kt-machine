@@ -59,3 +59,15 @@ for cid in [k for k in _d.get("tries", {}) if "_" in k]:
           "| can_reply_privately:", b.get("can_reply_privately"), str((b.get("error") or {}).get("message"))[:60])
 c = get(f"{page}/conversations", limit=5, fields="updated_time,message_count")
 print("page inbox conversations:", [(x.get("updated_time", "")[:16], x.get("message_count")) for x in c.get("data", [])], (c.get("error") or {}).get("message"))
+
+# 6 Dec 2026: the bot's own Facebook reader (with the replies under each comment), counts only.
+try:
+    import os as _os, sys as _sys
+    _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+    import dm_reply as _m
+    _cs = _m.facebook_comments(_os.environ["FB_PAGE_ID"], _os.environ["FB_ACCESS_TOKEN"])
+    _page = _os.environ["FB_PAGE_ID"]
+    print(f"bot reader: {len(_cs)} Facebook comments, {sum(1 for c in _cs if c[5])} already answered "
+          f"by the Page (auto-reply text), {sum(1 for c in _cs if _page in c[5])} of those by this Page id")
+except Exception as _e:
+    print("bot reader FAILED:", type(_e).__name__, _m._safe(_e)[:200] if "_m" in dir() else "")
