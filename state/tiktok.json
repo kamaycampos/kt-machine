@@ -1,17 +1,17 @@
 {
- "at": "2026-12-06T08:07",
+ "at": "2026-12-06T09:16",
  "account": "what_do_you_wan7t",
  "profile": {
-  "video_count": 163,
   "follower_count": 543,
   "following_count": 2,
-  "likes_count": 12294
+  "likes_count": 12304,
+  "video_count": 163
  },
  "videos": {
   "KT_LASERFOCUS/01_THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES_105s.mp4": {
    "id": "7716081287706037518",
-   "view_count": 136,
-   "like_count": 2,
+   "view_count": 159,
+   "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716081287706037518?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -170,7 +170,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 314,
+   "view_count": 316,
    "like_count": 22,
    "comment_count": 4,
    "share_count": 0,
@@ -550,7 +550,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 3828,
+   "view_count": 3829,
    "like_count": 317,
    "comment_count": 7,
    "share_count": 27,
@@ -680,7 +680,7 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 6169,
+   "view_count": 6172,
    "like_count": 452,
    "comment_count": 15,
    "share_count": 76,
@@ -690,7 +690,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 13791,
+   "view_count": 13793,
    "like_count": 1511,
    "comment_count": 25,
    "share_count": 72,
@@ -700,7 +700,7 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 63643,
+   "view_count": 63649,
    "like_count": 2719,
    "comment_count": 89,
    "share_count": 272,
@@ -720,7 +720,7 @@
   },
   "KT_FORGER2/01_SAME-RECESSION-ONE-BANKRUPT-ONE-RICH_127s.mp4": {
    "id": "7707989412906306846",
-   "view_count": 5033,
+   "view_count": 5036,
    "like_count": 273,
    "comment_count": 6,
    "share_count": 151,
@@ -730,7 +730,7 @@
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 12520,
+   "view_count": 12523,
    "like_count": 210,
    "comment_count": 2,
    "share_count": 12,
@@ -1090,7 +1090,7 @@
   },
   "KT_MAGICWORDSR2/02_THE-WORLDS-GREATEST-CONVERSATIONALIST_171s.mp4": {
    "id": "7704081914029772045",
-   "view_count": 395,
+   "view_count": 397,
    "like_count": 18,
    "comment_count": 1,
    "share_count": 1,
