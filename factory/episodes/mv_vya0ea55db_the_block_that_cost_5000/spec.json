@@ -1,0 +1,122 @@
+{
+ "slug": "mv_vya0ea55db_the_block_that_cost_5000",
+ "vid": "vya0ea55db",
+ "t_in": 865.5,
+ "t_out": 1129.5,
+ "keeps": [
+  [
+   6,
+   77
+  ],
+  [
+   135,
+   199
+  ],
+  [
+   287,
+   330
+  ],
+  [
+   486,
+   509
+  ],
+  [
+   528,
+   585
+  ],
+  [
+   700,
+   765
+  ]
+ ],
+ "scenes": [
+  {
+   "src": {
+    "gen": "A young man in 1970s clothing seals a small envelope at a cluttered kitchen table stacked with newspapers and a rotary phone",
+    "move": "he seals the envelope and sets it beside a small stack of outgoing mail"
+   },
+   "from": 6,
+   "to": 13,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "The same young man sits alone at the kitchen table late at night, an empty wooden mailbox visible through the window behind him",
+    "move": "he drops a pen onto the table and rubs his face in frustration"
+   },
+   "from": 71,
+   "to": 77,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A young man sits across a small wooden desk from an older, weathered mentor in a dim book-lined study lit by one lamp",
+    "move": "the older man leans forward slowly and studies the younger man's face"
+   },
+   "from": 135,
+   "to": 142,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A faint dark cloud-like haze hovers over the seated young man's chest in the dim lamp-lit study, barely visible against the shadows",
+    "move": "the dark haze pulses once and slowly contracts inward"
+   },
+   "from": 194,
+   "to": 199,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "The young man sits still with eyes closed in a plain wooden chair as the older mentor holds both open hands near his chest",
+    "move": "the dark haze around his chest slowly dissolves into soft light"
+   },
+   "from": 486,
+   "to": 496,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "The same young man seals an identical small envelope at the same kitchen table at dusk, a folded tabloid newspaper resting by his elbow",
+    "move": "he seals the envelope and sets it down on top of the folded newspaper"
+   },
+   "from": 528,
+   "to": 542,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "The young man stands alone on a porch at sunrise, scattered envelopes at his feet, looking up at the open sky with arms relaxed",
+    "move": "he slowly looks up from the envelopes at his feet toward the bright sky"
+   },
+   "from": 760,
+   "to": 765,
+   "start": 0.1
+  }
+ ],
+ "voices": {
+  "761": "X",
+  "762": "X",
+  "763": "X",
+  "764": "X",
+  "765": "X",
+  "304": "G"
+ },
+ "join": [],
+ "fix": {},
+ "tighten": 0.85,
+ "cap_y": 800,
+ "end_card": "end_kamay.png",
+ "end_secs": 4.0,
+ "music_db": -27,
+ "fx": false,
+ "fx_db": -31,
+ "post": {
+  "title": "The $5,000 Energy Fix"
+ },
+ "title_top": {
+  "tag": "EPISODE 17",
+  "line": "The $5,000 Energy Fix"
+ },
+ "big_from": 761
+}
