@@ -16708,6 +16708,60 @@
     "The rich get richer",
     "every time tech changes"
    ]
+  },
+  "ep_vy06dfadf7/HIS-HAND-WOULDNT-LET-GO-OF-THE-CASH": {
+   "plan": "ep_vy06dfadf7",
+   "source": "vy06dfadf7.mp4",
+   "brand": "KT_OFFERING",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HIS-HAND-WOULDNT-LET-GO-OF-THE-CASH_111s.mp4: ends off the planned words: plan ends 'my whole world changed', clip ends 'let it go my whole world'"
+   ],
+   "slug": "HIS-HAND-WOULDNT-LET-GO-OF-THE-CASH",
+   "in": 1113.8,
+   "out": 1228.0,
+   "start_words": "I reach in my pocket",
+   "end_words": "my whole world changed",
+   "hook": [
+    "Stop gripping your money",
+    "it's controlling you"
+   ]
+  },
+  "ep_vya0ea55db/YOU-INHERITED-A-FEAR-OF-MONEY": {
+   "plan": "ep_vya0ea55db",
+   "source": "vya0ea55db.mp4",
+   "brand": "KT_INHERITED",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_YOU-INHERITED-A-FEAR-OF-MONEY_105s.mp4` - phrase scrambled around \"If you have if\""
+   ],
+   "slug": "YOU-INHERITED-A-FEAR-OF-MONEY",
+   "in": 637.0,
+   "out": 745.0,
+   "start_words": "If there was a feeling",
+   "end_words": "we can't afford that",
+   "hook": [
+    "Why you inherited money",
+    "fear from your own family"
+   ]
+  },
+  "ep_vyaa94faa9/NO-COLLEGE-NO-MONEY-NO-CONNECTIONS": {
+   "plan": "ep_vyaa94faa9",
+   "source": "vyaa94faa9.mp4",
+   "brand": "KT_SCHIFF",
+   "tries": 1,
+   "why": [
+    "FAIL 01_NO-COLLEGE-NO-MONEY-NO-CONNECTIONS_47s.mp4: not Kevin - his face in only 3 of 8 frames with a face"
+   ],
+   "slug": "NO-COLLEGE-NO-MONEY-NO-CONNECTIONS",
+   "in": 216.4,
+   "out": 271.28,
+   "start_words": "I never went to college",
+   "end_words": "I had no connections",
+   "hook": [
+    "Never let your background",
+    "decide how rich you get"
+   ]
   }
  },
  "attempts": {

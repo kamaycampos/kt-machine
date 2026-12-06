@@ -8305,5 +8305,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_SKEPTIC__DOUBTING-NEW-TECH-COST-BILLIONS": {
+  "clip": "KT_SKEPTIC/02_DOUBTING-NEW-TECH-COST-BILLIONS_71s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_SKEPTIC__DOUBTING-NEW-TECH-COST-BILLIONS__V1.mp4",
+    "hook": [
+     "Billions were lost",
+     "doubting one dish on a roof"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SKEPTIC__DOUBTING-NEW-TECH-COST-BILLIONS__V2.mp4",
+    "hook": [
+     "Your own doubt",
+     "is the billion-dollar thief"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SKEPTIC__DOUBTING-NEW-TECH-COST-BILLIONS__V3.mp4",
+    "hook": [
+     "A free TV joke",
+     "became a billion-dollar bet"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SKEPTIC__DOUBTING-NEW-TECH-COST-BILLIONS__V4.mp4",
+    "hook": [
+     "Your skepticism",
+     "is costing you the next fortune"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SKEPTIC__DOUBTING-NEW-TECH-COST-BILLIONS__V5.mp4",
+    "hook": [
+     "Kevin Trudeau doubted Apple",
+     "and admits he was wrong"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SKEPTIC__DOUBTING-NEW-TECH-COST-BILLIONS__V6.mp4",
+    "hook": [
+     "Kevin Trudeau's biggest regret",
+     "a free TV dish"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SKEPTIC__DOUBTING-NEW-TECH-COST-BILLIONS__V7.mp4",
+    "hook": [
+     "A satellite dish joke",
+     "turned into a billion-dollar apology"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }
