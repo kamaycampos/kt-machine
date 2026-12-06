@@ -250,13 +250,29 @@ def facebook_comments(page, tok):
     # one call per reel here (no comment count to skip on), so Facebook stops at 50 reels
     reels = _get(f"{G}/{page}/video_reels", {"fields": "id", "limit": min(RECENT_POSTS, 50),
                                              "access_token": tok}).get("data", [])
-    out = []
+    # ONE REEL MUST NOT HIDE THE OTHERS (6 Dec 2026, probe run 47599794570). Asking for `from` on one
+    # 3 Dec reel answered "(#100) Object does not exist" and that one error threw away every Facebook
+    # comment; on another reel 2 comments existed but only 1 came back WITH `from` (Meta leaves out
+    # some commenters' names). Each reel is read on its own, and the plain read (no `from`) fills in
+    # what the named read left out. A comment without a name is still a viewer: the private reply
+    # goes by comment id, never by name.
+    out, errs = [], []
     for v in reels:
-        cs = _get(f"{G}/{v['id']}/comments", {"fields": "id,message,created_time,from",
-                                              "limit": 50, "filter": "stream",
-                                              "access_token": tok}).get("data", [])
-        out += [(c["id"], c.get("message", ""), c["created_time"], v["id"],
-                 (c.get("from") or {}).get("id", ""), set()) for c in cs]
+        got = {}
+        for fields in ("id,message,created_time,from", "id,message,created_time"):
+            try:
+                cs = _get(f"{G}/{v['id']}/comments", {"fields": fields, "limit": 50, "filter": "stream",
+                                                      "access_token": tok}).get("data", [])
+            except Exception as e:
+                errs.append(e)
+                continue
+            for c in cs:
+                if c["id"] not in got:
+                    got[c["id"]] = (c["id"], c.get("message", ""), c["created_time"], v["id"],
+                                    (c.get("from") or {}).get("id", ""), set())
+        out += list(got.values())
+    if errs and not out and len(errs) >= 2 * len(reels):
+        raise errs[0]                    # nothing readable at all: the key, not one reel
     return out
 
 
