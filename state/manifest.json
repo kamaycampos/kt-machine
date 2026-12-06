@@ -21890,7 +21890,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21907,8 +21907,10 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on becoming a better listener.\n\nKevin Trudeau says one sign of real intelligence is how someone talks, not just what they know.\n\nSmart people rarely speak in absolutes. They say \"it appears,\" \"it could be,\" \"based on what I know so far\" - not flat declarations, because they know there is almost always more to learn.\n\nThe bigger sign, he says, is simpler: do you ask good questions and actually listen, or are you just waiting for your turn to talk?\n\nYou have two ears and one mouth. Use them in that proportion.\n\n#kevintrudeau #success #mindset #selfimprovement #intelligence #successhabits",
    "posted_at": "2026-12-06T07:38",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-06T22:39",
+   "tiktok_buffer_at": "2026-12-06T22:39",
+   "tiktok_tries": 1
   },
   {
    "file": "AR_PUPPET/01_ONE-BILDERBERG-MEETING_42s.mp4",
@@ -22107,15 +22109,31 @@
    "caption": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau says in the Old Testament, God accuses the Israelites of defrauding him - not through murder or lies, but by keeping the 10 percent they owed in tithes while they were starving.\n\nGod's answer wasn't comfort. It was a dare: test me now, bring every tithe in first, then watch if I don't open the windows of heaven and pour out more than you have room to hold.\n\nThey gave the little they had anyway, before any proof ever showed up.\n\nWould you give first, before you saw any proof it would come back?\n\n#kevintrudeau #wealthmindset #money #faith #success #mindset",
    "hook": "Do this before you ask God for more",
    "bytes": 9183411,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-06T17:27",
    "cta_keyword": "BRAIN",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1940275320123708/",
+    "instagram": "https://www.instagram.com/reel/Dgn8tWKIW1W/",
+    "youtube": "https://youtube.com/shorts/M1Srl3cuk-s"
+   },
+   "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau says in the Old Testament, God accuses the Israelites of defrauding him - not through murder or lies, but by keeping the 10 percent they owed in tithes while they were starving.\n\nGod's answer wasn't comfort. It was a dare: test me now, bring every tithe in first, then watch if I don't open the windows of heaven and pour out more than you have room to hold.\n\nThey gave the little they had anyway, before any proof ever showed up.\n\nWould you give first, before you saw any proof it would come back?\n\n#kevintrudeau #wealthmindset #money #faith #success #mindset",
+   "posted_at": "2026-12-06T17:41",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_SCHIFF/02_ONE-PHONE-CALL-PAID-HIM-FOR-LIFE_119s.mp4",
