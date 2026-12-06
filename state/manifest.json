@@ -21950,7 +21950,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21967,8 +21967,10 @@
    },
    "caption_at_post": "Kevin Trudeau says a billionaire friend had a 100% success rate picking stocks before their IPOs, since the 1960s.\n\nOne day the friend flew him out on a private jet to tour a company he was thinking of backing. They toured the floor and met every executive.\n\nBack on the plane, Kevin asked about the numbers. His friend said the numbers were fine - that wasn't the question. The real question was whether this team could pull it off.\n\nHis answer: right horse, wrong guy riding it. They passed on the deal.\n\nMost people only check the numbers. What would you check first - the opportunity, or the person running it?\n\n#kevintrudeau #investing #wealthmindset #money #businesslessons #richmindset",
    "posted_at": "2026-12-06T08:59",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-06T14:39",
+   "tiktok_buffer_at": "2026-12-06T14:39",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_RIDER/02_SLEPT-AT-MOTEL-6-WORTH-3-BILLION_127s.mp4",
