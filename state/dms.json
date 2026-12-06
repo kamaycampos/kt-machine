@@ -354,6 +354,15 @@
    "route": "answer_ids (withheld)",
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDQyNzMzNTAyOTA2ODMxODozMzE0MDAyOTg0NjI5NDY1MjY2MDQ4NjExMjM4MTIzOTI5NgZDZD",
    "public_reply": "ok"
+  },
+  "122116996443530817_1687887499408714": {
+   "platform": "facebook",
+   "post": "2252273349048850",
+   "keyword": "WISH",
+   "comment_at": "2026-12-06T02:39:01+0000",
+   "sent_at": "2026-12-06T02:46:56.737425+00:00",
+   "message": "m_uBfrX3VHpmGy5xNcjb58K_JklMKp8-GACSkob0n88qDWPrqm-SGn6whbXGR4Ldjmav7gjZ1WxKy_nh2Rzg35bQ",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -395,14 +404,10 @@
   "18061408433566435": "2026-12-05T17:44:46.058953+00:00",
   "18171756412485221": "2026-12-05T19:04:45.385823+00:00",
   "18082918616777290": "2026-12-05T23:02:33.310300+00:00",
-  "18172846525469510": "2026-12-06T01:25:04.366282+00:00"
+  "18172846525469510": "2026-12-06T01:25:04.366282+00:00",
+  "122116996443530817_1687887499408714": "2026-12-06T02:46:56.737425+00:00"
  },
  "errors": [
-  {
-   "at": "2026-12-04T19:23:13.287559+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
   {
    "at": "2026-12-04T19:43:17.468880+00:00",
    "platform": "facebook",
@@ -547,6 +552,12 @@
    "at": "2026-12-06T02:44:02.739051+00:00",
    "platform": "facebook",
    "error": "(#100) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the"
+  },
+  {
+   "at": "2026-12-06T02:46:56.737425+00:00",
+   "platform": "facebook",
+   "comment": "122116771143530817_1813721713177787",
+   "error": "This user cant reply to this activity"
   }
  ],
  "withheld": {
@@ -651,6 +662,8 @@
  },
  "tries": {
   "18363785929247473": 3,
-  "17957905107039105": 3
+  "17957905107039105": 3,
+  "122116996443530817_3487728008067925": 1,
+  "122116771143530817_1813721713177787": 1
  }
 }
