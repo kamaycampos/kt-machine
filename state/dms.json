@@ -399,11 +399,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-04T19:03:13.460706+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
-  {
    "at": "2026-12-04T19:23:13.287559+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
@@ -547,6 +542,11 @@
    "at": "2026-12-05T04:43:41.639717+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
+  },
+  {
+   "at": "2026-12-06T02:44:02.739051+00:00",
+   "platform": "facebook",
+   "error": "(#100) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the"
   }
  ],
  "withheld": {
