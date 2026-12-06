@@ -382,6 +382,15 @@
    "route": "answer_ids (withheld)",
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTgxODY2ODIyNzkyNzkxMzozMzE0MDg4MDgyMTA2MDgxMTcyMzI3OTI0NzM0OTkwNzQ1NgZDZD",
    "public_reply": "ok"
+  },
+  "18143199988647121": {
+   "platform": "instagram",
+   "post": "18084795584447854",
+   "keyword": "MONEY",
+   "comment_at": "2026-12-06T19:10:28+0000",
+   "sent_at": "2026-12-06T19:10:29.070627+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDU1MDE2OTkyMDMyOTMyMzozMzE0MTEyOTUzMjI4ODk0MTY0NTg5MjkzODE1MDk2OTM0NAZDZD",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -430,7 +439,8 @@
   "122113700595530817_966219106321650": "2026-12-06T03:03:44.838725+00:00",
   "18083351081727408": "2026-12-06T05:58:38.931411+00:00",
   "18122388824289090": "2026-12-06T11:27:34.346496+00:00",
-  "18103027307422568": "2026-12-06T17:03:10.847430+00:00"
+  "18103027307422568": "2026-12-06T17:03:10.847430+00:00",
+  "18143199988647121": "2026-12-06T19:10:29.070627+00:00"
  },
  "errors": [
   {
@@ -686,7 +696,7 @@
   },
   "18084795584447854": {
    "hidden": 2,
-   "counts": 2,
+   "counts": 3,
    "link": "https://www.instagram.com/reel/DglrY1RyF4a/",
    "posted": "2026-12-06T01:31",
    "noticed": "2026-12-06T05:51"
