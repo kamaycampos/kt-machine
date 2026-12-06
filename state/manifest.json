@@ -22012,7 +22012,7 @@
     "facebook": "posted",
     "youtube": "posted",
     "instagram": "yours to post with Instagram music until 21:00 - after that it posts by itself, voice only",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22041,8 +22041,10 @@
    "ig_hand_due": "2026-12-06T21:00",
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's 14 Your Wish Is Your Command audios. Free.\n\nKevin Trudeau says that as a teenager, broke, with no connections and no trust fund, he decided exactly what he wanted: a 1967 or '68 Camaro convertible, brand new.\n\nHe used the manifesting techniques he'd just learned, then opened the Sunday classifieds. One ad stopped him cold: a 1967 Firebird convertible, 1,500 original miles, for $1,500. Too cheap to be real.\n\nHis dad drove him out to look. An old woman answered the door and led them to a standalone garage, where something sat under a dusty cover, cobwebs everywhere, untouched for years.\n\nEpisode 16: The $1,500 Firebird.\n\nThe 14 audios are Kevin's own method for using your mind to get exactly what you want. Comment \"WISH\" and they're in your messages in seconds, free.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.\n\n#kevintrudeau #yourwishisyourcommand #manifestation #lawofattraction #moneymindset #carstory",
    "posted_at": "2026-12-06T12:37",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-06T18:20",
+   "tiktok_buffer_at": "2026-12-06T18:20",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_EPISODE/17_THE-5-000-ENERGY-FIX_97s.mp4",
