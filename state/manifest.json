@@ -21857,7 +21857,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21874,8 +21874,10 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on picking one goal that actually moves.\n\nKevin Trudeau says he can walk into a business that has sat flat for years and change its sales numbers in 60 days doing one thing: focus.\n\nHe compares himself to a magnifying glass. Spread thin, it does nothing. Held steady on one spot long enough, it starts a fire. Pick one chief aim, put all your attention there, and stay obsessed until it catches.\n\nHe says he has watched this happen hundreds of times with the same stuck business, and in 60 days the numbers go up three times.\n\n#kevintrudeau #focus #successhabits #wealthmindset #businesstips #mindset",
    "posted_at": "2026-12-05T20:32",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-06T06:57",
+   "tiktok_buffer_at": "2026-12-06T06:57",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_TWOEARSR2/01_TWO-EARS-ONE-MOUTH_128s.mp4",
