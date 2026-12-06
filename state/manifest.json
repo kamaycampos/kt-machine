@@ -22045,7 +22045,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-07T10:40",
+   "cta_keyword": "MONEY",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_OFFERING/01_ROCKEFELLER-GAVE-AWAY-300-BILLION_55s.mp4",
@@ -22056,7 +22060,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-07T11:50",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_OFFERING/02_GOD-DARED-THEM-TO-TEST-HIM_44s.mp4",
@@ -22067,7 +22075,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-06T17:27",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SCHIFF/02_ONE-PHONE-CALL-PAID-HIM-FOR-LIFE_119s.mp4",
@@ -22078,7 +22090,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-07T08:35",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_SKEPTIC/01_HE-NEVER-PICKED-HIS-OWN-STOCKS_53s.mp4",
@@ -22089,7 +22105,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-07T07:35",
+   "cta_keyword": "MONEY",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SKEPTIC/02_DOUBTING-NEW-TECH-COST-BILLIONS_71s.mp4",
@@ -22100,7 +22120,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-07T17:21",
+   "cta_keyword": "MONEY",
+   "cta_variant": 5,
+   "cta_kind": "question"
   }
  ]
 }

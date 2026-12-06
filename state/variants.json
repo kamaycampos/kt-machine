@@ -6309,7 +6309,8 @@
    }
   ],
   "posted": "2026-12-04T13:28",
-  "expired": "clip posted over 72 h before its trial could run"
+  "expired": "clip posted over 72 h before its trial could run",
+  "scored": "2026-12-06T13:36"
  },
  "AR_PRAYERR3__GOD-ALREADY-PICKED-SOMEONE-BETTER": {
   "clip": "AR_PRAYERR3/01_GOD-ALREADY-PICKED-SOMEONE-BETTER_93s.mp4",
@@ -6717,7 +6718,8 @@
    }
   ],
   "posted": "2026-12-04T13:28",
-  "expired": "clip posted over 72 h before its trial could run"
+  "expired": "clip posted over 72 h before its trial could run",
+  "scored": "2026-12-06T13:36"
  },
  "KT_ROYALCLUB__WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION": {
   "clip": "KT_ROYALCLUB/01_WHY-RICH-PEOPLE-NEVER-LOSE-MOTIVATION_107s.mp4",
@@ -6906,7 +6908,8 @@
    }
   ],
   "posted": "2026-12-04T13:28",
-  "expired": "clip posted over 72 h before its trial could run"
+  "expired": "clip posted over 72 h before its trial could run",
+  "scored": "2026-12-06T13:36"
  },
  "AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH": {
   "clip": "AR_ETHERWALK/01_GUILTY-OF-TELLING-THE-TRUTH_78s.mp4",
@@ -6919,7 +6922,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18099583166142810"
+    "id": "18099583166142810",
+    "views": 1,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V2.mp4",
@@ -6929,7 +6936,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18139655323670481"
+    "id": "18139655323670481",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V3.mp4",
@@ -6939,7 +6950,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18044513555896177"
+    "id": "18044513555896177",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V4.mp4",
@@ -6949,7 +6964,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18503673388099361"
+    "id": "18503673388099361",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V5.mp4",
@@ -6959,7 +6978,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18114104252010857"
+    "id": "18114104252010857",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V6.mp4",
@@ -6969,7 +6992,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18115475102247196"
+    "id": "18115475102247196",
+    "views": 2,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ETHERWALK__GUILTY-OF-TELLING-THE-TRUTH__V7.mp4",
@@ -6981,7 +7008,39 @@
    }
   ],
   "posted": "2026-12-04T13:28",
-  "expired": "clip posted over 72 h before its trial could run"
+  "expired": "clip posted over 72 h before its trial could run",
+  "winner": {
+   "hook": [
+    "Stop trusting",
+    "the official story."
+   ],
+   "views": 2,
+   "shares": 0,
+   "reach": 1,
+   "others": [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-06T13:36"
  },
  "KT_WITHINREASON__YOUR-FAVORITE-QUOTE-MISSES-3-WORDS": {
   "clip": "KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4",
