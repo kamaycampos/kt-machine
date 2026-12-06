@@ -21500,7 +21500,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "processing via Buffer - not confirmed live after 4 min (Buffer post 6b14b9961c202fc1dc407233)"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21516,8 +21516,10 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau says a man once sat arguing with every answer Kevin gave him. Kevin stopped talking - \"I'm not going to try to make a pig sing, you just waste your time and annoy the pig\" - and walked out.\n\nKevin got into his brand-new Rolls-Royce. The man who wouldn't listen got into a 1979 AMC Gremlin, two-tone beige and rust.\n\nHis rule: listen to people who already have what you want. Arguing with their advice costs nothing to say and everything to keep.\n\nWhose advice have you been arguing with instead of using?\n\n#kevintrudeau #mindset #success #wealthmindset #richmindset #motivation",
    "posted_at": "2026-12-05T10:27",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-06T01:29",
+   "tiktok_at": "2026-12-06T01:29",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_ALGORITHM/02_ROCKEFELLER-DO-IT-NOW_47s.mp4",
@@ -21855,15 +21857,31 @@
    "caption": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on picking one goal that actually moves.\n\nKevin Trudeau says he can walk into a business that has sat flat for years and change its sales numbers in 60 days doing one thing: focus.\n\nHe compares himself to a magnifying glass. Spread thin, it does nothing. Held steady on one spot long enough, it starts a fire. Pick one chief aim, put all your attention there, and stay obsessed until it catches.\n\nHe says he has watched this happen hundreds of times with the same stuck business, and in 60 days the numbers go up three times.\n\n#kevintrudeau #focus #successhabits #wealthmindset #businesstips #mindset",
    "hook": "The secret to tripling sales in 60 days flat",
    "bytes": 28046291,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-05T20:28",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1481023790624722/",
+    "instagram": "https://www.instagram.com/reel/DglrY1RyF4a/",
+    "youtube": "https://youtube.com/shorts/JUzvbtX99cY"
+   },
+   "caption_at_post": "Comment \"BRAIN\" and I will send you Kevin Trudeau's free training on picking one goal that actually moves.\n\nKevin Trudeau says he can walk into a business that has sat flat for years and change its sales numbers in 60 days doing one thing: focus.\n\nHe compares himself to a magnifying glass. Spread thin, it does nothing. Held steady on one spot long enough, it starts a fire. Pick one chief aim, put all your attention there, and stay obsessed until it catches.\n\nHe says he has watched this happen hundreds of times with the same stuck business, and in 60 days the numbers go up three times.\n\n#kevintrudeau #focus #successhabits #wealthmindset #businesstips #mindset",
+   "posted_at": "2026-12-05T20:32",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_TWOEARSR2/01_TWO-EARS-ONE-MOUTH_128s.mp4",
