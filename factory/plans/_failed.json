@@ -16762,6 +16762,24 @@
     "Never let your background",
     "decide how rich you get"
    ]
+  },
+  "ep_v7j9ofw_r3/EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES": {
+   "plan": "ep_v7j9ofw_r3",
+   "source": "v7j9ofw.mp4",
+   "brand": "KT_IRONAGER3",
+   "tries": 3,
+   "why": [
+    "NOT QUEUED** `01_EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES_86s.mp4` - sentence starts with no stop: \"the People\""
+   ],
+   "slug": "EVERY-DEAD-TECHNOLOGY-MINTS-NEW-MILLIONAIRES",
+   "in": 3226.52,
+   "out": 3313.24,
+   "start_words": "If we look at the railroad",
+   "end_words": "because he controlled steel",
+   "hook": [
+    "The rich get richer",
+    "every time tech changes"
+   ]
   }
  },
  "attempts": {
