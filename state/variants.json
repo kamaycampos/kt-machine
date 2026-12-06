@@ -7123,7 +7123,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18040628471887251"
+    "id": "18040628471887251",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V2.mp4",
@@ -7133,7 +7137,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18109363463528724"
+    "id": "18109363463528724",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V3.mp4",
@@ -7143,7 +7151,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17957465304341808"
+    "id": "17957465304341808",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V4.mp4",
@@ -7153,7 +7165,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17867468688695298"
+    "id": "17867468688695298",
+    "views": 0,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V5.mp4",
@@ -7163,7 +7179,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17900115471419207"
+    "id": "17900115471419207",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V6.mp4",
@@ -7173,7 +7193,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18162584812508465"
+    "id": "18162584812508465",
+    "views": 1,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ENGRAMR4__YOUR-FEAR-ISNT-YOURS__V7.mp4",
@@ -7183,10 +7207,50 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17910623370598876"
+    "id": "17910623370598876",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-12-04T13:07"
+  "posted": "2026-12-04T13:07",
+  "winner": {
+   "hook": [
+    "Stop blaming yourself.",
+    "It's not yours."
+   ],
+   "views": 1,
+   "shares": 0,
+   "reach": 1,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-06T13:16"
  },
  "AR_CANVASR7__MISSED-MORE-THAN-ANYONE": {
   "clip": "AR_CANVASR7/01_MISSED-MORE-THAN-ANYONE_47s.mp4",
