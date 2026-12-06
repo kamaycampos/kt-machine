@@ -7339,7 +7339,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18110624951343316"
+    "id": "18110624951343316",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V2.mp4",
@@ -7349,7 +7353,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17917591782589922"
+    "id": "17917591782589922",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V3.mp4",
@@ -7359,7 +7367,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18181051513453036"
+    "id": "18181051513453036",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V4.mp4",
@@ -7369,7 +7381,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18109611869372820"
+    "id": "18109611869372820",
+    "views": 0,
+    "reach": 1,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V5.mp4",
@@ -7379,7 +7395,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17980890549175619"
+    "id": "17980890549175619",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V6.mp4",
@@ -7389,7 +7409,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17939006223420625"
+    "id": "17939006223420625",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_ATTRACTOR__STOP-TALKING-TO-YOURSELF-LIKE-THAT__V7.mp4",
@@ -7399,10 +7423,50 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18103228298383973"
+    "id": "18103228298383973",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-12-04T11:04"
+  "posted": "2026-12-04T11:04",
+  "winner": {
+   "hook": [
+    "Never let a friend",
+    "talk to you that way."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-06T11:16"
  },
  "KT_REWIRE__LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU": {
   "clip": "KT_REWIRE/02_LIFE-DOES-THINGS-FOR-YOU-NOT-TO-YOU_123s.mp4",
