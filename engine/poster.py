@@ -1231,6 +1231,12 @@ def _ffmpeg():
 
 ENDCARD_SECS = 3.5   # factory/endcard.py SECS: the free-ebook card closing a carded WB clip
 TT_COPIES = set()   # clip files whose TikTok copy went into the `tiktok` release this run
+# THE COVER IS ON FRAMES 0-1 (5 Dec 2026). Buffer asked TikTok for the thumbnail at thumbnailOffset 1000 ms -
+# a frame one second into the talk - so every KT TikTok posted through Buffer lost its designed cover
+# (read on the profile grid: the 4 Buffer posts show a mid-clip frame, the hand-posted ones the card).
+# A copy whose cover was painted on frames 0-1 is listed here and posts with the thumbnail at 40 ms
+# (inside frame 1 of 30 fps, the cover); any other clip keeps 1000 ms.
+COVER_PAINTED = set()
 
 
 def _buf_prefix(clip):
@@ -1346,6 +1352,8 @@ def tiktok_cover_first(path, public_url, clip):
         if r.returncode or not os.path.exists(out) or os.path.getsize(out) < 0.15 * os.path.getsize(path):
             sys.stderr.write(f"tiktok: safe copy NOT made ({(r.stderr or '')[-160:]}) - the clip goes as it is\n")
             return path
+        if cover:
+            COVER_PAINTED.add(out)
         sys.stderr.write(f"tiktok: safe copy made for {os.path.basename(path)}"
                          f"{' (cover first)' if cover else ''}\n")
         # 27 Nov 2026, Kamay: "some of them are coming without the thumbnail at the very beginning".
@@ -1451,8 +1459,9 @@ def tiktok_via_buffer(path, caption, clip=None):
                     return "posted", n.get("externalLink") or ""
         asset = _buffer_upload(key, org, path)
         r = _buffer_gql(key, """mutation($t:String!,$c:ChannelId!,$a:AssetId!){ createPost(input:{ text:$t channelId:$c
-              schedulingType:automatic mode:shareNow assets:[{ video:{ id:$a metadata:{ thumbnailOffset:1000 } } }] }) {
-              ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }""",
+              schedulingType:automatic mode:shareNow assets:[{ video:{ id:$a metadata:{ thumbnailOffset:__OFF__ } } }] }) {
+              ... on PostActionSuccess { post { id status } } ... on MutationError { message } } }""".replace(
+                            "__OFF__", "40" if path in COVER_PAINTED else "1000"),
                         {"t": caption[:2200], "c": chan, "a": asset})
         post = ((r.get("data") or {}).get("createPost") or {}).get("post")
         if not post:
