@@ -31,3 +31,13 @@ for label, path, kw in (("video_reels", f"{page}/video_reels", {"fields": "id,cr
     if label in ("video_reels", "posts", "videos") and j.get("data"):
         c = get(f"{j['data'][0]['id']}/comments", fields="id,message,created_time", limit=10)
         print(f"  comments on newest {label}: {len(c.get('data', [])) if 'data' in c else 'ERR ' + str((c.get('error') or {}).get('message'))[:120]}")
+# 6 Dec 2026: the DM bot's exact call (video_reels -> comments with `from`, filter stream) per reel.
+# Prints counts and errors only - never a commenter's name (this repo's logs are public).
+r = get(f"{page}/video_reels", fields="id,created_time", limit=10)
+for v in r.get("data", []):
+    for f in ("id,message,created_time,from", "id,message,created_time"):
+        c = get(f"{v['id']}/comments", fields=f, limit=50, filter="stream")
+        err = (c.get("error") or {})
+        print(f"reel {v['id']} {v.get('created_time','')[:16]} fields[{f.count(',')+1}]:",
+              f"{len(c['data'])} comments, from present on {sum(1 for x in c['data'] if x.get('from'))}" if "data" in c
+              else f"ERR code {err.get('code')} {str(err.get('message'))[:90]}")
