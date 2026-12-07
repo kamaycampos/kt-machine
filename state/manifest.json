@@ -22362,7 +22362,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-08T19:56",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_BLUEPRINTR2/02_12-5M-FROM-ZERO-IN-18-MONTHS_100s.mp4",
@@ -22373,7 +22377,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-09T12:36",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MAGNETISM/02_HOW-HE-TURNED-BROKE-INTO-MILLIONS_50s.mp4",
@@ -22384,7 +22392,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-09T20:40",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_OVERHEAD/01_SIDE-HUSTLE-TO-FREEDOM_59s.mp4",
@@ -22395,7 +22407,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-09T16:38",
+   "cta_keyword": "MONEY",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_OVERHEAD/01_YOUR-FAULT-NOBODY-ELSES_47s.mp4",
@@ -22406,7 +22422,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-08T16:50",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_OVERHEAD/02_DOLLAR-FIFTY-MEALS-FUND-FREEDOM_60s.mp4",
@@ -22417,7 +22437,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-10T07:28",
+   "cta_keyword": "MONEY",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_OVERHEAD/02_SIX-MONTHS-FROM-NOW-ANYWAY_52s.mp4",
@@ -22428,7 +22452,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-09T09:53",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_OVERHEAD/02_THE-COUPLES-10000-A-YEAR_139s.mp4",
@@ -22439,7 +22467,11 @@
    "status": {},
    "media_tag": "media3",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-10T09:38",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 7,
+   "cta_kind": "offer"
   }
  ]
 }
