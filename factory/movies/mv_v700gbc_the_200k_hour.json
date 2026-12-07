@@ -1,0 +1,65 @@
+{
+ "movie": true,
+ "source": "v700gbc",
+ "slug": "mv_v700gbc_the_200k_hour",
+ "title": "The $200K Hour",
+ "why_movie": "RESULT: a specific sum he says he made - 'a couple hundred thousand dollars for virtually an hour's worth of work' after one ad he personally wrote went out and 'hit a home run'. METHOD: he says it came from his own ad-copy secrets, 'hypnotic language patterns and embedded commands' - the exact thing a programmer had to train an A.I. on just to match him. WISH: a stranger with a side hustle would want the 14 audios after hearing a man make $200K in an hour from the words he chose - proof a trained mind, not luck, decides who gets paid.",
+ "in": 616.0,
+ "out": 728.0,
+ "keep": [
+  ["There was a guy named John Benson", "wrote the first VSL video sales letter"],
+  ["He built an A.I. program", "hypnotic language patterns and embedded commands"],
+  ["So now anyone can sit in front of a computer", "it can't write as good as me or you"],
+  ["And he said, well, why don't you test it out", "I knew it would work"],
+  ["So he sent it out", "a couple hundred thousand dollars for virtually an hour's worth of work"],
+  ["Then I used the A.I. program", "this works as good as the other one"],
+  ["Quite frankly, I was a little bit upset", "you can now make money on the Internet"]
+ ],
+ "scenes": [
+  {
+   "on": "There was a guy named John Benson who actually wrote the first VSL video sales letter.",
+   "gen": "A copywriter sits at a desk lit by a laptop screen, papers of ad drafts spread around him",
+   "move": "he leans back from the keyboard and crosses his arms, unconvinced"
+  },
+  {
+   "on": "which includes something called hypnotic language patterns and embedded commands.",
+   "gen": "A computer screen displays glowing lines of code labeled with persuasive phrases, in a dim home office",
+   "move": "the glowing code scrolls upward across the dark screen"
+  },
+  {
+   "on": "I said that it can't write as good as me or you.",
+   "gen": "A confident man in his sixties leans forward at his desk, arms crossed, facing a glowing laptop screen",
+   "move": "he leans forward and taps the desk twice to make his point"
+  },
+  {
+   "on": "why don't you test it out?",
+   "gen": "A software developer gestures toward his laptop from across a cluttered desk, challenging the older man to a test",
+   "move": "he slides the laptop keyboard across the desk toward the other man"
+  },
+  {
+   "on": "I made a couple hundred thousand dollars for virtually an hour's worth of work.",
+   "gen": "A stack of hundred dollar bills grows on a wooden desk beside a laptop showing a sent email campaign",
+   "move": "more bills land on the stack as a notification blinks on the laptop screen"
+  },
+  {
+   "on": "this works as good as the other one.",
+   "gen": "The software developer stares at his own laptop screen, stunned, comparing two printed pages of ad copy side by side",
+   "move": "he lifts both printed pages and holds them side by side, comparing the words"
+  },
+  {
+   "on": "Quite frankly, I was a little bit upset.",
+   "gen": "The older man sits back in his chair with a conflicted half smile, torn between frustration and excitement",
+   "move": "he sits back and shakes his head slowly, half a smile breaking through"
+  }
+ ],
+ "money": ["a couple hundred thousand dollars"],
+ "big": ["I made a couple hundred thousand dollars for virtually an hour's worth of work"],
+ "payoff": "I was a little bit upset",
+ "poster": 5,
+ "mood": ["tense", "triumphant"],
+ "music": "none",
+ "hook": ["One hour of words,", "$200,000 showed up"],
+ "cta_keyword": "WISH",
+ "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's 14 Your Wish Is Your Command audios. Free.\n\nKevin Trudeau says a software engineer built an A.I. trained on his own copywriting secrets - the hypnotic language patterns he's used his whole career. The engineer told Kevin it could write ad copy as good as he could.\n\nKevin didn't believe it. So they ran a test: Kevin wrote one ad himself, the A.I. wrote a second one, and both went out to a real audience.\n\nWhat happened to the first ad - and what came back when the second one went out - is the part he tells in his own words.\n\n{episode}\n\nThe 14 audios are Kevin teaching how to use your mind to get what you want in life, free with the ebook.\n\nMost people will scroll past this. A few will comment \"WISH\" and find out what a focused mind is worth.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.\n\n#kevintrudeau #yourwishisyourcommand #manifestation #copywriting #moneymindset #sidehustle",
+ "send": "A freelancer sends it to a friend afraid A.I. will replace them: awe - the machine only matched a mind that already knew the secret, and that mind still made $200K in an hour."
+}
