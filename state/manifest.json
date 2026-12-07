@@ -22178,15 +22178,31 @@
    "caption": "Comment \"BRAIN\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says he decided he wanted to be a \"trust fund kid\" with no trust fund - his dad was a welder, there was no money behind him, just a decision and a method.\n\nOut of nowhere, a stranger named Arthur Schiff called asking for help writing an ad for a knife. Kevin wrote it. They called it the Ginsu knife, and the ad became one of the most successful commercials ever made.\n\nHe got a royalty on every sale. Decades later, he says the checks are still coming in.\n\nWhat would you do with one ad that paid you for the next fifty years?\n\n#kevintrudeau #wealthmindset #money #successstory #richmindset #mindset",
    "hook": "How he got paid for life from one call",
    "bytes": 23207209,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-07T08:35",
    "cta_keyword": "BRAIN",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2417067232399311/",
+    "instagram": "https://www.instagram.com/reel/DgpjlwFhUPU/",
+    "youtube": "https://youtube.com/shorts/f1e6yDtcUo4"
+   },
+   "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says he decided he wanted to be a \"trust fund kid\" with no trust fund - his dad was a welder, there was no money behind him, just a decision and a method.\n\nOut of nowhere, a stranger named Arthur Schiff called asking for help writing an ad for a knife. Kevin wrote it. They called it the Ginsu knife, and the ad became one of the most successful commercials ever made.\n\nHe got a royalty on every sale. Decades later, he says the checks are still coming in.\n\nWhat would you do with one ad that paid you for the next fifty years?\n\n#kevintrudeau #wealthmindset #money #successstory #richmindset #mindset",
+   "posted_at": "2026-12-07T08:41",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_SKEPTIC/01_HE-NEVER-PICKED-HIS-OWN-STOCKS_53s.mp4",
