@@ -21532,7 +21532,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21548,7 +21548,6 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says John D. Rockefeller, by some measures the richest man who ever lived, wrote a whole chapter in letters to his own son titled simply: Do It Now.\n\nRockefeller's rule was massive, immediate action within 48 hours of an idea, never \"I'll get to it tomorrow.\" Kevin says he still runs on it: the second an idea hits him, he grabs a recorder, talks it out, and hours later he's already making the call.\n\nWaiting a day isn't caution, Kevin says. It's loser mentality - and somebody else moves first.\n\nWhat idea have you been sitting on for more than 48 hours?\n\n#kevintrudeau #successhabits #wealthmindset #motivation #richmindset #money",
    "posted_at": "2026-12-05T09:29",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
@@ -21984,7 +21983,7 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-06T21:30",
+   "scheduled_at": "2026-12-07T00:19",
    "cta_keyword": "MONEY",
    "cta_variant": 2,
    "cta_kind": "question"
