@@ -21984,7 +21984,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22001,8 +22001,10 @@
    },
    "caption_at_post": "Kevin Trudeau says a friend put $50,000 into a startup worth $3 million at the time. Today it's valued at $3 billion - the stake alone could be worth $30 to $50 million.\n\nWhen they met in London, Kevin stayed in the hotel's Royal Suite, the same room Madonna and Arnold Schwarzenegger had used weeks before. His friend said he'd meet him in the lobby.\n\nKevin later learned his friend wasn't staying at that hotel at all. He was down the street at a Motel 6, saving his money.\n\nKevin told him that day: that habit alone meant he'd end up very wealthy. Today that friend is semi-retired, flying on private jets.\n\nThe suite for one night, or the stake for life - which would you pick?\n\n#kevintrudeau #wealthmindset #investing #money #frugal #richmindset",
    "posted_at": "2026-12-07T00:40",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-07T07:20",
+   "tiktok_buffer_at": "2026-12-07T07:20",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_SIDEGIG/01_PIZZA-COOK-TO-150-MILLION-A-YEAR_55s.mp4",
