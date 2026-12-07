@@ -16888,6 +16888,60 @@
     "Rich people clear",
     "this before it reaches you"
    ]
+  },
+  "ep_v5dm94d_p2_r2/THE-5000-COURSE-YOU-NEVER-FINISHED": {
+   "plan": "ep_v5dm94d_p2_r2",
+   "source": "v5dm94d.mp4",
+   "brand": "KT_UNFINISHEDR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_THE-5000-COURSE-YOU-NEVER-FINISHED_157s.mp4: [FAIL] 01_THE-5000-COURSE-YOU-NEVER-FINISHED_157s.mp4         52 captions vs the sound  median -0.00s  worst-10% 0.78s  | words captioned 100%"
+   ],
+   "slug": "THE-5000-COURSE-YOU-NEVER-FINISHED",
+   "in": 638.08,
+   "out": 794.96,
+   "start_words": "You invest money in",
+   "end_words": "but you quit",
+   "hook": [
+    "Never let a $5,000",
+    "course collect dust again"
+   ]
+  },
+  "ep_v7j9ofw_p5/THE-GYM-MEMBERSHIP-EXCUSE": {
+   "plan": "ep_v7j9ofw_p5",
+   "source": "v7j9ofw.mp4",
+   "brand": "KT_FORTKNOX",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-GYM-MEMBERSHIP-EXCUSE_53s.mp4: ends off the planned words: plan ends 'you never actually went to the gym', clip ends 'you never actually went to th'"
+   ],
+   "slug": "THE-GYM-MEMBERSHIP-EXCUSE",
+   "in": 2998.0,
+   "out": 3051.0,
+   "start_words": "I reached out to people that canceled",
+   "end_words": "you never actually went to the gym",
+   "hook": [
+    "Never blame the gym",
+    "you skipped"
+   ]
+  },
+  "ep_v7j9ofw_p5/ONE-DOLLAR-VS-ONE-HUNDRED": {
+   "plan": "ep_v7j9ofw_p5",
+   "source": "v7j9ofw.mp4",
+   "brand": "KT_FORTKNOX",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_ONE-DOLLAR-VS-ONE-HUNDRED_44s.mp4` - opens mid-sentence on \"about it,\""
+   ],
+   "slug": "ONE-DOLLAR-VS-ONE-HUNDRED",
+   "in": 1566.0,
+   "out": 1610.0,
+   "start_words": "If you got in at",
+   "end_words": "big difference for themselves",
+   "hook": [
+    "This is why $1",
+    "beats $100"
+   ]
   }
  },
  "attempts": {
@@ -17011,6 +17065,6 @@
   "ar_v794yks_r3": 2,
   "ep_vy699677e3": 2,
   "ep_vy8eeada0b": 2,
-  "ep_v5dm94d_p2_r2": 1
+  "ep_v5dm94d_p2_r2": 2
  }
 }
