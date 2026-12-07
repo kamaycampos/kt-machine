@@ -1,0 +1,134 @@
+{
+ "slug": "mv_v700gbc_the_200k_hour",
+ "vid": "v700gbc",
+ "t_in": 614.5,
+ "t_out": 730.5,
+ "keeps": [
+  [
+   6,
+   21
+  ],
+  [
+   48,
+   76
+  ],
+  [
+   119,
+   166
+  ],
+  [
+   167,
+   223
+  ],
+  [
+   224,
+   254
+  ],
+  [
+   256,
+   293
+  ],
+  [
+   297,
+   331
+  ]
+ ],
+ "scenes": [
+  {
+   "src": {
+    "gen": "A copywriter sits at a desk lit by a laptop screen, papers of ad drafts spread around him",
+    "move": "he leans back from the keyboard and crosses his arms, unconvinced"
+   },
+   "from": 6,
+   "to": 16,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A computer screen displays glowing lines of code labeled with persuasive phrases, in a dim home office",
+    "move": "the glowing code scrolls upward across the dark screen"
+   },
+   "from": 67,
+   "to": 72,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A confident man in his sixties leans forward at his desk, arms crossed, facing a glowing laptop screen",
+    "move": "he leans forward and taps the desk twice to make his point"
+   },
+   "from": 155,
+   "to": 166,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A software developer gestures toward his laptop from across a cluttered desk, challenging the older man to a test",
+    "move": "he slides the laptop keyboard across the desk toward the other man"
+   },
+   "from": 171,
+   "to": 180,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A stack of hundred dollar bills grows on a wooden desk beside a laptop showing a sent email campaign",
+    "move": "more bills land on the stack as a notification blinks on the laptop screen"
+   },
+   "from": 241,
+   "to": 251,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "The software developer stares at his own laptop screen, stunned, comparing two printed pages of ad copy side by side",
+    "move": "he lifts both printed pages and holds them side by side, comparing the words"
+   },
+   "from": 284,
+   "to": 293,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "The older man sits back in his chair with a conflicted half smile, torn between frustration and excitement",
+    "move": "he sits back and shakes his head slowly, half a smile breaking through"
+   },
+   "from": 297,
+   "to": 305,
+   "start": 0.1
+  }
+ ],
+ "voices": {
+  "241": "X",
+  "242": "X",
+  "243": "G@T",
+  "244": "G@T",
+  "245": "G@T",
+  "246": "G@T",
+  "247": "G@T",
+  "248": "X",
+  "249": "X",
+  "250": "X",
+  "251": "X",
+  "252": "X",
+  "253": "X",
+  "254": "X"
+ },
+ "join": [],
+ "fix": {},
+ "tighten": 0.85,
+ "cap_y": 800,
+ "end_card": "end_kamay.png",
+ "end_secs": 4.0,
+ "music_db": -27,
+ "fx": false,
+ "fx_db": -31,
+ "post": {
+  "title": "The $200K Hour"
+ },
+ "title_top": {
+  "tag": "EPISODE 19",
+  "line": "The $200K Hour"
+ },
+ "big_from": 299
+}
