@@ -1,5 +1,5 @@
 {
- "next_episode": 18,
+ "next_episode": 19,
  "built": {
   "mv_v6v9urd_too_good_for_the_casino": {
    "file": "KT_EPISODE/03_TOO-GOOD-FOR-THE-CASINO_94s.mp4",
@@ -107,6 +107,13 @@
    "posts": "2026-12-07T12:30",
    "music": null,
    "scenes": 5
+  },
+  "mv_v7j9ofw_too_many_zeros_to_count": {
+   "file": "KT_EPISODE/18_TOO-MANY-ZEROS-TO-COUNT_82s.mp4",
+   "episode": 18,
+   "posts": "2026-12-08T12:30",
+   "music": null,
+   "scenes": 6
   }
  },
  "tries": {
@@ -139,6 +146,7 @@
   "movie_ambient_piano_thesilentthunder.mp3",
   null,
   "movie_ambient_piano_thesilentthunder.mp3",
+  null,
   null,
   null,
   null,
