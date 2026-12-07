@@ -8493,5 +8493,253 @@
    }
   ],
   "posted": null
+ },
+ "KT_BOOKCRITIC__MIMIC-AND-MODEL": {
+  "clip": "KT_BOOKCRITIC/01_MIMIC-AND-MODEL_98s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__MIMIC-AND-MODEL__V1.mp4",
+    "hook": [
+     "One word splits",
+     "winners from losers"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__MIMIC-AND-MODEL__V2.mp4",
+    "hook": [
+     "Your excuses are",
+     "the real villain"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__MIMIC-AND-MODEL__V3.mp4",
+    "hook": [
+     "One phrase turns",
+     "your luck around"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__MIMIC-AND-MODEL__V4.mp4",
+    "hook": [
+     "This sentence is",
+     "costing you everything"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__MIMIC-AND-MODEL__V5.mp4",
+    "hook": [
+     "Dexter Yeager watched",
+     "one word win"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__MIMIC-AND-MODEL__V6.mp4",
+    "hook": [
+     "Kevin Trudeau says",
+     "this one sentence"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__MIMIC-AND-MODEL__V7.mp4",
+    "hook": [
+     "This tiny habit",
+     "secretly controls success"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
+ },
+ "KT_BOOKCRITIC__HAVE-A-NICE-DAY": {
+  "clip": "KT_BOOKCRITIC/02_HAVE-A-NICE-DAY_59s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HAVE-A-NICE-DAY__V1.mp4",
+    "hook": [
+     "3,500 people wanted",
+     "your job once"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HAVE-A-NICE-DAY__V2.mp4",
+    "hook": [
+     "Laziness cost you",
+     "the job"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HAVE-A-NICE-DAY__V3.mp4",
+    "hook": [
+     "One excuse ended",
+     "your chance instantly"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HAVE-A-NICE-DAY__V4.mp4",
+    "hook": [
+     "One lazy excuse",
+     "costs you everything"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HAVE-A-NICE-DAY__V5.mp4",
+    "hook": [
+     "Kevin Trudeau rejected",
+     "3,500 job seekers"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HAVE-A-NICE-DAY__V6.mp4",
+    "hook": [
+     "Kevin Trudeau instantly",
+     "fired every quitter"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HAVE-A-NICE-DAY__V7.mp4",
+    "hook": [
+     "This test would",
+     "end your career"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
+ },
+ "KT_BOOKCRITIC__BROKE-TO-A-MOVIE-STAR": {
+  "clip": "KT_BOOKCRITIC/02_BROKE-TO-A-MOVIE-STAR_42s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__BROKE-TO-A-MOVIE-STAR__V1.mp4",
+    "hook": [
+     "One book made",
+     "him highest paid"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__BROKE-TO-A-MOVIE-STAR__V2.mp4",
+    "hook": [
+     "Your excuses kept",
+     "you from stardom"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__BROKE-TO-A-MOVIE-STAR__V3.mp4",
+    "hook": [
+     "18 months turned",
+     "broke into famous"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__BROKE-TO-A-MOVIE-STAR__V4.mp4",
+    "hook": [
+     "You could become",
+     "famous in 18 months"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__BROKE-TO-A-MOVIE-STAR__V5.mp4",
+    "hook": [
+     "Bruce Lee's secret",
+     "was one book"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__BROKE-TO-A-MOVIE-STAR__V6.mp4",
+    "hook": [
+     "Kevin Trudeau says",
+     "Bruce Lee proved it"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__BROKE-TO-A-MOVIE-STAR__V7.mp4",
+    "hook": [
+     "One book beat",
+     "your whole excuse list"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
+ },
+ "KT_BOOKCRITIC__HOLLYWOODS-SECRET-BOOK": {
+  "clip": "KT_BOOKCRITIC/02_HOLLYWOODS-SECRET-BOOK_57s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HOLLYWOODS-SECRET-BOOK__V1.mp4",
+    "hook": [
+     "One book made",
+     "Hollywood stars rich"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HOLLYWOODS-SECRET-BOOK__V2.mp4",
+    "hook": [
+     "Your library never",
+     "carries this book"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HOLLYWOODS-SECRET-BOOK__V3.mp4",
+    "hook": [
+     "Forgotten book built",
+     "your favorite stars"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HOLLYWOODS-SECRET-BOOK__V4.mp4",
+    "hook": [
+     "You've never heard",
+     "of this bestseller"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HOLLYWOODS-SECRET-BOOK__V5.mp4",
+    "hook": [
+     "Liberace's secret book",
+     "nobody talks about"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HOLLYWOODS-SECRET-BOOK__V6.mp4",
+    "hook": [
+     "Kevin Trudeau says",
+     "this book made stars"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_BOOKCRITIC__HOLLYWOODS-SECRET-BOOK__V7.mp4",
+    "hook": [
+     "This 1950s book",
+     "built your idols' fortunes"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }

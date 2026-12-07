@@ -16780,6 +16780,42 @@
     "The rich get richer",
     "every time tech changes"
    ]
+  },
+  "ep_vyc09118b5/TWO-CHAPTERS-BLEW-HIS-MIND": {
+   "plan": "ep_vyc09118b5",
+   "source": "vyc09118b5.mp4",
+   "brand": "KT_BOOKCRITIC",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_TWO-CHAPTERS-BLEW-HIS-MIND_50s.mp4` - phrase scrambled around \"chapter one in chapter\"; two subjects together: \"we I\""
+   ],
+   "slug": "TWO-CHAPTERS-BLEW-HIS-MIND",
+   "in": 601.04,
+   "out": 649.92,
+   "start_words": "Read the first two chapters.",
+   "end_words": "crux of all success.",
+   "hook": [
+    "Why you should",
+    "skip to chapter two"
+   ]
+  },
+  "ep_vyc09118b5/NEVER-MENTIONED-THE-OBSTACLES": {
+   "plan": "ep_vyc09118b5",
+   "source": "vyc09118b5.mp4",
+   "brand": "KT_BOOKCRITIC",
+   "tries": 1,
+   "why": [
+    "FAIL 01_NEVER-MENTIONED-THE-OBSTACLES_72s.mp4: ends off the planned words: plan ends 'overcome their problems.', clip ends 'who learned how to overcome thei'"
+   ],
+   "slug": "NEVER-MENTIONED-THE-OBSTACLES",
+   "in": 794.72,
+   "out": 866.48,
+   "start_words": "I remember Zig Ziglar telling",
+   "end_words": "overcome their problems.",
+   "hook": [
+    "Successful people never",
+    "mention their pain"
+   ]
   }
  },
  "attempts": {
