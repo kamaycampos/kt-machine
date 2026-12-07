@@ -22193,15 +22193,31 @@
    "caption": "Comment \"BRAIN\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says he never picked a stock himself. Renee Rifkin, the second-richest man in Australia at the time, told him exactly what to buy and when to sell. Charlie Munger, Warren Buffett's own partner, did the same with Bitcoin, Direct TV and Apple while they were still nobody.\n\nKevin's rule: when someone with a real track record says buy, you buy. He never researched a single one of those picks himself - he just followed the leader.\n\nWhose advice have you been second-guessing instead of just following?\n\n#kevintrudeau #investing #wealthmindset #money #richmindset #mindset",
    "hook": "How he made millions without picking a single stock",
    "bytes": 13963621,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-07T07:35",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1153255983983960/",
+    "instagram": "https://www.instagram.com/reel/DgpcpJIhJtB/",
+    "youtube": "https://youtube.com/shorts/1lBn5UbwscI"
+   },
+   "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says he never picked a stock himself. Renee Rifkin, the second-richest man in Australia at the time, told him exactly what to buy and when to sell. Charlie Munger, Warren Buffett's own partner, did the same with Bitcoin, Direct TV and Apple while they were still nobody.\n\nKevin's rule: when someone with a real track record says buy, you buy. He never researched a single one of those picks himself - he just followed the leader.\n\nWhose advice have you been second-guessing instead of just following?\n\n#kevintrudeau #investing #wealthmindset #money #richmindset #mindset",
+   "posted_at": "2026-12-07T07:40",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_SKEPTIC/02_DOUBTING-NEW-TECH-COST-BILLIONS_71s.mp4",
