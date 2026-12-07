@@ -1,5 +1,5 @@
 {
- "next_episode": 19,
+ "next_episode": 20,
  "built": {
   "mv_v6v9urd_too_good_for_the_casino": {
    "file": "KT_EPISODE/03_TOO-GOOD-FOR-THE-CASINO_94s.mp4",
@@ -114,6 +114,13 @@
    "posts": "2026-12-08T12:30",
    "music": null,
    "scenes": 6
+  },
+  "mv_v700gbc_the_200k_hour": {
+   "file": "KT_EPISODE/19_THE-200K-HOUR_83s.mp4",
+   "episode": 19,
+   "posts": "2026-12-09T12:30",
+   "music": null,
+   "scenes": 4
   }
  },
  "tries": {
@@ -147,6 +154,7 @@
   "movie_ambient_piano_thesilentthunder.mp3",
   null,
   "movie_ambient_piano_thesilentthunder.mp3",
+  null,
   null,
   null,
   null,
