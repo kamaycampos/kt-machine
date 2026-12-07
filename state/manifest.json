@@ -22184,7 +22184,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22201,8 +22201,10 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says he decided he wanted to be a \"trust fund kid\" with no trust fund - his dad was a welder, there was no money behind him, just a decision and a method.\n\nOut of nowhere, a stranger named Arthur Schiff called asking for help writing an ad for a knife. Kevin wrote it. They called it the Ginsu knife, and the ad became one of the most successful commercials ever made.\n\nHe got a royalty on every sale. Decades later, he says the checks are still coming in.\n\nWhat would you do with one ad that paid you for the next fifty years?\n\n#kevintrudeau #wealthmindset #money #successstory #richmindset #mindset",
    "posted_at": "2026-12-07T08:41",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-07T15:01",
+   "tiktok_buffer_at": "2026-12-07T15:01",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_SKEPTIC/01_HE-NEVER-PICKED-HIS-OWN-STOCKS_53s.mp4",
