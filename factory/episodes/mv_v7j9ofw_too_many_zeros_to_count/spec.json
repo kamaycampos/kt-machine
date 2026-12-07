@@ -1,0 +1,119 @@
+{
+ "slug": "mv_v7j9ofw_too_many_zeros_to_count",
+ "vid": "v7j9ofw",
+ "t_in": 726.5,
+ "t_out": 854.5,
+ "keeps": [
+  [
+   4,
+   26
+  ],
+  [
+   63,
+   79
+  ],
+  [
+   111,
+   172
+  ],
+  [
+   179,
+   240
+  ],
+  [
+   245,
+   304
+  ],
+  [
+   375,
+   406
+  ]
+ ],
+ "scenes": [
+  {
+   "src": {
+    "gen": "A man in a dark blazer leans toward a laptop on a home office desk during a video call, a notepad and pen in front of him, warm lamp light",
+    "move": "he leans closer to the laptop screen, pen hovering above the notepad"
+   },
+   "from": 4,
+   "to": 14,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A small handful of gold coin-like tokens lie scattered across a wooden desk beside a yellow legal pad, a hand's pen resting nearby",
+    "move": "a hand's pen taps one of the gold tokens twice"
+   },
+   "from": 63,
+   "to": 68,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A laptop glows with a soft blue light on a kitchen counter at night, a man's finger pressing down on the trackpad",
+    "move": "his finger presses down on the trackpad once as the screen flickers"
+   },
+   "from": 111,
+   "to": 116,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A smartphone lights up and buzzes on a nightstand in a dim bedroom, its screen glowing brightly in the dark",
+    "move": "the phone vibrates once as the glow on its screen brightens"
+   },
+   "from": 197,
+   "to": 203,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A man in a bathrobe stands in a dark hallway staring at a smartphone glowing intensely white, his mouth open in disbelief",
+    "move": "the white glow on the screen brightens sharply as his eyes widen"
+   },
+   "from": 245,
+   "to": 251,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A hand sets a smartphone face down on a marble kitchen counter beside a steaming cup of coffee at sunrise, golden light spreading across the counter",
+    "move": "golden morning light spreads slowly across the counter as steam rises from the cup"
+   },
+   "from": 375,
+   "to": 385,
+   "start": 0.1
+  }
+ ],
+ "voices": {
+  "300": "X",
+  "301": "X",
+  "302": "X",
+  "303": "X",
+  "304": "X",
+  "229": "G",
+  "230": "G"
+ },
+ "join": [
+  [
+   229,
+   230
+  ]
+ ],
+ "fix": {},
+ "tighten": 0.85,
+ "cap_y": 800,
+ "end_card": "end_kamay.png",
+ "end_secs": 4.0,
+ "music_db": -27,
+ "fx": false,
+ "fx_db": -31,
+ "post": {
+  "title": "Too Many Zeros To Count"
+ },
+ "title_top": {
+  "tag": "EPISODE 18",
+  "line": "Too Many Zeros To Count"
+ },
+ "big_from": 404
+}
