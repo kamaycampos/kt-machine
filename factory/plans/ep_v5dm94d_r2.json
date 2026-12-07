@@ -1,0 +1,48 @@
+{
+ "source": "v5dm94d.mp4",
+ "brand": "KT_BLUEPRINTR2",
+ "test": false,
+ "note": "7 Dec 2026 - second chance for 'How To Make Money By Following These Simple Steps | The Kevin Trudeau Show | Ep. 45' (Rumble v5dm94d). Weekly agent, tries 1 per PLANNING.md 2c. THE-ONE-BLOCK-STOPPING-YOUR-MONEY failed on a scrambled stammer mid-clip ('so you know if you know if you're winning', ~850s) sitting in the middle of the teaching, not near an edge - moved the start past it to 'I'm with people who are in their 20s...' (922.36s), a clean, stronger opening with its own concrete stakes ($100M+ cash), keeping the seed/counter-intention payoff and the same out. 12-5M-FROM-ZERO-IN-18-MONTHS failed because the planned end 'Over $12.5 million' sits right after an earlier, similar-sounding 'over $12 million' a few lines before it, which likely confused the word search; extended the out 2s to the next clean line, 'Would you like that to be you?', which also lands as a stronger, direct payoff. New hooks for both (old ones predate the fixed-opener rule).",
+ "clips": [
+  {
+   "slug": "THE-ONE-BLOCK-STOPPING-YOUR-MONEY",
+   "retry_of": "ep_v5dm94d/THE-ONE-BLOCK-STOPPING-YOUR-MONEY",
+   "in": 922.36,
+   "out": 1002.36,
+   "start_words": "I'm with people who",
+   "end_words": "the same with making money.",
+   "hook": ["The one thing stopping", "your money is invisible"],
+   "trial_hooks": [
+    ["One invisible block", "is draining your income"],
+    ["Bad soil kills", "seeds, bad blocks kill money"],
+    ["Same effort, no block", "means millions not zero"],
+    ["You could be", "blocking your own money"],
+    ["Arnold Schwarzenegger's trick", "works without this block"],
+    ["Kevin Trudeau says", "one block costs millions"],
+    ["This invisible block", "decides who gets rich"]
+   ],
+   "caption": "Kevin Trudeau says he personally knows people in their 20s and 30s sitting on hundreds of millions in cash, and it's not because they were born lucky.\n\nHe says they did two things: they applied the technique, and they cleared something most people never even think about, a counter intention. He compares it to planting a seed - the same seed, in the same soil, will die in a drought or get eaten by birds, while an identical seed with rain and sun grows almost on its own.\n\nSame effort, same technique. The only difference is what's working against it underneath the surface.\n\nWhat's working against your money that you can't see?\n\n#kevintrudeau #moneymindset #manifestation #lawofattraction #mindsetmatters #wealthmindset",
+   "send": "Someone who feels like they're doing everything right but still broke sends it to a friend in the same spot: relief that it's not effort, it's an invisible block."
+  },
+  {
+   "slug": "12-5M-FROM-ZERO-IN-18-MONTHS",
+   "retry_of": "ep_v5dm94d/12-5M-FROM-ZERO-IN-18-MONTHS",
+   "in": 2122.36,
+   "out": 2222.36,
+   "start_words": "I remember when I went",
+   "end_words": "Would you like that to be you?",
+   "hook": ["How he deposited", "$12.5 million in 18 months"],
+   "trial_hooks": [
+    ["$12.5 million came", "from almost zero cash"],
+    ["His old mentor", "shamed him into millions"],
+    ["Zero became $12.5", "million in 18 months"],
+    ["You could deposit", "millions in 18 months"],
+    ["Kevin Trudeau's friend", "banked $12.5 million fast"],
+    ["Kevin Trudeau watched", "him bank $12.5 million"],
+    ["One CPA confirmed", "$12.5 million from nothing"]
+   ],
+   "caption": "Kevin Trudeau says he can point to someone specific, numbers confirmed by the man's own CPA.\n\nIn 18 months, starting from almost zero in his accounts, he deposited over $12.5 million.\n\nKevin Trudeau says it wasn't luck. The man cleared his energetic blocks and used the exact techniques Kevin teaches, then the deposits started showing up on his own bank statements.\n\nWould you like that to be you?\n\n#kevintrudeau #moneymindset #wealthmindset #millionairemindset #successhabits #richhabits",
+   "send": "Someone stuck checking their bank balance and seeing nothing move sends it to a friend: awe at how fast zero became $12.5 million once the pattern changed."
+  }
+ ]
+}

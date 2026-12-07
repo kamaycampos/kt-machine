@@ -1,0 +1,19 @@
+{"source": "v5dm94d.mp4", "brand": "KT_UNFINISHEDR2", "test": false,
+ "note": "7 Dec 2026 - second chance for 'How To Make Money By Following These Simple Steps | The Kevin Trudeau Show | Ep. 45' (Rumble v5dm94d). Weekly agent, tries 1 per PLANNING.md 2c. THE-5000-COURSE-YOU-NEVER-FINISHED failed on 'captions vs the sound' drift (worst-10% 0.72s) with no specific word named - per PLANNING.md 2c, moved the start back 9s to the previous clean sentence, 'You invest money in one of these courses,' which re-times every caption from a different baseline; the out and the rest of the arc are unchanged. New hook (old one predates the fixed-opener rule); kept the proven trial_hooks.",
+ "clips": [
+  {"slug": "THE-5000-COURSE-YOU-NEVER-FINISHED", "retry_of": "ep_v5dm94d_p2/THE-5000-COURSE-YOU-NEVER-FINISHED", "in": 638.08, "out": 794.96,
+   "start_words": "You invest money in",
+   "end_words": "but you quit",
+   "hook": ["Never let a $5,000", "course collect dust again"],
+   "trial_hooks": [
+     ["You spent $5,000,", "then quit anyway"],
+     ["It's not the course.", "It's you"],
+     ["Same $5,000 course.", "Different result"],
+     ["Why your courses", "never pay off"],
+     ["The 5-stage reason", "you keep quitting"],
+     ["Kevin Trudeau names", "why you quit"],
+     ["Your course graveyard", "has 5 bodies"]
+   ],
+   "send": "Someone with five unfinished courses on their laptop sends this to their own group chat, anxious self-recognition, not inspiration.",
+   "caption": "Kevin Trudeau says most people who fail at making money never actually fail at the plan - they fail at finishing it.\n\nHe breaks down the five ways people sabotage a course they already paid for: never start it, start it and never finish, finish it and never apply it, or apply it and quit at the first loss.\n\nThe course wasn't the problem. The follow-through was.\n\nComment BRAIN and I'll send you the free training Kevin built for exactly this stage, straight to your messages.\n\nWhat's the furthest you ever got before you quit?\n\n#kevintrudeau #selfsabotage #mindset #moneymindset #success #personalgrowth"}
+ ]}
