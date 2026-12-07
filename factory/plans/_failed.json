@@ -16816,6 +16816,78 @@
     "Successful people never",
     "mention their pain"
    ]
+  },
+  "ep_vyc71a87b2/LIVE-WITHIN-YOUR-MEANS-IS-A-LIE": {
+   "plan": "ep_vyc71a87b2",
+   "source": "vyc71a87b2.mp4",
+   "brand": "KT_OVERHEAD",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_LIVE-WITHIN-YOUR-MEANS-IS-A-LIE_45s.mp4` - opens mid-sentence on \"most people\""
+   ],
+   "slug": "LIVE-WITHIN-YOUR-MEANS-IS-A-LIE",
+   "in": 48.0,
+   "out": 99.84,
+   "start_words": "Most people say if",
+   "end_words": "wasting your money.",
+   "hook": [
+    "This is why your budget",
+    "advice is a lie"
+   ]
+  },
+  "ep_vye758bc70/THE-1-PERCENT-WEALTH-MAGNET": {
+   "plan": "ep_vye758bc70",
+   "source": "vye758bc70.mp4",
+   "brand": "KT_MAGNETISM",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-1-PERCENT-WEALTH-MAGNET_102s.mp4` - opens mid-sentence on \"people,\""
+   ],
+   "slug": "THE-1-PERCENT-WEALTH-MAGNET",
+   "in": 566.0,
+   "out": 667.0,
+   "start_words": "When they decide they",
+   "end_words": "and no matter what.",
+   "hook": [
+    "The rich attract money",
+    "effortlessly and you don't"
+   ]
+  },
+  "ep_vye758bc70/NEVER-ASK-WHAT-YOU-DID-WRONG": {
+   "plan": "ep_vye758bc70",
+   "source": "vye758bc70.mp4",
+   "brand": "KT_MAGNETISM",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_NEVER-ASK-WHAT-YOU-DID-WRONG_111s.mp4` - opens mid-sentence on \"decided I wanted\""
+   ],
+   "slug": "NEVER-ASK-WHAT-YOU-DID-WRONG",
+   "in": 821.0,
+   "out": 931.0,
+   "start_words": "I decided I wanted",
+   "end_words": "when it comes to money?",
+   "hook": [
+    "Never ask what you",
+    "did wrong, ask this instead"
+   ]
+  },
+  "ep_vye758bc70/RICH-PEOPLE-CLEAR-THIS": {
+   "plan": "ep_vye758bc70",
+   "source": "vye758bc70.mp4",
+   "brand": "KT_MAGNETISM",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_RICH-PEOPLE-CLEAR-THIS_66s.mp4` - ends mid-thought on \"the DuPonts,\"; two subjects together: \"they we\""
+   ],
+   "slug": "RICH-PEOPLE-CLEAR-THIS",
+   "in": 1113.0,
+   "out": 1179.0,
+   "start_words": "This is why wealthy",
+   "end_words": "the Fords, the DuPonts.",
+   "hook": [
+    "Rich people clear",
+    "this before it reaches you"
+   ]
   }
  },
  "attempts": {
@@ -16938,6 +17010,7 @@
   "ep_v7j9ofw": 2,
   "ar_v794yks_r3": 2,
   "ep_vy699677e3": 2,
-  "ep_vy8eeada0b": 2
+  "ep_vy8eeada0b": 2,
+  "ep_v5dm94d_p2_r2": 1
  }
 }
