@@ -22363,7 +22363,12 @@
    "hook": "He bought it for 30 cents then couldn't count the zeros",
    "bytes": 77521185,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "youtube": "posted",
+    "instagram": "yours to post with Instagram music until 21:00 - after that it posts by itself, voice only",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "movie",
@@ -22381,7 +22386,18 @@
    "movie": "mv_v7j9ofw_too_many_zeros_to_count",
    "music": null,
    "ig_hand": true,
-   "scheduled_at": "2026-12-08T12:30"
+   "scheduled_at": "2026-12-08T12:30",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2568639096966222/",
+    "youtube": "https://youtube.com/shorts/YLlQdtFopSw"
+   },
+   "ig_hand_from": "2026-12-08T17:33:22",
+   "ig_hand_due": "2026-12-08T21:00",
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's 14 Your Wish Is Your Command audios. Free.\n\nKevin Trudeau says a friend he trusted, a crypto insider, handed him a short list of coins to buy and told him not to overthink it. Kevin didn't research. He didn't wait. He just bought what he was told.\n\nA couple of months later his phone buzzed with a message. The price had moved. He opened his wallet to check.\n\nEpisode 18: Too Many Zeros To Count.\n\nThe 14 audios are Kevin's own method for using your mind to decide and act without hesitation.\n\nComment \"WISH\" and they're in your messages in seconds, free.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.\n\n#kevintrudeau #crypto #moneymindset #yourwishisyourcommand #bitcoin #manifestation",
+   "posted_at": "2026-12-08T12:33",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_BOOKCRITIC/01_MIMIC-AND-MODEL_98s.mp4",
