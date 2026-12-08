@@ -22096,7 +22096,7 @@
     "facebook": "posted",
     "youtube": "posted",
     "instagram": "yours to post with Instagram music until 21:00 - after that it posts by itself, voice only",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22125,8 +22125,10 @@
    "ig_hand_due": "2026-12-07T21:00",
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's 14 Your Wish Is Your Command audios. Free.\n\nKevin Trudeau says he once put a small ad in the National Enquirer selling a $35 report by mail. He paid for the ads, the printing, everything - and the orders never came.\n\nHe went to his mentor, who looked at him and said there was a block on his money. The fix cost $5,000 Kevin didn't have. He scraped it together anyway.\n\nHis mentor ran one process on him. Kevin changed nothing about the ad itself - same words, same magazine, same price. He ran it again exactly as before.\n\nEpisode 17: The $5,000 Energy Fix.\n\nThe 14 audios are Kevin's own method for using your mind to get exactly what you want. Comment \"WISH\" and they're in your messages in seconds, free.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.\n\n#kevintrudeau #yourwishisyourcommand #manifestation #moneymindset #lawofattraction #success",
    "posted_at": "2026-12-07T12:38",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-08T01:55",
+   "tiktok_buffer_at": "2026-12-08T01:55",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_INHERITED/01_YOU-NEVER-FINISHED-THE-COURSE_163s.mp4",
@@ -22138,7 +22140,7 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-07T19:30",
+   "scheduled_at": "2026-12-07T21:42",
    "cta_keyword": "MONEY",
    "cta_variant": 3,
    "cta_kind": "offer"
@@ -22233,7 +22235,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22250,23 +22252,41 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says he never picked a stock himself. Renee Rifkin, the second-richest man in Australia at the time, told him exactly what to buy and when to sell. Charlie Munger, Warren Buffett's own partner, did the same with Bitcoin, Direct TV and Apple while they were still nobody.\n\nKevin's rule: when someone with a real track record says buy, you buy. He never researched a single one of those picks himself - he just followed the leader.\n\nWhose advice have you been second-guessing instead of just following?\n\n#kevintrudeau #investing #wealthmindset #money #richmindset #mindset",
    "posted_at": "2026-12-07T07:40",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-08T01:57",
+   "tiktok_buffer_at": "2026-12-08T01:57",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_SKEPTIC/02_DOUBTING-NEW-TECH-COST-BILLIONS_71s.mp4",
    "caption": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau says he once looked at a satellite dish and thought, who would ever pay for TV when you can get it free? He felt the same way the first time he heard about Apple, and about Amazon selling books online.\n\nEvery one of those \"jokes\" went on to make fortunes. Kevin says the doubters weren't dumb - they made a rational bet that turned out wrong, and it cost them billions in profits they never got back.\n\nHe says crypto and AI are the same test, running right now.\n\nWhat new thing have you been dismissing instead of looking closer?\n\n#kevintrudeau #investing #wealthmindset #money #mindset #technology",
    "hook": "Never doubt new technology it costs you billions",
    "bytes": 17535091,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-07T17:21",
    "cta_keyword": "MONEY",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2637006690093734/",
+    "instagram": "https://www.instagram.com/reel/Dgq4GNboxzV/",
+    "youtube": "https://youtube.com/shorts/pI2_ccrqBtI"
+   },
+   "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau says he once looked at a satellite dish and thought, who would ever pay for TV when you can get it free? He felt the same way the first time he heard about Apple, and about Amazon selling books online.\n\nEvery one of those \"jokes\" went on to make fortunes. Kevin says the doubters weren't dumb - they made a rational bet that turned out wrong, and it cost them billions in profits they never got back.\n\nHe says crypto and AI are the same test, running right now.\n\nWhat new thing have you been dismissing instead of looking closer?\n\n#kevintrudeau #investing #wealthmindset #money #mindset #technology",
+   "posted_at": "2026-12-07T20:59",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4",

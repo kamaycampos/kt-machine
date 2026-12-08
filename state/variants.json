@@ -8243,7 +8243,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17963854539259108"
+    "id": "17963854539259108",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PUPPET__ONE-BILDERBERG-MEETING__V2.mp4",
@@ -8253,7 +8257,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18173586028466425"
+    "id": "18173586028466425",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PUPPET__ONE-BILDERBERG-MEETING__V3.mp4",
@@ -8263,7 +8271,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18122293723950627"
+    "id": "18122293723950627",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PUPPET__ONE-BILDERBERG-MEETING__V4.mp4",
@@ -8273,7 +8285,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18114916244236564"
+    "id": "18114916244236564",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PUPPET__ONE-BILDERBERG-MEETING__V5.mp4",
@@ -8283,7 +8299,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "17887401921526354"
+    "id": "17887401921526354",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PUPPET__ONE-BILDERBERG-MEETING__V6.mp4",
@@ -8293,7 +8313,11 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18116289764618806"
+    "id": "18116289764618806",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    },
    {
     "rel": "_VARIANTS/VAR__AR_PUPPET__ONE-BILDERBERG-MEETING__V7.mp4",
@@ -8303,10 +8327,50 @@
     ],
     "media_tag": "media3",
     "status": "posted (trial NOT verifiable - Instagram did not return is_trial; open the app and confirm before posting the rest)",
-    "id": "18340216243263263"
+    "id": "18340216243263263",
+    "views": 0,
+    "reach": 0,
+    "shares": 0,
+    "saved": 0
    }
   ],
-  "posted": "2026-12-06T01:05"
+  "posted": "2026-12-06T01:05",
+  "winner": {
+   "hook": [
+    "You don't elect",
+    "a president."
+   ],
+   "views": 0,
+   "shares": 0,
+   "reach": 0,
+   "others": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ]
+  },
+  "scored": "2026-12-08T01:59"
  },
  "KT_RIDER__SLEPT-AT-MOTEL-6-WORTH-3-BILLION": {
   "clip": "KT_RIDER/02_SLEPT-AT-MOTEL-6-WORTH-3-BILLION_127s.mp4",
