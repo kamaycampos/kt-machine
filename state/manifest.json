@@ -22115,7 +22115,7 @@
    "movie": "mv_vya0ea55db_the_block_that_cost_5000",
    "music": null,
    "ig_hand": true,
-   "scheduled_at": "2026-12-07T21:44",
+   "scheduled_at": "2026-12-07T22:36",
    "posting": false,
    "links": {
     "facebook": "https://facebook.com/reel/1473704480851989/",
@@ -22139,15 +22139,31 @@
    "caption": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau lists every version of the same person: bought the course, never started it. Started it, never finished it. Finished it, never applied a single step. Applied it once, lost money, and quit.\n\nThen someone else buys the exact same course, applies every step, and makes a fortune from it.\n\nKevin's question: what's actually different between you and them? Not the course. Not the information. Just whether you finished what you already paid for.\n\nWhich one of those four people have you been?\n\n#kevintrudeau #wealthmindset #money #mindset #success #motivation",
    "hook": "You need to finish what you already paid for",
    "bytes": 36790357,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-07T21:42",
    "cta_keyword": "MONEY",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4678963909015920/",
+    "instagram": "https://www.instagram.com/reel/Dgq-Wp8uHL3/",
+    "youtube": "https://youtube.com/shorts/6l6GJejQYUY"
+   },
+   "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau lists every version of the same person: bought the course, never started it. Started it, never finished it. Finished it, never applied a single step. Applied it once, lost money, and quit.\n\nThen someone else buys the exact same course, applies every step, and makes a fortune from it.\n\nKevin's question: what's actually different between you and them? Not the course. Not the information. Just whether you finished what you already paid for.\n\nWhich one of those four people have you been?\n\n#kevintrudeau #wealthmindset #money #mindset #success #motivation",
+   "posted_at": "2026-12-07T21:54",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_OFFERING/01_ROCKEFELLER-GAVE-AWAY-300-BILLION_55s.mp4",
@@ -22159,7 +22175,7 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-07T21:44",
+   "scheduled_at": "2026-12-07T22:36",
    "cta_keyword": "BRAIN",
    "cta_variant": 4,
    "cta_kind": "offer"
