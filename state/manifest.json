@@ -22403,15 +22403,31 @@
    "caption": "Kevin Trudeau says Bruce Lee was washing pots and pans before he read one book.\n\nThink and Grow Rich, by Napoleon Hill. Kevin Trudeau says Bruce Lee wrote down exactly what the book told him to do: define the dream, set the target, see himself already in possession of it.\n\nA year and a half later, Bruce Lee was one of the highest paid actors in movies.\n\nKevin Trudeau calls it the crux of all success. What's stopping you from opening a book tonight?\n\n#kevintrudeau #brucelee #thinkandgrowrich #successmindset #wealth #motivation",
    "hook": "How he went from broke to a movie star",
    "bytes": 6962816,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-08T09:09",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1475580240646678/",
+    "instagram": "https://www.instagram.com/reel/DgsMX0ap-Ho/",
+    "youtube": "https://youtube.com/shorts/0AlNGqL6ZUo"
+   },
+   "caption_at_post": "Kevin Trudeau says Bruce Lee was washing pots and pans before he read one book.\n\nThink and Grow Rich, by Napoleon Hill. Kevin Trudeau says Bruce Lee wrote down exactly what the book told him to do: define the dream, set the target, see himself already in possession of it.\n\nA year and a half later, Bruce Lee was one of the highest paid actors in movies.\n\nKevin Trudeau calls it the crux of all success. What's stopping you from opening a book tonight?\n\n#kevintrudeau #brucelee #thinkandgrowrich #successmindset #wealth #motivation",
+   "posted_at": "2026-12-08T09:15",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_BOOKCRITIC/02_HAVE-A-NICE-DAY_59s.mp4",
