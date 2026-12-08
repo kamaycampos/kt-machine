@@ -1,17 +1,37 @@
 {
- "at": "2026-12-08T01:51",
+ "at": "2026-12-08T02:33",
  "account": "what_do_you_wan7t",
  "profile": {
+  "video_count": 171,
   "follower_count": 556,
   "following_count": 2,
-  "likes_count": 12633,
-  "video_count": 169
+  "likes_count": 12644
  },
  "videos": {
+  "KT_SKEPTIC/01_HE-NEVER-PICKED-HIS-OWN-STOCKS_53s.mp4": {
+   "id": "7716746043135642911",
+   "view_count": 46,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716746043135642911?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 53,
+   "posted": "2026-12-08T01:56"
+  },
+  "KT_EPISODE/17_THE-5-000-ENERGY-FIX_97s.mp4": {
+   "id": "7716745438174432525",
+   "view_count": 37,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716745438174432525?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 97,
+   "posted": "2026-12-08T01:53"
+  },
   "KT_SCHIFF/02_ONE-PHONE-CALL-PAID-HIM-FOR-LIFE_119s.mp4": {
    "id": "7716576676829728013",
-   "view_count": 406,
-   "like_count": 12,
+   "view_count": 412,
+   "like_count": 13,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716576676829728013?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -50,7 +70,7 @@
   },
   "KT_RIDER/01_RIGHT-HORSE-WRONG-RIDER_108s.mp4": {
    "id": "7716199803012615438",
-   "view_count": 327,
+   "view_count": 329,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 3,
@@ -130,7 +150,7 @@
   },
   "KT_MASTERROOM/02_HOW-TO-STOP-ANYONE-PUSHING-YOUR-BUTTONS_126s.mp4": {
    "id": "7715445402740296991",
-   "view_count": 930,
+   "view_count": 931,
    "like_count": 53,
    "comment_count": 6,
    "share_count": 3,
@@ -220,7 +240,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 345,
+   "view_count": 346,
    "like_count": 22,
    "comment_count": 4,
    "share_count": 0,
@@ -600,7 +620,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4013,
+   "view_count": 4015,
    "like_count": 341,
    "comment_count": 7,
    "share_count": 28,
@@ -730,8 +750,8 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 6283,
-   "like_count": 464,
+   "view_count": 6290,
+   "like_count": 465,
    "comment_count": 15,
    "share_count": 76,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708240192460606751?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -740,8 +760,8 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 13896,
-   "like_count": 1520,
+   "view_count": 13897,
+   "like_count": 1521,
    "comment_count": 25,
    "share_count": 74,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708198574059736351?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -750,8 +770,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 64001,
-   "like_count": 2743,
+   "view_count": 64005,
+   "like_count": 2744,
    "comment_count": 89,
    "share_count": 273,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -770,7 +790,7 @@
   },
   "KT_FORGER2/01_SAME-RECESSION-ONE-BANKRUPT-ONE-RICH_127s.mp4": {
    "id": "7707989412906306846",
-   "view_count": 5222,
+   "view_count": 5224,
    "like_count": 282,
    "comment_count": 6,
    "share_count": 157,
@@ -780,7 +800,7 @@
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 12791,
+   "view_count": 12793,
    "like_count": 215,
    "comment_count": 2,
    "share_count": 13,
@@ -870,7 +890,7 @@
   },
   "KT_TIMBER/01_87500-IN-ONE-DAY_52s.mp4": {
    "id": "7707036868591865118",
-   "view_count": 2271,
+   "view_count": 2273,
    "like_count": 83,
    "comment_count": 0,
    "share_count": 2,
@@ -960,7 +980,7 @@
   },
   "KT_UNDERTOWR2/01_FIVE-FRIENDS-YOUR-INCOME_165s.mp4": {
    "id": "7706143189014416670",
-   "view_count": 685,
+   "view_count": 686,
    "like_count": 63,
    "comment_count": 5,
    "share_count": 19,
