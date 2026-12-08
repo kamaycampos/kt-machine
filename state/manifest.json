@@ -22115,7 +22115,7 @@
    "movie": "mv_vya0ea55db_the_block_that_cost_5000",
    "music": null,
    "ig_hand": true,
-   "scheduled_at": "2026-12-07T12:30",
+   "scheduled_at": "2026-12-07T21:44",
    "posting": false,
    "links": {
     "facebook": "https://facebook.com/reel/1473704480851989/",
@@ -22128,7 +22128,11 @@
    "tiktok_resend": true,
    "tt_copy": "2026-12-08T01:55",
    "tiktok_buffer_at": "2026-12-08T01:55",
-   "tiktok_tries": 1
+   "tiktok_tries": 1,
+   "ig_hand_done": true,
+   "retry_only": [
+    "instagram"
+   ]
   },
   {
    "file": "KT_INHERITED/01_YOU-NEVER-FINISHED-THE-COURSE_163s.mp4",
