@@ -22175,7 +22175,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22192,8 +22192,10 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training is in your messages in seconds.\n\nKevin Trudeau says Warren Buffett, Rockefeller, Carnegie - every wealthy person he has studied gave money away before they had any to spare, not after.\n\nJohn D. Rockefeller got his first job in the 1800s paying $1.50 a week. He gave away 10% of it right off the top, before he had a dollar to his name. Kevin says that single habit, kept for life, is why Rockefeller was able to give away over $300 billion before he died.\n\nThe habit came before the fortune, not the other way around.\n\n#kevintrudeau #wealthmindset #money #richmindset #success #mindset",
    "posted_at": "2026-12-07T22:47",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-08T07:34",
+   "tiktok_buffer_at": "2026-12-08T07:34",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_OFFERING/02_GOD-DARED-THEM-TO-TEST-HIM_44s.mp4",
