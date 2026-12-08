@@ -22159,7 +22159,7 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-07T21:30",
+   "scheduled_at": "2026-12-07T21:44",
    "cta_keyword": "BRAIN",
    "cta_variant": 4,
    "cta_kind": "offer"
@@ -22272,7 +22272,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22289,8 +22289,10 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau says he once looked at a satellite dish and thought, who would ever pay for TV when you can get it free? He felt the same way the first time he heard about Apple, and about Amazon selling books online.\n\nEvery one of those \"jokes\" went on to make fortunes. Kevin says the doubters weren't dumb - they made a rational bet that turned out wrong, and it cost them billions in profits they never got back.\n\nHe says crypto and AI are the same test, running right now.\n\nWhat new thing have you been dismissing instead of looking closer?\n\n#kevintrudeau #investing #wealthmindset #money #mindset #technology",
    "posted_at": "2026-12-07T20:59",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-08T02:34",
+   "tiktok_buffer_at": "2026-12-08T02:34",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4",
