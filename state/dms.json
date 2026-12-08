@@ -456,11 +456,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-04T19:43:17.468880+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
-  {
    "at": "2026-12-04T20:03:13.432576+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
@@ -605,6 +600,11 @@
    "platform": "facebook",
    "comment": "122116771143530817_1813721713177787",
    "error": "This user cant reply to this activity"
+  },
+  {
+   "at": "2026-12-08T06:18:48.350984+00:00",
+   "platform": "instagram",
+   "error": "An unexpected error has occurred. Please retry your request later."
   }
  ],
  "withheld": {
