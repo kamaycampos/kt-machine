@@ -22542,15 +22542,31 @@
    "caption": "Kevin Trudeau says stop blaming the credit card companies and the government for your debt.\n\nIf you're in debt, he says, it's because you spent money you didn't have. It's your fault, nobody else's.\n\nKevin Trudeau says his own parents never carried debt. Their rule: if you can't pay cash for something, you can't afford it. Save first, then buy it outright.\n\nEveryone else buys on credit and pays interest forever.\n\nWhich rule does your family actually follow?\n\n#kevintrudeau #debtfree #moneytips #financialfreedom #budgeting #wealthmindset",
    "hook": "Stop blaming your credit card for your debt",
    "bytes": 9708452,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-08T16:50",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4689852937912258/",
+    "instagram": "https://www.instagram.com/reel/DgtBCnFOAc5/",
+    "youtube": "https://youtube.com/shorts/NsMM711ajPg"
+   },
+   "caption_at_post": "Kevin Trudeau says stop blaming the credit card companies and the government for your debt.\n\nIf you're in debt, he says, it's because you spent money you didn't have. It's your fault, nobody else's.\n\nKevin Trudeau says his own parents never carried debt. Their rule: if you can't pay cash for something, you can't afford it. Save first, then buy it outright.\n\nEveryone else buys on credit and pays interest forever.\n\nWhich rule does your family actually follow?\n\n#kevintrudeau #debtfree #moneytips #financialfreedom #budgeting #wealthmindset",
+   "posted_at": "2026-12-08T16:56",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_OVERHEAD/02_DOLLAR-FIFTY-MEALS-FUND-FREEDOM_60s.mp4",
