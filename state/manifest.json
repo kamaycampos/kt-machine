@@ -22208,7 +22208,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22225,7 +22225,6 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau says in the Old Testament, God accuses the Israelites of defrauding him - not through murder or lies, but by keeping the 10 percent they owed in tithes while they were starving.\n\nGod's answer wasn't comfort. It was a dare: test me now, bring every tithe in first, then watch if I don't open the windows of heaven and pour out more than you have room to hold.\n\nThey gave the little they had anyway, before any proof ever showed up.\n\nWould you give first, before you saw any proof it would come back?\n\n#kevintrudeau #wealthmindset #money #faith #success #mindset",
    "posted_at": "2026-12-06T17:41",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
