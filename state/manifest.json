@@ -22144,7 +22144,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22161,7 +22161,6 @@
    },
    "caption_at_post": "Comment \"BRAIN\" and Kevin Trudeau's free training lands in your messages in seconds.\n\nKevin Trudeau lists every version of the same person: bought the course, never started it. Started it, never finished it. Finished it, never applied a single step. Applied it once, lost money, and quit.\n\nThen someone else buys the exact same course, applies every step, and makes a fortune from it.\n\nKevin's question: what's actually different between you and them? Not the course. Not the information. Just whether you finished what you already paid for.\n\nWhich one of those four people have you been?\n\n#kevintrudeau #wealthmindset #money #mindset #success #motivation",
    "posted_at": "2026-12-07T21:54",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
