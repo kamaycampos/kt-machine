@@ -1,17 +1,27 @@
 {
- "at": "2026-12-09T11:57",
+ "at": "2026-12-09T17:34",
  "account": "what_do_you_wan7t",
  "profile": {
-  "follower_count": 567,
+  "follower_count": 571,
   "following_count": 2,
-  "likes_count": 12868,
-  "video_count": 178
+  "likes_count": 12932,
+  "video_count": 179
  },
  "videos": {
-  "KT_BOOKCRITIC/02_HOLLYWOODS-SECRET-BOOK_57s.mp4": {
+  "KT_BOOKCRITIC/01_MIMIC-AND-MODEL_98s.mp4": {
+   "id": "7717328197838195982",
+   "view_count": 172,
+   "like_count": 10,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7717328197838195982?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 98,
+   "posted": "2026-12-09T15:35"
+  },
+  "KT_BOOKCRITIC/02_HAVE-A-NICE-DAY_59s.mp4": {
    "id": "7717209475278540046",
-   "view_count": 113,
-   "like_count": 4,
+   "view_count": 159,
+   "like_count": 10,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7717209475278540046?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +30,8 @@
   },
   "KT_OVERHEAD/01_YOUR-FAULT-NOBODY-ELSES_47s.mp4": {
    "id": "7717168057994513678",
-   "view_count": 195,
-   "like_count": 14,
+   "view_count": 280,
+   "like_count": 17,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7717168057994513678?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +40,7 @@
   },
   "KT_EPISODE/18_TOO-MANY-ZEROS-TO-COUNT_82s.mp4": {
    "id": "7717132375976873230",
-   "view_count": 27,
+   "view_count": 29,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +50,7 @@
   },
   "KT_BLUEPRINTR2/01_THE-ONE-BLOCK-STOPPING-YOUR-MONEY_80s.mp4": {
    "id": "7717121812747816206",
-   "view_count": 59,
+   "view_count": 61,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +70,7 @@
   },
   "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4": {
    "id": "7716832569362337037",
-   "view_count": 834,
+   "view_count": 836,
    "like_count": 24,
    "comment_count": 1,
    "share_count": 0,
@@ -70,7 +80,7 @@
   },
   "KT_SKEPTIC/02_DOUBTING-NEW-TECH-COST-BILLIONS_71s.mp4": {
    "id": "7716755461629873439",
-   "view_count": 65,
+   "view_count": 67,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -170,7 +180,7 @@
   },
   "KT_CRUNCHR2/01_WHY-ASKING-WHY-MAKES-YOU-SMARTER_50s.mp4": {
    "id": "7715881740232969485",
-   "view_count": 201,
+   "view_count": 202,
    "like_count": 7,
    "comment_count": 0,
    "share_count": 0,
@@ -190,7 +200,7 @@
   },
   "KT_ALGORITHMH/01_BROKE-BROTHERS-TOURED-20-MILLION-MANSIONS_39s.mp4": {
    "id": "7715707199749688589",
-   "view_count": 307,
+   "view_count": 309,
    "like_count": 27,
    "comment_count": 0,
    "share_count": 2,
@@ -270,7 +280,7 @@
   },
   "KT_WITHINREASON/02_YOUR-FAVORITE-QUOTE-MISSES-3-WORDS_100s.mp4": {
    "id": "7714844845075909918",
-   "view_count": 32,
+   "view_count": 33,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -310,7 +320,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 369,
+   "view_count": 372,
    "like_count": 22,
    "comment_count": 4,
    "share_count": 0,
@@ -690,8 +700,8 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4145,
-   "like_count": 350,
+   "view_count": 4168,
+   "like_count": 354,
    "comment_count": 7,
    "share_count": 28,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7709620031541316894?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -820,7 +830,7 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 6323,
+   "view_count": 6328,
    "like_count": 469,
    "comment_count": 15,
    "share_count": 77,
@@ -830,8 +840,8 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 13970,
-   "like_count": 1528,
+   "view_count": 13983,
+   "like_count": 1531,
    "comment_count": 25,
    "share_count": 76,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708198574059736351?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -840,8 +850,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 64225,
-   "like_count": 2761,
+   "view_count": 64267,
+   "like_count": 2763,
    "comment_count": 89,
    "share_count": 275,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -860,18 +870,18 @@
   },
   "KT_FORGER2/01_SAME-RECESSION-ONE-BANKRUPT-ONE-RICH_127s.mp4": {
    "id": "7707989412906306846",
-   "view_count": 5307,
-   "like_count": 290,
+   "view_count": 5348,
+   "like_count": 294,
    "comment_count": 6,
-   "share_count": 159,
+   "share_count": 164,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7707989412906306846?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 126,
    "posted": "2026-11-14T11:36"
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 12912,
-   "like_count": 217,
+   "view_count": 12940,
+   "like_count": 218,
    "comment_count": 2,
    "share_count": 13,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7707879220852149535?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1220,7 +1230,7 @@
   },
   "KT_ADVERSITYR2R2/01_THE-BOOK-THAT-SOLD-50-MILLION-COPIES_62s.mp4": {
    "id": "7703549510210850079",
-   "view_count": 3773,
+   "view_count": 3781,
    "like_count": 335,
    "comment_count": 4,
    "share_count": 62,
@@ -1520,7 +1530,7 @@
   },
   "KT_MATH/02_THE-800-POUNDS-YOU-CANT-SEE_139s.mp4": {
    "id": "7694380676631612702",
-   "view_count": 46,
+   "view_count": 47,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
