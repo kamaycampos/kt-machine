@@ -22414,7 +22414,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22431,8 +22431,10 @@
    },
    "caption_at_post": "Kevin Trudeau says one sentence separates winners from everyone else.\n\nHe tested it in his own seminars: ask two people why something failed. One says, \"things never work out for me.\" The other says, \"I'm going to figure out how to make this work.\"\n\nSame failure. Same day. Completely different future.\n\nKevin Trudeau calls it mimic and model: find someone who has what you want, and copy not just what they do, but how they talk about it.\n\nWhich one sounds like you right now?\n\n#kevintrudeau #mindset #success #wealthmindset #personaldevelopment #selfimprovement",
    "posted_at": "2026-12-09T08:56",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-09T15:36",
+   "tiktok_buffer_at": "2026-12-09T15:36",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_BOOKCRITIC/02_BROKE-TO-A-MOVIE-STAR_42s.mp4",
