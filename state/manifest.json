@@ -22478,7 +22478,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22495,8 +22495,10 @@
    },
    "caption_at_post": "Kevin Trudeau says there's a book almost nobody remembers today that quietly built half of old Hollywood's fortunes.\n\nThe Magic of Believing, from the 1950s. Kevin Trudeau says Liberace and Phyllis Diller both pointed to it, along with dozens of stars who became, in his words, stupidly successful after reading it.\n\nIt teaches the law of attraction through feeling: seeing yourself in possession of what you want, and feeling now as if you already have it.\n\nHave you ever heard of it before today?\n\n#kevintrudeau #magicofbelieving #hollywood #lawofattraction #successbooks #mindset",
    "posted_at": "2026-12-09T00:35",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-09T07:55",
+   "tiktok_buffer_at": "2026-12-09T07:55",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_BLUEPRINTR2/01_THE-ONE-BLOCK-STOPPING-YOUR-MONEY_80s.mp4",
