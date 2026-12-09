@@ -22695,7 +22695,12 @@
    "hook": "One hour of words, $200,000 showed up",
    "bytes": 103093159,
    "done": false,
-   "status": {},
+   "status": {
+    "facebook": "posted",
+    "youtube": "posted",
+    "instagram": "yours to post with Instagram music until 21:00 - after that it posts by itself, voice only",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "movie",
@@ -22713,7 +22718,18 @@
    "movie": "mv_v700gbc_the_200k_hour",
    "music": null,
    "ig_hand": true,
-   "scheduled_at": "2026-12-09T12:30"
+   "scheduled_at": "2026-12-09T12:30",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1443175711219666/",
+    "youtube": "https://youtube.com/shorts/B_8q65QHhi8"
+   },
+   "ig_hand_from": "2026-12-09T17:35:10",
+   "ig_hand_due": "2026-12-09T21:00",
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's 14 Your Wish Is Your Command audios. Free.\n\nKevin Trudeau says a software engineer built an A.I. trained on his own copywriting secrets - the hypnotic language patterns he's used his whole career. The engineer told Kevin it could write ad copy as good as he could.\n\nKevin didn't believe it. So they ran a test: Kevin wrote one ad himself, the A.I. wrote a second one, and both went out to a real audience.\n\nWhat happened to the first ad - and what came back when the second one went out - is the part he tells in his own words.\n\nEpisode 19: The $200K Hour.\n\nThe 14 audios are Kevin teaching how to use your mind to get what you want in life, free with the ebook.\n\nMost people will scroll past this. A few will comment \"WISH\" and find out what a focused mind is worth.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.\n\n#kevintrudeau #yourwishisyourcommand #manifestation #copywriting #moneymindset #sidehustle",
+   "posted_at": "2026-12-09T12:35",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   }
  ]
 }
