@@ -22362,11 +22362,12 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's 14 Your Wish Is Your Command audios. Free.\n\nKevin Trudeau says a friend he trusted, a crypto insider, handed him a short list of coins to buy and told him not to overthink it. Kevin didn't research. He didn't wait. He just bought what he was told.\n\nA couple of months later his phone buzzed with a message. The price had moved. He opened his wallet to check.\n\nEpisode 18: Too Many Zeros To Count.\n\nThe 14 audios are Kevin's own method for using your mind to decide and act without hesitation.\n\nComment \"WISH\" and they're in your messages in seconds, free.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.\n\n#kevintrudeau #crypto #moneymindset #yourwishisyourcommand #bitcoin #manifestation",
    "hook": "He bought it for 30 cents then couldn't count the zeros",
    "bytes": 77521185,
-   "done": false,
+   "done": true,
    "status": {
     "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
     "youtube": "posted",
-    "instagram": "yours to post with Instagram music until 21:00 - after that it posts by itself, voice only",
     "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
    },
    "media_tag": "media3",
@@ -22390,14 +22391,16 @@
    "posting": false,
    "links": {
     "facebook": "https://facebook.com/reel/2568639096966222/",
-    "youtube": "https://youtube.com/shorts/YLlQdtFopSw"
+    "youtube": "https://youtube.com/shorts/YLlQdtFopSw",
+    "instagram": "https://www.instagram.com/reel/DgtfDrJB65s/"
    },
    "ig_hand_from": "2026-12-08T17:33:22",
    "ig_hand_due": "2026-12-08T21:00",
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's 14 Your Wish Is Your Command audios. Free.\n\nKevin Trudeau says a friend he trusted, a crypto insider, handed him a short list of coins to buy and told him not to overthink it. Kevin didn't research. He didn't wait. He just bought what he was told.\n\nA couple of months later his phone buzzed with a message. The price had moved. He opened his wallet to check.\n\nEpisode 18: Too Many Zeros To Count.\n\nThe 14 audios are Kevin's own method for using your mind to decide and act without hesitation.\n\nComment \"WISH\" and they're in your messages in seconds, free.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.\n\n#kevintrudeau #crypto #moneymindset #yourwishisyourcommand #bitcoin #manifestation",
-   "posted_at": "2026-12-08T12:33",
+   "posted_at": "2026-12-08T21:18",
    "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "ig_hand_done": true
   },
   {
    "file": "KT_BOOKCRITIC/01_MIMIC-AND-MODEL_98s.mp4",
@@ -22488,7 +22491,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22505,8 +22508,10 @@
    },
    "caption_at_post": "Kevin Trudeau says he personally knows people in their 20s and 30s sitting on hundreds of millions in cash, and it's not because they were born lucky.\n\nHe says they did two things: they applied the technique, and they cleared something most people never even think about, a counter intention. He compares it to planting a seed - the same seed, in the same soil, will die in a drought or get eaten by birds, while an identical seed with rain and sun grows almost on its own.\n\nSame effort, same technique. The only difference is what's working against it underneath the surface.\n\nWhat's working against your money that you can't see?\n\n#kevintrudeau #moneymindset #manifestation #lawofattraction #mindsetmatters #wealthmindset",
    "posted_at": "2026-12-08T20:16",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-09T02:16",
+   "tiktok_buffer_at": "2026-12-09T02:16",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_BLUEPRINTR2/02_12-5M-FROM-ZERO-IN-18-MONTHS_100s.mp4",
