@@ -22457,15 +22457,31 @@
    "caption": "Kevin Trudeau once hired 3,500 people around the world, and he tested every single one the same way.\n\nBefore anyone got the job, he told them to find a small out-of-print book and write him a page about why they were a go-getter.\n\nSome called back and said, \"I can't find the book, it's out of print.\"\n\nKevin Trudeau's answer: thank you, and have a nice day. A go-getter would have found the book.\n\nWould you have found it?\n\n#kevintrudeau #gogetter #success #careeradvice #mindset #wealth",
    "hook": "Never say I can't find it",
    "bytes": 8912656,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-09T07:50",
    "cta_keyword": "MONEY",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1498641518891890/",
+    "instagram": "https://www.instagram.com/reel/DguoFRFh_xa/",
+    "youtube": "https://youtube.com/shorts/lY_XJWwv_OQ"
+   },
+   "caption_at_post": "Kevin Trudeau once hired 3,500 people around the world, and he tested every single one the same way.\n\nBefore anyone got the job, he told them to find a small out-of-print book and write him a page about why they were a go-getter.\n\nSome called back and said, \"I can't find the book, it's out of print.\"\n\nKevin Trudeau's answer: thank you, and have a nice day. A go-getter would have found the book.\n\nWould you have found it?\n\n#kevintrudeau #gogetter #success #careeradvice #mindset #wealth",
+   "posted_at": "2026-12-09T07:57",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_BOOKCRITIC/02_HOLLYWOODS-SECRET-BOOK_57s.mp4",
