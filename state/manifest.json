@@ -22409,15 +22409,31 @@
    "caption": "Kevin Trudeau says one sentence separates winners from everyone else.\n\nHe tested it in his own seminars: ask two people why something failed. One says, \"things never work out for me.\" The other says, \"I'm going to figure out how to make this work.\"\n\nSame failure. Same day. Completely different future.\n\nKevin Trudeau calls it mimic and model: find someone who has what you want, and copy not just what they do, but how they talk about it.\n\nWhich one sounds like you right now?\n\n#kevintrudeau #mindset #success #wealthmindset #personaldevelopment #selfimprovement",
    "hook": "This is why winners never blame bad luck",
    "bytes": 16315663,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-09T08:37",
    "cta_keyword": "BRAIN",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1879594233053709/",
+    "instagram": "https://www.instagram.com/reel/Dguu8ZjB11t/",
+    "youtube": "https://youtube.com/shorts/Ois-PnZUAHw"
+   },
+   "caption_at_post": "Kevin Trudeau says one sentence separates winners from everyone else.\n\nHe tested it in his own seminars: ask two people why something failed. One says, \"things never work out for me.\" The other says, \"I'm going to figure out how to make this work.\"\n\nSame failure. Same day. Completely different future.\n\nKevin Trudeau calls it mimic and model: find someone who has what you want, and copy not just what they do, but how they talk about it.\n\nWhich one sounds like you right now?\n\n#kevintrudeau #mindset #success #wealthmindset #personaldevelopment #selfimprovement",
+   "posted_at": "2026-12-09T08:56",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_BOOKCRITIC/02_BROKE-TO-A-MOVIE-STAR_42s.mp4",
