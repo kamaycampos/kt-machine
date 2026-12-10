@@ -22717,15 +22717,31 @@
    "caption": "Kevin Trudeau says someone once asked him how to lose 25 pounds without really changing anything.\n\nHe told them straight: there's no magic wand, no wishing it away. You change your diet, you exercise, and it takes about six months.\n\nThen they asked him, \"Kevin, do you know how old I'll be in six months?\"\n\nKevin Trudeau's answer: well, if you don't do it, how old will you be in six months anyway?\n\nWhat excuse have you been using to avoid the six months either way?\n\n#kevintrudeau #mindset #motivation #financialfreedom #moneytips #wealthmindset",
    "hook": "How you'll feel in six months anyway",
    "bytes": 13589478,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-10T03:27",
    "cta_keyword": "MONEY",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1501991732995380/",
+    "instagram": "https://www.instagram.com/reel/DgwvVGsKtNU/",
+    "youtube": "https://youtube.com/shorts/faKOp5aiVLE"
+   },
+   "caption_at_post": "Kevin Trudeau says someone once asked him how to lose 25 pounds without really changing anything.\n\nHe told them straight: there's no magic wand, no wishing it away. You change your diet, you exercise, and it takes about six months.\n\nThen they asked him, \"Kevin, do you know how old I'll be in six months?\"\n\nKevin Trudeau's answer: well, if you don't do it, how old will you be in six months anyway?\n\nWhat excuse have you been using to avoid the six months either way?\n\n#kevintrudeau #mindset #motivation #financialfreedom #moneytips #wealthmindset",
+   "posted_at": "2026-12-10T03:38",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_OVERHEAD/02_THE-COUPLES-10000-A-YEAR_139s.mp4",
