@@ -22591,7 +22591,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22608,8 +22608,10 @@
    },
    "caption_at_post": "Kevin Trudeau tells the story of Aristotle Onassis, wiped out by World War One, forced out of Greece with nothing but the suit on his back.\n\nNo money. No connections in South America, where he landed flat broke.\n\nKevin Trudeau says within a year, Onassis was worth millions again. Not because the money came back to him. Because, Kevin Trudeau says, Onassis never lost his wealth mentality.\n\nIf you lost everything tomorrow, how fast could you rebuild?\n\n#kevintrudeau #wealthmindset #moneymindset #manifestation #success #mindset",
    "posted_at": "2026-12-09T20:57",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-10T02:37",
+   "tiktok_buffer_at": "2026-12-10T02:37",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_OVERHEAD/01_SIDE-HUSTLE-TO-FREEDOM_59s.mp4",
