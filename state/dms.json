@@ -481,11 +481,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-04T20:23:13.902593+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
-  {
    "at": "2026-12-04T20:43:14.956021+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
@@ -630,6 +625,12 @@
    "at": "2026-12-09T22:01:24.167479+00:00",
    "platform": "instagram",
    "error": "An unexpected error has occurred. Please retry your request later."
+  },
+  {
+   "at": "2026-12-10T06:02:17.003793+00:00",
+   "platform": "instagram",
+   "comment": "18114234434290715",
+   "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
   }
  ],
  "withheld": {
@@ -754,7 +755,7 @@
   },
   "18136849301309121": {
    "hidden": 8,
-   "counts": 8,
+   "counts": 9,
    "link": "https://www.instagram.com/reel/Dgvl_O-t_o2/",
    "posted": "2026-12-09T21:56",
    "noticed": "2026-12-10T00:51"
@@ -771,6 +772,7 @@
   "18363785929247473": 3,
   "17957905107039105": 3,
   "122116996443530817_3487728008067925": 3,
-  "122116771143530817_1813721713177787": 3
+  "122116771143530817_1813721713177787": 3,
+  "18114234434290715": 1
  }
 }
