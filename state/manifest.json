@@ -22336,7 +22336,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22353,7 +22353,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I will send you the free training on spotting the next opportunity before everyone else does.\n\nKevin Trudeau says the richest people in the world get into the next big thing before the public ever hears about it, and they keep it quiet on purpose.\n\nHe says he knew about Bitcoin when it was a single dollar, because a circle of billionaires he trusted told him to buy it and stay quiet. It trades near $80,000 today.\n\nThe institutions do the same thing with every new opportunity: get in first, then let everyone else fight over the leftovers.\n\n#kevintrudeau #money #investing #wealthmindset #financialfreedom #richmindset",
    "posted_at": "2026-12-08T07:54",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
