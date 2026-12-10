@@ -22624,7 +22624,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22641,8 +22641,10 @@
    },
    "caption_at_post": "Kevin Trudeau says everyone has a way to make extra money right now: Uber, Grubhub, DoorDash, a telephone sales job, even waiting tables at a high-end restaurant.\n\nHe says a waiter or waitress can pull $300 to $500 in tips on a Friday or Saturday night alone.\n\nKevin Trudeau's rule for that extra money: not a penny of it gets spent. First it kills your high interest credit card debt, then every dollar after that gets invested.\n\nWhere would an extra $500 a week actually go for you?\n\n#kevintrudeau #sidehustle #debtfree #moneytips #financialfreedom #wealthmindset",
    "posted_at": "2026-12-09T16:57",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-10T05:17",
+   "tiktok_buffer_at": "2026-12-10T05:17",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_OVERHEAD/01_YOUR-FAULT-NOBODY-ELSES_47s.mp4",
