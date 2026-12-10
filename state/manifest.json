@@ -22733,7 +22733,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22763,9 +22763,11 @@
    "ig_hand_due": "2026-12-09T21:00",
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's 14 Your Wish Is Your Command audios. Free.\n\nKevin Trudeau says a software engineer built an A.I. trained on his own copywriting secrets - the hypnotic language patterns he's used his whole career. The engineer told Kevin it could write ad copy as good as he could.\n\nKevin didn't believe it. So they ran a test: Kevin wrote one ad himself, the A.I. wrote a second one, and both went out to a real audience.\n\nWhat happened to the first ad - and what came back when the second one went out - is the part he tells in his own words.\n\nEpisode 19: The $200K Hour.\n\nThe 14 audios are Kevin teaching how to use your mind to get what you want in life, free with the ebook.\n\nMost people will scroll past this. A few will comment \"WISH\" and find out what a focused mind is worth.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.\n\n#kevintrudeau #yourwishisyourcommand #manifestation #copywriting #moneymindset #sidehustle",
    "posted_at": "2026-12-09T21:57",
-   "tiktok_retry": true,
    "tiktok_resend": true,
-   "ig_hand_done": true
+   "ig_hand_done": true,
+   "tt_copy": "2026-12-10T03:18",
+   "tiktok_buffer_at": "2026-12-10T03:18",
+   "tiktok_tries": 1
   }
  ]
 }
