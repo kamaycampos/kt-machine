@@ -418,6 +418,15 @@
    "sent_at": "2026-12-09T23:18:47.086993+00:00",
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY1MDUxMDYzODQ3MjI3MDozMzE0NjE4NTc0ODk0OTg5MjIwNTU3NDkwNjg5ODgwODgzMgZDZD",
    "public_reply": "ok"
+  },
+  "18088431845710540": {
+   "platform": "instagram",
+   "post": "18136849301309121",
+   "keyword": "MONEY",
+   "comment_at": "2026-12-10T03:25:31+0000",
+   "sent_at": "2026-12-10T03:25:33.247090+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg2OTA1MTI2OTE4NzMwMzozMzE0NjQ1ODg3MDk3NzEyNTUxNTc1MTk5OTE1MDIyNzQ1NgZDZD",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -467,7 +476,8 @@
   "18153198079563441": "2026-12-09T23:18:47.086993+00:00",
   "18029937524871672": "2026-12-10T00:20:26.676880+00:00",
   "18132711119477620": "2026-12-10T01:43:58.452528+00:00",
-  "18174170188481439": "2026-12-10T03:03:04.505905+00:00"
+  "18174170188481439": "2026-12-10T03:03:04.505905+00:00",
+  "18088431845710540": "2026-12-10T03:25:33.247090+00:00"
  },
  "errors": [
   {
@@ -743,8 +753,8 @@
    "noticed": "2026-12-09T20:54"
   },
   "18136849301309121": {
-   "hidden": 4,
-   "counts": 6,
+   "hidden": 6,
+   "counts": 7,
    "link": "https://www.instagram.com/reel/Dgvl_O-t_o2/",
    "posted": "2026-12-09T21:56",
    "noticed": "2026-12-10T00:51"
