@@ -22576,7 +22576,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "processing via Buffer - not confirmed live after 4 min (Buffer post 6b1a5fe0c0e3979f17d3ceae)"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22593,8 +22593,10 @@
    },
    "caption_at_post": "Kevin Trudeau says he can point to someone specific, numbers confirmed by the man's own CPA.\n\nIn 18 months, starting from almost zero in his accounts, he deposited over $12.5 million.\n\nKevin Trudeau says it wasn't luck. The man cleared his energetic blocks and used the exact techniques Kevin teaches, then the deposits started showing up on his own bank statements.\n\nWould you like that to be you?\n\n#kevintrudeau #moneymindset #wealthmindset #millionairemindset #successhabits #richhabits",
    "posted_at": "2026-12-10T01:17",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-10T08:20",
+   "tiktok_at": "2026-12-10T08:20",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MAGNETISM/02_HOW-HE-TURNED-BROKE-INTO-MILLIONS_50s.mp4",
