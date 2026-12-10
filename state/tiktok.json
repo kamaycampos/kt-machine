@@ -1,16 +1,16 @@
 {
- "at": "2026-12-10T03:36",
+ "at": "2026-12-10T04:55",
  "account": "what_do_you_wan7t",
  "profile": {
+  "likes_count": 13062,
+  "video_count": 181,
   "follower_count": 574,
-  "following_count": 2,
-  "likes_count": 13049,
-  "video_count": 181
+  "following_count": 2
  },
  "videos": {
   "KT_EPISODE/19_THE-200K-HOUR_83s.mp4": {
    "id": "7717509013558021389",
-   "view_count": 40,
+   "view_count": 44,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -20,7 +20,7 @@
   },
   "KT_MAGNETISM/02_HOW-HE-TURNED-BROKE-INTO-MILLIONS_50s.mp4": {
    "id": "7717498415751367949",
-   "view_count": 56,
+   "view_count": 59,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 0,
@@ -30,7 +30,7 @@
   },
   "KT_BOOKCRITIC/01_MIMIC-AND-MODEL_98s.mp4": {
    "id": "7717328197838195982",
-   "view_count": 244,
+   "view_count": 247,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +40,7 @@
   },
   "KT_BOOKCRITIC/02_HAVE-A-NICE-DAY_59s.mp4": {
    "id": "7717209475278540046",
-   "view_count": 168,
+   "view_count": 170,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -340,7 +340,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 381,
+   "view_count": 382,
    "like_count": 22,
    "comment_count": 5,
    "share_count": 0,
@@ -720,7 +720,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4217,
+   "view_count": 4219,
    "like_count": 363,
    "comment_count": 7,
    "share_count": 28,
@@ -850,8 +850,8 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 6363,
-   "like_count": 476,
+   "view_count": 6368,
+   "like_count": 477,
    "comment_count": 15,
    "share_count": 77,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708240192460606751?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -860,7 +860,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14004,
+   "view_count": 14010,
    "like_count": 1533,
    "comment_count": 25,
    "share_count": 76,
@@ -870,7 +870,7 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 64348,
+   "view_count": 64362,
    "like_count": 2770,
    "comment_count": 89,
    "share_count": 275,
@@ -890,7 +890,7 @@
   },
   "KT_FORGER2/01_SAME-RECESSION-ONE-BANKRUPT-ONE-RICH_127s.mp4": {
    "id": "7707989412906306846",
-   "view_count": 5395,
+   "view_count": 5396,
    "like_count": 296,
    "comment_count": 6,
    "share_count": 164,
@@ -900,7 +900,7 @@
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 12994,
+   "view_count": 13001,
    "like_count": 218,
    "comment_count": 2,
    "share_count": 13,
@@ -1090,7 +1090,7 @@
   },
   "KT_MAGNET/02_PRISON-TO-HUNDREDS-OF-MILLIONS_48s.mp4": {
    "id": "7705945288145423646",
-   "view_count": 718,
+   "view_count": 719,
    "like_count": 29,
    "comment_count": 3,
    "share_count": 2,
