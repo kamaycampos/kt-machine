@@ -22585,15 +22585,31 @@
    "caption": "Kevin Trudeau tells the story of Aristotle Onassis, wiped out by World War One, forced out of Greece with nothing but the suit on his back.\n\nNo money. No connections in South America, where he landed flat broke.\n\nKevin Trudeau says within a year, Onassis was worth millions again. Not because the money came back to him. Because, Kevin Trudeau says, Onassis never lost his wealth mentality.\n\nIf you lost everything tomorrow, how fast could you rebuild?\n\n#kevintrudeau #wealthmindset #moneymindset #manifestation #success #mindset",
    "hook": "How he turned broke into millions in a year",
    "bytes": 10190519,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-09T20:40",
    "cta_keyword": "BRAIN",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1970164983952970/",
+    "instagram": "https://www.instagram.com/reel/DgwBdN8BY_M/",
+    "youtube": "https://youtube.com/shorts/HiKmrAZKD9A"
+   },
+   "caption_at_post": "Kevin Trudeau tells the story of Aristotle Onassis, wiped out by World War One, forced out of Greece with nothing but the suit on his back.\n\nNo money. No connections in South America, where he landed flat broke.\n\nKevin Trudeau says within a year, Onassis was worth millions again. Not because the money came back to him. Because, Kevin Trudeau says, Onassis never lost his wealth mentality.\n\nIf you lost everything tomorrow, how fast could you rebuild?\n\n#kevintrudeau #wealthmindset #moneymindset #manifestation #success #mindset",
+   "posted_at": "2026-12-09T20:57",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_OVERHEAD/01_SIDE-HUSTLE-TO-FREEDOM_59s.mp4",
