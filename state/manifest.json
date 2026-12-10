@@ -22764,15 +22764,31 @@
    "caption": "Kevin Trudeau says a couple once told him they couldn't reduce their overhead no matter what they tried.\n\nHe went to their house as a friend, not a financial planner, and started cutting: a gym membership they hadn't used in two years, car insurance, their phone plan. Then he looked at their four-bedroom house and told them to sell it.\n\nKevin Trudeau says they sold the house, invested the money, and three years later told him they were earning $10,000 a year on investments they don't have to touch.\n\nWhat's sitting in your house that could be working for you instead?\n\n#kevintrudeau #financialfreedom #moneytips #investing #wealthmindset #debtfree",
    "hook": "Do this and earn $10,000 doing nothing",
    "bytes": 29331174,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-10T09:38",
    "cta_keyword": "BRAIN",
    "cta_variant": 7,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1706220947866472/",
+    "instagram": "https://www.instagram.com/reel/Dgxa2cbvvfK/",
+    "youtube": "https://youtube.com/shorts/UkN_HjjPUZg"
+   },
+   "caption_at_post": "Kevin Trudeau says a couple once told him they couldn't reduce their overhead no matter what they tried.\n\nHe went to their house as a friend, not a financial planner, and started cutting: a gym membership they hadn't used in two years, car insurance, their phone plan. Then he looked at their four-bedroom house and told them to sell it.\n\nKevin Trudeau says they sold the house, invested the money, and three years later told him they were earning $10,000 a year on investments they don't have to touch.\n\nWhat's sitting in your house that could be working for you instead?\n\n#kevintrudeau #financialfreedom #moneytips #investing #wealthmindset #debtfree",
+   "posted_at": "2026-12-10T09:59",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_EPISODE/19_THE-200K-HOUR_83s.mp4",
