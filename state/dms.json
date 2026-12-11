@@ -520,11 +520,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-04T20:43:14.956021+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
-  {
    "at": "2026-12-04T21:03:13.944759+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
@@ -670,6 +665,11 @@
    "platform": "instagram",
    "comment": "18041604482851652",
    "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
+  },
+  {
+   "at": "2026-12-11T02:46:51.335394+00:00",
+   "platform": "instagram",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
   }
  ],
  "withheld": {
