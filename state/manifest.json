@@ -22847,15 +22847,32 @@
    "caption": "Kevin Trudeau tells the classic story behind one IQ test question: a building sits at sea level, you're handed a barometer, and you have to figure out the building's height.\n\nThe expected answer uses a pressure formula. Kevin's answer: tie a string to the barometer, lower it to the ground, then measure the string. Or just hand the barometer to the building's engineer and ask him the height outright.\n\nBoth answers are correct, Kevin says, and neither one needed the formula.\n\nReal intelligence isn't knowing the one right method. It's figuring out how to get the result.\n\nWhat's the shortcut you've been ignoring because it felt like cheating?\n\n#kevintrudeau #mindset #intelligence #problemsolving #success #motivation",
    "hook": "The secret to answering any question the smart way",
    "bytes": 14557637,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-11T08:32",
    "cta_keyword": "BRAIN",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1129553303415354/",
+    "instagram": "https://www.instagram.com/reel/Dgz2tRFNMjU/",
+    "youtube": "https://youtube.com/shorts/eEl9VFgZdzs",
+    "tiktok": "https://tiktok.com/@what_do_you_wan7t/video/7718040887489547533"
+   },
+   "caption_at_post": "Kevin Trudeau tells the classic story behind one IQ test question: a building sits at sea level, you're handed a barometer, and you have to figure out the building's height.\n\nThe expected answer uses a pressure formula. Kevin's answer: tie a string to the barometer, lower it to the ground, then measure the string. Or just hand the barometer to the building's engineer and ask him the height outright.\n\nBoth answers are correct, Kevin says, and neither one needed the formula.\n\nReal intelligence isn't knowing the one right method. It's figuring out how to get the result.\n\nWhat's the shortcut you've been ignoring because it felt like cheating?\n\n#kevintrudeau #mindset #intelligence #problemsolving #success #motivation",
+   "posted_at": "2026-12-11T08:43",
+   "tt_copy": "2026-12-11T13:43",
+   "tiktok_buffer_at": "2026-12-11T13:43"
   },
   {
    "file": "KT_SCHOOLED/01_HARVARD-PROFESSOR-NEVER-RAN-A-BUSINESS_123s.mp4",
@@ -22882,7 +22899,7 @@
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-11T08:36",
+   "scheduled_at": "2026-12-11T09:22",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
    "cta_kind": "offer"
@@ -22986,7 +23003,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-11T19:57",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SOLDIT/01_150-MILLION-SOLD-ON-PASSION-ALONE_77s.mp4",
@@ -22997,7 +23018,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-12T16:41",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
