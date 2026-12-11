@@ -1,0 +1,27 @@
+{
+ "source": "v6bge5y.mp4",
+ "brand": "KT_MOVEDFIRST",
+ "test": false,
+ "note": "11 Dec 2026 - 'The Missing Ingredient For Becoming Rich | Ep. 84' (Rumble v6bge5y). Weekly agent, fourth pass. Almost the entire 57-minute episode is a direct sales pitch for Kevin's paid 'money processes' seminar (in-person, NDA, thousands of dollars) - skipped per PLANNING.md 'sales pitches for paid programs or processes'. The one other clean non-pitch arc (Aristotle Onassis, 900-930s) repeats a story already cut and planned from a different source (ep_vye758bc70.json HOW-HE-TURNED-BROKE-INTO-MILLIONS), so it was skipped per 'don't repeat a topic'. Only the Bill Gates/Larry King arc stood on its own, clean of the pitch, with no reused minutes against ep_v6bge5y.json/_p2/_p3.",
+ "clips": [
+  {
+   "slug": "BILL-GATES-TOLD-LARRY-KING-HIS-REAL-SECRET",
+   "in": 3115.0,
+   "out": 3261.0,
+   "start_words": "I remember when Bill",
+   "end_words": "Take massive and immediate action",
+   "hook": ["This is why you", "should act immediately"],
+   "trial_hooks": [
+    ["Bill Gates gave Larry", "King exactly 3 reasons"],
+    ["Luck isn't why Bill", "Gates got rich"],
+    ["Same opportunity. Only one", "person actually moved on it"],
+    ["Why you keep missing", "opportunities everyone else sees"],
+    ["Bill Gates beat everyone", "by moving first, not smarter"],
+    ["Kevin Trudeau says Bill", "Gates revealed his real secret"],
+    ["The richest man alive", "said luck wasn't it"]
+   ],
+   "caption": "Kevin Trudeau says he watched Bill Gates tell Larry King, on live television, the real reason he got rich - and it wasn't luck.\n\nGates gave three things: being in the right place at the right time, seeing potential in computers before almost anyone else did, and taking massive, immediate action while everyone else was still talking about it.\n\nKevin's point: plenty of people were in that same room, saw the same potential. Only one of them actually moved.\n\nWhat opportunity have you been talking about instead of starting?\n\n#kevintrudeau #success #billgates #wealthmindset #mindset #motivation",
+   "send": "Someone who's been 'thinking about' the same business idea for months sends this to themselves: the sting of realizing moving first matters more than being the smartest person in the room."
+  }
+ ]
+}
