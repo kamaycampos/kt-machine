@@ -22740,7 +22740,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22757,8 +22757,10 @@
    },
    "caption_at_post": "Kevin Trudeau says someone once asked him how to lose 25 pounds without really changing anything.\n\nHe told them straight: there's no magic wand, no wishing it away. You change your diet, you exercise, and it takes about six months.\n\nThen they asked him, \"Kevin, do you know how old I'll be in six months?\"\n\nKevin Trudeau's answer: well, if you don't do it, how old will you be in six months anyway?\n\nWhat excuse have you been using to avoid the six months either way?\n\n#kevintrudeau #mindset #motivation #financialfreedom #moneytips #wealthmindset",
    "posted_at": "2026-12-10T03:38",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-11T03:39",
+   "tiktok_buffer_at": "2026-12-11T03:39",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_OVERHEAD/02_THE-COUPLES-10000-A-YEAR_139s.mp4",
