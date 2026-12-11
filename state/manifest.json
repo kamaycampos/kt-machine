@@ -22947,7 +22947,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22964,8 +22964,10 @@
    },
    "caption_at_post": "Kevin Trudeau says the smartest people he knows are often the broke ones, stuck in what he calls paralysis by analysis - so busy weighing every \"what if\" that they never move.\n\nHis proof: Walt Disney bought the land for Disney World with no finished blueprint, no funding plan, and no idea yet how it would turn a profit. He just knew enough to take the next step.\n\nThe people who make real money, Kevin says, don't need the whole picture. They need enough to start.\n\nWhat decision have you been \"doing more research\" on instead of just making?\n\n#kevintrudeau #wealthmindset #mindset #success #businesslessons #motivation",
    "posted_at": "2026-12-11T10:42",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-11T16:20",
+   "tiktok_buffer_at": "2026-12-11T16:20",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_SELFSOLVED/01_SOME-TASKS-FINISH-THEMSELVES_28s.mp4",
