@@ -16942,6 +16942,42 @@
     "This is why $1",
     "beats $100"
    ]
+  },
+  "ep_v7jmu7m/A-YEAR-OF-RESEARCH-COST-HIM-10X": {
+   "plan": "ep_v7jmu7m",
+   "source": "v7jmu7m.mp4",
+   "brand": "KT_SCHOOLED",
+   "tries": 1,
+   "why": [
+    "FAIL 01_A-YEAR-OF-RESEARCH-COST-HIM-10X_72s.mp4: ends off the planned words: plan ends '10 times more anyway', clip ends 'to cost you 10 times more'"
+   ],
+   "slug": "A-YEAR-OF-RESEARCH-COST-HIM-10X",
+   "in": 727.28,
+   "out": 800.08,
+   "start_words": "I said Look you're",
+   "end_words": "10 times more anyway",
+   "hook": [
+    "Never research a deal",
+    "until it costs you more"
+   ]
+  },
+  "ep_v7jmu7m/TESLA-WAS-JUST-EDISONS-CLERK": {
+   "plan": "ep_v7jmu7m",
+   "source": "v7jmu7m.mp4",
+   "brand": "KT_SCHOOLED",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_TESLA-WAS-JUST-EDISONS-CLERK_60s.mp4` - word repeated: \"\"I I\""
+   ],
+   "slug": "TESLA-WAS-JUST-EDISONS-CLERK",
+   "in": 864.64,
+   "out": 931.04,
+   "start_words": "Nikola Tesla. Do you",
+   "end_words": "Success leaves clues",
+   "hook": [
+    "Never skip the apprentice",
+    "step on your way up"
+   ]
   }
  },
  "attempts": {
