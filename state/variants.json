@@ -8563,7 +8563,8 @@
     "media_tag": "media3"
    }
   ],
-  "posted": null
+  "posted": "2026-12-11T12:57",
+  "expired": "clip posted over 72 h before its trial could run"
  },
  "KT_BOOKCRITIC__MIMIC-AND-MODEL": {
   "clip": "KT_BOOKCRITIC/01_MIMIC-AND-MODEL_98s.mp4",
