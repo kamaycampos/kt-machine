@@ -1,0 +1,47 @@
+{
+ "source": "v7jmu7m.mp4",
+ "brand": "KT_MENTORED",
+ "test": false,
+ "note": "11 Dec 2026 - 'Why Smart People Stay Broke' (Rumble v7jmu7m). NEWEST UPLOAD UNDER-CUT, second pass: 3 new arcs from unused minutes, none touching the stretches already cut in ep_v7jmu7m.json or re-cut in ep_v7jmu7m_r2.json (Harvard 16-146, Mensa 254-378, Barometer 371-437, Disney 600-707, A-YEAR 727-801, Tesla 865-931 [not re-cut, left alone], Rich-people 971-1066). The partner-program sales pitches (480-543s and 1050-1110s) are skipped entirely - paid-program pitch, per PLANNING.md. SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK is the college/trades arc (150-245s unused); MONEY-ISNT-ONE-INGREDIENT is the chocolate-cake/puzzle arc (429-487s, starts just after the already-used Barometer clip, ~3s border overlap); ANALYSIS-CAUSES-PARALYSIS is the confidence-vs-overthinking arc sitting between A-YEAR-OF-RESEARCH and Tesla (805-856s), a different lesson (decisiveness/confidence) from both neighbors.",
+ "clips": [
+  {
+   "slug": "SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK",
+   "in": 186.0,
+   "out": 228.0,
+   "start_words": "Education teaches you how",
+   "end_words": "or the medical boards",
+   "hook": ["This is why school", "teaches you what to think"],
+   "trial_hooks": [
+    ["Zero college debt,", "his own carpenter business"],
+    ["School sells you", "a degree you don't need"],
+    ["Skipped college. Built", "his own business instead"],
+    ["Why your degree wastes", "years you can't get back"],
+    ["The welder never", "needed a college degree"],
+    ["Kevin Trudeau says school", "teaches you what to think"],
+    ["College only teaches", "you what they want"]
+   ],
+   "caption": "Kevin Trudeau says real education and schooling are not the same thing. Schooling teaches you WHAT to think. Education teaches you HOW to think - to figure things out for yourself.\n\nThat's why he asks: if you already know you want to be a carpenter, a welder, or open your own landscaping company, why spend years and tuition on a college degree you'll never use?\n\nThe one exception, Kevin says, is a licensed profession - a doctor or a lawyer still needs that specific schooling to pass the boards.\n\nWhat path did you take just because everyone said you had to?\n\n#kevintrudeau #education #wealthmindset #careeradvice #mindset #success",
+   "send": "A parent sends this to their kid picking a trade school over a four-year degree: relief that skipping college isn't failure, anger at being told otherwise."
+  },
+  {
+   "slug": "MONEY-ISNT-ONE-INGREDIENT",
+   "in": 434.0,
+   "out": 486.3,
+   "start_words": "Remember success is not",
+   "end_words": "still a Mona Lisa",
+   "hook": ["The secret to money", "isn't one ingredient"],
+   "caption": "Kevin Trudeau says people hunting for the one trick that makes money are asking the wrong question. Pull one ingredient out of a chocolate cake recipe and you don't get a cake - you get nothing.\n\nSuccess, he says, works the same way: it's never one isolated thing. It's a puzzle made of many pieces.\n\nHere's the part people miss - you don't need every piece in place to still make money. Missing a few pieces, you can still see it's a Mona Lisa.\n\nWhich piece have you been treating like the only one that matters?\n\n#kevintrudeau #wealthmindset #success #mindset #moneytips #entrepreneur",
+   "send": "Someone chasing one magic money trick sends this to a friend doing the same: relief that missing pieces doesn't mean starting over."
+  },
+  {
+   "slug": "ANALYSIS-CAUSES-PARALYSIS",
+   "in": 805.3,
+   "out": 855.8,
+   "start_words": "Analysis causes paralysis",
+   "end_words": "weak and afraid and insecure",
+   "hook": ["Stop letting analysis", "cause your paralysis"],
+   "caption": "Kevin Trudeau says analysis causes paralysis - and it's one of two things quietly keeping smart people broke.\n\nOne side thinks they already know it all. The other side won't start until they know everything, spending months on \"due diligence\" instead of making the call.\n\nKevin's take: it's better to be arrogant and confident and just go, than to sit there weak, afraid, and insecure while the opportunity passes you by.\n\nWhich side of that line are you standing on right now?\n\n#kevintrudeau #mindset #wealthmindset #success #motivation #decisionmaking",
+   "send": "Someone stuck 'researching' a decision for months sends this to themselves: the anxious nudge that overthinking has already cost them money."
+  }
+ ]
+}

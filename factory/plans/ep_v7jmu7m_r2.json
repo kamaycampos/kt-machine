@@ -1,0 +1,19 @@
+{
+ "source": "v7jmu7m.mp4",
+ "brand": "KT_SCHOOLEDR2",
+ "test": false,
+ "note": "11 Dec 2026 - second chance (PLANNING.md step 2c), re-cut of ep_v7jmu7m/A-YEAR-OF-RESEARCH-COST-HIM-10X. WHY was 'ends off the planned words: plan ends \"10 times more anyway\", clip ends \"to cost you 10 times more\"' - the render's word search stopped one word short of the sentence's actual end. Same cut, same hook, same caption; only `out` moves ~1.3s later (to 801.4, before the next unused stretch begins) so the search window reaches the full word \"anyway.\" TESLA-WAS-JUST-EDISONS-CLERK (WHY: word repeated \"I I\") is NOT re-cut here: the repeat sits in the 'I work for Stephen Jobs... I work for this guy... I work for that guy' aside (898-903s), which is between the Tesla/Edison setup (864-887s, where the hook's subject is said) and the 'Success leaves clues' payoff (924-931s). No 40s+ span starting on Tesla can both reach the payoff and skip that aside, and no span that skips Tesla still pays the hook. Skipped per PLANNING.md step 2c ('skip the clip' when the damage sits in the middle of the teaching).",
+ "clips": [
+  {
+   "slug": "A-YEAR-OF-RESEARCH-COST-HIM-10X",
+   "in": 727.28,
+   "out": 801.4,
+   "retry_of": "ep_v7jmu7m/A-YEAR-OF-RESEARCH-COST-HIM-10X",
+   "start_words": "I said Look you're",
+   "end_words": "10 times more anyway",
+   "hook": ["Never confuse smart", "with decisive"],
+   "caption": "Kevin Trudeau says he once brought a business deal to a man with every credential money can buy - Harvard, Columbia, a high IQ, the works.\n\nThe guy asked for the numbers. Then more due diligence on the industry. Then the product range. Months turned into a year, and Kevin finally told him he was out.\n\nThe man asked what happened. Kevin's answer: the deal had completely changed, and now it would cost him ten times more to get in.\n\nAnalysis causes paralysis, Kevin says - and it has a price tag.\n\nWhat has \"more research\" already cost you?\n\n#kevintrudeau #businesslessons #wealthmindset #mindset #success #entrepreneur",
+   "send": "A business partner who always needs 'one more report' gets this sent to them: the specific anger of watching a deal get ten times more expensive while someone stalled."
+  }
+ ]
+}
