@@ -1,0 +1,35 @@
+# THE CLOUD WATCHDOG (11 Dec 2026): the alarm that works with the Mac off and the Claude limit used up.
+# Every 2 h it checks both brands (queue, planner, posting, DM bot, Buffer, failed jobs) and on red opens
+# one "Alarm:" issue that @-mentions Kamay -> GitHub email + phone push. 0 Claude tokens.
+# Run by hand with test=true to send one test alarm (opened + closed at once).
+name: watchdog
+on:
+  schedule:
+    - cron: "41 */2 * * *"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "send one test alarm"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  issues: write
+  actions: read
+concurrency:
+  group: watchdog
+  cancel-in-progress: false
+jobs:
+  watch:
+    if: github.repository == 'kamaycampos/kt-machine'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: watchdog
+      - name: check and alarm
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 watchdog/cloud_watch.py ${{ inputs.test && '--test' || '' }}

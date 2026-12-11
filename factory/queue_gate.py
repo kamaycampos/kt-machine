@@ -2,7 +2,7 @@
 
 8-11 Dec the cloud planners used up the account's weekly Claude limit and planning stopped for
 everyone. A run on a full queue reads PLANNING.md and transcripts for ~170 turns and plans 2 clips.
-Now: queue (built, not posted) + clips in plans not built yet >= 30 -> "SKIP", the run ends at once.
+Now: queue (built, not posted) + clips in plans not built yet >= FULL (42) -> "SKIP", the run ends at once.
 KT's daily movie clip is kept: full queue but under 3 movie clips in stock -> "MOVIE ONLY".
 
     python factory/queue_gate.py      # prints one line starting SKIP, MOVIE ONLY or PLAN
@@ -10,7 +10,7 @@ KT's daily movie clip is kept: full queue but under 3 movie clips in stock -> "M
 import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-FULL = 30
+FULL = 42   # 11 Dec: 30 -> 42 = ~7-8 days at 5-6 posts a day, the longest a used-up weekly Claude limit can stop the planner
 AR = lambda f: str(f).startswith(("AR_", "ar_")) or os.path.basename(str(f)).startswith(("AR_", "ar_"))
 man = json.load(open(os.path.join(ROOT, "state", "manifest.json")))["clips"]
 queue = [c for c in man if not c.get("done") and not c.get("posted_at") and not AR(c["file"])]
