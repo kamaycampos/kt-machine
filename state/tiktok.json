@@ -1,13 +1,23 @@
 {
- "at": "2026-12-11T15:44",
+ "at": "2026-12-11T20:38",
  "account": "what_do_you_wan7t",
  "profile": {
-  "follower_count": 592,
+  "follower_count": 593,
   "following_count": 2,
-  "likes_count": 13299,
-  "video_count": 188
+  "likes_count": 13328,
+  "video_count": 189
  },
  "videos": {
+  "KT_SCHOOLED/02_WALT-DISNEY-HAD-NO-BLUEPRINT_103s.mp4": {
+   "id": "7718081588520668429",
+   "view_count": 48,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7718081588520668429?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 102,
+   "posted": "2026-12-11T16:18"
+  },
   "KT_SCHOOLED/01_RICH-PEOPLE-DONT-NEED-TO-KNOW-IT-ALL_89s.mp4": {
    "id": "7718056269793299726",
    "view_count": 39,
@@ -20,8 +30,8 @@
   },
   "KT_SCHOOLED/01_BAROMETER-RIDDLE-TWO-RIGHT-ANSWERS_60s.mp4": {
    "id": "7717875019552017678",
-   "view_count": 311,
-   "like_count": 22,
+   "view_count": 323,
+   "like_count": 24,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7717875019552017678?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +40,7 @@
   },
   "KT_OVERHEAD/02_SIX-MONTHS-FROM-NOW-ANYWAY_52s.mp4": {
    "id": "7717885484097228045",
-   "view_count": 67,
+   "view_count": 68,
    "like_count": 3,
    "comment_count": 0,
    "share_count": 0,
@@ -390,7 +400,7 @@
   },
   "KT_RELEASEPT/01_A-TECHNIQUE-ERASES-YOUR-WORST-FEELINGS_132s.mp4": {
    "id": "7714540617786854669",
-   "view_count": 293,
+   "view_count": 294,
    "like_count": 30,
    "comment_count": 2,
    "share_count": 6,
@@ -400,7 +410,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 402,
+   "view_count": 404,
    "like_count": 22,
    "comment_count": 5,
    "share_count": 0,
@@ -760,7 +770,7 @@
   },
   "KT_RUNWAY/01_THE-90-SECOND-SALES-SECRET_82s.mp4": {
    "id": "7709695897768152351",
-   "view_count": 392,
+   "view_count": 393,
    "like_count": 24,
    "comment_count": 2,
    "share_count": 4,
@@ -780,8 +790,8 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4293,
-   "like_count": 371,
+   "view_count": 4303,
+   "like_count": 372,
    "comment_count": 7,
    "share_count": 28,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7709620031541316894?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -800,7 +810,7 @@
   },
   "KT_VORTEXO/01_WHY-YOUR-SUCCESS-COACH-IS-BROKE_34s.mp4": {
    "id": "7709537462585953549",
-   "view_count": 314,
+   "view_count": 315,
    "like_count": 22,
    "comment_count": 2,
    "share_count": 0,
@@ -910,7 +920,7 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 6437,
+   "view_count": 6444,
    "like_count": 481,
    "comment_count": 15,
    "share_count": 78,
@@ -920,8 +930,8 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14113,
-   "like_count": 1548,
+   "view_count": 14129,
+   "like_count": 1552,
    "comment_count": 27,
    "share_count": 76,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708198574059736351?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -930,8 +940,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 64633,
-   "like_count": 2786,
+   "view_count": 64683,
+   "like_count": 2790,
    "comment_count": 89,
    "share_count": 275,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -960,7 +970,7 @@
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 13115,
+   "view_count": 13126,
    "like_count": 221,
    "comment_count": 2,
    "share_count": 13,
@@ -1310,8 +1320,8 @@
   },
   "KT_ADVERSITYR2R2/01_THE-BOOK-THAT-SOLD-50-MILLION-COPIES_62s.mp4": {
    "id": "7703549510210850079",
-   "view_count": 3839,
-   "like_count": 337,
+   "view_count": 3849,
+   "like_count": 338,
    "comment_count": 4,
    "share_count": 62,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7703549510210850079?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
