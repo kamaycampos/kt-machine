@@ -1,0 +1,27 @@
+{
+ "source": "v6sr8uf.mp4",
+ "brand": "KT_SELFSOLVED",
+ "test": false,
+ "note": "11 Dec 2026 - 'How I Manage My Time (And Get 10x More Done)' (Rumble v6sr8uf). Weekly agent, second pass. Most of the unused footage (0-270s Ivy Lee/Charles Schwab setup) leads into the already-cut A-250000-CHECK-FOR-ONE-LIST clip, and the 2010-2032s stretch repeats the cursive/neural-pathway lesson already cut in TYPING-9-PATHWAYS-CURSIVE-HUNDREDS, so both were skipped per 'skip a moment that repeats the lesson of a clip already cut'. One clean, unused arc stood on its own just after that repeat, with no overlap against any existing clip from this source.",
+ "clips": [
+  {
+   "slug": "SOME-TASKS-FINISH-THEMSELVES",
+   "in": 2032.08,
+   "out": 2075.0,
+   "start_words": "I can't tell you",
+   "end_words": "That's going to occur",
+   "hook": ["This is why", "your ignored tasks disappear"],
+   "trial_hooks": [
+    ["He's moved the same", "task four times and won"],
+    ["Forcing every task is", "the real productivity killer"],
+    ["Stopped trying. It", "got done anyway"],
+    ["Why forcing your whole", "list is keeping you stuck"],
+    ["Kevin Trudeau's B-list items", "finish themselves somehow"],
+    ["Kevin Trudeau says some", "tasks finish without you"],
+    ["A task you never", "finish can just disappear"]
+   ],
+   "caption": "Kevin Trudeau says once he puts something on his to-do list, he doesn't force it. If it's not urgent, he moves it to tomorrow's list. And tomorrow. And the day after.\n\nHere's the part he says nobody expects: some of those bumped tasks just resolve themselves. Someone else handles it. The need disappears. He crosses it off having done nothing at all.\n\nHis take: that's not an accident, that's the system working. Not every task needs your force - some just need time.\n\nWhat's been sitting on your list that might not even need you anymore?\n\n#kevintrudeau #productivity #mindset #success #timemanagement #motivation",
+   "send": "Someone drowning in an unfinished to-do list sends this to a friend doing the same: relief at permission to stop forcing every single task."
+  }
+ ]
+}
