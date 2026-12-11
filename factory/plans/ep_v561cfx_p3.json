@@ -1,0 +1,18 @@
+{
+ "source": "v561cfx.mp4",
+ "brand": "KT_SOLDIT",
+ "test": false,
+ "note": "11 Dec 2026 - 'Marketing Secrets That Will Make You Millions' (Rumble v561cfx, Ep. 28). Second pass (2 prior passes already cut WHY-COPYING-HIM-STILL-FAILED at 461-567s and another arc). This one new arc sits right before that clip: the list of infomercial results Kevin states himself (his own $150M mega memory sales, the $100M mixer demo, Carlton Sheets' $50M real estate, Tony Robbins' Personal Power) as proof that authentic passion - not the script - is what actually sold. Ends right where WHY-COPYING-HIM-STILL-FAILED's own stretch begins (461s), zero overlap. Most of the rest of this 50-minute episode is either the Danny Bonaduce infomercial replay (already partly used by 67-YEARS-OLD-YOU-CAN-TOO) or paid-program pitches (money processes, seminars, the energetic-blocks sell) - skipped per PLANNING.md's rule against sales pitches for paid programs.",
+ "clips": [
+  {
+   "slug": "150-MILLION-SOLD-ON-PASSION-ALONE",
+   "in": 359.5,
+   "out": 437.4,
+   "start_words": "When I went on",
+   "end_words": "did extremely well",
+   "hook": ["The secret to $150 million", "was just passion"],
+   "caption": "Kevin Trudeau says the biggest infomercials of the 90s didn't win because of a clever script - they won because the person on camera actually believed in the product.\n\nHis own mega memory infomercial sold $150 million. A home shopping mixer demo sold $100 million. Carlton Sheets made $50 million buying real estate before he ever taught a course on it.\n\nEvery one of them had already gotten the result, and the passion was real - not performed.\n\nOther companies tried to copy the exact words and failed, because you can't fake the one thing that actually sold it.\n\nWhat are you trying to sell that you don't fully believe in yet?\n\n#kevintrudeau #marketing #businesslessons #success #entrepreneur #wealthmindset",
+   "send": "A new business owner forcing a sales script sends this to themselves: the uncomfortable realization that the copy was never the actual problem."
+  }
+ ]
+}
