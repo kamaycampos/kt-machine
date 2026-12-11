@@ -17014,6 +17014,24 @@
     "Never give away everything",
     "before you know its worth"
    ]
+  },
+  "ep_v7jmu7m_r2/A-YEAR-OF-RESEARCH-COST-HIM-10X": {
+   "plan": "ep_v7jmu7m_r2",
+   "source": "v7jmu7m.mp4",
+   "brand": "KT_SCHOOLEDR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_A-YEAR-OF-RESEARCH-COST-HIM-10X_72s.mp4: ends off the planned words: plan ends '10 times more anyway', clip ends 'to cost you 10 times more'"
+   ],
+   "slug": "A-YEAR-OF-RESEARCH-COST-HIM-10X",
+   "in": 727.28,
+   "out": 801.4,
+   "start_words": "I said Look you're",
+   "end_words": "10 times more anyway",
+   "hook": [
+    "Never confuse smart",
+    "with decisive"
+   ]
   }
  },
  "attempts": {
@@ -17140,6 +17158,7 @@
   "ep_v5dm94d_p2_r2": 2,
   "ep_v6bge5y_p4": 2,
   "ep_v6y4es4_p3": 2,
-  "ep_v7jmu7m_r2": 1
+  "ep_v7jmu7m_r2": 2,
+  "ep_vyc71a87b2_p2": 1
  }
 }
