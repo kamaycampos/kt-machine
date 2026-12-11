@@ -9618,5 +9618,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_SELFSOLVED__SOME-TASKS-FINISH-THEMSELVES": {
+  "clip": "KT_SELFSOLVED/01_SOME-TASKS-FINISH-THEMSELVES_28s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_SELFSOLVED__SOME-TASKS-FINISH-THEMSELVES__V1.mp4",
+    "hook": [
+     "He's moved the same",
+     "task four times and won"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SELFSOLVED__SOME-TASKS-FINISH-THEMSELVES__V2.mp4",
+    "hook": [
+     "Forcing every task is",
+     "the real productivity killer"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SELFSOLVED__SOME-TASKS-FINISH-THEMSELVES__V3.mp4",
+    "hook": [
+     "Stopped trying. It",
+     "got done anyway"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SELFSOLVED__SOME-TASKS-FINISH-THEMSELVES__V4.mp4",
+    "hook": [
+     "Why forcing your whole",
+     "list is keeping you stuck"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SELFSOLVED__SOME-TASKS-FINISH-THEMSELVES__V5.mp4",
+    "hook": [
+     "Kevin Trudeau's B-list items",
+     "finish themselves somehow"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SELFSOLVED__SOME-TASKS-FINISH-THEMSELVES__V6.mp4",
+    "hook": [
+     "Kevin Trudeau says some",
+     "tasks finish without you"
+    ],
+    "media_tag": "media3"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SELFSOLVED__SOME-TASKS-FINISH-THEMSELVES__V7.mp4",
+    "hook": [
+     "A task you never",
+     "finish can just disappear"
+    ],
+    "media_tag": "media3"
+   }
+  ],
+  "posted": null
  }
 }
