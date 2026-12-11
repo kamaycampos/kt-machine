@@ -666,9 +666,9 @@
    "error": "An unexpected error has occurred. Please retry your request later."
   },
   {
-   "at": "2026-12-11T00:30:03.497715+00:00",
+   "at": "2026-12-11T00:42:58.205254+00:00",
    "platform": "instagram",
-   "comment": "18123820693994849",
+   "comment": "18041604482851652",
    "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
   }
  ],
@@ -786,8 +786,8 @@
    "noticed": "2026-12-06T15:28"
   },
   "18113473559357001": {
-   "hidden": 10,
-   "counts": 26,
+   "hidden": 12,
+   "counts": 27,
    "link": "https://www.instagram.com/reel/DgsDHuOPqyL/",
    "posted": "2026-12-08T12:53",
    "noticed": "2026-12-09T20:54"
@@ -813,6 +813,7 @@
   "122116996443530817_3487728008067925": 3,
   "122116771143530817_1813721713177787": 3,
   "18114234434290715": 1,
-  "18123820693994849": 1
+  "18123820693994849": 1,
+  "18041604482851652": 1
  }
 }
