@@ -725,6 +725,35 @@ def with_disclosure(cap):
     return (head + "\n\n" + d + ("\n\n" + tail if tail else "")).strip()
 
 
+def short_youtube_description(clip):
+    """1-2 plain lines + ONE link: the brand's own offer (OFFER_URL).
+
+    11 Dec 2026, Kamay: YouTube descriptions were "too long and full of links" - 1,333 characters,
+    4 links (offer, GIN, Kevin's shows, a rotating extra) plus a comment ask that only works on
+    Instagram. A wall of affiliate links under every Short reads as spam. AR_ (Yaren's) never uses this.
+    """
+    brand = brand_of(clip)
+    (url,), missing = _cfg("OFFER_URL", brand=brand)
+    if missing:
+        url = DEFAULT_OFFER if cred_prefix(brand) in FALLBACK_BRANDS or not brand else ""
+    skip = ("http", "comment", "message", "bio", "dm ", "follow")
+    text = ""
+    for para in str((clip or {}).get("caption", "")).split("\n\n"):
+        lines = [l.strip() for l in para.splitlines() if l.strip() and not l.strip().startswith("#")
+                 and not any(s in l.lower() for s in skip)]
+        if lines:
+            text = " ".join(lines)
+            break
+    if not text:
+        hk = (clip or {}).get("hook") or ""
+        text = " ".join(hk) if isinstance(hk, list) else str(hk)
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) > 200:                       # keep whole sentences, at most ~2 lines
+        cut = [m.end() for m in re.finditer(r"[.!?](?=\s)", text) if m.end() <= 200]
+        text = text[:cut[-1]] if cut else text[:197].rsplit(" ", 1)[0] + "..."
+    return f"{text}\n{url}".strip() if url else text
+
+
 def title_for(path, caption):
     """A real, distinct YouTube title. Never the CTA, never a filename with
     underscores in it."""
@@ -1989,6 +2018,8 @@ def publish(clip, path, public_url, only=None):
                 if name in ("youtube", "facebook") and clip.get("caption_link"):
                     head, _sep, rest = cap.partition("\n\n")
                     cap = f"{head}\n{clip['caption_link']}\n\n{rest}"
+            if name == "youtube" and cred_prefix(brand_of(clip)) != "AR":
+                cap = short_youtube_description(clip)
             res = fn(path, cap, public_url, clip)
         except Exception as e:
             res = f"{type(e).__name__}: {e}"
