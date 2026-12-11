@@ -22926,15 +22926,31 @@
    "caption": "Kevin Trudeau says he once took the Mensa test, the one that measures IQ with vocabulary and math questions.\n\nHe couldn't see how knowing a word or a formula proved anything about real intelligence. So the next time he took it, he finished in 45 minutes and got every single question right.\n\nHow? He cheated - and Mensa never figured out how, and still wouldn't let him in.\n\nKevin's question: who's smarter, the person who memorized the vocabulary, or the one who out-thought the whole test?\n\nWhich one are you being, right now, in your own life?\n\n#kevintrudeau #mindset #intelligence #successmindset #motivation #wealthmindset",
    "hook": "Never confuse a test score with real intelligence",
    "bytes": 25891970,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-11T11:39",
    "cta_keyword": "MONEY",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1542584781411825/",
+    "instagram": "https://www.instagram.com/reel/Dg0NnH0x7SX/",
+    "youtube": "https://youtube.com/shorts/w6GOlO-WB1k"
+   },
+   "caption_at_post": "Kevin Trudeau says he once took the Mensa test, the one that measures IQ with vocabulary and math questions.\n\nHe couldn't see how knowing a word or a formula proved anything about real intelligence. So the next time he took it, he finished in 45 minutes and got every single question right.\n\nHow? He cheated - and Mensa never figured out how, and still wouldn't let him in.\n\nKevin's question: who's smarter, the person who memorized the vocabulary, or the one who out-thought the whole test?\n\nWhich one are you being, right now, in your own life?\n\n#kevintrudeau #mindset #intelligence #successmindset #motivation #wealthmindset",
+   "posted_at": "2026-12-11T12:01",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_SCHOOLED/02_WALT-DISNEY-HAD-NO-BLUEPRINT_103s.mp4",
