@@ -22479,7 +22479,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22496,7 +22496,6 @@
    },
    "caption_at_post": "Kevin Trudeau once hired 3,500 people around the world, and he tested every single one the same way.\n\nBefore anyone got the job, he told them to find a small out-of-print book and write him a page about why they were a go-getter.\n\nSome called back and said, \"I can't find the book, it's out of print.\"\n\nKevin Trudeau's answer: thank you, and have a nice day. A go-getter would have found the book.\n\nWould you have found it?\n\n#kevintrudeau #gogetter #success #careeradvice #mindset #wealth",
    "posted_at": "2026-12-09T07:57",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
