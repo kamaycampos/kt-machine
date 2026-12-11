@@ -9680,5 +9680,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_MENTORED__SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK": {
+  "clip": "KT_MENTORED/01_SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK_42s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_MENTORED__SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK__V1.mp4",
+    "hook": [
+     "Zero college debt,",
+     "his own carpenter business"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MENTORED__SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK__V2.mp4",
+    "hook": [
+     "School sells you",
+     "a degree you don't need"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MENTORED__SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK__V3.mp4",
+    "hook": [
+     "Skipped college. Built",
+     "his own business instead"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MENTORED__SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK__V4.mp4",
+    "hook": [
+     "Why your degree wastes",
+     "years you can't get back"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MENTORED__SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK__V5.mp4",
+    "hook": [
+     "The welder never",
+     "needed a college degree"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MENTORED__SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK__V6.mp4",
+    "hook": [
+     "Kevin Trudeau says school",
+     "teaches you what to think"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MENTORED__SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK__V7.mp4",
+    "hook": [
+     "College only teaches",
+     "you what they want"
+    ],
+    "media_tag": "media4"
+   }
+  ],
+  "posted": null
  }
 }

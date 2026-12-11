@@ -16978,6 +16978,42 @@
     "Never skip the apprentice",
     "step on your way up"
    ]
+  },
+  "ep_v6bge5y_p4/BILL-GATES-TOLD-LARRY-KING-HIS-REAL-SECRET": {
+   "plan": "ep_v6bge5y_p4",
+   "source": "v6bge5y.mp4",
+   "brand": "KT_MOVEDFIRST",
+   "tries": 1,
+   "why": [
+    "FAIL 01_BILL-GATES-TOLD-LARRY-KING-HIS-REAL-SECRET_147s.mp4: not Kevin - his face in only 3 of 7 frames with a face"
+   ],
+   "slug": "BILL-GATES-TOLD-LARRY-KING-HIS-REAL-SECRET",
+   "in": 3115.0,
+   "out": 3261.0,
+   "start_words": "I remember when Bill",
+   "end_words": "Take massive and immediate action",
+   "hook": [
+    "This is why you",
+    "should act immediately"
+   ]
+  },
+  "ep_v6y4es4_p3/PAUL-NEWMAN-REGRETTED-GIVING-IT-ALL-AWAY": {
+   "plan": "ep_v6y4es4_p3",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_NEWMANSOWN",
+   "tries": 1,
+   "why": [
+    "FAIL 01_PAUL-NEWMAN-REGRETTED-GIVING-IT-ALL-AWAY_41s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "PAUL-NEWMAN-REGRETTED-GIVING-IT-ALL-AWAY",
+   "in": 181.04,
+   "out": 226.4,
+   "start_words": "I had 50 million",
+   "end_words": "Just a little bit",
+   "hook": [
+    "Never give away everything",
+    "before you know its worth"
+   ]
   }
  },
  "attempts": {
@@ -17102,7 +17138,8 @@
   "ep_vy699677e3": 2,
   "ep_vy8eeada0b": 2,
   "ep_v5dm94d_p2_r2": 2,
-  "ep_v6bge5y_p4": 1,
-  "ep_v6y4es4_p3": 1
+  "ep_v6bge5y_p4": 2,
+  "ep_v6y4es4_p3": 2,
+  "ep_v7jmu7m_r2": 1
  }
 }
