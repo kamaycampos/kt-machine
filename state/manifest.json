@@ -22707,7 +22707,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22724,8 +22724,10 @@
    },
    "caption_at_post": "Kevin Trudeau says he eats the same cheap meal on purpose, and it's part of how he builds wealth.\n\nRice, beans, fresh vegetables, and simple protein. He says it costs about a dollar and a half for a huge meal, it's filling, and it's healthier than takeout.\n\nKevin Trudeau says that one habit alone saves hundreds of dollars a month, money he says you can put straight toward financial freedom and independence.\n\nWhat's your takeout habit actually costing you every month?\n\n#kevintrudeau #moneytips #financialfreedom #budgeting #frugalliving #wealthmindset",
    "posted_at": "2026-12-10T07:38",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-11T02:58",
+   "tiktok_buffer_at": "2026-12-11T02:58",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_OVERHEAD/02_SIX-MONTHS-FROM-NOW-ANYWAY_52s.mp4",
