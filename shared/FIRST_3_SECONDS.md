@@ -17,6 +17,33 @@ Three seconds decide the clip. They must hit **more than one sense at once**: so
 something to hear, something that moves. A clip that opens with a static line of white text on a
 frame of a man talking is asking the viewer to volunteer attention. Nobody volunteers.
 
+## Rule 2 - THE HOOK IS WHAT HE SAYS (10 Dec 2026, enforced in code)
+Kamay, 10 Dec: the reels that get views start at the exact moment Kevin says the hook line, and the
+text on screen IS that line, clear, hitting the viewer at second zero.
+
+**The rule:** the clip starts on the sentence where Kevin says the claim, number or question, and the
+on-screen hook names what he says in those first ~3 s (~12 words). Hook and voice say the same thing
+at the same moment. If his sharpest line is at 0:40, start at 0:40.
+
+**Evidence** (87 posted KT clips whose real first words are on the Mac; views vs. their month's median):
+- 63% of our clips showed a hook whose subject Kevin never says in his first ~12 words.
+- Top third by views: 45% had the hook in his words. Bottom third: 28%.
+- Hook spoken: 1.01x median / 1.93x mean views. Not spoken: 0.88x / 1.38x.
+- The two biggest (13K each) open on it: "What would you recommend" [with $5,000] under "$5,000 became
+  $5 billion"; "The people, the institutions are putting..." under "The rich get in before you".
+- Honest limits: skip rate did NOT differ (52.7% vs 51.6%), and "story opener vs. cold claim" did not
+  separate winners from losers ("I went to the casino" = 3.2K). The same cut and hook (TWO-EARS-ONE-MOUTH)
+  got 719 and 62 views on two posts: distribution noise is ~10x, so this is a [Likely], not a law.
+
+**Code:** `check_plan.py` refuses a KT clip whose hook shares no subject word or number with his first
+~12 words (`factory/hook_spoken.py`, run on `work/<id>.srt` during planning) and prints his words so the
+planner moves the start or rewrites the hook in one pass. Before/after, 3 real clips:
+| Clip | Before | After |
+|---|---|---|
+| COUNTING-CARDS (3.2K) | "I went to the casino..." / *He counted every card, won $250,000* | same start / *How he beat the casino for $250,000* |
+| MICHAEL-JORDAN (68) | "everyone was born to win..." / *Michael Jordan missed the most shots* | starts on "You were born to win, but you were conditioned and programmed to..." / *Why you were programmed to lose* |
+| TOXIC-WORK (53) | "I'm in a toxic work environment..." / *Why you're weak in that office* | same start / *Why you're weak in a toxic job* |
+
 ## What the first 3 seconds must carry
 1. **A sentence that cannot be scrolled past.** The most arresting line in the whole clip belongs at
    second zero - not the start of the story, the sharpest moment of it. If the best line is at 0:40,
@@ -56,6 +83,7 @@ not on taste and not on likes.
 |---|---|
 | Hook is one arresting line, 6 words, concrete | BUILT (hook lint + planner rules) |
 | Clip starts on a real sentence, ends on the payoff | BUILT (named words + gates) |
+| Hook = what he says in the first ~3 s | BUILT 10 Dec (check_plan + hook_spoken.py) |
 | Captions pinned to the sound | BUILT (vsc_v2_time) |
 | Hook card colour from the clip's own frame | **NOT BUILT** |
 | Push-in / motion across the first 3s | **NOT BUILT** |

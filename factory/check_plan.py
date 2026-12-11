@@ -161,6 +161,30 @@ WIND_UP = re.compile(
     r"|there'?s (two|three|four|five|six|seven|\d+) (reasons|things|ways|steps|keys)"
     r"|there are (two|three|four|five|six|seven|\d+) (reasons|things|ways|steps|keys)"
     r"|(first|number one|step one)\b", re.I)
+# THE HOOK IS WHAT HE SAYS - the helpers (factory/hook_spoken.py). Never a crash: no module, no check.
+try:
+    import hook_spoken as _hs
+except Exception:
+    _hs = None
+_SRT = {}
+
+
+def _first_words(source, c):
+    """His first ~12 words of the clip, from work/<id>.srt when the planner has it; else None."""
+    vid = str(source)[:-4]
+    if vid not in _SRT:
+        try:
+            _SRT[vid] = open(os.path.join(os.path.dirname(HERE), "work", vid + ".srt"), errors="ignore").read()
+        except OSError:
+            _SRT[vid] = None
+    if not _SRT[vid]:
+        return None
+    try:
+        return _hs.first_words(_SRT[vid], c.get("start_words"), float(c.get("in") or 0))
+    except Exception:
+        return None
+
+
 OVERLAP_MAX = 10.0     # seconds two clips of one source may share (a border sentence)
 others = {}
 for f in os.listdir(os.path.join(HERE, "plans")):
@@ -279,6 +303,17 @@ for path in sys.argv[1:]:
         # a filler word or a pointer back is the wind-up BEFORE the line; open on the line.
         if fam == "KT" and WIND_UP.match(str(c.get("start_words") or "").strip()):
             errs.append(f"{s}: opens on a wind-up ('{c.get('start_words')}') - start on the sharpest line itself (FIRST_3_SECONDS.md)")
+        # THE HOOK IS WHAT HE SAYS (10 Dec 2026, Kamay: the reels that get views start at the exact
+        # moment Kevin says the hook line, and the text on screen IS that line). In 87 posted KT clips
+        # 63% showed a hook whose subject he never says in his first ~12 words; the top third passed
+        # this 45% of the time, the bottom third 28% (FIRST_3_SECONDS.md rule 2). Checked whenever the
+        # cues are in work/ (the planner's run); the merge job has no cues and skips it.
+        if fam == "KT" and _hs is not None:
+            _fw = _first_words(p.get("source", ""), c)
+            if _fw and not _hs.spoken(c.get("hook"), _fw):
+                errs.append(f"{s}: hook is not what he says - his first words are \"{_fw}\". Start the clip on the "
+                            f"sentence where he SAYS the hook's claim/number/question, or write the hook from these "
+                            f"words (FIRST_3_SECONDS.md rule 2)")
         # THE CINEMATIC OPENER (17 Oct 2026): a 2-6 word stock-footage search for a moving
         # shot that IS the hook's subject. Plain words only; never a person's, brand's or
         # film's name (stock libraries do not carry them and we never use film footage).
