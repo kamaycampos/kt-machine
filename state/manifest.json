@@ -22990,15 +22990,31 @@
    "caption": "Kevin Trudeau says once he puts something on his to-do list, he doesn't force it. If it's not urgent, he moves it to tomorrow's list. And tomorrow. And the day after.\n\nHere's the part he says nobody expects: some of those bumped tasks just resolve themselves. Someone else handles it. The need disappears. He crosses it off having done nothing at all.\n\nHis take: that's not an accident, that's the system working. Not every task needs your force - some just need time.\n\nWhat's been sitting on your list that might not even need you anymore?\n\n#kevintrudeau #productivity #mindset #success #timemanagement #motivation",
    "hook": "This is why your ignored tasks disappear",
    "bytes": 6723959,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-11T17:38",
    "cta_keyword": "BRAIN",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1181456107667386/",
+    "instagram": "https://www.instagram.com/reel/Dg00kKyCMz_/",
+    "youtube": "https://youtube.com/shorts/Ljlybrv4GLw"
+   },
+   "caption_at_post": "Kevin Trudeau says once he puts something on his to-do list, he doesn't force it. If it's not urgent, he moves it to tomorrow's list. And tomorrow. And the day after.\n\nHere's the part he says nobody expects: some of those bumped tasks just resolve themselves. Someone else handles it. The need disappears. He crosses it off having done nothing at all.\n\nHis take: that's not an accident, that's the system working. Not every task needs your force - some just need time.\n\nWhat's been sitting on your list that might not even need you anymore?\n\n#kevintrudeau #productivity #mindset #success #timemanagement #motivation",
+   "posted_at": "2026-12-11T17:40",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_MENTORED/01_ANALYSIS-CAUSES-PARALYSIS_50s.mp4",
