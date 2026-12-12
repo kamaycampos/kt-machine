@@ -23066,15 +23066,31 @@
    "caption": "Kevin Trudeau says if you only ever read one business book, make it Karmic Management - short, quick, and if you apply it and nothing else, it works.\n\nHe also points to a tiny red book called It Works. A few minutes to read, and it gives what he calls the simplest recipe for making your dreams come true.\n\nHis instruction: put it on your nightstand, read it before you get out of bed every single morning for a month.\n\nKevin Trudeau's own words for it: it works.\n\nWhich book on your shelf have you never actually opened?\n\n#kevintrudeau #successbooks #wealthmindset #mindset #selfimprovement #karmicmanagement",
    "hook": "The secret to money fits in one small book",
    "bytes": 8667593,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-11T19:57",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1851815112752027/",
+    "instagram": "https://www.instagram.com/reel/Dg1EpLtqhyi/",
+    "youtube": "https://youtube.com/shorts/Iwvpv95naks"
+   },
+   "caption_at_post": "Kevin Trudeau says if you only ever read one business book, make it Karmic Management - short, quick, and if you apply it and nothing else, it works.\n\nHe also points to a tiny red book called It Works. A few minutes to read, and it gives what he calls the simplest recipe for making your dreams come true.\n\nHis instruction: put it on your nightstand, read it before you get out of bed every single morning for a month.\n\nKevin Trudeau's own words for it: it works.\n\nWhich book on your shelf have you never actually opened?\n\n#kevintrudeau #successbooks #wealthmindset #mindset #selfimprovement #karmicmanagement",
+   "posted_at": "2026-12-11T20:01",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_SOLDIT/01_150-MILLION-SOLD-ON-PASSION-ALONE_77s.mp4",
