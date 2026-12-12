@@ -17050,6 +17050,24 @@
     "Never spend your paycheck",
     "before you pay yourself"
    ]
+  },
+  "ep_v6h8ik7_p2/TEN-YEARS-FOR-NOT-A-CRIME": {
+   "plan": "ep_v6h8ik7_p2",
+   "source": "v6h8ik7.mp4",
+   "brand": "KT_UNBREAKABLE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_TEN-YEARS-FOR-NOT-A-CRIME_83s.mp4: [FAIL] 01_TEN-YEARS-FOR-NOT-A-CRIME_83s.mp4                   23 captions vs the sound  median -0.00s  worst-10% 0.78s  | words captioned 102%"
+   ],
+   "slug": "TEN-YEARS-FOR-NOT-A-CRIME",
+   "in": 1963.0,
+   "out": 2058.0,
+   "start_words": "A few years later",
+   "end_words": "more powerful than anything else",
+   "hook": [
+    "The real prison",
+    "sentence: 10 years"
+   ]
   }
  },
  "attempts": {
@@ -17178,6 +17196,6 @@
   "ep_v6y4es4_p3": 2,
   "ep_v7jmu7m_r2": 2,
   "ep_vyc71a87b2_p2": 2,
-  "ep_v6h8ik7_p2": 1
+  "ep_v6h8ik7_p2": 2
  }
 }
