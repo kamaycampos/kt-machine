@@ -9748,5 +9748,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_ROBETOOR2__SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL": {
+  "clip": "KT_ROBETOOR2/01_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_101s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_ROBETOOR2__SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL__V1.mp4",
+    "hook": [
+     "$37 million. He said",
+     "take it all. Here's why"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROBETOOR2__SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL__V2.mp4",
+    "hook": [
+     "The government wanted $37",
+     "million. He said yes"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROBETOOR2__SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL__V3.mp4",
+    "hook": [
+     "Lost the case. Won",
+     "anyway. Here's how"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROBETOOR2__SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL__V4.mp4",
+    "hook": [
+     "Why losing it all",
+     "couldn't touch him"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROBETOOR2__SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL__V5.mp4",
+    "hook": [
+     "Told the court: 'take",
+     "everything.' Then this happened"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROBETOOR2__SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL__V6.mp4",
+    "hook": [
+     "Kevin Trudeau's $37 million",
+     "lawsuit ended like this"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_ROBETOOR2__SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL__V7.mp4",
+    "hook": [
+     "Take my car. Take",
+     "my house. Take it all"
+    ],
+    "media_tag": "media4"
+   }
+  ],
+  "posted": null
  }
 }
