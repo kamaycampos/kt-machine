@@ -17068,6 +17068,114 @@
     "The real prison",
     "sentence: 10 years"
    ]
+  },
+  "ep_vy11645459_r2/35-MILLION-MANSION-NO-IDEA-WHY": {
+   "plan": "ep_vy11645459_r2",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITIONR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_35-MILLION-MANSION-NO-IDEA-WHY_41s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "35-MILLION-MANSION-NO-IDEA-WHY",
+   "in": 646.8,
+   "out": 693.2,
+   "start_words": "I remember I was",
+   "end_words": "are what is required",
+   "hook": [
+    "Rich people have a habit",
+    "they never even notice"
+   ]
+  },
+  "ep_vy11645459_r2/HE-THREW-A-NOTEPAD-AT-200-MILLION": {
+   "plan": "ep_vy11645459_r2",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITIONR2",
+   "tries": 2,
+   "why": [
+    "FAIL 02_HE-THREW-A-NOTEPAD-AT-200-MILLION_81s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HE-THREW-A-NOTEPAD-AT-200-MILLION",
+   "in": 2270.48,
+   "out": 2355.04,
+   "start_words": "I was with a guy",
+   "end_words": "That creates a win",
+   "hook": [
+    "Never promise $200 million",
+    "you can't beat"
+   ]
+  },
+  "ep_vy11645459_r2/WHY-A-GOOGLE-FOUNDER-WASNT-HAPPIER": {
+   "plan": "ep_vy11645459_r2",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITIONR2",
+   "tries": 2,
+   "why": [
+    "FAIL 02_WHY-A-GOOGLE-FOUNDER-WASNT-HAPPIER_39s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "WHY-A-GOOGLE-FOUNDER-WASNT-HAPPIER",
+   "in": 2949.2,
+   "out": 2994.16,
+   "start_words": "They didn't have two",
+   "end_words": "all the stress and pressure",
+   "hook": [
+    "This is why you should",
+    "stop chasing the money"
+   ]
+  },
+  "ep_vy11645459_r2/A-UPS-DRIVER-BECAME-A-MULTIMILLIONAIRE": {
+   "plan": "ep_vy11645459_r2",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITIONR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_A-UPS-DRIVER-BECAME-A-MULTIMILLIONAIRE_34s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "A-UPS-DRIVER-BECAME-A-MULTIMILLIONAIRE",
+   "in": 467.36,
+   "out": 511.44,
+   "start_words": "Some of the people",
+   "end_words": "when you apply them",
+   "hook": [
+    "How to make $25 billion",
+    "driving a UPS truck"
+   ]
+  },
+  "ep_vy11645459_r2/HE-WROTE-20-GOALS-THEN-FORGOT-THEM": {
+   "plan": "ep_vy11645459_r2",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITIONR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_HE-WROTE-20-GOALS-THEN-FORGOT-THEM_57s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HE-WROTE-20-GOALS-THEN-FORGOT-THEM",
+   "in": 1530.64,
+   "out": 1581.68,
+   "start_words": "I was just talking",
+   "end_words": "it manifested anyway",
+   "hook": [
+    "Do this with your goals",
+    "then forget them"
+   ]
+  },
+  "ep_vy11645459_r2/TOUCH-THE-CAR-BEFORE-YOU-OWN-IT": {
+   "plan": "ep_vy11645459_r2",
+   "source": "vy11645459.mp4",
+   "brand": "KT_IGNITIONR2",
+   "tries": 2,
+   "why": [
+    "FAIL 02_TOUCH-THE-CAR-BEFORE-YOU-OWN-IT_51s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "TOUCH-THE-CAR-BEFORE-YOU-OWN-IT",
+   "in": 1624.96,
+   "out": 1676.64,
+   "start_words": "Dream building is where",
+   "end_words": "your life much faster",
+   "hook": [
+    "The secret to manifesting",
+    "a car before owning it"
+   ]
   }
  },
  "attempts": {
@@ -17197,6 +17305,6 @@
   "ep_v7jmu7m_r2": 2,
   "ep_vyc71a87b2_p2": 2,
   "ep_v6h8ik7_p2": 2,
-  "ep_vy11645459_r2": 1
+  "ep_vy11645459_r2": 2
  }
 }
