@@ -74,6 +74,10 @@ def main():
                 if bad:
                     print(f"inbox: {vid} upload to sources failed - kept in the inbox")
                     continue
+                # Re-read the index right before writing (12 Dec 2026): the Mac's source sync writes it too, and an old
+                # copy uploaded over a newer one wipes records (14 stocked episodes lost theirs).
+                sh("gh", "release", "download", TAG, "-R", REPO, "-p", "sources_index.json", "-D", TMP, "--clobber")
+                idx = json.load(open(os.path.join(TMP, "sources_index.json")))
                 idx[vid] = {"title": m["title"], "youtube": m["youtube"], "duration": m["duration"],
                             "height": m["height"], "status": "stocked", "from": "youtube (Mac drop)"}
                 json.dump(idx, open(os.path.join(TMP, "sources_index.json"), "w"), indent=1)

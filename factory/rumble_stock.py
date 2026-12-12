@@ -73,6 +73,7 @@ def plain_links(url, e):
 def main():
     sh("gh", "release", "download", TAG, "-R", REPO, "-p", "sources_index.json", "-D", "/tmp", "--clobber")
     idx = json.load(open("/tmp/sources_index.json")) if os.path.exists("/tmp/sources_index.json") else {}
+    start = json.loads(json.dumps(idx))     # what was read, to merge only this run's changes at the end
     # Given up after GIVE_UP runs - unless it never had the plain route (plain_links):
     # those get their rounds again, once, and are marked "plain" when they fail.
     retry = lambda e: e.get("status") == "fetch_failed" and (e.get("fails", 0) < GIVE_UP
@@ -227,8 +228,8 @@ def main():
                 time.sleep(20 * (attempt + 1))
             if h < want:
                 print(f"    NOTE: kept {h}p, Rumble lists {want}p - the stream refused a better copy")
-        if h < (360 if vid in listed else 1080):       # a LISTED episode only needs to be watchable
-            print(f"    REFUSED: {h}p - under the {'360' if vid in listed else '1080'}p gate")
+        if h < (360 if vid in listed else 720):        # a LISTED episode only needs to be watchable; 720p = the build gate
+            print(f"    REFUSED: {h}p - under the {'360' if vid in listed else '720'}p gate")
             idx[vid] = {"title": e["title"], "rumble": url, "status": "rejected", "height": h}
             continue
         # OVER 2 GiB GOES UP IN PARTS (5 Oct 2026). GitHub refuses any release asset of
@@ -265,7 +266,20 @@ def main():
                     "status": "stocked", "uploaded": time.strftime("%Y-%m-%dT%H:%M")}
         stocked += 1
         print(f"    STOCKED {h}p")
-    json.dump(idx, open("/tmp/sources_index.json", "w"), indent=1)
+    # MERGE, NEVER OVERWRITE (12 Dec 2026). This run read the index at its start and may have worked for
+    # hours; the Mac's source sync and the inbox import write it too. Uploading the old copy wiped their
+    # records (14 stocked YouTube episodes lost theirs). Re-read now and put back only what THIS run changed.
+    mine = {v: e for v, e in idx.items() if e != start.get(v)}
+    if not mine:
+        return
+    for attempt in range(3):                # a failed re-read falls back to this run's own copy (the old way)
+        if not sh("gh", "release", "download", TAG, "-R", REPO, "-p", "sources_index.json", "-D", "/tmp",
+                  "--clobber").returncode:
+            break
+        time.sleep(20)
+    fresh = json.load(open("/tmp/sources_index.json")) if os.path.exists("/tmp/sources_index.json") else {}
+    fresh.update(mine)
+    json.dump(fresh, open("/tmp/sources_index.json", "w"), indent=1)
     sh("gh", "release", "upload", TAG, "/tmp/sources_index.json", "--clobber", "-R", REPO)
 
 

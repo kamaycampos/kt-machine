@@ -283,9 +283,7 @@ if not AR:
             # every run's reading, the planner (rightly) refused them all, and because the reading
             # looked full the SECOND PASS below was never offered: queue 0, nothing planned, two days.
             # Off-lane titles no longer take a reading slot; the second pass gets them.
-            _kt = re.compile(r"money|rich|wealth|million|billion|success|manifest|wish|goal|secret|brotherhood|"
-                             r"attraction|mind|dream|desire|business|debt|credit|invest|estate|income|broke|"
-                             r"abundan|prosper|vibrat|frequen|subconscious|belie|habit|entrepreneur|luck|happ", re.I)
+            from kt_lane import KT_LANE as _kt     # one rule, shared with yt_drop.py (12 Dec 2026)
             _spare = [v for v in _spare if _kt.search(idx[v].get("title", ""))]
         if _spare:    # WB was handed 62 money episodes here, ignored them, and never reached its second pass)
             print(f"MONTH LIST USED UP - also ready (stocked, transcribed, never planned): {len(_spare)}")

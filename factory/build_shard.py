@@ -82,7 +82,10 @@ for _f in ("source_plan.json", "ar_source_plan.json"):
         _listed |= {x["id"] for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), _f)))["episodes"]}
     except (OSError, ValueError, KeyError):
         pass
-GATE = 720 if p["source"][:-4] in _listed else 1080
+# 720p FOR EVERY EPISODE (12 Dec 2026). The stocker, the inbox and the planner all take 720p (Kamay, 1 Dec:
+# "720p is enough for the automatic pick too"), but this gate still wanted 1080p for an unlisted show: the
+# planner cut 6 clips from the 720p "Ten Steps to Manifesting" twice and every one was refused here. Never under 720p.
+GATE = 720
 if h < GATE:
     print(f"REFUSED: source is {h}p, the gate is {GATE}p")
 else:

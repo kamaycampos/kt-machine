@@ -15,8 +15,13 @@ v[a-z0-9]+).
 
     python3 factory/yt_drop.py [--max 10] [--dry] [--newest]
 
---newest = channel order (newest upload first) instead of most-watched first. The Mac's Wednesday job
-(launchd com.kamay.ktweekly, 4 Dec 2026) runs `--newest --max 3`: rule "newest Kevin upload first".
+--newest = channel order (newest upload first) instead of most-watched first: rule "newest Kevin upload first".
+
+--auto (12 Dec 2026, the Mac job com.kamay.ktweekly, every 3 h): sends only what KT needs. The KT queue went red
+because Rumble's HD money shows are all cut (102 planned, 2 left) and this job ran twice a week, 3 videos, and gave
+up when YouTube's bot check refused (11 Dec: all refused; 12 Dec by hand: fine). Now: fewer than TARGET unplanned
+KT-lane episodes waiting (stocked or still in the inbox) -> send the gap, KT-lane titles first, newest first. A
+refused run is simply tried again 3 h later. Stock full = one line, nothing downloaded.
 """
 import time, hashlib, json, os, re, subprocess, sys, tempfile
 
@@ -32,7 +37,9 @@ CHANNEL = "https://www.youtube.com/channel/UCWAo7e1AIGrBXdqRf_oGOOg/videos"
 PART = 1900 * 1024 * 1024
 MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 10
 DRY = "--dry" in sys.argv
-NEWEST = "--newest" in sys.argv
+NEWEST = "--newest" in sys.argv or "--auto" in sys.argv
+AUTO = "--auto" in sys.argv
+TARGET = 6                                  # unplanned KT-lane episodes the planner should always have waiting
 norm = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())[:30]
 vid_of = lambda yt: "vy" + hashlib.sha1(yt.encode()).hexdigest()[:8]
 
@@ -70,6 +77,27 @@ def main():
             and not any(abs(r[1] - d) <= 3 for d in durs)]
     if not NEWEST:                          # rows are in channel order = newest first
         pick.sort(key=lambda r: -r[2])
+    global MAX
+    if AUTO:
+        sys.path.insert(0, HERE)
+        from kt_lane import KT_LANE
+        plans = " ".join(open(os.path.join(HERE, "plans", f)).read()
+                         for f in os.listdir(os.path.join(HERE, "plans")) if f.endswith(".json"))
+        stocked = sum(1 for v, e in idx.items() if e.get("status") == "stocked" and not e.get("test")
+                      and f'"{v}.mp4"' not in plans and KT_LANE.search(e.get("title") or ""))
+        inbox = 0
+        for a in waiting:                   # drops not imported yet count too (their .json names the title)
+            r = sh(GH, "release", "download", "inbox", "-R", REPO, "-p", f"{a}.json", "-O", "-")
+            try:
+                inbox += bool(KT_LANE.search(json.loads(r.stdout).get("title", "")))
+            except ValueError:
+                pass
+        MAX = min(MAX, TARGET - stocked - inbox)
+        print(f"KT stock: {stocked} unplanned KT-lane episode(s) + {inbox} in the inbox; target {TARGET}")
+        if MAX <= 0:
+            print("stock full: nothing to send")
+            return
+        pick.sort(key=lambda r: 0 if KT_LANE.search(r[3]) else 1)      # stable: newest first within each group
     print(f"channel {len(rows)} videos; {len(pick)} new 10+ min; sending {min(MAX, len(pick))}")
     sent = 0
     for yt, dur, views, title in pick:
