@@ -7,6 +7,8 @@ on:
     inputs:
       rooms: {required: true, description: 'JSON {"name": "prompt"}'}
       size: {required: false, default: "1792x1024", description: "WxH"}
+      space: {required: false, default: "https://black-forest-labs-flux-1-schnell.hf.space", description: "Gradio space"}
+      extra: {required: false, default: "[4]", description: "JSON args after width, height (schnell: [steps]; krea/dev: [guidance, steps])"}
 permissions:
   contents: write
 env:
@@ -15,13 +17,15 @@ env:
 jobs:
   make:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - name: Generate
         env:
           ROOMS: ${{ inputs.rooms }}
           SIZE: ${{ inputs.size }}
+          SPACE: ${{ inputs.space }}
+          EXTRA: ${{ inputs.extra }}
         run: |
           mkdir -p /tmp/p
           python3 - <<'PY'
@@ -32,7 +36,7 @@ jobs:
           for n, p in json.loads(os.environ["ROOMS"]).items():
               d = f"/tmp/p/plate_{n}.webp"
               def go():
-                  out = sg._call(sg.IMAGE_SPACES[0], "infer", [p, 0, True, w, h, 4], timeout=180)
+                  out = sg._call(os.environ["SPACE"], "infer", [p, 0, True, w, h] + json.loads(os.environ["EXTRA"]), timeout=300)
                   return sg._save(sg._urls(out, "(?:webp|png|jpg|jpeg)")[0], d)
               print(n, "->", sg._try(go, n, tries=3), flush=True)
           PY
