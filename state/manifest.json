@@ -23041,15 +23041,31 @@
    "caption": "Kevin Trudeau says analysis causes paralysis - and it's one of two things quietly keeping smart people broke.\n\nOne side thinks they already know it all. The other side won't start until they know everything, spending months on \"due diligence\" instead of making the call.\n\nKevin's take: it's better to be arrogant and confident and just go, than to sit there weak, afraid, and insecure while the opportunity passes you by.\n\nWhich side of that line are you standing on right now?\n\n#kevintrudeau #mindset #wealthmindset #success #motivation #decisionmaking",
    "hook": "Stop letting analysis cause your paralysis",
    "bytes": 11474537,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-12T10:31",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1469192444877904/",
+    "instagram": "https://www.instagram.com/reel/Dg2patiBKnU/",
+    "youtube": "https://youtube.com/shorts/ogWWiZaQ1PA"
+   },
+   "caption_at_post": "Kevin Trudeau says analysis causes paralysis - and it's one of two things quietly keeping smart people broke.\n\nOne side thinks they already know it all. The other side won't start until they know everything, spending months on \"due diligence\" instead of making the call.\n\nKevin's take: it's better to be arrogant and confident and just go, than to sit there weak, afraid, and insecure while the opportunity passes you by.\n\nWhich side of that line are you standing on right now?\n\n#kevintrudeau #mindset #wealthmindset #success #motivation #decisionmaking",
+   "posted_at": "2026-12-12T10:41",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_MENTORED/01_SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK_42s.mp4",
