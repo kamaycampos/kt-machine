@@ -481,6 +481,21 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     while body and not body[-1].strip():
         body.pop()
 
+    # TIKTOK GETS THE STORY AND THE HASHTAGS, NOTHING ELSE (12 Dec 2026, VIRALITY.md section 6).
+    # Measured on 97 KT TikToks (views at 24 h): in the SAME weeks, posts without "Comment X to get access"
+    # got 4-5x more (wk 16 Nov 294 vs 55, wk 23 Nov 331 vs 83); as the ask went from 11% to 100% of posts
+    # the weekly median fell 820 -> 64. Nothing answers a TikTok comment (the DM bot is Instagram/Facebook
+    # only), the line sat under "more", and 32 Buffer posts drew 1 comment: a reward nobody delivers is
+    # what TikTok's engagement-manipulation rule targets. The two biggest KT TikToks (254K, 65K) carried
+    # the planner's story + hashtags only - no ask, no follow line. TikTok search also reads this text
+    # (their search terms: "charge card vs credit card", "Forbes 400"), so the story stays in full.
+    # TIKTOK_ASK=on brings the old ask + follow line back. Yaren's (AR) captions are hers: unchanged.
+    if (platform == "tiktok" and cred_prefix(brand) != "AR"
+            and os.environ.get("TIKTOK_ASK", "off").lower() != "on"):
+        words = [w for l in tags for w in l.split() if w.startswith("#")][:5]
+        out = [soften(l) for l in body] + ([""] + [" ".join(words)] if words else [])
+        return with_disclosure("\n".join(out).strip())
+
     (url,), missing = _cfg("OFFER_URL", brand=brand)
     if missing:
         # An unfenced brand falls back to the default; a fenced one gets none.

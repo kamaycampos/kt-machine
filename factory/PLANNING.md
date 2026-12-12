@@ -304,6 +304,12 @@ The clip shows the whole wide picture, so it shows whatever the episode shows. M
 NOT enforced by code yet (no check counts who is on screen). The planner holds this rule.
 
 ## What makes a clip worth posting (Kamay's taste, learned from real numbers)
+- **A CONCRETE THING PEOPLE SEARCH (12 Dec 2026, TikTok Studio).** KT's two biggest TikToks: "charge card vs credit
+  card" 254K (avg watch 26.7 s, 21% finished) and "the Forbes 400 list lies" 65K (37.4 s, 33%); people FOUND them by
+  typing those words. Recent abstract picks ("some tasks finish themselves", "rich people don't need to know it all")
+  lose the viewer at 0:02 (5-13 s average watch, 0-4% finished). Pick moments built on a concrete, nameable subject
+  (a card, a list, a book, a dollar figure, a famous person, a place) or a this-vs-that comparison, and say that
+  subject in the hook and the caption's first line. Prefer 45-75 s; go past 90 s only when the story truly needs it.
 - **Value is the foundation.** Every clip must teach, reveal or move. Controversy, intrigue and a sharp hook multiply value; they never replace it.
 - **THE FIRST 3 SECONDS DECIDE EVERYTHING. Read `shared/FIRST_3_SECONDS.md` before you choose a
   single clip.** Kamay, 30 Sept: "what really determines if a clip goes viral it really is the FIRST

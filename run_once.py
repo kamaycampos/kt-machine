@@ -72,6 +72,22 @@ def tt_used(man, acct):
                and poster.cred_prefix(poster.brand_of(c)) == acct)
 
 
+# NEVER TWO TIKTOKS CLOSE TOGETHER (12 Dec 2026). Since Buffer (5 Dec) the 5-a-day cap freed slots in bursts
+# and two KT TikToks often went out in the same minute: posts with another TikTok within 1 h got median 64
+# views at 24 h against 229 for spaced ones (state/tiktok_history.json + git snapshots, 97 posts). The
+# second post competes with the first for the same test audience. A TikTok waits until the account's last
+# one is TT_GAP_MIN old. VIRALITY.md section 6.
+TT_GAP_MIN = int(os.environ.get("TT_GAP_MIN", "90"))
+
+
+def tt_too_soon(man, acct):
+    """True when this account sent a TikTok (draft or Buffer post) in the last TT_GAP_MIN minutes."""
+    import poster                                           # noqa: E402
+    since = time.strftime("%Y-%m-%dT%H:%M", time.gmtime(time.time() - TT_GAP_MIN * 60))
+    return any(max(c.get("tiktok_at") or "", c.get("tiktok_buffer_at") or "") >= since
+               and poster.cred_prefix(poster.brand_of(c)) == acct for c in man["clips"])
+
+
 def tiktok_failed(status):
     """True when TikTok did not take the clip. Only two answers mean it did:
     it reached the inbox, or TikTok is still processing an upload it accepted."""
@@ -216,6 +232,8 @@ def main():
                 continue
             if tt_used(man, poster.cred_prefix(poster.brand_of(c))) >= TT_DAY:
                 continue                  # this account's 5 for the day are used; never knock on TikTok's door
+            if tt_too_soon(man, poster.cred_prefix(poster.brand_of(c))):
+                continue                  # its last TikTok is under TT_GAP_MIN old; a later run sends this one
             if c.get("tiktok_tries", 0) >= 3:
                 c.pop("tiktok_retry", None)
                 log(f"tiktok gave up after 3 tries: {c['file']}")
@@ -378,6 +396,10 @@ def main():
             _only = [p for p in (_only or poster.ENABLED) if p != "tiktok"]
             _tt_held = True
             log(f"  tiktok held: {TT_DAY} uploads in 24 h already - sent when a slot frees")
+        elif "tiktok" in (_only or poster.ENABLED) and tt_too_soon(m1, poster.cred_prefix(poster.brand_of(clip))):
+            _only = [p for p in (_only or poster.ENABLED) if p != "tiktok"]
+            _tt_held = True
+            log(f"  tiktok held: last TikTok under {TT_GAP_MIN} min ago - sent by a later run")
         result, links = poster.publish(
             clip, path, media_url(clip["file"]), only=_only)
         if any(v == "posted" for v in (result or {}).values()):
