@@ -23044,7 +23044,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -23061,8 +23061,10 @@
    },
    "caption_at_post": "Kevin Trudeau says real education and schooling are not the same thing. Schooling teaches you WHAT to think. Education teaches you HOW to think - to figure things out for yourself.\n\nThat's why he asks: if you already know you want to be a carpenter, a welder, or open your own landscaping company, why spend years and tuition on a college degree you'll never use?\n\nThe one exception, Kevin says, is a licensed profession - a doctor or a lawyer still needs that specific schooling to pass the boards.\n\nWhat path did you take just because everyone said you had to?\n\n#kevintrudeau #education #wealthmindset #careeradvice #mindset #success",
    "posted_at": "2026-12-12T08:42",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-12T14:01",
+   "tiktok_buffer_at": "2026-12-12T14:01",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MENTORED/02_MONEY-ISNT-ONE-INGREDIENT_53s.mp4",

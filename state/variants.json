@@ -8627,7 +8627,8 @@
     "media_tag": "media3"
    }
   ],
-  "posted": null
+  "posted": "2026-12-12T14:01",
+  "expired": "clip posted over 72 h before its trial could run"
  },
  "KT_BOOKCRITIC__HAVE-A-NICE-DAY": {
   "clip": "KT_BOOKCRITIC/02_HAVE-A-NICE-DAY_59s.mp4",
