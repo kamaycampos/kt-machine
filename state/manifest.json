@@ -22996,7 +22996,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -23013,8 +23013,10 @@
    },
    "caption_at_post": "Kevin Trudeau says once he puts something on his to-do list, he doesn't force it. If it's not urgent, he moves it to tomorrow's list. And tomorrow. And the day after.\n\nHere's the part he says nobody expects: some of those bumped tasks just resolve themselves. Someone else handles it. The need disappears. He crosses it off having done nothing at all.\n\nHis take: that's not an accident, that's the system working. Not every task needs your force - some just need time.\n\nWhat's been sitting on your list that might not even need you anymore?\n\n#kevintrudeau #productivity #mindset #success #timemanagement #motivation",
    "posted_at": "2026-12-11T17:40",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-12T04:00",
+   "tiktok_buffer_at": "2026-12-12T04:00",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MENTORED/01_ANALYSIS-CAUSES-PARALYSIS_50s.mp4",
