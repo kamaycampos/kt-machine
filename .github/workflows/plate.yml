@@ -1,0 +1,43 @@
+# PLATE (12 Dec 2026): still pictures (KtSeva night rooms) from the free FLUX space, made in the cloud
+# because the Mac's anonymous allowance runs out. rooms = JSON {"name": "prompt", ...}. Files go to the
+# 'previews' release as plate_<name>.webp.
+name: plate
+on:
+  workflow_dispatch:
+    inputs:
+      rooms: {required: true, description: 'JSON {"name": "prompt"}'}
+      size: {required: false, default: "1792x1024", description: "WxH"}
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+  HF_TOKEN: ${{ secrets.HF_TOKEN }}
+jobs:
+  make:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate
+        env:
+          ROOMS: ${{ inputs.rooms }}
+          SIZE: ${{ inputs.size }}
+        run: |
+          mkdir -p /tmp/p
+          python3 - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, "factory")
+          import scene_gen as sg
+          w, h = map(int, os.environ["SIZE"].split("x"))
+          for n, p in json.loads(os.environ["ROOMS"]).items():
+              d = f"/tmp/p/plate_{n}.webp"
+              def go():
+                  out = sg._call(sg.IMAGE_SPACES[0], "infer", [p, 0, True, w, h, 4], timeout=180)
+                  return sg._save(sg._urls(out, "(?:webp|png|jpg|jpeg)")[0], d)
+              print(n, "->", sg._try(go, n, tries=3), flush=True)
+          PY
+          ls -la /tmp/p
+      - name: Publish
+        run: |
+          gh release view previews >/dev/null 2>&1 || gh release create previews --title "Style previews" --notes "Not posted."
+          find /tmp/p -type f -name "plate_*" | xargs -r gh release upload previews --clobber
