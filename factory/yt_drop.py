@@ -32,14 +32,22 @@ GH = os.path.join(BIN, "gh") if os.path.exists(os.path.join(BIN, "gh")) else "gh
 YTDLP = os.path.join(BIN, "yt-dlp_macos")
 FF = os.path.join(BIN, "ffmpeg")
 KEYFILE = os.path.join(K, "private", "mac_drop.key")
-REPO = "kamaycampos/kt-machine"
+# --brand wb (12 Dec 2026): WB Organics' health lane ran dry on Rumble - Kevin's old health shows there are
+# 240-360p (under the 720p gate); YouTube has many of the same shows in 1080p. Same job, WB's repo and lane.
+WB = "--brand" in sys.argv and sys.argv[sys.argv.index("--brand") + 1].lower() == "wb"
+REPO = "kamaycampos/wb-factory" if WB else "kamaycampos/kt-machine"
+WB_PLANS = os.path.join(K, "wb-factory", "factory", "plans")
+WB_LANE = re.compile(r"\b(health|healthy|heal|healing|cure|cures|cancer|toxin|toxins|detox|disease|doctor|drug|drugs|fda|"
+                     r"food|foods|eat|eating|diet|nutrition|vitamin|vitamins|mineral|supplement|supplements|sugar|salt|"
+                     r"weight|fat|belly|testosterone|hormone|hormones|sleep|immune|juice|cleanse|organic|longevity|"
+                     r"aging|body|breathing|fasting|water|gut|brain)\b", re.I)
 CHANNEL = "https://www.youtube.com/channel/UCWAo7e1AIGrBXdqRf_oGOOg/videos"
 PART = 1900 * 1024 * 1024
 MAX = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 10
 DRY = "--dry" in sys.argv
 NEWEST = "--newest" in sys.argv or "--auto" in sys.argv
 AUTO = "--auto" in sys.argv
-TARGET = 6                                  # unplanned KT-lane episodes the planner should always have waiting
+TARGET = 8 if WB else 6                                  # unplanned KT-lane episodes the planner should always have waiting
 norm = lambda s: re.sub(r"[^a-z0-9]", "", (s or "").lower())[:30]
 vid_of = lambda yt: "vy" + hashlib.sha1(yt.encode()).hexdigest()[:8]
 
@@ -57,11 +65,13 @@ def main():
     have_yt = {e.get("youtube") for e in idx.values() if e.get("youtube")}
     titles = {norm(e.get("title")) for e in idx.values()}
     _cat = json.load(open(os.path.join(HERE, "rumble_catalog.json"))).values()
-    titles |= {norm(e["title"]) for e in _cat}
+    if not WB:      # WB: a Rumble copy WB never stocked is usually 240-360p - the YouTube 1080p copy is the point
+        titles |= {norm(e["title"]) for e in _cat}
     # THE SAME VIDEO UNDER ANOTHER TITLE (Kevin retitles between Rumble and YouTube: "Want to Get Rich? Read
     # These 10 Books First" = "Why Millionaires Read These 10 Books"). Same length within 3 s = same video.
-    durs = [int(e.get("dur") or 0) for e in _cat if not e.get("short")] + [int(e.get("duration") or 0) for e in idx.values()]
-    titles |= {norm(s.get("source", "").replace("_", " ")) for s in json.load(open(os.path.join(HERE, "kt_series.json"))).values()}
+    durs = ([] if WB else [int(e.get("dur") or 0) for e in _cat if not e.get("short")]) + [int(e.get("duration") or 0) for e in idx.values()]
+    if not WB:
+        titles |= {norm(s.get("source", "").replace("_", " ")) for s in json.load(open(os.path.join(HERE, "kt_series.json"))).values()}
     if sh(GH, "release", "view", "inbox", "-R", REPO).returncode:
         sh(GH, "release", "create", "inbox", "-R", REPO, "--title", "inbox",
            "--notes", "Mac -> factory drop (encrypted). factory/inbox_import.py empties it.")
@@ -72,7 +82,7 @@ def main():
         p = line.split("|", 3)
         if len(p) == 4 and p[1] not in ("NA", ""):
             rows.append((p[0], int(float(p[1])), int(p[2]) if p[2].isdigit() else 0, p[3]))
-    pick = [r for r in rows if r[1] >= 600 and r[0] not in have_yt and vid_of(r[0]) not in idx
+    pick = [r for r in rows if r[1] >= (480 if WB else 600) and (not WB or WB_LANE.search(r[3])) and r[0] not in have_yt and vid_of(r[0]) not in idx
             and vid_of(r[0]) not in waiting and norm(r[3]) not in titles
             and not any(abs(r[1] - d) <= 3 for d in durs)]
     if not NEWEST:                          # rows are in channel order = newest first
@@ -81,8 +91,10 @@ def main():
     if AUTO:
         sys.path.insert(0, HERE)
         from kt_lane import KT_LANE
-        plans = " ".join(open(os.path.join(HERE, "plans", f)).read()
-                         for f in os.listdir(os.path.join(HERE, "plans")) if f.endswith(".json"))
+        if WB:
+            KT_LANE = WB_LANE                 # noqa: N806 - the brand's own lane below
+        _pd = WB_PLANS if WB else os.path.join(HERE, "plans")
+        plans = " ".join(open(os.path.join(_pd, f)).read() for f in os.listdir(_pd) if f.endswith(".json"))
         stocked = sum(1 for v, e in idx.items() if e.get("status") == "stocked" and not e.get("test")
                       and f'"{v}.mp4"' not in plans and KT_LANE.search(e.get("title") or ""))
         inbox = 0
@@ -93,7 +105,7 @@ def main():
             except ValueError:
                 pass
         MAX = min(MAX, TARGET - stocked - inbox)
-        print(f"KT stock: {stocked} unplanned KT-lane episode(s) + {inbox} in the inbox; target {TARGET}")
+        print(f"{'WB' if WB else 'KT'} stock: {stocked} unplanned KT-lane episode(s) + {inbox} in the inbox; target {TARGET}")
         if MAX <= 0:
             print("stock full: nothing to send")
             return
