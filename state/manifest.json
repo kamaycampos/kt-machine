@@ -22879,15 +22879,31 @@
    "caption": "Kevin Trudeau says he once sat in on a Harvard business class, taught by a professor with a PhD who had never owned a business in his life.\n\nThe professor listed five things every successful business must do, and five it must never do. Kevin realized he'd done the opposite of both lists his whole career - and his company had just made $10 million that year.\n\nHe told the professor: if I followed your advice, I'd be bankrupt.\n\nEducated isn't the same as schooled, Kevin says. One teaches you what to think. The other teaches you how to think.\n\nWho's been teaching you theory instead of results?\n\n#kevintrudeau #businesslessons #wealthmindset #mindset #success #entrepreneur",
    "hook": "Never learn business from someone who's never run one",
    "bytes": 32577256,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media3",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-12T09:24",
    "cta_keyword": "BRAIN",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1729315032244395/",
+    "instagram": "https://www.instagram.com/reel/Dg2ijP8CXPB/",
+    "youtube": "https://youtube.com/shorts/5PXnM46gej0"
+   },
+   "caption_at_post": "Kevin Trudeau says he once sat in on a Harvard business class, taught by a professor with a PhD who had never owned a business in his life.\n\nThe professor listed five things every successful business must do, and five it must never do. Kevin realized he'd done the opposite of both lists his whole career - and his company had just made $10 million that year.\n\nHe told the professor: if I followed your advice, I'd be bankrupt.\n\nEducated isn't the same as schooled, Kevin says. One teaches you what to think. The other teaches you how to think.\n\nWho's been teaching you theory instead of results?\n\n#kevintrudeau #businesslessons #wealthmindset #mindset #success #entrepreneur",
+   "posted_at": "2026-12-12T09:42",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_SCHOOLED/01_RICH-PEOPLE-DONT-NEED-TO-KNOW-IT-ALL_89s.mp4",
