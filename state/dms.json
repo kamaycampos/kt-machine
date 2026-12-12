@@ -542,11 +542,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-04T21:03:13.944759+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
-  {
    "at": "2026-12-04T21:23:13.742162+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
@@ -692,6 +687,11 @@
    "platform": "instagram",
    "comment": "18128631796935313",
    "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
+  },
+  {
+   "at": "2026-12-12T16:49:07.183189+00:00",
+   "platform": "instagram",
+   "error": "Please reduce the amount of data you're asking for, then retry your request"
   }
  ],
  "withheld": {
