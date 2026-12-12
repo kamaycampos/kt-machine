@@ -18,7 +18,7 @@ v[a-z0-9]+).
 --newest = channel order (newest upload first) instead of most-watched first. The Mac's Wednesday job
 (launchd com.kamay.ktweekly, 4 Dec 2026) runs `--newest --max 3`: rule "newest Kevin upload first".
 """
-import hashlib, json, os, re, subprocess, sys, tempfile
+import time, hashlib, json, os, re, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 K = os.path.expanduser("~/Kamay")
@@ -84,6 +84,11 @@ def main():
         r = sh(YTDLP, "-q", "--no-warnings", "--ffmpeg-location", FF, "-f",
                "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/b[height<=1080]",
                "--merge-output-format", "mp4", "-o", mp4, f"https://www.youtube.com/watch?v={yt}")
+        if (r.returncode or not os.path.exists(mp4)) and "confirm you" in (r.stderr or "") + (r.stdout or ""):
+            time.sleep(45)      # YouTube's bot check comes and goes (10-11 Dec: all 49 refused, 12 Dec: fine); one retry
+            r = sh(YTDLP, "-q", "--no-warnings", "--ffmpeg-location", FF, "--extractor-args", "youtube:player_client=default,mweb",
+                   "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/b[height<=1080]",
+                   "--merge-output-format", "mp4", "-o", mp4, f"https://www.youtube.com/watch?v={yt}")
         if r.returncode or not os.path.exists(mp4):
             print(f"    download failed: {(r.stderr or '')[-160:]}")
             continue

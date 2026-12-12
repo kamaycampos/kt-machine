@@ -135,7 +135,10 @@ def main():
         if os.path.exists(fp):
             listed |= {x["id"] for x in json.load(open(fp))["episodes"]}
     vid_of = lambda u: (re.search(r"/(v[a-z0-9]+)-", u) or [None, ""])[1]
-    floor = lambda u, e: 180 if vid_of(u) in listed or vid_of(u) in fresh else 1200
+    # HIS SHORT HD SHOWS COUNT TOO (12 Dec 2026). Every 20+ min show at 720p+ was stocked and mined; the
+    # 20-min floor then refused his newest 8-20 min 1080p uploads ("STOP Asking HOW to Get Rich", 28 Oct)
+    # and KT planned 2 clips from leftovers. 1080p+ needs only 8 min (the inbox already stocks 12-min shows).
+    floor = lambda u, e: 180 if vid_of(u) in listed or vid_of(u) in fresh else (480 if e["height"] >= 1080 else 1200)
     # A LISTED EPISODE IS NEVER FILTERED OUT BY RESOLUTION EITHER (10 Nov 2026). The 1080p
     # floor keeps the AUTOMATIC pick at the best quality, but it silently refused every
     # deliberate 720p/360p choice: WB's 360p test episode (v4ka7rn) and KT's 720p money
