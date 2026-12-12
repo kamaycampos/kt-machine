@@ -22885,7 +22885,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22902,8 +22902,10 @@
    },
    "caption_at_post": "Kevin Trudeau says he once sat in on a Harvard business class, taught by a professor with a PhD who had never owned a business in his life.\n\nThe professor listed five things every successful business must do, and five it must never do. Kevin realized he'd done the opposite of both lists his whole career - and his company had just made $10 million that year.\n\nHe told the professor: if I followed your advice, I'd be bankrupt.\n\nEducated isn't the same as schooled, Kevin says. One teaches you what to think. The other teaches you how to think.\n\nWho's been teaching you theory instead of results?\n\n#kevintrudeau #businesslessons #wealthmindset #mindset #success #entrepreneur",
    "posted_at": "2026-12-12T09:42",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-12T15:03",
+   "tiktok_buffer_at": "2026-12-12T15:03",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_SCHOOLED/01_RICH-PEOPLE-DONT-NEED-TO-KNOW-IT-ALL_89s.mp4",
