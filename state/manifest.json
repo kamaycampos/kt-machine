@@ -23047,7 +23047,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media3",
    "cover": true,
@@ -23064,8 +23064,10 @@
    },
    "caption_at_post": "Kevin Trudeau says analysis causes paralysis - and it's one of two things quietly keeping smart people broke.\n\nOne side thinks they already know it all. The other side won't start until they know everything, spending months on \"due diligence\" instead of making the call.\n\nKevin's take: it's better to be arrogant and confident and just go, than to sit there weak, afraid, and insecure while the opportunity passes you by.\n\nWhich side of that line are you standing on right now?\n\n#kevintrudeau #mindset #wealthmindset #success #motivation #decisionmaking",
    "posted_at": "2026-12-12T10:41",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-12T16:41",
+   "tiktok_buffer_at": "2026-12-12T16:41",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MENTORED/01_SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK_42s.mp4",
@@ -23105,15 +23107,31 @@
    "caption": "Kevin Trudeau says people hunting for the one trick that makes money are asking the wrong question. Pull one ingredient out of a chocolate cake recipe and you don't get a cake - you get nothing.\n\nSuccess, he says, works the same way: it's never one isolated thing. It's a puzzle made of many pieces.\n\nHere's the part people miss - you don't need every piece in place to still make money. Missing a few pieces, you can still see it's a Mona Lisa.\n\nWhich piece have you been treating like the only one that matters?\n\n#kevintrudeau #wealthmindset #success #mindset #moneytips #entrepreneur",
    "hook": "The secret to money isn't one ingredient",
    "bytes": 14479005,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-12T11:37",
    "cta_keyword": "BRAIN",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1820874978967505/",
+    "instagram": "https://www.instagram.com/reel/Dg2wdzsqBgE/",
+    "youtube": "https://youtube.com/shorts/Dkm7pkwvDME"
+   },
+   "caption_at_post": "Kevin Trudeau says people hunting for the one trick that makes money are asking the wrong question. Pull one ingredient out of a chocolate cake recipe and you don't get a cake - you get nothing.\n\nSuccess, he says, works the same way: it's never one isolated thing. It's a puzzle made of many pieces.\n\nHere's the part people miss - you don't need every piece in place to still make money. Missing a few pieces, you can still see it's a Mona Lisa.\n\nWhich piece have you been treating like the only one that matters?\n\n#kevintrudeau #wealthmindset #success #mindset #moneytips #entrepreneur",
+   "posted_at": "2026-12-12T11:43",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_QUICKREAD/01_THE-LITTLE-RED-BOOK-THAT-WORKS_52s.mp4",
