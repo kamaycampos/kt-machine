@@ -8,7 +8,7 @@ queued from here, so parallel shards never fight over the manifest.
 
     python factory/build_shard.py <plan> <shard>
 """
-import glob, json, os, shutil, sys
+import glob, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.expanduser("~/Kamay"))
@@ -88,6 +88,11 @@ for _f in ("source_plan.json", "ar_source_plan.json"):
 GATE = 720
 if h < GATE:
     print(f"REFUSED: source is {h}p, the gate is {GATE}p")
+    # SAY IT PER CLIP (12 Dec 2026): 84 of KT's 111 "no clip came out of the render" were this refusal,
+    # unsaid, so the planner skipped them as "names nothing to fix" and re-planned the same source.
+    with open(os.path.join(out, "report.md"), "w") as fh:
+        fh.write("".join(f"  FAIL {c['slug']}: refused - source is {h}p, the gate is {GATE}p (pick another episode)\n"
+                         for c in sub["clips"]))
 else:
     # A CLIP DROPPED HERE MUST SAY WHY (20 Oct 2026). fix_edges drops a clip that runs
     # into the next topic, has no clean ending near, or opens on B-roll with no face -
@@ -105,7 +110,14 @@ else:
     edge_drops = [l.strip() for l in buf.getvalue().splitlines() if "dropped" in l]
     fixed = json.load(open(os.path.join(R.PLANS, f"{key}.json")))["clips"]
     if not vshard:
-        R.batch([key], test=True)                   # render + check, never queue here
+        _bb = io.StringIO()
+
+        class _Tee2(io.TextIOBase):
+            def write(self, t):
+                _bb.write(t); sys.__stdout__.write(t); return len(t)
+        with contextlib.redirect_stdout(_Tee2()):
+            R.batch([key], test=True)               # render + check, never queue here
+        _blog = _bb.getvalue()
     bdir = os.path.join(R.K, "POST_TODAY", p["brand"])
     for c in ([] if vshard else fixed):
         hits = [f for f in glob.glob(os.path.join(bdir, f"*_{c['slug']}_*s.mp4")) if "__" not in os.path.basename(f)]
@@ -178,6 +190,19 @@ if h >= GATE and not p.get("test") and vshard:
 rep = os.path.join(R.K, "work", "proposals", "BATCH_REPORT.md")
 if os.path.exists(rep):
     shutil.copy(rep, os.path.join(out, "report.md"))
+# NO SILENT DEATHS (12 Dec 2026). A clip that made no file and that no gate line names was filed as
+# "no clip came out of the render" (27 HD clips on KT): the renderer's own error went to the job log
+# only. Name it with the last error line the build printed, so queue.py and the planner see a cause.
+if h >= GATE and not vshard:
+    _rt = open(os.path.join(out, "report.md")).read() if os.path.exists(os.path.join(out, "report.md")) else ""
+    _named = {c["slug"] for c in sub["clips"] if any(c["slug"] in l and any(k in l for k in ("FAIL", "drop", "NOT QUEUED", "refused"))
+                                                    for l in (_rt + "\n" + "\n".join(edge_drops)).splitlines())}
+    _err = [l.strip() for l in _blog.splitlines() if re.search(r"Error|Traceback|error:|Killed|No such file|Invalid", l)]
+    _why = (_err[-1][:200] if _err else "the renderer made no file and printed no error (see the factory job log)")
+    _lost = [c["slug"] for c in sub["clips"] if c["slug"] not in _named and c["slug"] not in {x["slug"] for x in result["clips"]}]
+    if _lost:
+        with open(os.path.join(out, "report.md"), "a") as fh:
+            fh.write("".join(f"\n  FAIL {s}: render crashed - {_why}" for s in _lost) + "\n")
 if h >= GATE and edge_drops and not vshard:                      # last, so queue.py's tail always holds them
     with open(os.path.join(out, "report.md"), "a") as fh:
         fh.write("\n" + "\n".join(f"  drop {p['brand']}/{l}" for l in edge_drops) + "\n")
