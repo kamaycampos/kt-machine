@@ -17032,6 +17032,24 @@
     "Never confuse smart",
     "with decisive"
    ]
+  },
+  "ep_vyc71a87b2_p2/PAY-YOURSELF-FIRST-10-PERCENT": {
+   "plan": "ep_vyc71a87b2_p2",
+   "source": "vyc71a87b2.mp4",
+   "brand": "KT_PAYFIRST",
+   "tries": 1,
+   "why": [
+    "FAIL 01_PAY-YOURSELF-FIRST-10-PERCENT_70s.mp4: ends off the planned words: plan ends 'Richest Man in Babylon', clip ends 'the book the richest man in'"
+   ],
+   "slug": "PAY-YOURSELF-FIRST-10-PERCENT",
+   "in": 252.5,
+   "out": 323.5,
+   "start_words": "When you get your",
+   "end_words": "Richest Man in Babylon",
+   "hook": [
+    "Never spend your paycheck",
+    "before you pay yourself"
+   ]
   }
  },
  "attempts": {
@@ -17159,6 +17177,6 @@
   "ep_v6bge5y_p4": 2,
   "ep_v6y4es4_p3": 2,
   "ep_v7jmu7m_r2": 2,
-  "ep_vyc71a87b2_p2": 1
+  "ep_vyc71a87b2_p2": 2
  }
 }
