@@ -22950,7 +22950,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22967,7 +22967,6 @@
    },
    "caption_at_post": "Kevin Trudeau says he once took the Mensa test, the one that measures IQ with vocabulary and math questions.\n\nHe couldn't see how knowing a word or a formula proved anything about real intelligence. So the next time he took it, he finished in 45 minutes and got every single question right.\n\nHow? He cheated - and Mensa never figured out how, and still wouldn't let him in.\n\nKevin's question: who's smarter, the person who memorized the vocabulary, or the one who out-thought the whole test?\n\nWhich one are you being, right now, in your own life?\n\n#kevintrudeau #mindset #intelligence #successmindset #motivation #wealthmindset",
    "posted_at": "2026-12-11T12:01",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
@@ -23177,7 +23176,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -23194,8 +23193,10 @@
    },
    "caption_at_post": "Kevin Trudeau says the biggest infomercials of the 90s didn't win because of a clever script - they won because the person on camera actually believed in the product.\n\nHis own mega memory infomercial sold $150 million. A home shopping mixer demo sold $100 million. Carlton Sheets made $50 million buying real estate before he ever taught a course on it.\n\nEvery one of them had already gotten the result, and the passion was real - not performed.\n\nOther companies tried to copy the exact words and failed, because you can't fake the one thing that actually sold it.\n\nWhat are you trying to sell that you don't fully believe in yet?\n\n#kevintrudeau #marketing #businesslessons #success #entrepreneur #wealthmindset",
    "posted_at": "2026-12-12T17:02",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-13T05:02",
+   "tiktok_buffer_at": "2026-12-13T05:02",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_ROBETOOR2/01_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_101s.mp4",
@@ -23269,7 +23270,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-13T10:14",
+   "cta_keyword": "WISH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WALLETLOAD/01_30-CENTS-TO-THOUSANDS-OF-DOLLARS_54s.mp4",
@@ -23280,7 +23285,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-13T11:58",
+   "cta_keyword": "MONEY",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
