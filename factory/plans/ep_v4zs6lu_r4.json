@@ -1,0 +1,8 @@
+{"source": "v4zs6lu.mp4", "brand": "KT_COCKPITR2", "test": false,
+ "note": "13 Dec 2026 - second chance (PLANNING.md step 2c). WHY from the prep: FAIL 01_COPY-THE-RUNWAY-NOT-THE-CRUISE_95s.mp4 - 35 captions vs the sound, worst-10% 0.56s drift. Kept the hook-matching start, moved the end to a different sentence boundary (re-times the caption track) per the WHY guidance.",
+ "clips": [{"slug": "COPY-THE-RUNWAY-NOT-THE-CRUISE", "retry_of": "ep_v4zs6lu_p3/COPY-THE-RUNWAY-NOT-THE-CRUISE", "in": 2951.5, "out": 3054.18,
+            "start_words": "Who do you listen to",
+            "end_words": "when you first started off",
+            "hook": ["This is why you should", "listen to someone proven"],
+            "send": "Someone chasing a mentor's current routine sends this to a friend making the same mistake - relief at finally knowing what's actually worth copying.",
+            "caption": "Kevin Trudeau says people ask him the wrong question constantly.\n\nThey want his daily routine today - what he eats, when he wakes up, how he spends his hours now. Kevin Trudeau says that's useless information.\n\nHis rule: don't study someone at cruising altitude. Study them on the runway. A pilot doesn't fly at takeoff the way he flies at 35,000 feet - full throttle, flaps down, brakes held until the exact RPM. Business works the same way. What you do in year one has nothing to do with what you do once you're already flying.\n\nIf you want to copy someone successful, stop asking what they do now. Ask what they did when they were exactly where you are.\n\n#kevintrudeau #entrepreneurmindset #successmindset #businesslessons #wealthmindset #mindset"}]}

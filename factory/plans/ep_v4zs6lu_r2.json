@@ -1,0 +1,8 @@
+{"source": "v4zs6lu.mp4", "brand": "KT_UNDERDOGR2", "test": false,
+ "note": "13 Dec 2026 - second chance (PLANNING.md step 2c). WHY from the prep: FAIL 01_THE-ROCKY-GAMBLE_174s.mp4 - 12 captions vs the sound, UNCAPTIONED SPEECH [(100.3, 101.9)] (absolute ~3586.8-3588.4s, mid-clip). Moved the start forward to a different sentence boundary (re-times every caption) rather than trim around the middle of the teaching; kept the same end, same story, same hook.",
+ "clips": [{"slug": "THE-ROCKY-GAMBLE", "retry_of": "ep_v4zs6lu/THE-ROCKY-GAMBLE", "in": 3492.26, "out": 3668.0,
+            "start_words": "A guy who was broke",
+            "end_words": "why he became so rich",
+            "hook": ["The secret to going", "from broke to rich"],
+            "send": "Someone stuck negotiating a deal sends it to a friend about to cave: don't trade away the one thing that makes you valuable just to get the deal done.",
+            "caption": "Sylvester Stallone was broke, trying to sell a movie script nobody wanted.\n\nA producer finally said yes - but only if someone else played the lead. Stallone said no. He held out for years until one finally agreed: he would star in it himself.\n\nThat movie was Rocky. He didn't stop there - he wrote, directed, and starred in the sequels too, collecting three paychecks instead of one.\n\nKevin Trudeau tells this story to make one point: don't sell off the thing that makes you valuable just to get a deal done.\n\nWhat are you giving away too cheaply right now?\n\n#kevintrudeau #successmindset #entrepreneurmindset #hollywood #moneymindset #wealthmindset"}]}
