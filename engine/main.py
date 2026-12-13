@@ -123,6 +123,7 @@ def brand_slots(prefix):
 LEAD_MIN = int(os.environ.get("KT_LEAD_MIN", "20"))   # never schedule this close
 JITTER_MIN = int(os.environ.get("KT_JITTER_MIN", "40"))  # drift each slot +/- this
 HORIZON_DAYS = 30
+BACK_AFTER_H = int(os.environ.get("KT_BACK_AFTER_H") or 12)   # dark this long -> next clip posts at once
 AUTOPLAN = os.environ.get("KT_AUTOPLAN", "1") != "0"
 try:
     from zoneinfo import ZoneInfo
@@ -484,31 +485,48 @@ def plan(man):
             if t:
                 per_day[t[:10]] = per_day.get(t[:10], 0) + 1
 
+        # BACK ON AIR AT ONCE (Kamay, 12 Dec 2026: "the moment you notice that something is not posting
+        # as designed ... post the first clip at soonest as possible"). WB went 36 h dark and its first
+        # fresh clip would have waited for tomorrow's 08:00 slot. A brand that has posted nothing for
+        # BACK_AFTER_H hours and has nothing booked now posts its first new clip at the next tick
+        # (LEAD_MIN from now); the rest of the queue takes the normal grid. Yaren's grid unchanged.
+        _booked = any(c.get("scheduled_at") and not c.get("done") and not c.get("posted_at")
+                      and poster.account_key(brand_of(c)) == prefix for c in man["clips"])
+        _lastp = max((c["posted_at"][:16] for c in man["clips"] if c.get("posted_at")
+                      and poster.account_key(brand_of(c)) == prefix), default="")
+        _back = bool(prefix != "AR" and queue and not _booked
+                     and (not _lastp or (now - datetime.strptime(_lastp, "%Y-%m-%dT%H:%M")).total_seconds()
+                          >= BACK_AFTER_H * 3600))
         day = now.date()
         for _ in range(HORIZON_DAYS):
-            for hhmm in slots:
+            for hhmm in ((["NOW"] if _back and day == now.date() else []) + list(slots)):
                 if not queue:
                     break
-                try:
-                    h, m = (int(x) for x in hhmm.split(":"))
-                except ValueError:
-                    continue
-                when = datetime(day.year, day.month, day.day, h, m)
-                # JITTER, 8 Sept 2026. Kamay found Facebook AND YouTube limiting
-                # reach on BOTH his accounts and BOTH of Yaren's. Four accounts
-                # across two platforms is not four content penalties - it points
-                # at HOW we post, and the loudest signal we give off is the
-                # clock: five posts a day landing at exactly 08:00, 11:30, 13:30,
-                # 17:30 and 20:30, to the minute, every day, from an API, on
-                # accounts with 119 and 2 followers. No human posts like that.
-                #
-                # So each slot drifts by up to +/-JITTER minutes, derived from
-                # the date and the slot rather than random, so a replan does not
-                # reshuffle a calendar someone has already looked at.
-                seed = f"{day.isoformat()}{hhmm}{prefix}"
-                off = (int(hashlib.sha256(seed.encode()).hexdigest()[:6], 16)
-                       % (2 * JITTER_MIN + 1)) - JITTER_MIN
-                when = when + timedelta(minutes=off)
+                if hhmm == "NOW":
+                    when = now + timedelta(minutes=LEAD_MIN + 1)
+                    print(f"BACK ON AIR: {prefix} posted nothing for {BACK_AFTER_H}+ h - "
+                          f"first new clip at {when:%Y-%m-%dT%H:%M}")
+                else:
+                    try:
+                        h, m = (int(x) for x in hhmm.split(":"))
+                    except ValueError:
+                        continue
+                    when = datetime(day.year, day.month, day.day, h, m)
+                    # JITTER, 8 Sept 2026. Kamay found Facebook AND YouTube limiting
+                    # reach on BOTH his accounts and BOTH of Yaren's. Four accounts
+                    # across two platforms is not four content penalties - it points
+                    # at HOW we post, and the loudest signal we give off is the
+                    # clock: five posts a day landing at exactly 08:00, 11:30, 13:30,
+                    # 17:30 and 20:30, to the minute, every day, from an API, on
+                    # accounts with 119 and 2 followers. No human posts like that.
+                    #
+                    # So each slot drifts by up to +/-JITTER minutes, derived from
+                    # the date and the slot rather than random, so a replan does not
+                    # reshuffle a calendar someone has already looked at.
+                    seed = f"{day.isoformat()}{hhmm}{prefix}"
+                    off = (int(hashlib.sha256(seed.encode()).hexdigest()[:6], 16)
+                           % (2 * JITTER_MIN + 1)) - JITTER_MIN
+                    when = when + timedelta(minutes=off)
                 if when < now + timedelta(minutes=LEAD_MIN):
                     continue
                 key = when.strftime("%Y-%m-%dT%H:%M")
