@@ -17266,6 +17266,42 @@
     "Never ignore",
     "a heart attack's warning"
    ]
+  },
+  "ep_v4xs1cn_tdr1/NEVER-LEARN-FROM-A-BROKE-GURU": {
+   "plan": "ep_v4xs1cn_tdr1",
+   "source": "v4xs1cn.mp4",
+   "brand": "KT_BROKEGURU",
+   "tries": 1,
+   "why": [
+    "FAIL 01_NEVER-LEARN-FROM-A-BROKE-GURU_91s.mp4: ends off the planned words: plan ends 'learn how to succeed', clip ends 'music playing'"
+   ],
+   "slug": "NEVER-LEARN-FROM-A-BROKE-GURU",
+   "in": 236.16,
+   "out": 329.04,
+   "start_words": "I authored that course",
+   "end_words": "learn how to succeed",
+   "hook": [
+    "How to make",
+    "$25 billion first"
+   ]
+  },
+  "ep_v4zs6lu_r4/COPY-THE-RUNWAY-NOT-THE-CRUISE": {
+   "plan": "ep_v4zs6lu_r4",
+   "source": "v4zs6lu.mp4",
+   "brand": "KT_COCKPITR2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_COPY-THE-RUNWAY-NOT-THE-CRUISE_101s.mp4: [FAIL] 01_COPY-THE-RUNWAY-NOT-THE-CRUISE_101s.mp4             36 captions vs the sound  median -0.00s  worst-10% 0.61s  | words captioned 101%"
+   ],
+   "slug": "COPY-THE-RUNWAY-NOT-THE-CRUISE",
+   "in": 2951.5,
+   "out": 3054.18,
+   "start_words": "Who do you listen to",
+   "end_words": "when you first started off",
+   "hook": [
+    "This is why you should",
+    "listen to someone proven"
+   ]
   }
  },
  "attempts": {
@@ -17397,7 +17433,7 @@
   "ep_v6h8ik7_p2": 2,
   "ep_vy11645459_r2": 2,
   "ep_vy40ee4d77": 2,
-  "ep_v4xs1cn_tdr1": 1,
-  "ep_v4zs6lu_r4": 1
+  "ep_v4xs1cn_tdr1": 2,
+  "ep_v4zs6lu_r4": 2
  }
 }
