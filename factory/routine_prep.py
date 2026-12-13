@@ -346,6 +346,52 @@ if AR:
     except (OSError, ValueError, KeyError) as _e:
         print(f"second pass skipped: {_e}")
 MAX = max(MAX, 6) if (not AR and not LANE and len(queue) < 12) else MAX   # 22 Nov: a low queue reads six
+# DOUBLE DOWN ON WINNERS (Kamay, 13 Dec 2026: "we MUST DUPLICATE SUCCESSFUL ACTIONS so we create more
+# momentum ... this should be automatic"). KT's median clip over 21 days: ~480 views. THEY-GET-IN-BEFORE-
+# YOU-EVER-HEAR: 21,328 views and 411 shares, and its episode made two more top-10 clips. Every run now
+# lists the clips at 3x+ the median (1,500+ views) and puts their episodes first with the minutes already
+# used marked, so the planner cuts NEW arcs from what is proven - same angle, same hook shape.
+try:
+    import datetime as _dtm
+    _lastm = {}
+    for _r in json.load(open(os.path.join(ROOT, "state", "metrics.json"))):
+        if _r.get("file", "").startswith("AR_") == AR:
+            _lastm[_r["file"]] = _r                      # the newest sample of each clip
+    _since = (_dtm.datetime.utcnow() - _dtm.timedelta(days=21)).strftime("%Y-%m-%d")
+    _src = {q["brand"]: q.get("source", "")[:-4] for k, q in _allplans.items() if k.startswith(MINE) and q.get("brand")}
+    _hk = {c["file"]: " ".join(c["hook"]) if isinstance(c.get("hook"), list) else str(c.get("hook") or "") for c in man}
+    _rows = [(sum(((_r.get(p) or {}).get("views") or 0) for p in ("instagram", "youtube", "facebook", "tiktok")),
+              (_r.get("instagram") or {}).get("shares") or 0, f)
+             for f, _r in _lastm.items() if (_r.get("posted_at") or "") >= _since]
+    if len(_rows) >= 10:
+        _med = sorted(x[0] for x in _rows)[len(_rows) // 2]
+        _win = sorted((x for x in _rows if x[0] >= max(3 * _med, 1500)), reverse=True)
+        _eps = []
+        for _v, _sh, f in _win:
+            e = _src.get(f.split("/")[0])
+            if e and e in idx and idx[e].get("transcript") and e not in _eps:
+                _eps.append(e)
+        _eps = _eps[:1 if LANE else 2]
+        if _win:
+            print(f"WINNERS - DOUBLE DOWN (median clip {_med:,} views in 21 days). Copy what worked - same episode, "
+                  f"same angle, same hook shape:")
+            for _v, _sh, f in _win[:6]:
+                print(f"  {_v:,} views, {_sh} shares ({_v / max(_med, 1):.0f}x): {f.split('/')[-1][:60]}  "
+                      f"hook '{_hk.get(f, '')[:70]}'  episode {_src.get(f.split('/')[0], '?')}")
+        for e in _eps:
+            second[e] = sorted((float(c["in"]), float(c["out"]), c["slug"]) for k, q in _allplans.items()
+                               if k.startswith(MINE) and q.get("source", "")[:-4] == e for c in q.get("clips", []))
+            _p = 2
+            while f"{MINE}{e}_p{_p}" in _allplans:
+                _p += 1
+            print(f"  -> WINNING EPISODE {e} '{idx[e]['title'][:50]}': write factory/plans/{MINE}{e}_p{_p}.json with "
+                  f"3+ NEW arcs from its unused minutes (USED stretches are marked), hooks in the winner's shape")
+        if _eps:
+            _fr = [x for x in ready if x in set(globals().get("fresh") or [])]
+            ready = _fr + _eps + [x for x in ready if x not in _eps and x not in _fr]
+            MAX += len(_eps)
+except (OSError, ValueError, KeyError, TypeError) as _e:
+    print(f"winners skipped: {_e}")
 print(f"READY TO PLAN: {len(ready)} episode(s); preparing {min(MAX, len(ready))}")
 # the second-chance episodes' cues come too, after the new ones (they need only work/<id>.srt)
 for v in ready[:MAX] + [v for v in again if v not in ready[:MAX] and v in idx and idx[v].get("transcript")]:
