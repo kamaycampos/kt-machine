@@ -1,0 +1,10 @@
+{"source": "v6v9urd.mp4", "brand": "KT_FILEPILE", "test": false,
+ "note": "13 Dec 2026 - second pass on 'How To Remember Anything: The Story Behind The Mega Memory System' (Rumble v6v9urd). The first pass (ep_v6v9urd.json) already cut all 8 of this episode's strong stories: WALL-STREET-500-RIVALS, NINE-HOURS-EIGHT-MONTHS-AHEAD, FIFTY-STATES-TEACHER-COMEBACK, FLUNKING-TO-100-PERCENT, COUNTING-CARDS-250K-RENO, THE-GRIFFIN-BOOK, CHICAGO-UNION-SAID-NO and REMEMBERED-THE-BODYGUARD-200M; the _r2 through _r5 retries only re-cut those same slugs for gate failures (WALL-STREET itself is now dead at tries 2). Checked every remaining unused stretch (563-1377, 1462-1757, 2021-2153, 2248-2334, 2442-end): all of it is either mechanism explanation, the course pitch/guarantee, or a second replay of the same 1989 demo already inside the first clip - no second story. The one genuinely clean arc left is the TV-show 100-person name challenge and the 82-year-old's repeat of it a week later (1047-1146), which sits entirely inside the untouched 563-1377 gap. One clip, not more - the footage is mined out after this. Weekly agent.",
+ "clips": [
+   {"slug": "THE-82-YEAR-OLD-WHO-JUST-REMEMBERED", "in": 1047.36, "out": 1145.84,
+    "start_words": "When I was on a",
+    "end_words": "I just remembered",
+    "hook": ["The secret to remembering 100 names", "live on television"],
+    "caption": "Kevin Trudeau says nobody has a bad memory, only an untrained one.\n\nA talk show challenged him to remember 100 strangers live on air. He did, and the host said no one else could.\n\nSo the next week he brought back three beginners: a kid, a businessman, and a woman close to 80. She stood up and named 30 people she'd just met, no notes.\n\nShe said, \"I don't know, I just remembered.\"\n\nWhat's the last name you forgot the second you heard it? Comment MONEY and I'll send you Kevin's free audios on training recall.\n\n#kevintrudeau #memory #success #mindset #brainpower #selfimprovement",
+    "send": "a daughter sends it to her parent worried about their memory: proof an 80-year-old did this live, with no notes"}
+ ]}
