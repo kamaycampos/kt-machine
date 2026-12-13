@@ -23333,15 +23333,31 @@
    "caption": "Kevin Trudeau says he bought a cryptocurrency for about 30 cents on a friend's tip and then forgot about it completely.\n\nA couple of months later, that friend messaged him on Telegram: the coin was now worth $5.50. Time to sell some.\n\nKevin says he opened his wallet and watched the number load - and kept loading. He couldn't even count how many zeros were on the screen.\n\nHe converted it to cash and says it was one of only two times in his life a crypto bet hit that hard.\n\nWhat's the smallest amount you've ever turned into something you couldn't believe?\n\n#kevintrudeau #crypto #investing #wealthmindset #money #richmindset",
    "hook": "How to turn 30 cents into thousands of dollars",
    "bytes": 13493240,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-13T11:58",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1782729699484836/",
+    "instagram": "https://www.instagram.com/reel/Dg5XlLjRMcb/",
+    "youtube": "https://youtube.com/shorts/GWaGalR3W8Q"
+   },
+   "caption_at_post": "Kevin Trudeau says he bought a cryptocurrency for about 30 cents on a friend's tip and then forgot about it completely.\n\nA couple of months later, that friend messaged him on Telegram: the coin was now worth $5.50. Time to sell some.\n\nKevin says he opened his wallet and watched the number load - and kept loading. He couldn't even count how many zeros were on the screen.\n\nHe converted it to cash and says it was one of only two times in his life a crypto bet hit that hard.\n\nWhat's the smallest amount you've ever turned into something you couldn't believe?\n\n#kevintrudeau #crypto #investing #wealthmindset #money #richmindset",
+   "posted_at": "2026-12-13T12:04",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   }
  ]
 }
