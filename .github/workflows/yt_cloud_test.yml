@@ -21,6 +21,7 @@ jobs:
             | grep -o '<yt:videoId>[^<]*' | sed 's/<yt:videoId>//' | head -3 | tee ids.txt
       - name: Try each way
         run: |
+          set +e   # a refused way must not end the test
           ID=$(head -1 ids.txt); U="https://www.youtube.com/watch?v=$ID"
           try() {  # name, extra args...
             n="$1"; shift; rm -f t.mp4
