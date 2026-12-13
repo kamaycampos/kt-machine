@@ -253,6 +253,16 @@ if not AR:
     if fresh:
         print("NEWEST UPLOADS - PLAN THESE FIRST (same-day rule): " + ", ".join(
             f"{v} '{idx[v]['title'][:50]}' (published {_pub[v]})" for v in fresh))
+    # THE HD YOUTUBE VIDEOS THE MAC SENT GO FIRST (12 Dec 2026). WB went dark 9-13 Dec; the Mac sent
+    # four 1080p health videos, and the very next planner run was offered six old Rumble shows instead:
+    # "fresh" dates come from the Rumble catalogue, a YouTube video has no Rumble date, so it sorted
+    # last as if it were the oldest thing in stock. yt_drop only sends what is new and on this lane.
+    _drops = [v for v, e in idx.items() if str(e.get("from", "")).startswith("youtube") and e.get("transcript")
+              and not e.get("test") and v not in _theirs and v not in fresh and f'"{v}.mp4"' not in plans_txt]
+    if _drops:
+        print("HD YOUTUBE VIDEOS THE MAC SENT - PLAN THESE FIRST (1080p, never planned): " + ", ".join(
+            f"{v} '{idx[v]['title'][:50]}'" for v in _drops))
+    fresh = fresh + _drops
     ready = fresh + [v for v in ready if v not in fresh]
     for v, n in undercut.items():
         _uses = sorted((float(c["in"]), float(c["out"]), c["slug"]) for k, q in _allplans.items()
