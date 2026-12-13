@@ -29,14 +29,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 K = os.path.expanduser("~/Kamay")
 BIN = os.path.join(K, "bin")
 GH = os.path.join(BIN, "gh") if os.path.exists(os.path.join(BIN, "gh")) else "gh"
-YTDLP = os.path.join(BIN, "yt-dlp_macos")
-FF = os.path.join(BIN, "ffmpeg")
-KEYFILE = os.path.join(K, "private", "mac_drop.key")
+# THE SAME JOB WITHOUT THE MAC (13 Dec 2026): on a GitHub server (.github/workflows/yt_feed.yml) the tools come
+# from PATH, the key from the MAC_DROP_KEY secret (YT_KEYFILE), and every YouTube request goes through YT_PROXY
+# (a residential proxy, sticky session): YouTube refuses GitHub's own addresses outright (tested 12 Dec, 9 ways).
+YTDLP = os.environ.get("YTDLP") or (os.path.join(BIN, "yt-dlp_macos") if os.path.exists(os.path.join(BIN, "yt-dlp_macos")) else "yt-dlp")
+FF = os.environ.get("FFMPEG") or (os.path.join(BIN, "ffmpeg") if os.path.exists(os.path.join(BIN, "ffmpeg")) else "ffmpeg")
+KEYFILE = os.environ.get("YT_KEYFILE") or os.path.join(K, "private", "mac_drop.key")
+PROXY = ["--proxy", os.environ["YT_PROXY"]] if os.environ.get("YT_PROXY") else []
 # --brand wb (12 Dec 2026): WB Organics' health lane ran dry on Rumble - Kevin's old health shows there are
 # 240-360p (under the 720p gate); YouTube has many of the same shows in 1080p. Same job, WB's repo and lane.
 WB = "--brand" in sys.argv and sys.argv[sys.argv.index("--brand") + 1].lower() == "wb"
 REPO = "kamaycampos/wb-factory" if WB else "kamaycampos/kt-machine"
-WB_PLANS = os.path.join(K, "wb-factory", "factory", "plans")
+WB_PLANS = os.environ.get("WB_PLANS") or os.path.join(K, "wb-factory", "factory", "plans")
 WB_LANE = re.compile(r"\b(health|healthy|heal|healing|cure|cures|cancer|toxin|toxins|detox|disease|doctor|drug|drugs|fda|"
                      r"food|foods|eat|eating|diet|nutrition|vitamin|vitamins|mineral|supplement|supplements|sugar|salt|"
                      r"weight|fat|belly|testosterone|hormone|hormones|sleep|immune|juice|cleanse|organic|longevity|"
@@ -58,7 +62,7 @@ def sh(*a, **k):
 
 def main():
     if not os.path.exists(KEYFILE):
-        sys.exit("no ~/Kamay/private/mac_drop.key - nothing can be sent safely")
+        sys.exit(f"no key at {KEYFILE} - nothing can be sent safely")
     tmp = tempfile.mkdtemp(prefix="ytdrop_")
     sh(GH, "release", "download", "sources", "-R", REPO, "-p", "sources_index.json", "-D", tmp, "--clobber")
     idx = json.load(open(os.path.join(tmp, "sources_index.json")))
@@ -78,7 +82,7 @@ def main():
     waiting = {a.split(".")[0] for a in sh(GH, "release", "view", "inbox", "-R", REPO, "--json", "assets",
                                             "-q", ".assets[].name").stdout.split()}
     rows = []
-    for line in sh(YTDLP, "--flat-playlist", "--print", "%(id)s|%(duration)s|%(view_count)s|%(title)s", CHANNEL).stdout.splitlines():
+    for line in sh(YTDLP, *PROXY, "--flat-playlist", "--print", "%(id)s|%(duration)s|%(view_count)s|%(title)s", CHANNEL).stdout.splitlines():
         p = line.split("|", 3)
         if len(p) == 4 and p[1] not in ("NA", ""):
             rows.append((p[0], int(float(p[1])), int(p[2]) if p[2].isdigit() else 0, p[3]))
@@ -121,12 +125,12 @@ def main():
             sent += 1
             continue
         mp4 = os.path.join(tmp, f"{vid}.mp4")
-        r = sh(YTDLP, "-q", "--no-warnings", "--ffmpeg-location", FF, "-f",
+        r = sh(YTDLP, *PROXY, "-q", "--no-warnings", "--ffmpeg-location", FF, "-f",
                "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/b[height<=1080]",
                "--merge-output-format", "mp4", "-o", mp4, f"https://www.youtube.com/watch?v={yt}")
         if (r.returncode or not os.path.exists(mp4)) and "confirm you" in (r.stderr or "") + (r.stdout or ""):
             time.sleep(45)      # YouTube's bot check comes and goes (10-11 Dec: all 49 refused, 12 Dec: fine); one retry
-            r = sh(YTDLP, "-q", "--no-warnings", "--ffmpeg-location", FF, "--extractor-args", "youtube:player_client=default,mweb",
+            r = sh(YTDLP, *PROXY, "-q", "--no-warnings", "--ffmpeg-location", FF, "--extractor-args", "youtube:player_client=default,mweb",
                    "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/bv*[height<=1080]+ba/b[height<=1080]",
                    "--merge-output-format", "mp4", "-o", mp4, f"https://www.youtube.com/watch?v={yt}")
         if r.returncode or not os.path.exists(mp4):

@@ -1,0 +1,47 @@
+# KEVIN'S YOUTUBE -> THIS FACTORY, WITHOUT THE MAC (13 Dec 2026, Kamay: "set up the residential proxy so the Mac
+# isn't needed"). YouTube refuses GitHub's own addresses (tested 12 Dec, 9 ways: yt_cloud_test.yml), so every
+# YouTube request goes through the YT_PROXY secret (a residential proxy, sticky session). Same job as the Mac's
+# kt_weekly.sh: send only while the planner is short of new episodes (--auto), 1080p, encrypted, to the inbox.
+# Until YT_PROXY is set this does nothing and the Mac keeps feeding; once it is set the Mac skips YouTube.
+name: yt-feed
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "37 */3 * * *"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: yt-feed
+  cancel-in-progress: false
+jobs:
+  feed:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      YT_PROXY: ${{ secrets.YT_PROXY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: No proxy yet
+        if: env.YT_PROXY == ''
+        run: echo "YT_PROXY is not set - the Mac (kt_weekly.sh) still feeds YouTube"
+      - uses: actions/checkout@v4
+        if: env.YT_PROXY != ''
+
+      - name: Tools
+        if: env.YT_PROXY != ''
+        run: |
+          pip install -q -U "yt-dlp[default,curl-cffi]"
+          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Send Kevin's new videos (1080p, encrypted) to the inbox
+        if: env.YT_PROXY != ''
+        env:
+          MAC_DROP_KEY: ${{ secrets.MAC_DROP_KEY }}
+          WB_PLANS: ${{ github.workspace }}/factory/plans
+        run: |
+          printf '%s' "$MAC_DROP_KEY" > "$RUNNER_TEMP/drop.key"
+          YT_KEYFILE="$RUNNER_TEMP/drop.key" python -u factory/yt_drop.py --auto  --max 4 | tee drop.log
+          rm -f "$RUNNER_TEMP/drop.key"
+      - name: Build them now
+        if: env.YT_PROXY != ''
+        run: grep -q "SENT " drop.log && gh workflow run factory.yml --ref main && echo "factory started" || echo "nothing sent"
