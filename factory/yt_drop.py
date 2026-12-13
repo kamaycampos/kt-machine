@@ -41,6 +41,10 @@ PROXY = ["--proxy", os.environ["YT_PROXY"]] if os.environ.get("YT_PROXY") else [
 # yt_cookies.txt; cloud: the YT_COOKIES secret (YT_COOKIES_FILE). Rides on every yt-dlp call, like the proxy.
 _CK = os.environ.get("YT_COOKIES_FILE") or os.path.join(K, "private", "yt_cookies.txt")
 PROXY += ["--cookies", _CK] if os.path.exists(_CK) and os.path.getsize(_CK) > 100 else []
+# yt-dlp needs a JavaScript runtime to unlock YouTube's video files ("n challenge"; without it only storyboard images).
+# Mac: ~/Kamay/bin/deno; cloud: deno from setup-deno on PATH (yt-dlp finds it). Solver script from yt-dlp's GitHub.
+_DENO = os.path.join(BIN, "deno")
+PROXY += (["--js-runtimes", "deno:" + _DENO] if os.path.exists(_DENO) else []) + ["--remote-components", "ejs:github"]
 # --brand wb (12 Dec 2026): WB Organics' health lane ran dry on Rumble - Kevin's old health shows there are
 # 240-360p (under the 720p gate); YouTube has many of the same shows in 1080p. Same job, WB's repo and lane.
 WB = "--brand" in sys.argv and sys.argv[sys.argv.index("--brand") + 1].lower() == "wb"
