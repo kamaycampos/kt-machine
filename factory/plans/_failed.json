@@ -17320,6 +17320,60 @@
     "The secret to remembering 100 names",
     "live on television"
    ]
+  },
+  "ep_v6v9urd_p2_r2/THE-82-YEAR-OLD-WHO-JUST-REMEMBERED": {
+   "plan": "ep_v6v9urd_p2_r2",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_FILEPILER2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_42s.mp4: [FAIL] 01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_42s.mp4         5 captions vs the sound  median -0.01s  worst-10% 0.56s  | words captioned 99%"
+   ],
+   "slug": "THE-82-YEAR-OLD-WHO-JUST-REMEMBERED",
+   "in": 1118.72,
+   "out": 1164.08,
+   "start_words": "The next week we",
+   "end_words": "a particular technique",
+   "hook": [
+    "Never assume 82 is",
+    "too old"
+   ]
+  },
+  "ep_v6v9urd_p3/WHY-YOU-FORGET-A-NAME-INSTANTLY": {
+   "plan": "ep_v6v9urd_p3",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_MISFILE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHY-YOU-FORGET-A-NAME-INSTANTLY_59s.mp4: ends off the planned words: plan ends 'what's your name again', clip ends 'it like i sorry what yo'"
+   ],
+   "slug": "WHY-YOU-FORGET-A-NAME-INSTANTLY",
+   "in": 174.8,
+   "out": 240.08,
+   "start_words": "How does a good memory",
+   "end_words": "what's your name again",
+   "hook": [
+    "How to make money",
+    "with a good memory"
+   ]
+  },
+  "ep_v6v9urd_p3/NOTHING-YOU-LEARN-IS-EVER-LOST": {
+   "plan": "ep_v6v9urd_p3",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_MISFILE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_NOTHING-YOU-LEARN-IS-EVER-LOST_135s.mp4: [FAIL] 02_NOTHING-YOU-LEARN-IS-EVER-LOST_135s.mp4             186 captions vs the sound (word-referenced: no clear pauses)  median +0.36s  worst-10% 0.70s  | words captioned 100%  UNCAPTIONED SPEECH [(64.3, 66.0)]"
+   ],
+   "slug": "NOTHING-YOU-LEARN-IS-EVER-LOST",
+   "in": 698.8,
+   "out": 833.44,
+   "start_words": "You don't forget things",
+   "end_words": "Lisa Phillips, nice to meet you",
+   "hook": [
+    "The secret to never",
+    "forgetting anything"
+   ]
   }
  },
  "attempts": {
@@ -17453,7 +17507,7 @@
   "ep_vy40ee4d77": 2,
   "ep_v4xs1cn_tdr1": 2,
   "ep_v4zs6lu_r4": 2,
-  "ep_v6v9urd_p2_r2": 1,
-  "ep_v6v9urd_p3": 1
+  "ep_v6v9urd_p2_r2": 2,
+  "ep_v6v9urd_p3": 2
  }
 }
