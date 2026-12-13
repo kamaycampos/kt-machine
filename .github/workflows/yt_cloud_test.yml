@@ -25,17 +25,15 @@ jobs:
           ID=$(head -1 ids.txt); U="https://www.youtube.com/watch?v=$ID"
           try() {  # name, extra args...
             n="$1"; shift; rm -f t.mp4
-            yt-dlp --no-warnings -q "$@" -f "bv*[height>=720][height<=1080]+ba/b[height>=720]" \
+            yt-dlp --no-warnings -q -f "bv*[height>=720][height<=1080]+ba/b[height>=720]" "$@" \
               --download-sections "*60-80" -o t.mp4 "$U" > log.txt 2>&1
             if [ -s t.mp4 ]; then echo "WORKS  $n  $(ffprobe -v error -select_streams v -show_entries stream=height -of csv=p=0 t.mp4)p"
             else echo "REFUSED $n  $(grep -m1 -E 'ERROR|Sign in' log.txt | cut -c1-140)"; fi
           }
-          try "plain"
-          try "po-token (bgutil, web)"        --extractor-args "youtube:player_client=web"
-          try "po-token (bgutil, mweb)"       --extractor-args "youtube:player_client=mweb"
-          try "tv_simply"                     --extractor-args "youtube:player_client=tv_simply"
-          try "tv"                            --extractor-args "youtube:player_client=tv"
-          try "web_safari"                    --extractor-args "youtube:player_client=web_safari"
-          try "android_vr"                    --extractor-args "youtube:player_client=android_vr"
-          try "ios"                           --extractor-args "youtube:player_client=ios"
-          try "impersonate chrome + default"  --impersonate chrome
+          for ID in $(cat ids.txt); do U="https://www.youtube.com/watch?v=$ID"; echo "== $ID"
+            yt-dlp --no-warnings --extractor-args "youtube:player_client=web" -F "$U" 2>&1 | grep -E "^[0-9]+ .*(mp4|webm)" | awk '{print $1,$2,$3}' | tr '\n' ' '; echo
+            try "po-token web, best"   --extractor-args "youtube:player_client=web" -f "bv*+ba/b"
+            try "po-token web_creator" --extractor-args "youtube:player_client=web_creator"
+            try "po-token web_embedded" --extractor-args "youtube:player_client=web_embedded"
+            try "po-token web+mweb"    --extractor-args "youtube:player_client=web,mweb"
+          done
