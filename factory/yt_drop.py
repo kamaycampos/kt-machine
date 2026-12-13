@@ -36,6 +36,11 @@ YTDLP = os.environ.get("YTDLP") or (os.path.join(BIN, "yt-dlp_macos") if os.path
 FF = os.environ.get("FFMPEG") or (os.path.join(BIN, "ffmpeg") if os.path.exists(os.path.join(BIN, "ffmpeg")) else "ffmpeg")
 KEYFILE = os.environ.get("YT_KEYFILE") or os.path.join(K, "private", "mac_drop.key")
 PROXY = ["--proxy", os.environ["YT_PROXY"]] if os.environ.get("YT_PROXY") else []
+# A SIGNED-IN YOUTUBE SESSION (12 Dec 2026): from 12 Dec YouTube asks "confirm you're not a bot" for every Kevin video, from
+# the Mac too, in every player mode. A cookies file from a signed-in browser is the fix yt-dlp names. Mac: ~/Kamay/private/
+# yt_cookies.txt; cloud: the YT_COOKIES secret (YT_COOKIES_FILE). Rides on every yt-dlp call, like the proxy.
+_CK = os.environ.get("YT_COOKIES_FILE") or os.path.join(K, "private", "yt_cookies.txt")
+PROXY += ["--cookies", _CK] if os.path.exists(_CK) and os.path.getsize(_CK) > 100 else []
 # --brand wb (12 Dec 2026): WB Organics' health lane ran dry on Rumble - Kevin's old health shows there are
 # 240-360p (under the 720p gate); YouTube has many of the same shows in 1080p. Same job, WB's repo and lane.
 WB = "--brand" in sys.argv and sys.argv[sys.argv.index("--brand") + 1].lower() == "wb"

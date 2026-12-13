@@ -20,28 +20,31 @@ jobs:
     timeout-minutes: 120
     env:
       YT_PROXY: ${{ secrets.YT_PROXY }}
+      YT_COOKIES: ${{ secrets.YT_COOKIES }}
+      YT_ON: ${{ (secrets.YT_PROXY != '' || secrets.YT_COOKIES != '') && 'yes' || '' }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - name: No proxy yet
-        if: env.YT_PROXY == ''
-        run: echo "YT_PROXY is not set - the Mac (kt_weekly.sh) still feeds YouTube"
+        if: env.YT_ON == ''
+        run: echo "No YT_PROXY or YT_COOKIES - the Mac (kt_weekly.sh) still feeds YouTube"
       - uses: actions/checkout@v4
-        if: env.YT_PROXY != ''
+        if: env.YT_ON != ''
 
       - name: Tools
-        if: env.YT_PROXY != ''
+        if: env.YT_ON != ''
         run: |
           pip install -q -U "yt-dlp[default,curl-cffi]"
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
       - name: Send Kevin's new videos (1080p, encrypted) to the inbox
-        if: env.YT_PROXY != ''
+        if: env.YT_ON != ''
         env:
           MAC_DROP_KEY: ${{ secrets.MAC_DROP_KEY }}
           WB_PLANS: ${{ github.workspace }}/factory/plans
         run: |
           printf '%s' "$MAC_DROP_KEY" > "$RUNNER_TEMP/drop.key"
+          [ -n "$YT_COOKIES" ] && printf '%s\n' "$YT_COOKIES" > "$RUNNER_TEMP/yt.cookies" && export YT_COOKIES_FILE="$RUNNER_TEMP/yt.cookies"
           YT_KEYFILE="$RUNNER_TEMP/drop.key" python -u factory/yt_drop.py --auto  --max 4 | tee drop.log
-          rm -f "$RUNNER_TEMP/drop.key"
+          rm -f "$RUNNER_TEMP/drop.key" "$RUNNER_TEMP/yt.cookies"
       - name: Build them now
-        if: env.YT_PROXY != ''
+        if: env.YT_ON != ''
         run: grep -q "SENT " drop.log && gh workflow run factory.yml --ref main && echo "factory started" || echo "nothing sent"
