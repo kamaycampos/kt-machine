@@ -9945,5 +9945,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_SIXTIMES__THE-STOCK-HE-SOLD-TOO-EARLY": {
+  "clip": "KT_SIXTIMES/02_THE-STOCK-HE-SOLD-TOO-EARLY_152s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_SIXTIMES__THE-STOCK-HE-SOLD-TOO-EARLY__V1.mp4",
+    "hook": [
+     "$100,000 turned into",
+     "$600,000 in months"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SIXTIMES__THE-STOCK-HE-SOLD-TOO-EARLY__V2.mp4",
+    "hook": [
+     "Your broker wants you",
+     "watching prices"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SIXTIMES__THE-STOCK-HE-SOLD-TOO-EARLY__V3.mp4",
+    "hook": [
+     "$2.50 stock became",
+     "$19 a share"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SIXTIMES__THE-STOCK-HE-SOLD-TOO-EARLY__V4.mp4",
+    "hook": [
+     "Selling too early costs",
+     "you millions"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SIXTIMES__THE-STOCK-HE-SOLD-TOO-EARLY__V5.mp4",
+    "hook": [
+     "A billionaire told Kevin,",
+     "stop looking"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SIXTIMES__THE-STOCK-HE-SOLD-TOO-EARLY__V6.mp4",
+    "hook": [
+     "Kevin Trudeau's 6x stock",
+     "story explained"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_SIXTIMES__THE-STOCK-HE-SOLD-TOO-EARLY__V7.mp4",
+    "hook": [
+     "Sold too early, still",
+     "won big"
+    ],
+    "media_tag": "media4"
+   }
+  ],
+  "posted": null
  }
 }
