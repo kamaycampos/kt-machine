@@ -9877,5 +9877,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_CRYSTAL__POLLUTED-WATER-CHANGES-SHAPE": {
+  "clip": "KT_CRYSTAL/01_POLLUTED-WATER-CHANGES-SHAPE_167s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_CRYSTAL__POLLUTED-WATER-CHANGES-SHAPE__V1.mp4",
+    "hook": [
+     "Polluted water",
+     "rearranges itself near love"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_CRYSTAL__POLLUTED-WATER-CHANGES-SHAPE__V2.mp4",
+    "hook": [
+     "Your own words",
+     "are working against you"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_CRYSTAL__POLLUTED-WATER-CHANGES-SHAPE__V3.mp4",
+    "hook": [
+     "Ugly water",
+     "turns into a perfect crystal"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_CRYSTAL__POLLUTED-WATER-CHANGES-SHAPE__V4.mp4",
+    "hook": [
+     "Why you stay anxious",
+     "and don't know why"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_CRYSTAL__POLLUTED-WATER-CHANGES-SHAPE__V5.mp4",
+    "hook": [
+     "A scientist proved",
+     "words change water instantly"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_CRYSTAL__POLLUTED-WATER-CHANGES-SHAPE__V6.mp4",
+    "hook": [
+     "Kevin Trudeau says",
+     "your words are reshaping you"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_CRYSTAL__POLLUTED-WATER-CHANGES-SHAPE__V7.mp4",
+    "hook": [
+     "Say this near water",
+     "and watch what happens"
+    ],
+    "media_tag": "media4"
+   }
+  ],
+  "posted": null
  }
 }
