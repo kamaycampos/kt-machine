@@ -37,7 +37,11 @@ jobs:
       - name: Tools
         if: env.YT_ON != ''
         run: |
-          pip install -q -U "yt-dlp[default,curl-cffi]"
+          pip install -q -U "yt-dlp[default,curl-cffi]" bgutil-ytdlp-pot-provider
+          # GitHub's addresses get only 360p without a PO token (tested 12 Dec, signed in); this helper makes one
+          # (yt-dlp asks it on 127.0.0.1:4416 by itself).
+          docker run -d --name pot -p 4416:4416 brainicism/bgutil-ytdlp-pot-provider >/dev/null
+          for i in $(seq 1 30); do curl -s -o /dev/null http://127.0.0.1:4416/ping && break; sleep 2; done
           sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
       - name: Send Kevin's new videos (1080p, encrypted) to the inbox
         if: env.YT_ON != ''
