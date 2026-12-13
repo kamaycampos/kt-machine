@@ -9813,5 +9813,67 @@
    }
   ],
   "posted": null
+ },
+ "KT_MASTERMIND__THE-700-BILLION-DOLLAR-MASTERMIND": {
+  "clip": "KT_MASTERMIND/02_THE-700-BILLION-DOLLAR-MASTERMIND_105s.mp4",
+  "arms": [
+   {
+    "rel": "_VARIANTS/VAR__KT_MASTERMIND__THE-700-BILLION-DOLLAR-MASTERMIND__V1.mp4",
+    "hook": [
+     "How to build",
+     "a $700 billion mastermind circle"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MASTERMIND__THE-700-BILLION-DOLLAR-MASTERMIND__V2.mp4",
+    "hook": [
+     "Never build your",
+     "fortune completely alone"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MASTERMIND__THE-700-BILLION-DOLLAR-MASTERMIND__V3.mp4",
+    "hook": [
+     "This is why you should",
+     "join a mastermind instead"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MASTERMIND__THE-700-BILLION-DOLLAR-MASTERMIND__V4.mp4",
+    "hook": [
+     "Be careful who",
+     "you leave out of your circle"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MASTERMIND__THE-700-BILLION-DOLLAR-MASTERMIND__V5.mp4",
+    "hook": [
+     "The secret to",
+     "Andrew Carnegie's $700 billion fortune"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MASTERMIND__THE-700-BILLION-DOLLAR-MASTERMIND__V6.mp4",
+    "hook": [
+     "Do you know",
+     "Kevin Trudeau's mastermind secret"
+    ],
+    "media_tag": "media4"
+   },
+   {
+    "rel": "_VARIANTS/VAR__KT_MASTERMIND__THE-700-BILLION-DOLLAR-MASTERMIND__V7.mp4",
+    "hook": [
+     "All wealthy people",
+     "secretly belong to a mastermind"
+    ],
+    "media_tag": "media4"
+   }
+  ],
+  "posted": null
  }
 }

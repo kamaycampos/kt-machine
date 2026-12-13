@@ -17176,6 +17176,60 @@
     "The secret to manifesting",
     "a car before owning it"
    ]
+  },
+  "ep_vy6bc93372/HALF-AN-INCH-FROM-LETTING-GO": {
+   "plan": "ep_vy6bc93372",
+   "source": "vy6bc93372.mp4",
+   "brand": "KT_EXHALE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HALF-AN-INCH-FROM-LETTING-GO_52s.mp4: [FAIL] 01_HALF-AN-INCH-FROM-LETTING-GO_52s.mp4                15 captions vs the sound  median +0.00s  worst-10% 0.63s  | words captioned 99%"
+   ],
+   "slug": "HALF-AN-INCH-FROM-LETTING-GO",
+   "in": 212.64,
+   "out": 264.4,
+   "start_words": "You are at effect from",
+   "end_words": "hold on to anything",
+   "hook": [
+    "Stop holding onto",
+    "pain that's already over"
+   ]
+  },
+  "ep_vy6bc93372/THE-PRISON-PRAYER-THAT-RELEASES-ANGER": {
+   "plan": "ep_vy6bc93372",
+   "source": "vy6bc93372.mp4",
+   "brand": "KT_EXHALE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_THE-PRISON-PRAYER-THAT-RELEASES-ANGER_89s.mp4` - opens mid-sentence on \"ever.\""
+   ],
+   "slug": "THE-PRISON-PRAYER-THAT-RELEASES-ANGER",
+   "in": 984.08,
+   "out": 1075.76,
+   "start_words": "Before you go to bed",
+   "end_words": "changes your energy, like unbelievable",
+   "hook": [
+    "This is why you should",
+    "pray for your enemies"
+   ]
+  },
+  "ep_vy7c395894/CUT-TOXIC-PEOPLE-GIVE-FIRST": {
+   "plan": "ep_vy7c395894",
+   "source": "vy7c395894.mp4",
+   "brand": "KT_MASTERMIND",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_CUT-TOXIC-PEOPLE-GIVE-FIRST_125s.mp4` - word repeated after one: \"with people with\""
+   ],
+   "slug": "CUT-TOXIC-PEOPLE-GIVE-FIRST",
+   "in": 0.0,
+   "out": 122.96,
+   "start_words": "You've got energy vampires around",
+   "end_words": "the law of giving",
+   "hook": [
+    "Never keep energy",
+    "vampires in your corner"
+   ]
   }
  },
  "attempts": {
