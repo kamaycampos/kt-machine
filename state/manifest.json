@@ -23242,7 +23242,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -23259,8 +23259,10 @@
    },
    "caption_at_post": "Kevin Trudeau says the richest man of his era, Andrew Carnegie, kept about $700 billion in today's cash sitting in one account.\n\nCarnegie used that fortune to introduce Napoleon Hill to Henry Ford, Thomas Edison and JP Morgan so Hill could study what every rich person in the room actually had in common.\n\nIt wasn't luck. It wasn't one skill. Every single one of them belonged to a mastermind: a small group of like-minded people, working in harmony, pulling for each other's goals.\n\nComment MONEY and Kevin's free audios on building real wealth land in your messages in seconds.\n\nWho's in your mastermind right now, and who's missing from it?\n\n#kevintrudeau #mastermind #networking #wealthmindset #successhabits #moneymindset",
    "posted_at": "2026-12-13T08:44",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-13T14:23",
+   "tiktok_buffer_at": "2026-12-13T14:23",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_CRYSTAL/01_POLLUTED-WATER-CHANGES-SHAPE_167s.mp4",
