@@ -17302,6 +17302,24 @@
     "This is why you should",
     "listen to someone proven"
    ]
+  },
+  "ep_v6v9urd_p2/THE-82-YEAR-OLD-WHO-JUST-REMEMBERED": {
+   "plan": "ep_v6v9urd_p2",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_FILEPILE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_97s.mp4` - word repeated: \"I I\""
+   ],
+   "slug": "THE-82-YEAR-OLD-WHO-JUST-REMEMBERED",
+   "in": 1047.36,
+   "out": 1145.84,
+   "start_words": "When I was on a",
+   "end_words": "I just remembered",
+   "hook": [
+    "The secret to remembering 100 names",
+    "live on television"
+   ]
   }
  },
  "attempts": {

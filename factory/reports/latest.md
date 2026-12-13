@@ -1,29 +1,18 @@
-## ep_v4xs1cn_tdr1: 0 of 1 clip(s) passed every gate
+## ep_v6v9urd_p2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-13 11:37
-  note KT_BROKEGURU/NEVER-LEARN-FROM-A-BROKE-GURU: end snapped 328.26 -> 328.31s (after 'learn how to succeed')
-  note KT_BROKEGURU/NEVER-LEARN-FROM-A-BROKE-GURU: ending kept on the planner's words 'learn how to succeed' (cuts mid-sentence)
-ep_v4xs1cn_tdr1__s0 (KT_BROKEGURU): 1 of 1 passed pre-render gates
+## 2026-12-13 13:43
+  note KT_FILEPILE/THE-82-YEAR-OLD-WHO-JUST-REMEMBERED: end snapped 1145.11 -> 1145.37s (after 'I just remembered')
+ep_v6v9urd_p2__s0 (KT_FILEPILE): 1 of 1 passed pre-render gates
 
-RENDER ep_v4xs1cn_tdr1__s0
-  WARP 01_NEVER-LEARN-FROM-A-BROKE-GURU_91s.mp4: -FROM-A-BROKE-GURU_91s.mp4               9 captions vs the sound  median +0.09s  worst-10% 0.52s  | words captioned 100% - re-timing each caption once
-  FAIL 01_NEVER-LEARN-FROM-A-BROKE-GURU_91s.mp4: ends off the planned words: plan ends 'learn how to succeed', clip ends 'music playing'
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v4zs6lu_r4: 0 of 1 clip(s) passed every gate
+RENDER ep_v6v9urd_p2__s0
+  PASS 01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_97s.mp4  01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_97s.mp4         12 captions vs the sound  median +0
+       FIRST 5s : When I was on a major television talk show, they had a studio audience there, about 100 people. | LAST  8s : And the host said, "How did you do that? How did you remember everybody's name?" And she said, "I don't know. I just remember."
+TEST MODE - passing clips NOT uploaded or queued: KT_FILEPILE
+  test clip kept in previews: TEST_KT_FILEPILE--01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_97s.mp4
 
 
-## 2026-12-13 11:32
-  note KT_COCKPITR2/COPY-THE-RUNWAY-NOT-THE-CRUISE: end snapped 3055.47 -> 3055.90s (after 'when you first started off')
-  note KT_COCKPITR2/COPY-THE-RUNWAY-NOT-THE-CRUISE: ending kept on the planner's words 'when you first started off' (ends inside a quote)
-ep_v4zs6lu_r4__s0 (KT_COCKPITR2): 1 of 1 passed pre-render gates
+- **NOT QUEUED** `01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_97s.mp4` - word repeated: "I I"
 
-RENDER ep_v4zs6lu_r4__s0
-  WARP 01_COPY-THE-RUNWAY-NOT-THE-CRUISE_101s.mp4: WAY-NOT-THE-CRUISE_101s.mp4             36 captions vs the sound  median +0.07s  worst-10% 0.94s  | words captioned 101% - re-timing each caption once
-  FAIL 01_COPY-THE-RUNWAY-NOT-THE-CRUISE_101s.mp4: [FAIL] 01_COPY-THE-RUNWAY-NOT-THE-CRUISE_101s.mp4             36 captions vs the sound  median -0.00s  worst-10% 0.61s  | words captioned 101%
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+## UPLOAD
+nothing new to add
