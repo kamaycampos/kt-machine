@@ -1,18 +1,48 @@
 {
- "at": "2026-12-13T12:20",
+ "at": "2026-12-13T18:01",
  "account": "what_do_you_wan7t",
  "profile": {
+  "follower_count": 606,
   "following_count": 2,
-  "likes_count": 13662,
-  "video_count": 196,
-  "follower_count": 605
+  "likes_count": 13737,
+  "video_count": 199
  },
  "videos": {
+  "KT_WALLETLOAD/01_30-CENTS-TO-THOUSANDS-OF-DOLLARS_54s.mp4": {
+   "id": "7718845109302791454",
+   "view_count": 2,
+   "like_count": 0,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7718845109302791454?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 53,
+   "posted": "2026-12-13T17:41"
+  },
+  "KT_ONEINCHR2/01_ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT_65s.mp4": {
+   "id": "7718819325389311246",
+   "view_count": 13,
+   "like_count": 2,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7718819325389311246?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 65,
+   "posted": "2026-12-13T16:01"
+  },
+  "KT_MASTERMIND/02_THE-700-BILLION-DOLLAR-MASTERMIND_105s.mp4": {
+   "id": "7718793575567199501",
+   "view_count": 259,
+   "like_count": 18,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7718793575567199501?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 105,
+   "posted": "2026-12-13T14:21"
+  },
   "KT_SOLDIT/01_150-MILLION-SOLD-ON-PASSION-ALONE_77s.mp4": {
    "id": "7718649180415118605",
-   "view_count": 260,
-   "like_count": 17,
-   "comment_count": 2,
+   "view_count": 300,
+   "like_count": 22,
+   "comment_count": 3,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7718649180415118605?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 77,
@@ -20,8 +50,8 @@
   },
   "KT_ROBETOOR2/01_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_101s.mp4": {
    "id": "7718623380424936718",
-   "view_count": 402,
-   "like_count": 26,
+   "view_count": 519,
+   "like_count": 35,
    "comment_count": 0,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7718623380424936718?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +60,7 @@
   },
   "KT_MENTORED/01_ANALYSIS-CAUSES-PARALYSIS_50s.mp4": {
    "id": "7718458251934846221",
-   "view_count": 299,
+   "view_count": 300,
    "like_count": 17,
    "comment_count": 0,
    "share_count": 0,
@@ -40,7 +70,7 @@
   },
   "KT_SCHOOLED/01_HARVARD-PROFESSOR-NEVER-RAN-A-BUSINESS_123s.mp4": {
    "id": "7718432702726245645",
-   "view_count": 60,
+   "view_count": 61,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -50,7 +80,7 @@
   },
   "KT_MENTORED/01_SCHOOL-TEACHES-WHAT-NOT-HOW-TO-THINK_42s.mp4": {
    "id": "7718417027555134733",
-   "view_count": 291,
+   "view_count": 292,
    "like_count": 18,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +90,7 @@
   },
   "KT_SELFSOLVED/01_SOME-TASKS-FINISH-THEMSELVES_28s.mp4": {
    "id": "7718262168482745613",
-   "view_count": 54,
+   "view_count": 55,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -100,7 +130,7 @@
   },
   "KT_SCHOOLED/01_BAROMETER-RIDDLE-TWO-RIGHT-ANSWERS_60s.mp4": {
    "id": "7717875019552017678",
-   "view_count": 366,
+   "view_count": 368,
    "like_count": 25,
    "comment_count": 0,
    "share_count": 0,
@@ -120,7 +150,7 @@
   },
   "KT_OVERHEAD/02_THE-COUPLES-10000-A-YEAR_139s.mp4": {
    "id": "7717705026965146894",
-   "view_count": 34,
+   "view_count": 35,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 1,
@@ -170,8 +200,8 @@
   },
   "KT_BOOKCRITIC/01_MIMIC-AND-MODEL_98s.mp4": {
    "id": "7717328197838195982",
-   "view_count": 254,
-   "like_count": 12,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7717328197838195982?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -180,8 +210,8 @@
   },
   "KT_BOOKCRITIC/02_HAVE-A-NICE-DAY_59s.mp4": {
    "id": "7717209475278540046",
-   "view_count": 321,
-   "like_count": 16,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7717209475278540046?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -190,8 +220,8 @@
   },
   "KT_OVERHEAD/01_YOUR-FAULT-NOBODY-ELSES_47s.mp4": {
    "id": "7717168057994513678",
-   "view_count": 294,
-   "like_count": 17,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7717168057994513678?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -200,7 +230,7 @@
   },
   "KT_EPISODE/18_TOO-MANY-ZEROS-TO-COUNT_82s.mp4": {
    "id": "7717132375976873230",
-   "view_count": 32,
+   "view_count": 0,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -210,18 +240,18 @@
   },
   "KT_BLUEPRINTR2/01_THE-ONE-BLOCK-STOPPING-YOUR-MONEY_80s.mp4": {
    "id": "7717121812747816206",
-   "view_count": 72,
-   "like_count": 3,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
-   "share_count": 1,
+   "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7717121812747816206?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 79,
    "posted": "2026-12-09T02:14"
   },
   "KT_BOOKCRITIC/02_BROKE-TO-A-MOVIE-STAR_42s.mp4": {
    "id": "7716951459031551246",
-   "view_count": 62,
-   "like_count": 2,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716951459031551246?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -230,8 +260,8 @@
   },
   "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4": {
    "id": "7716832569362337037",
-   "view_count": 844,
-   "like_count": 24,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716832569362337037?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -240,7 +270,7 @@
   },
   "KT_SKEPTIC/02_DOUBTING-NEW-TECH-COST-BILLIONS_71s.mp4": {
    "id": "7716755461629873439",
-   "view_count": 69,
+   "view_count": 0,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -250,17 +280,17 @@
   },
   "KT_OFFERING/01_ROCKEFELLER-GAVE-AWAY-300-BILLION_55s.mp4": {
    "id": "7716746043135642911",
-   "view_count": 53,
-   "like_count": 2,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
-   "share_count": 1,
+   "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716746043135642911?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 53,
    "posted": "2026-12-08T01:56"
   },
   "KT_EPISODE/17_THE-5-000-ENERGY-FIX_97s.mp4": {
    "id": "7716745438174432525",
-   "view_count": 43,
+   "view_count": 0,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -270,8 +300,8 @@
   },
   "KT_SCHIFF/02_ONE-PHONE-CALL-PAID-HIM-FOR-LIFE_119s.mp4": {
    "id": "7716576676829728013",
-   "view_count": 437,
-   "like_count": 14,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716576676829728013?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -280,8 +310,8 @@
   },
   "KT_RIDER/02_SLEPT-AT-MOTEL-6-WORTH-3-BILLION_127s.mp4": {
    "id": "7716323809975864607",
-   "view_count": 60,
-   "like_count": 3,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716323809975864607?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -290,8 +320,8 @@
   },
   "KT_SIDEGIG/01_PIZZA-COOK-TO-150-MILLION-A-YEAR_55s.mp4": {
    "id": "7716370146721271053",
-   "view_count": 250,
-   "like_count": 8,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716370146721271053?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -300,7 +330,7 @@
   },
   "KT_EPISODE/16_THE-1-500-FIREBIRD_95s.mp4": {
    "id": "7716257002481077517",
-   "view_count": 95,
+   "view_count": 0,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -310,28 +340,28 @@
   },
   "KT_RIDER/01_RIGHT-HORSE-WRONG-RIDER_108s.mp4": {
    "id": "7716199803012615438",
-   "view_count": 333,
-   "like_count": 19,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
-   "share_count": 3,
+   "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716199803012615438?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 107,
    "posted": "2026-12-06T14:36"
   },
   "KT_LASERFOCUS/01_THE-MAGNIFYING-GLASS-TRIPLED-HIS-SALES_105s.mp4": {
    "id": "7716081287706037518",
-   "view_count": 311,
-   "like_count": 19,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
-   "share_count": 1,
+   "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7716081287706037518?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 104,
    "posted": "2026-12-06T06:56"
   },
   "KT_WINDFALLH/01_THE-406K-CHECK-IN-24-HOURS_51s.mp4": {
    "id": "7715996075978411295",
-   "view_count": 37,
-   "like_count": 1,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7715996075978411295?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -340,8 +370,8 @@
   },
   "KT_CRUNCHR2/01_WHY-ASKING-WHY-MAKES-YOU-SMARTER_50s.mp4": {
    "id": "7715881740232969485",
-   "view_count": 208,
-   "like_count": 7,
+   "view_count": 0,
+   "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7715881740232969485?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -390,7 +420,7 @@
   },
   "KT_MASTERROOM/02_HOW-TO-STOP-ANYONE-PUSHING-YOUR-BUTTONS_126s.mp4": {
    "id": "7715445402740296991",
-   "view_count": 951,
+   "view_count": 953,
    "like_count": 56,
    "comment_count": 6,
    "share_count": 3,
@@ -400,8 +430,8 @@
   },
   "KT_REWIRE/01_THE-30-DAY-SCROLL-REPROGRAM_43s.mp4": {
    "id": "7715271360536268046",
-   "view_count": 46,
-   "like_count": 0,
+   "view_count": 47,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7715271360536268046?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -480,7 +510,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 421,
+   "view_count": 422,
    "like_count": 22,
    "comment_count": 5,
    "share_count": 0,
@@ -860,8 +890,8 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4436,
-   "like_count": 381,
+   "view_count": 4456,
+   "like_count": 382,
    "comment_count": 7,
    "share_count": 28,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7709620031541316894?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -990,8 +1020,8 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 6668,
-   "like_count": 504,
+   "view_count": 6691,
+   "like_count": 506,
    "comment_count": 15,
    "share_count": 82,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708240192460606751?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1000,8 +1030,8 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14246,
-   "like_count": 1568,
+   "view_count": 14261,
+   "like_count": 1571,
    "comment_count": 27,
    "share_count": 77,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708198574059736351?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1010,8 +1040,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 65033,
-   "like_count": 2804,
+   "view_count": 65080,
+   "like_count": 2806,
    "comment_count": 89,
    "share_count": 275,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1030,7 +1060,7 @@
   },
   "KT_FORGER2/01_SAME-RECESSION-ONE-BANKRUPT-ONE-RICH_127s.mp4": {
    "id": "7707989412906306846",
-   "view_count": 5491,
+   "view_count": 5494,
    "like_count": 304,
    "comment_count": 6,
    "share_count": 166,
@@ -1040,7 +1070,7 @@
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 13253,
+   "view_count": 13275,
    "like_count": 225,
    "comment_count": 2,
    "share_count": 13,
@@ -1390,10 +1420,10 @@
   },
   "KT_ADVERSITYR2R2/01_THE-BOOK-THAT-SOLD-50-MILLION-COPIES_62s.mp4": {
    "id": "7703549510210850079",
-   "view_count": 3915,
-   "like_count": 341,
+   "view_count": 3926,
+   "like_count": 342,
    "comment_count": 4,
-   "share_count": 65,
+   "share_count": 66,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7703549510210850079?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 62,
    "posted": "2026-11-02T12:27"
@@ -1520,7 +1550,7 @@
   },
   "unmatched/7701873632363957535": {
    "id": "7701873632363957535",
-   "view_count": 39,
+   "view_count": 42,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
