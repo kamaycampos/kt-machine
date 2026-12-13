@@ -1,0 +1,40 @@
+# Can a GitHub server fetch Kevin's YouTube videos in HD WITHOUT the Mac? 12 Dec 2026.
+# 19 Sept: plain yt-dlp was refused ("Sign in to confirm you're not a bot"). This tries the ways
+# around that check one by one on a 20-second piece of his newest video and prints which ones work.
+# No secrets, no account, nothing written to the repo.
+name: yt-cloud-test
+on: workflow_dispatch
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Tools
+        run: |
+          pip install -q -U "yt-dlp[default,curl-cffi]" bgutil-ytdlp-pot-provider
+          sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+          docker run -d --name pot -p 4416:4416 brainicism/bgutil-ytdlp-pot-provider >/dev/null
+          sleep 8; yt-dlp --version
+      - name: Newest videos from the public feed (no bot check on RSS)
+        run: |
+          curl -s "https://www.youtube.com/feeds/videos.xml?channel_id=UCWAo7e1AIGrBXdqRf_oGOOg" \
+            | grep -o '<yt:videoId>[^<]*' | sed 's/<yt:videoId>//' | head -3 | tee ids.txt
+      - name: Try each way
+        run: |
+          ID=$(head -1 ids.txt); U="https://www.youtube.com/watch?v=$ID"
+          try() {  # name, extra args...
+            n="$1"; shift; rm -f t.mp4
+            yt-dlp --no-warnings -q "$@" -f "bv*[height>=720][height<=1080]+ba/b[height>=720]" \
+              --download-sections "*60-80" -o t.mp4 "$U" > log.txt 2>&1
+            if [ -s t.mp4 ]; then echo "WORKS  $n  $(ffprobe -v error -select_streams v -show_entries stream=height -of csv=p=0 t.mp4)p"
+            else echo "REFUSED $n  $(grep -m1 -E 'ERROR|Sign in' log.txt | cut -c1-140)"; fi
+          }
+          try "plain"
+          try "po-token (bgutil, web)"        --extractor-args "youtube:player_client=web"
+          try "po-token (bgutil, mweb)"       --extractor-args "youtube:player_client=mweb"
+          try "tv_simply"                     --extractor-args "youtube:player_client=tv_simply"
+          try "tv"                            --extractor-args "youtube:player_client=tv"
+          try "web_safari"                    --extractor-args "youtube:player_client=web_safari"
+          try "android_vr"                    --extractor-args "youtube:player_client=android_vr"
+          try "ios"                           --extractor-args "youtube:player_client=ios"
+          try "impersonate chrome + default"  --impersonate chrome
