@@ -23236,15 +23236,31 @@
    "caption": "Kevin Trudeau says the richest man of his era, Andrew Carnegie, kept about $700 billion in today's cash sitting in one account.\n\nCarnegie used that fortune to introduce Napoleon Hill to Henry Ford, Thomas Edison and JP Morgan so Hill could study what every rich person in the room actually had in common.\n\nIt wasn't luck. It wasn't one skill. Every single one of them belonged to a mastermind: a small group of like-minded people, working in harmony, pulling for each other's goals.\n\nComment MONEY and Kevin's free audios on building real wealth land in your messages in seconds.\n\nWho's in your mastermind right now, and who's missing from it?\n\n#kevintrudeau #mastermind #networking #wealthmindset #successhabits #moneymindset",
    "hook": "The secret to Andrew Carnegie's mastermind circle",
    "bytes": 18457814,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-13T08:34",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1204351275499638/",
+    "instagram": "https://www.instagram.com/reel/Dg5Aq3Fhy4t/",
+    "youtube": "https://youtube.com/shorts/wC7R9Kn1ess"
+   },
+   "caption_at_post": "Kevin Trudeau says the richest man of his era, Andrew Carnegie, kept about $700 billion in today's cash sitting in one account.\n\nCarnegie used that fortune to introduce Napoleon Hill to Henry Ford, Thomas Edison and JP Morgan so Hill could study what every rich person in the room actually had in common.\n\nIt wasn't luck. It wasn't one skill. Every single one of them belonged to a mastermind: a small group of like-minded people, working in harmony, pulling for each other's goals.\n\nComment MONEY and Kevin's free audios on building real wealth land in your messages in seconds.\n\nWho's in your mastermind right now, and who's missing from it?\n\n#kevintrudeau #mastermind #networking #wealthmindset #successhabits #moneymindset",
+   "posted_at": "2026-12-13T08:44",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_CRYSTAL/01_POLLUTED-WATER-CHANGES-SHAPE_167s.mp4",
