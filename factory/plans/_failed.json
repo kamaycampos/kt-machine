@@ -17230,6 +17230,42 @@
     "Never keep energy",
     "vampires in your corner"
    ]
+  },
+  "ep_v4zs6lu_r2/THE-ROCKY-GAMBLE": {
+   "plan": "ep_v4zs6lu_r2",
+   "source": "v4zs6lu.mp4",
+   "brand": "KT_UNDERDOGR2",
+   "tries": 2,
+   "why": [
+    "NOT QUEUED** `01_THE-ROCKY-GAMBLE_167s.mp4` - word repeated: \"he he\""
+   ],
+   "slug": "THE-ROCKY-GAMBLE",
+   "in": 3492.26,
+   "out": 3668.0,
+   "start_words": "A guy who was broke",
+   "end_words": "why he became so rich",
+   "hook": [
+    "The secret to going",
+    "from broke to rich"
+   ]
+  },
+  "ep_vy40ee4d77/THE-HEART-ATTACK-THAT-ANSWERED-HIS-PRAYER": {
+   "plan": "ep_vy40ee4d77",
+   "source": "vy40ee4d77.mp4",
+   "brand": "KT_ANSWERED",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-HEART-ATTACK-THAT-ANSWERED-HIS-PRAYER_117s.mp4: [FAIL] 01_THE-HEART-ATTACK-THAT-ANSWERED-HIS-PRAYER_117s.mp   44 captions vs the sound  median -0.00s  worst-10% 0.50s  | words captioned 100%"
+   ],
+   "slug": "THE-HEART-ATTACK-THAT-ANSWERED-HIS-PRAYER",
+   "in": 632.16,
+   "out": 749.2,
+   "start_words": "His wife calls and said",
+   "end_words": "to answer his prayer",
+   "hook": [
+    "Never ignore",
+    "a heart attack's warning"
+   ]
   }
  },
  "attempts": {
@@ -17360,6 +17396,8 @@
   "ep_vyc71a87b2_p2": 2,
   "ep_v6h8ik7_p2": 2,
   "ep_vy11645459_r2": 2,
-  "ep_vy40ee4d77": 1
+  "ep_vy40ee4d77": 2,
+  "ep_v4xs1cn_tdr1": 1,
+  "ep_v4zs6lu_r4": 1
  }
 }
