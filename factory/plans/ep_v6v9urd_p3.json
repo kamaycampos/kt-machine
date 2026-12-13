@@ -1,0 +1,37 @@
+{
+ "source": "v6v9urd.mp4",
+ "brand": "KT_MISFILE",
+ "test": false,
+ "note": "13 Dec 2026 - second pass of 'How To Remember Anything: The Story Behind The Mega Memory System' (Rumble v6v9urd). Two new arcs from unused minutes, outside the Wall Street / Nine Hours / Fifty States / 82-Year-Old / Flunking / Griffin Book / Chicago Union / Bodyguard stretches already cut in ep_v6v9urd(.json)/_r2/_r4/_r5/_p2: the Dale Carnegie 'sweetest sound' business-memory lesson (174.8-240.08s) and the 'misfiled, not forgotten' filing-cabinet explanation (698.8-833.44s). The rest of the unused runtime is either the 1989 word-list demonstration itself (needs the on-screen cards/list to land, weak as audio-only) or QR-code/course-length pitch language, so two clips rather than more.",
+ "clips": [
+  {
+   "slug": "WHY-YOU-FORGET-A-NAME-INSTANTLY",
+   "in": 174.8,
+   "out": 240.08,
+   "start_words": "How does a good memory",
+   "end_words": "what's your name again",
+   "hook": ["How to make money", "with a good memory"],
+   "send": "A salesperson sends it to a new hire before a networking event: proof remembering names, not credentials, is what actually makes people like you.",
+   "caption": "Comment \"BRAIN\" and I'll send you Kevin Trudeau's free memory and manifesting training.\n\nKevin Trudeau says the number one thing you're selling in business is yourself - and the fastest way to sell yourself is to remember someone's name. Dale Carnegie wrote that a person's own name is the sweetest sound they'll ever hear. Yet most of us shake a hand, get the name, and lose it the second the handshake ends.\n\nKevin's take: that's not a weak memory, it's an untrained one. People don't care how much you know until they know you remember them.\n\nNext time you meet someone new, try saying their name back to them twice in the first minute.\n\n#kevintrudeau #memory #networking #successhabits #mindset #brain"
+  },
+  {
+   "slug": "NOTHING-YOU-LEARN-IS-EVER-LOST",
+   "in": 698.8,
+   "out": 833.44,
+   "start_words": "You don't forget things",
+   "end_words": "Lisa Phillips, nice to meet you",
+   "hook": ["The secret to never", "forgetting anything"],
+   "trial_hooks": [
+    ["Nothing you learn is", "ever truly lost"],
+    ["Your brain never deletes", "a single memory"],
+    ["It's not memory loss,", "it's bad filing"],
+    ["Why answers come back", "right after you quit"],
+    ["Kevin Trudeau says you", "never forget anything"],
+    ["The real reason names", "slip your mind"],
+    ["Stop blaming your memory,", "blame your filing"]
+   ],
+   "send": "A student sends it to a friend panicking before finals: proof the answer isn't gone, it's just misfiled - the panic of blanking turns into relief.",
+   "caption": "Comment \"BRAIN\" and I'll send you Kevin Trudeau's free memory training.\n\nKevin Trudeau says you've never actually forgotten anything - not a name, not a test answer, not where you parked. It's not gone. It's misfiled.\n\nHe compares your mind to a filing cabinet. Organized, you find any file in seconds. Dumped in a pile, it's still there - you just can't find it fast enough.\n\nThat's why the test answer comes back the second you walk out the door. It was never lost.\n\nWhat's something you \"forgot\" that came back to you later?\n\n#kevintrudeau #memory #mindset #success #brainpower #brain"
+  }
+ ]
+}

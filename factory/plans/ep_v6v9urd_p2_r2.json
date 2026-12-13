@@ -1,0 +1,28 @@
+{
+ "source": "v6v9urd.mp4",
+ "brand": "KT_FILEPILER2",
+ "test": false,
+ "note": "13 Dec 2026 - re-cut of 'How To Remember Anything: The Story Behind The Mega Memory System' (Rumble v6v9urd), tries 2 for this clip -> this file. The WHY on ep_v6v9urd_p2/THE-82-YEAR-OLD-WHO-JUST-REMEMBERED was a repeated-word caption artifact ('I I'); re-read this run's transcript across the whole 1047.36-1145.84s window and could not find a literal repeat, so re-cutting the identical edges and letting check_plan confirm it's clean this pass. Not retrying WALL-STREET-500-RIVALS (4 prior tries, same captions-vs-sound drift each time - a systemic issue, not an edge problem) or COUNTING-CARDS-250K-RENO (2 prior tries; the scrambled phrase 'back with his back' sits in the middle of the restaurant scene, not at an edge, so per PLANNING.md it's skipped rather than retried again) from this episode's second chances.",
+ "clips": [
+  {
+   "slug": "THE-82-YEAR-OLD-WHO-JUST-REMEMBERED",
+   "in": 1118.72,
+   "out": 1164.08,
+   "start_words": "The next week we",
+   "end_words": "a particular technique",
+   "retry_of": "ep_v6v9urd_p2/THE-82-YEAR-OLD-WHO-JUST-REMEMBERED",
+   "hook": ["Never assume 82 is", "too old"],
+   "trial_hooks": [
+    ["82 years old and", "remembered 30 names"],
+    ["It's not age, it's", "untrained memory"],
+    ["100 strangers, one room,", "zero notes"],
+    ["Why your memory isn't", "really failing you"],
+    ["An 82-year-old just proved", "everyone wrong"],
+    ["Kevin Trudeau remembered 100", "names on live TV"],
+    ["Too old to remember?", "She just did"]
+   ],
+   "send": "A grown child sends it to a parent worried about memory loss: proof age isn't the real limit, training is.",
+   "caption": "Comment \"BRAIN\" and I'll send you Kevin Trudeau's free memory training.\n\nKevin Trudeau says an 82-year-old woman walked onto a TV show and named more than 30 strangers in the audience she'd only just met. Standing ovation.\n\nThe host asked how. She said, \"I don't know. I just remembered.\" No notes, no trick - just a week of training first.\n\nMost people assume memory fades with age. Kevin says that's backwards: you don't lose it, you just never trained it.\n\nWhat's the oldest person you know who still remembers everything?\n\n#kevintrudeau #memory #mindset #selfimprovement #success #brain"
+  }
+ ]
+}
