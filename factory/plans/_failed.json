@@ -17374,6 +17374,24 @@
     "The secret to never",
     "forgetting anything"
    ]
+  },
+  "ep_v6v9urd_p3_r2/WHY-YOU-FORGET-A-NAME-INSTANTLY": {
+   "plan": "ep_v6v9urd_p3_r2",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_MISFILER2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_WHY-YOU-FORGET-A-NAME-INSTANTLY_59s.mp4: ends off the planned words: plan ends 'I'm sorry, what's your name again', clip ends 'it like i sorry what yo'"
+   ],
+   "slug": "WHY-YOU-FORGET-A-NAME-INSTANTLY",
+   "in": 174.8,
+   "out": 240.08,
+   "start_words": "How does a good memory",
+   "end_words": "I'm sorry, what's your name again",
+   "hook": [
+    "How to make money",
+    "with a good memory"
+   ]
   }
  },
  "attempts": {
@@ -17509,6 +17527,6 @@
   "ep_v4zs6lu_r4": 2,
   "ep_v6v9urd_p2_r2": 2,
   "ep_v6v9urd_p3": 2,
-  "ep_v6v9urd_p3_r2": 1
+  "ep_v6v9urd_p3_r2": 2
  }
 }
