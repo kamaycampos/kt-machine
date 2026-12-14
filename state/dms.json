@@ -508,6 +508,15 @@
    "sent_at": "2026-12-14T04:21:30.525412+00:00",
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg2Mjg5NjY2MDE2NDA0ODozMzE1Mjg5NjU4NzI5NDExMDAzODYxOTQwMjA0NDE3ODQzMgZDZD",
    "public_reply": "ok"
+  },
+  "18116004746351508": {
+   "platform": "instagram",
+   "post": "18113473559357001",
+   "keyword": "MONEY",
+   "comment_at": "2026-12-12T22:53:01+0000",
+   "sent_at": "2026-12-14T05:01:30.132967+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDMxMjg1MjIwNzI3NDEzMDozMzE1Mjk0MTAzMDYzNjEzODcwODMwNTkxMDQ0ODUyMTIxNgZDZD",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -609,7 +618,17 @@
   "17911783044329719": "2026-12-14T04:21:30.525412+00:00",
   "18093738971268869": "2026-12-14T04:21:30.525412+00:00",
   "17915031660568336": "2026-12-14T04:33:13.963970+00:00",
-  "18149335177517390": "2026-12-14T04:41:31.697036+00:00"
+  "18149335177517390": "2026-12-14T04:41:31.697036+00:00",
+  "17922412395551661": "2026-12-14T05:01:30.132967+00:00",
+  "18116004746351508": "2026-12-14T05:01:30.132967+00:00",
+  "17966681723998026": "2026-12-14T05:01:30.132967+00:00",
+  "17901362031654517": "2026-12-14T05:01:30.132967+00:00",
+  "17953447248358056": "2026-12-14T05:01:30.132967+00:00",
+  "17948906994090358": "2026-12-14T05:01:30.132967+00:00",
+  "18041604482851652": "2026-12-14T05:01:30.132967+00:00",
+  "18106949639408660": "2026-12-14T05:01:30.132967+00:00",
+  "18139458217840252": "2026-12-14T05:01:30.132967+00:00",
+  "17913517422325187": "2026-12-14T05:01:30.132967+00:00"
  },
  "errors": [
   {
@@ -851,7 +870,7 @@
    "noticed": "2026-12-06T05:51"
   },
   "18113473559357001": {
-   "hidden": 34,
+   "hidden": 2,
    "counts": 63,
    "link": "https://www.instagram.com/reel/DgsDHuOPqyL/",
    "posted": "2026-12-08T12:53",
@@ -892,13 +911,6 @@
    "posted": "2026-12-13T13:42",
    "noticed": "2026-12-14T04:41"
   },
-  "17970367338211233": {
-   "hidden": 2,
-   "counts": 2,
-   "link": "https://www.instagram.com/reel/DgwIS-KBDlF/",
-   "posted": "2026-12-10T02:56",
-   "noticed": "2026-12-14T04:41"
-  },
   "18095764808682834": {
    "hidden": 6,
    "counts": 6,
@@ -913,12 +925,19 @@
    "posted": "2026-12-01T12:36",
    "noticed": "2026-12-14T04:41"
   },
-  "17918226048592900": {
+  "18105514256426346": {
    "hidden": 2,
-   "counts": 4,
-   "link": "https://www.instagram.com/reel/Dg5-dQjRC3t/",
-   "posted": "2026-12-13T22:42",
-   "noticed": "2026-12-14T04:44"
+   "counts": 2,
+   "link": "https://www.instagram.com/reel/DggL_rLBqNM/",
+   "posted": "2026-12-03T22:20",
+   "noticed": "2026-12-14T05:01"
+  },
+  "17956856838328958": {
+   "hidden": 2,
+   "counts": 2,
+   "link": "https://www.instagram.com/reel/DgLZPGzgRLA/",
+   "posted": "2026-11-25T20:32",
+   "noticed": "2026-12-14T05:01"
   }
  },
  "tries": {
