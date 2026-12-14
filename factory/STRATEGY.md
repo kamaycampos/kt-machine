@@ -8,50 +8,50 @@ The strategist rewrites this file daily from `state/metrics.json`, `state/tiktok
 
 **Score: $11.70 earned of $1,777,000** (portfolio as of 30 Sept; nobody has read it since).
 
-## 12 Dec 2026 (strategist; KT only, AR_ ignored; 7d = posted 5-11 Dec, 24h+ scored, n=39 vs the 7 before, n=33; splits use 14 days, n=72)
+## 14 Dec 2026 (strategist; KT only, AR_ ignored; 7d = posted 7-13 Dec, 24h+ scored, n=36 vs the 7 before, n=35; splits use 14 days, n=71)
 
-### BUSINESS MOVE OF THE DAY: turn the 19,395-view clip into TikTok followers (596 now, 404 to the 1,000 that opens TikTok Shop)
-**Do (Kamay, by hand, 5 minutes):** post "The rich get in before you" (KT_CURTAIN) from the inbox to @what_do_you_wan7t today as "Rules the rich never teach, part 1", end card "Follow for part 2". **The machine:** make tomorrow's TikTok drafts parts 2 and 3 in the same shape (what the rich do first, then what it means for you), Kevin only.
-**Why:** it is the best KT clip of the month (Instagram **19,395 views**, skip 36.0%, 24 days of nothing near it; next best 3,631) but TikTok got 843 views and +6 followers a day (590 -> 596). One winner posted once is not a series. TikTok Shop (~20% on the book, weekly) needs 1,000 followers; at +6 to +11 a day that is 5-10 weeks, with a series it should be faster. **Expected:** +15 to +30 followers a day if part 2 and 3 get the same reach (LOW: n=1 winning clip).
+### BUSINESS MOVE OF THE DAY: pin the 27K clip on TikTok and post part 2 and 3 today (619 followers, 381 to the 1,000 that opens TikTok Shop)
+**Do (Kamay, by hand, 5 minutes):** on @what_do_you_wan7t open "The rich get in before you" (KT_CURTAIN, posted 8 Dec) and **pin it to the top of the profile**; then post two more "Rules the rich never teach" clips from the inbox, each ending "Follow for part N+1". Write the profile line as a promise with no link: "A new rule the rich never teach, every day." **The machine:** tomorrow's TikTok drafts are parts in the same shape, Kevin only.
+**Why:** that clip is now **26,937 views on Instagram** (skip 35.5%; the next best clip of the fortnight made 5,780) but only 846 on TikTok. TikTok followers went 596 -> 619 in two days (+11 a day, double the old +6). At +11 a day the 1,000 is 35 days away; a series should be faster. **Expected:** +15 to +25 a day (LOW: one winning clip, n=1).
 
 ### What the numbers say
-- **Pace:** posted/day 5-11 Dec: 6, 4, 6, 5, 7, 5, 6 (5.6 a day, target met). **Queue: 5 clips today (08:32 to 16:41), NOTHING for 13 Dec. Plan today.**
-- **Instagram 7d vs prior (n=39 vs 33):** median views **486 vs 225** (the 19K clip lifts it; without it the week is flat); skip **49.7% vs 52.9%** (target 40); avg watch 17.2s vs 16.0s; shares+saves per 1k reach 31.2 vs 44.6.
-- **YouTube (n=39 vs 33):** median **131 vs 175** (-25%). Best: "Do this when your business makes zero sales" 5,050; "A technique erases your worst feelings" 1,233. YouTube follows retention: no hook order.
-- **TikTok @what_do_you_wan7t (API 12 Dec 07:59, hand-posted; not zero):** **596 followers**, 191 videos, 13,396 likes. Hand-posted clip views are small; the 19K clip made 843 there.
-- **DMs (sent):** 51 ever; **13 in the last 7 days** (6-12 Dec: 6, 1, 0, 1, 4, 0, 1); since 3 Dec: MONEY 14, BRAIN 6, WISH 1.
-- **Top 3 (14d, Instagram):** "The rich get in before you" 19,395 (skip 36.0), "Never just follow a rule ask why first" 3,631 (36.7), "How to stop anyone from pushing your buttons" 3,308 (31.4). **Bottom 3:** "This is why bad days happen for you" 69 (61.5), "This is why happiness fades but your joy won't" 82 (64.1), "Stop arguing with people already rich" 90 (53.0). The rich AND a consequence for the viewer wins; the rich with no stakes for the viewer ("Stop arguing...") dies, and so does "This is why" + a feeling.
-- **Splits (n):** opener **Rich (3, LOW) 2,051, skip 37.2**; The (8) 950.5, 46.8; Never (7) 622, 48.4 vs Why (9) 246, How (10) 264.5, This (5) 231 skip 54, A (5) 219 skip 57. **CTA question (14) 456, skip 47.0 vs offer (52) 255.5, skip 53.0** (second week in a row). Keyword: MONEY (29) 350, 50.8; BRAIN (22) 262.5, **45.8**; WISH (15) 209, **62.3** (weakest). Owned-money-object hooks: n=2 only (LOW) median 1,476, too few to call. Hour (NY, n 3-10, LOW): 16:00 (4) 1,560, 09:00 (6) 930.5, 11:00 (3) 876, 07:00 (8) 486 vs 17:00 (7) 219, 20:00 (7) 230, 21:00 (6) 224.5 skip 62. Sources (all n<=7): OVERHEAD 5 at 1,387; BOOKCRITIC 4 at 1,375.5; EPISODE 7 at 209 skip 62.8.
+- **BROKEN: nothing is queued for today (14 Dec).** Last KT post 13 Dec 20:45; the newest scheduled slot in the manifest is 13 Dec 20:36. Posted/day 7-13 Dec: 7, 5, 6, 4, 6, 6, 6 (5.7 a day, target met until now). **Kamay, say `plan` if no plan has landed.**
+- **Instagram 7d vs prior (n=36 vs 35):** median views **520 vs 236**; skip **49.4% vs 52.9%** (target 40); avg watch 17.6s vs 16.1s; shares+saves per 1k reach 42.4 vs 52.3. The median gain is real but the skip is still 9 points over target.
+- **YouTube (n=36 vs 35):** median **110.5 vs 162** (-32%). Best (14d): "Do this when your business makes zero sales" 5,437; "A technique erases your worst feelings" 1,357. YouTube follows retention: no hook order.
+- **TikTok @what_do_you_wan7t (API 14 Dec 05:22, hand-posted, not zero):** **619 followers** (596 on 12 Dec), 200 videos, 13,931 likes. Hand-posted clips since 5 Dec: median about 150 views (n=45); best "The rich get in before you" 846, "Sued for 37 million" 632.
+- **DMs (sent):** 11 in 7-13 Dec vs 15 the week before (3 already on 14 Dec); 14 days: MONEY 21, BRAIN 7, WISH 1. 58 ever.
+- **Top 3 (14d, Instagram):** "The rich get in before you" 26,937 (skip 35.5); "The secret to money fits in one small book" 5,780 (42.8); "Never just follow a rule ask why first" 3,672 (36.8). **Bottom 3:** "This is why bad days happen for you" 70 (62.3), "This is why happiness fades but your joy won't" 85 (64.2), "Stop arguing with people already rich" 92 (52.9). Same story as 12 Dec: the rich plus a stake for the viewer wins; "This is why" plus a feeling dies.
+- **Splits (n, 14d):** opener **The (13) 1,486 skip 45.2**; **Rich (4, LOW) 1,134, skip 42.0**; Never (11) 289; How (10) 276; This (8) 238, skip 53; Stop (4) 296. **CTA question (13) 638, skip 47.2 vs offer (52) 282, skip 52.5** (third week running). Keyword: MONEY (29) 387, 47.9; BRAIN (24) 263, 49.4; **WISH (12) 224, skip 61.1** (weakest). Owned-money-object hooks (my word list): n=7 only (LOW) 319 vs abstract 282: no gain visible. Hour (NY, n 3-11, LOW): 16:00 (3) 2,576; 11:00 (4) 1,083; 07:00 (6) 1,030 vs 09:00 (8) 229 skip 59; 21:00 (5) 239 skip 62. Sources (n<=5): OVERHEAD (5) 1,403, skip 45.3; EPISODE (5) 224, skip 62.4.
 
 ### LOOK TEST (posted 24h+ ago, latest sample per clip, all time)
 | look | n | IG median views | IG median skip | avg watch | shares+saves /1k reach | YT median |
 |---|---|---|---|---|---|---|
-| classic | 5 | 213 | 41.5% | 19.1s | 6.2 | 420 |
-| cinema | 6 | 172 | 65.3% | 13.6s | 16.2 | 204.5 |
-| archive | 127 | 232 | 52.0% | 16.2s | 32.3 | 175 |
-| movie (old) | 15 | 213.5 | 61.8% | 13.9s | 16.3 | 93 |
-- **No clear winner yet:** classic (5) and cinema (6) have under 10 posts, so no verdict. Classic still leads skip and watch (LOW). Only archive is queued, so the test cannot finish: Kamay, resume the split or end it.
+| classic | 5 | 213 | 41.5% | 19.1s | 8.3 | 420 |
+| cinema | 6 | 172 | 65.3% | 13.5s | 18.0 | 204.5 |
+| archive | 141 | 240 | 51.1% | 16.3s | 42.6 | 170 |
+- **No clear winner yet:** classic (5) and cinema (6) are under 10 posts each. Classic still leads on skip and watch (LOW, n=5). Only archive is being queued, so the test cannot finish. Kamay: resume the split or end the test.
+- (Old "movie" look, 14 clips: 213.5 views, skip 62.1%; not part of the test.)
 
 ### HOOKS THE TRIALS PROVED
-- **No KT experiment has a winner.** variants.json: 130 experiments; **0 KT arms ever posted with views, 57 failed to publish** (Instagram 500 / "too many actions"). Last KT run 3 Dec (11 fails); **0 arms posted, 0 refused in the last 7 days**. Refused above a third: yes, all of them.
-- **Shape from live clips (LOW, n=3):** `The rich <move first / get in before you>` = who is ahead of the viewer + what it means for them: 19,395. Second: a rule you know + "ask why first": 3,631. Third: a plain fix for a daily annoyance ("stop anyone from pushing your buttons"): 3,308.
-- **Examples for tomorrow, only where Kevin says it in the first 3 seconds:** `The rich buy it before you hear about it` / `The rich never ask the bank first` / `Never sign before you ask why`.
+- **No KT experiment has a winner.** state/variants.json: 106 KT experiments, **0 arms ever posted with an id or views**; last KT run 3 Dec (11 failed). **0 arms posted, 0 refused in the last 7 days** (no run). Refused above a third: yes, all of them in history.
+- **Shape from live clips (LOW, n=3):** `The rich <get in / move> before you` = who is ahead of the viewer + what it costs them: 26,937. Then a small object that holds the secret (`The secret to money fits in one small book` 5,780), then `Never <do X> ask why first` 3,672.
+- **Examples for tomorrow, only where Kevin says it in the first 3 seconds:** `The rich buy it before you hear about it` / `The secret to a first million fits in one book` / `Never sign before you ask why`.
 
 ### Orders for the planner
-1. **PLAN TODAY: 6 slots a day**, stock 20+ so Sunday to Tuesday are covered (nothing queued after 12 Dec 16:41). Best clip first.
-2. **Kevin only.** No guest stories. At least 2 of 3 clips: what the rich/insiders do first, money the system hides, or one habit + why.
-3. **Instagram hooks:** open `The rich ...` / `Rich people ...` (2,051) / `The ...` (950) / `Never ...` (622); the line must carry a consequence for the viewer. Avoid `This is why ...` (231, skip 54), `A ...`, `Stop arguing ...`, unnamed `he`, feeling-only lines.
-4. **Insider-moves series (for Instagram AND the TikTok drafts):** 2 clips a day, 15K shape, parts numbered on TikTok. Only what Kevin says.
-5. **Offers (OPPORTUNITIES.md only):** question CTA on every second clip (456 vs 255, skip 47 vs 53); BRAIN where it fits (skip 45.8); MONEY on money-habit moments; WISH only on manifesting (skip 62). GIN "dues go up in January" on YouTube + Facebook until 31 Dec, no amount or date.
-6. **Owned-money-object moments (mortgage, house, card, car, rent, debt, bank, tax, paycheck): at least 2 a day** when the episodes have them; else say so in the plan note.
-7. **Posting hour (NY), LOW:** 16:00, 09:00 and 07:00 first; drop 20:00-21:00 (skip 52-62).
-8. **TikTok drafts (hand-posted):** 3-4 a day as "Rules the rich never teach, part N", ending "Follow for part N+1". No link talk before 1,000 followers (596 now).
+1. **PLAN TODAY: 6 slots a day**, stock 20+ so Tuesday to Thursday are covered; 14 Dec has nothing queued. Best clip first.
+2. **Kevin only.** No guest stories. At least 2 of 3 clips: what the rich do first, money the system hides, or one object/habit + the reason (Instagram).
+3. **Instagram hooks:** open `The ...` (1,486) / `Rich people ...` / `Never ...` with a consequence for the viewer. Avoid `This is why ...` (skip 53-64), `A ...`, `Stop arguing ...`, feeling-only lines.
+4. **Insider-moves series (Instagram AND TikTok drafts):** 2 clips a day in the 27K shape, parts numbered on TikTok ("Rules the rich never teach, part N", end "Follow for part N+1"). Only what Kevin says.
+5. **Offers (OPPORTUNITIES.md only):** question CTA on every second clip (638 vs 282); MONEY on money-habit moments (skip 47.9); BRAIN on mindset (skip 49); drop WISH except on manifesting moments (skip 61). GIN "dues go up in January" on YouTube + Facebook until 31 Dec, no amount or date.
+6. **Owned-money-object moments (mortgage, house, card, car, rent, debt, bank, tax, paycheck):** keep 2 a day when the episodes have them; the 14-day split shows no gain (n=7, LOW), so never choose one over a stronger "rich" clip.
+7. **Posting hour (NY, LOW):** 07:00, 11:00 and 16:00 first; move clips off 09:00 and 21:00 (skip 59-62).
+8. **TikTok drafts (hand-posted):** 3-4 a day as parts of the rich-insider series. No link talk before 1,000 followers (619 now).
 
 ### Watch list
-- **Queue ends 12 Dec 16:41; nothing for 13 Dec.** Kamay, say `plan` if the plan has not landed.
-- **Instagram skip 49.7%** (target 40). YouTube median 131 vs 175.
+- **Queue empty for 14 Dec.** Kamay: `plan` if it has not landed.
+- **Instagram skip 49.4%** (target 40). YouTube median 110.5 vs 162.
 - **Look test stuck** (only archive queued): Kamay decides.
-- **Trial Reels:** every KT arm failed to publish, no KT run since 3 Dec.
+- **Trial Reels:** no KT run since 3 Dec; every arm ever tried failed to publish.
 - **Facebook comment -> DM "Missing Permissions" (#200):** Kamay, Page token needs `pages_messaging` (SETUP_META.md); not rechecked.
 - **Free call page unreadable** (freecallwithkevin.com blocked from this session, HTTP 403): Kamay, tell me the date. state/extra_links.json unchanged.
 - Score $11.70, portal unread since 30 Sept: Kamay, read it. No takedown seen in state.
