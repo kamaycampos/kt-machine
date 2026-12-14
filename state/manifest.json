@@ -23403,7 +23403,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -23420,8 +23420,10 @@
    },
    "caption_at_post": "He turned $100,000 into $600,000 - then watched it climb higher after he sold.\n\nKevin Trudeau tells the story: a $2.50 stock he researched himself, visited the company's offices, read the financials, and judged undervalued. It went to $12. Six times his money. He sold.\n\nThen it kept climbing: $13, $14, $18, $19. His first thought was pure regret.\n\nA billionaire friend set him straight: you made your six times, so be happy for the next guy too. Once you sell, stop watching the price - that's the real lesson.\n\nEver sold something too early and regretted it? Tell us the number below.\n\n#kevintrudeau #investing #stockmarket #wealthmindset #moneymindset #financialfreedom",
    "posted_at": "2026-12-13T20:45",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-14T03:45",
+   "tiktok_buffer_at": "2026-12-14T03:45",
+   "tiktok_tries": 1
   }
  ]
 }
