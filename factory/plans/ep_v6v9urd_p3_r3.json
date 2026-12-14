@@ -1,0 +1,9 @@
+{"source": "v6v9urd.mp4", "brand": "KT_MISFILER2R2", "test": false,
+ "note": "2026-12-14 - 'How To Remember Anything: The Story Behind The Mega Memory System' (Rumble v6v9urd). Weekly agent. Second-chance re-cut of ep_v6v9urd_p3/NOTHING-YOU-LEARN-IS-EVER-LOST: kept the open (hook must match his opening words), moved the close earlier to a clean payoff sentence, off the quoted-dialogue line that likely caused the caption-vs-sound fail.",
+ "clips": [{"slug": "NOTHING-YOU-LEARN-IS-EVER-LOST", "in": 698.8, "out": 828.24,
+            "start_words": "You don't forget things",
+            "end_words": "it instantly pops back",
+            "hook": ["Never say you forgot", "it's just misfiled"],
+            "caption": "Kevin Trudeau says you never actually forget anything, you just misfile it.\n\nEvery name, fact and page you've read is still in your memory. The problem isn't storage, it's retrieval: information gets thrown into what Kevin calls the file pile, and when you need it back, you can't find the folder.\n\nThat's why you blank on a question, then remember the answer the second you walk out the door. It never left.\n\nTrain your mind to file things as they happen, and recall stops being a search. The name just comes back, instantly.\n\nWhat's the last thing you \"forgot\" that came back an hour too late?\n\n#kevintrudeau #memory #focus #mindset #success #productivity",
+            "send": "A student sends it to a friend who panics before exams: proof the answer isn't gone, it's just buried.",
+            "retry_of": "ep_v6v9urd_p3/NOTHING-YOU-LEARN-IS-EVER-LOST"}]}
