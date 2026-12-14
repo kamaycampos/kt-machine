@@ -17392,6 +17392,43 @@
     "How to make money",
     "with a good memory"
    ]
+  },
+  "ep_v6v9urd_p2_r3/THE-82-YEAR-OLD-WHO-JUST-REMEMBERED": {
+   "plan": "ep_v6v9urd_p2_r3",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_FILEPILER2R2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_75s.mp4: [FAIL] 01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_75s.mp4         8 captions vs the sound  median -0.02s  worst-10% 0.94s  | words captioned 102%",
+    "drop KT_FILEPILER2R2/THE-82-YEAR-OLD-WHO-JUST-REMEMBERED: end words 'You just misfiled it' dropped - ending moved off them"
+   ],
+   "slug": "THE-82-YEAR-OLD-WHO-JUST-REMEMBERED",
+   "in": 1118.72,
+   "out": 1191.6,
+   "start_words": "The next week we",
+   "end_words": "You just misfiled it",
+   "hook": [
+    "How to keep",
+    "your memory sharp at 82"
+   ]
+  },
+  "ep_v6v9urd_p3_r3/NOTHING-YOU-LEARN-IS-EVER-LOST": {
+   "plan": "ep_v6v9urd_p3_r3",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_MISFILER2R2",
+   "tries": 2,
+   "why": [
+    "FAIL 01_NOTHING-YOU-LEARN-IS-EVER-LOST_130s.mp4: [FAIL] 01_NOTHING-YOU-LEARN-IS-EVER-LOST_130s.mp4             178 captions vs the sound (word-referenced: no clear pauses)  median +0.37s  worst-10% 0.69s  | words captioned 100%  UNCAPTIONED SPEECH [(64.3, 66.0)]"
+   ],
+   "slug": "NOTHING-YOU-LEARN-IS-EVER-LOST",
+   "in": 698.8,
+   "out": 828.24,
+   "start_words": "You don't forget things",
+   "end_words": "it instantly pops back",
+   "hook": [
+    "Never say you forgot",
+    "it's just misfiled"
+   ]
   }
  },
  "attempts": {
@@ -17528,7 +17565,7 @@
   "ep_v6v9urd_p2_r2": 2,
   "ep_v6v9urd_p3": 2,
   "ep_v6v9urd_p3_r2": 2,
-  "ep_v6v9urd_p2_r3": 1,
-  "ep_v6v9urd_p3_r3": 1
+  "ep_v6v9urd_p2_r3": 2,
+  "ep_v6v9urd_p3_r3": 2
  }
 }
