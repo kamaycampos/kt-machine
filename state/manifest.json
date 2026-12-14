@@ -23112,7 +23112,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media4",
    "cover": true,
@@ -23129,7 +23129,6 @@
    },
    "caption_at_post": "Kevin Trudeau says people hunting for the one trick that makes money are asking the wrong question. Pull one ingredient out of a chocolate cake recipe and you don't get a cake - you get nothing.\n\nSuccess, he says, works the same way: it's never one isolated thing. It's a puzzle made of many pieces.\n\nHere's the part people miss - you don't need every piece in place to still make money. Missing a few pieces, you can still see it's a Mona Lisa.\n\nWhich piece have you been treating like the only one that matters?\n\n#kevintrudeau #wealthmindset #success #mindset #moneytips #entrepreneur",
    "posted_at": "2026-12-12T11:43",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
