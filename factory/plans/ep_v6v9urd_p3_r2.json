@@ -1,0 +1,19 @@
+{
+ "source": "v6v9urd.mp4",
+ "brand": "KT_MISFILER2",
+ "test": false,
+ "note": "14 Dec 2026 - second-chance re-cut of 'How To Remember Anything: The Story Behind The Mega Memory System' (Rumble v6v9urd), from ep_v6v9urd_p3 (brand KT_MISFILE). Only WHY-YOU-FORGET-A-NAME-INSTANTLY re-cut: the build's own word search ended the clip mid-word ('it like i sorry what yo') right where the plan's end_words began, so end_words is extended to a longer, unambiguous run of his exact words ('I'm sorry, what's your name again') to give the word-level search more to anchor on; in/out and start_words are unchanged since the edges themselves were already right. NOTHING-YOU-LEARN-IS-EVER-LOST is not re-cut here: its WHY was a caption-vs-sound mismatch across the whole 135s clip (186 flagged captions, 'no clear pauses'), not a problem at one edge, and every nearby sentence boundary that opens cleanly drops the word 'forget' from his first ~12 words, which would trade one failure (timing) for another (the hook-spoken gate) - skipped, tries still at 1.",
+ "clips": [
+  {
+   "slug": "WHY-YOU-FORGET-A-NAME-INSTANTLY",
+   "in": 174.8,
+   "out": 240.08,
+   "start_words": "How does a good memory",
+   "end_words": "I'm sorry, what's your name again",
+   "retry_of": "ep_v6v9urd_p3/WHY-YOU-FORGET-A-NAME-INSTANTLY",
+   "hook": ["How to make money", "with a good memory"],
+   "send": "A salesperson sends it to a new hire before a networking event: proof remembering names, not credentials, is what actually makes people like you.",
+   "caption": "Comment \"BRAIN\" and I'll send you Kevin Trudeau's free memory and manifesting training.\n\nKevin Trudeau says the number one thing you're selling in business is yourself - and the fastest way to sell yourself is to remember someone's name. Dale Carnegie wrote that a person's own name is the sweetest sound they'll ever hear. Yet most of us shake a hand, get the name, and lose it the second the handshake ends.\n\nKevin's take: that's not a weak memory, it's an untrained one. People don't care how much you know until they know you remember them.\n\nNext time you meet someone new, try saying their name back to them twice in the first minute.\n\n#kevintrudeau #memory #networking #successhabits #mindset #brain"
+  }
+ ]
+}
