@@ -23397,15 +23397,31 @@
    "caption": "He turned $100,000 into $600,000 - then watched it climb higher after he sold.\n\nKevin Trudeau tells the story: a $2.50 stock he researched himself, visited the company's offices, read the financials, and judged undervalued. It went to $12. Six times his money. He sold.\n\nThen it kept climbing: $13, $14, $18, $19. His first thought was pure regret.\n\nA billionaire friend set him straight: you made your six times, so be happy for the next guy too. Once you sell, stop watching the price - that's the real lesson.\n\nEver sold something too early and regretted it? Tell us the number below.\n\n#kevintrudeau #investing #stockmarket #wealthmindset #moneymindset #financialfreedom",
    "hook": "How to turn $100,000 into $600,000",
    "bytes": 28378461,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-13T20:36",
    "cta_keyword": "BRAIN",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1835596337701590/",
+    "instagram": "https://www.instagram.com/reel/Dg6TNoPQyRk/",
+    "youtube": "https://youtube.com/shorts/UI0Efd9fnQs"
+   },
+   "caption_at_post": "He turned $100,000 into $600,000 - then watched it climb higher after he sold.\n\nKevin Trudeau tells the story: a $2.50 stock he researched himself, visited the company's offices, read the financials, and judged undervalued. It went to $12. Six times his money. He sold.\n\nThen it kept climbing: $13, $14, $18, $19. His first thought was pure regret.\n\nA billionaire friend set him straight: you made your six times, so be happy for the next guy too. Once you sell, stop watching the price - that's the real lesson.\n\nEver sold something too early and regretted it? Tell us the number below.\n\n#kevintrudeau #investing #stockmarket #wealthmindset #moneymindset #financialfreedom",
+   "posted_at": "2026-12-13T20:45",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   }
  ]
 }
