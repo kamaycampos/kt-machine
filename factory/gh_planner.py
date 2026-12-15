@@ -1,7 +1,7 @@
-"""THE GITHUB PLANNER (15 Dec 2026, Kamay: "make it the absolute best way") - plans clips on GitHub Models, $0.
+"""THE GITHUB PLANNER (15 Dec 2026, Kamay: "make it the absolute best way") - plans clips in Actions, no Claude.
 
 The Claude planner routines used up the weekly Claude limit (13 runs on 14 Dec) and both queues ran dry.
-This does the same job in GitHub Actions with openai/gpt-4.1 (free tier, GITHUB_TOKEN + models: read):
+This does the same job in GitHub Actions with any OpenAI-compatible model (GHP_URL / GHP_KEY / GHP_MODELS):
   1. queue_gate.py - SKIP / MOVIE ONLY -> stop.
   2. routine_prep.py --max 5 -> work/<id>_blocks.txt + work/<id>.srt.
   3. per episode: blocks in chunks (free tier ~8K input tokens) + factory/gh_planner_rules.md -> JSON clips.
@@ -9,15 +9,17 @@ This does the same job in GitHub Actions with openai/gpt-4.1 (free tier, GITHUB_
   4. check_plan.py; its PROBLEMS go back to the model (max 3 tries); clips still failing are dropped.
   5. factory/plans/ep_<id>[_pN].json -> commit to main -> dispatch factory.yml.
 
-    python factory/gh_planner.py            # env: GITHUB_TOKEN (or gh auth), TRANSCRIPT_KEY
+    python factory/gh_planner.py            # env: GHP_URL, GHP_KEY, GHP_MODELS, TRANSCRIPT_KEY
     GHP_DRY=1 python factory/gh_planner.py  # plan, check, write nothing to git
 """
 import datetime as dt, glob, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 PLANS = os.path.join(HERE, "plans"); WORK = os.path.join(ROOT, "work")
-URL = "https://models.github.ai/inference/chat/completions"
-MODELS = ["openai/gpt-4.1", "openai/gpt-4.1-mini"]   # 429 / quota on one -> the next (both free)
+# GitHub Models was RETIRED 30 Jul 2026 (models.github.ai answers a bare "OK" to everything - found 15 Dec 2026).
+# Any OpenAI-compatible chat endpoint works: secrets GHP_URL + GHP_KEY, variable GHP_MODELS (comma list, fallback order).
+URL = os.environ.get("GHP_URL", "")
+MODELS = [m.strip() for m in os.environ.get("GHP_MODELS", "").split(",") if m.strip()]
 CHUNK = int(os.environ.get("GHP_CHUNK", 16000))     # chars of blocks per call (~4K tokens + rules < 8K)
 MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 30))  # free tier: gpt-4.1 50/day, mini 150/day
 TARGET = int(os.environ.get("GHP_TARGET", 12))       # clips per run, then stop
@@ -32,7 +34,7 @@ def sh(*a, **k):
 
 
 def token():
-    return os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or sh("gh", "auth", "token").stdout.strip()
+    return os.environ.get("GHP_KEY", "")
 
 
 def ask(messages):
@@ -51,8 +53,13 @@ def ask(messages):
         for wait in (0, 20):
             time.sleep(wait)
             try:
-                out = json.load(urllib.request.urlopen(req, timeout=180))
-                return json.loads(out["choices"][0]["message"]["content"])
+                raw = urllib.request.urlopen(req, timeout=180).read().decode()
+                try:
+                    out = json.loads(raw)
+                except ValueError:
+                    print(f"  {model}: not an API answer ({raw[:40]!r}) - endpoint dead"); break
+                txt = re.sub(r"^```(?:json)?|```$", "", out["choices"][0]["message"]["content"].strip()).strip()
+                return json.loads(txt)
             except urllib.error.HTTPError as e:
                 msg = e.read().decode()[:200]
                 print(f"  {model}: HTTP {e.code} {msg}")
@@ -194,7 +201,7 @@ def plan_episode(v, title):
     if not clips:
         return 0
     plan = {"source": f"{v}.mp4", "brand": brand_name(brand_word or title.split()[0]), "test": False,
-            "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner (gpt-4.1, $0).", "clips": []}
+            "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner ({MODELS[0]}).", "clips": []}
     for rnd in range(TRIES):
         placed = [c for c in clips if not c.get("_why")]
         plan["clips"] = [clean(c) for c in placed]
@@ -238,6 +245,9 @@ def plan_episode(v, title):
 
 
 def main():
+    if not (URL and MODELS and token()):
+        print("gh_planner: no model endpoint set (secrets GHP_URL + GHP_KEY, variable GHP_MODELS) - nothing to do")
+        return
     gate = sh(sys.executable, os.path.join(HERE, "queue_gate.py"), cwd=ROOT).stdout.strip()
     print("gate:", gate[:200])
     if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE"):

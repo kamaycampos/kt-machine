@@ -1,4 +1,5 @@
-# THE GITHUB PLANNER (15 Dec 2026): clips planned on GitHub Models (gpt-4.1, free) - no Claude limit.
+# THE GITHUB PLANNER (15 Dec 2026): clips planned in Actions by any OpenAI-compatible model - no Claude limit.
+# GitHub Models was RETIRED 30 Jul 2026; needs secrets GHP_URL + GHP_KEY and variable GHP_MODELS. DISABLED until then.
 # Every 6 h + dispatched by the pulse (factory/plan_now.py) when queue + plans < 6. See factory/gh_planner.py.
 name: gh_planner
 on:
@@ -8,7 +9,6 @@ on:
 permissions:
   contents: write
   actions: write
-  models: read
 concurrency:
   group: gh_planner
   cancel-in-progress: false
@@ -24,7 +24,9 @@ jobs:
       - run: pip install -q opencv-python-headless pillow numpy
       - name: plan
         env:
-          GITHUB_TOKEN: ${{ github.token }}
+          GHP_URL: ${{ secrets.GHP_URL }}
+          GHP_KEY: ${{ secrets.GHP_KEY }}
+          GHP_MODELS: ${{ vars.GHP_MODELS }}
           GH_TOKEN: ${{ github.token }}
           TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
           GHP_FORCE: ${{ vars.GHP_FORCE }}

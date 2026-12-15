@@ -9,7 +9,7 @@ hours, so a planner that found nothing does not loop on the free tier's daily re
 import datetime as dt, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LOW = 6           # 15 Dec 2026: back on - it now starts the GitHub planner, not a Claude routine
+LOW = 0           # OFF until gh_planner has a model key (GitHub Models retired 30 Jul 2026); then 6
 COOLDOWN_H = 3    # gh_planner also runs every 6 h by itself; this adds at most one start in between
 
 
