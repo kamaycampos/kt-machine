@@ -192,6 +192,8 @@ def main():
     recovered = 0
     for c in man["clips"]:
         at = already.get(c["file"])
+        if at and c.get("encore_of") and at <= c.get("added_at", ""):
+            continue   # ENCORE (15 Dec 2026): the file's OLD post is not this entry's post
         if at and not c.get("posted_at") and not c.get("done"):
             c["posted_at"] = at
             c["status"] = dict(c.get("status") or {}, recovered="published; the state commit was lost")
