@@ -23579,14 +23579,25 @@
    "cta_kind": "question",
    "links": {
     "instagram": "https://www.instagram.com/reel/Df21aH_GQAh/",
-    "youtube": "https://youtube.com/shorts/9SUXwKBh7As"
+    "youtube": "https://youtube.com/shorts/r-3uDeHOOM8",
+    "facebook": "https://facebook.com/reel/1902611957537459/",
+    "tiktok": "https://tiktok.com/@what_do_you_wan7t/video/7719578537405009165"
    },
-   "done": false,
-   "posted_at": null,
+   "done": true,
+   "posted_at": "2026-12-15T12:09",
    "encore_of": "2026-11-17T15:57",
    "added_at": "2026-12-15T04:04",
    "scheduled_at": "2026-12-15T11:55",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "posting": false,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
+   "caption_at_post": "Kevin Trudeau once compared the exact words of someone who never succeeds to someone who does, right after they both fail at the same thing.\n\nThe loser says it without thinking: \"Things never work out for me.\" Automatic. A reflex.\n\nThe winner, hitting the same failure, says something else entirely: \"I'm going to figure out how to make this work.\"\n\nSame setback, same odds. One sentence decides where the rest of the story goes.\n\nIt sounds small, but Kevin says you would not buy a car with no engine and still call it a car.\n\nWhich sentence comes out of your mouth next time something falls apart?\n\n#kevintrudeau #mindsetmatters #successhabits #mentalreframe #winnersmindset #personaldevelopment",
+   "tiktok_buffer_at": "2026-12-15T17:09"
   },
   {
    "file": "KT_SENTINEL/02_THE-GENERALS-SPEECH-BEFORE-D-DAY_107s.mp4",
