@@ -23509,15 +23509,27 @@
    "cta_keyword": "BRAIN",
    "cta_kind": "offer",
    "links": {
-    "instagram": "https://www.instagram.com/reel/De1guApCW_6/",
-    "youtube": "https://youtube.com/shorts/NHkko48UjDU"
+    "instagram": "https://www.instagram.com/reel/Dg84HD7KQNC/",
+    "youtube": "https://youtube.com/shorts/yVC88SsdxkM",
+    "facebook": "https://facebook.com/reel/1845151000143001/",
+    "tiktok": "https://tiktok.com/@what_do_you_wan7t/video/7719341688258333965"
    },
-   "done": false,
-   "posted_at": null,
+   "done": true,
+   "posted_at": "2026-12-14T20:50",
    "encore_of": "2026-10-23T08:04",
    "added_at": "2026-12-15T01:12",
    "scheduled_at": "2026-12-14T20:36",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
+   "caption_at_post": "Kevin Trudeau says the richest man who ever lived, J.D. Rockefeller, built his fortune on one word: perseverance.\n\nNever stopping. Never yielding. Never bending. Getting knocked down and getting back up, every single time, no matter how big the mountain in front of you.\n\nThat's not a quote for a poster - it's the actual attitude behind every fortune Kevin has studied, including his own.\n\nThe facts don't care how many times you've failed. Your attitude decides what happens next.\n\nIs your attitude right today?\n\n#kevintrudeau #mindset #perseverance #successmindset #wealthmindset #richmindset",
+   "tiktok_buffer_at": "2026-12-15T01:50"
   },
   {
    "file": "KT_NUGGET/01_THE-SECRET-THAT-COST-SIX-FIGURES_110s.mp4",
