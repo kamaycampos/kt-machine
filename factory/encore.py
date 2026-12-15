@@ -12,7 +12,7 @@ because encores are only added while the queue is short.
 import datetime as dt, json, os, statistics, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MIN, ADD, AGE_D, GAP_D = 3, 6, 21, 45
+MIN, ADD, AGE_D, GAP_D = 1, 6, 21, 45   # MIN 1 (15 Dec 2026): fresh clips flow again - encore only when truly empty
 MAN = os.path.join(ROOT, "state", "manifest.json")
 AR = lambda f: str(f).startswith(("AR_", "ar_"))
 

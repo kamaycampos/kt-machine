@@ -16,17 +16,22 @@ import datetime as dt, glob, json, os, re, subprocess, sys, time, urllib.error, 
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 PLANS = os.path.join(HERE, "plans"); WORK = os.path.join(ROOT, "work")
-# GitHub Models was RETIRED 30 Jul 2026 (models.github.ai answers a bare "OK" to everything - found 15 Dec 2026).
-# Any OpenAI-compatible chat endpoint works: secrets GHP_URL + GHP_KEY, variable GHP_MODELS (comma list, fallback order).
-URL = os.environ.get("GHP_URL", "")
-MODELS = [m.strip() for m in os.environ.get("GHP_MODELS", "").split(",") if m.strip()]
-CHUNK = int(os.environ.get("GHP_CHUNK", 16000))     # chars of blocks per call (~4K tokens + rules < 8K)
-MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 40))  # free tier: gpt-4.1 50/day, mini 150/day
+# GitHub Models was RETIRED 30 Jul 2026. PROVIDER CHAIN (15 Dec 2026): Groq first (secret GROQ_KEY), then Gemini
+# (secrets GHP_URL + GHP_KEY, variable GHP_MODELS). Each provider's own /models list fills in when names retire.
+PROVIDERS = []
+if os.environ.get("GROQ_KEY"):
+    PROVIDERS.append({"name": "groq", "url": "https://api.groq.com/openai/v1/chat/completions", "key": os.environ["GROQ_KEY"],
+                      "models": ["openai/gpt-oss-120b", "llama-3.3-70b-versatile"], "prefer": ("gpt-oss-120b", "70b", "gpt-oss-20b")})
+if os.environ.get("GHP_URL") and os.environ.get("GHP_KEY"):
+    PROVIDERS.append({"name": "gemini", "url": os.environ["GHP_URL"], "key": os.environ["GHP_KEY"],
+                      "models": [m.strip() for m in os.environ.get("GHP_MODELS", "").split(",") if m.strip()], "prefer": None})
+CHUNK = int(os.environ.get("GHP_CHUNK", 9000))     # chars of blocks per call: Groq free caps tokens PER MINUTE (~8K)
+MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 60))
 TARGET = int(os.environ.get("GHP_TARGET", 12))       # clips per run, then stop
 TRIES = 3
 DRY = bool(os.environ.get("GHP_DRY"))
-calls = 0; dead = set(); last = [0.0]
-PACE = float(os.environ.get("GHP_PACE", 13))  # seconds between calls (Gemini free: ~5 a minute on preview models)
+calls = 0; dead = set(); last = [0.0]; USED = []
+PACE = float(os.environ.get("GHP_PACE", 8))
 RULES = open(os.path.join(HERE, "gh_planner_rules.md")).read()
 
 
@@ -34,79 +39,95 @@ def sh(*a, **k):
     return subprocess.run(a, capture_output=True, text=True, **k)
 
 
-def token():
-    return os.environ.get("GHP_KEY", "")
-
-
-def live_models():
-    """The endpoint's own model list - flash text models first, newest first (names retire: 2.x 404'd on 15 Dec 2026)."""
+def live_models(pv):
+    """The provider's own model list, strongest text models first."""
     try:
-        req = urllib.request.Request(URL.rsplit("/chat/", 1)[0] + "/models", headers={"Authorization": f"Bearer {token()}"})
-        ids = [m["id"].split("/")[-1] for m in json.load(urllib.request.urlopen(req, timeout=60)).get("data", [])]
+        req = urllib.request.Request(pv["url"].rsplit("/chat/", 1)[0] + "/models", headers={"Authorization": f"Bearer {pv['key']}"})
+        ids = [m["id"] for m in json.load(urllib.request.urlopen(req, timeout=60)).get("data", [])]
     except (OSError, ValueError, KeyError) as e:
-        print("  model list failed:", e); return []
-    print("  models offered:", ", ".join(ids)[:900])
-    bad = ("image", "tts", "audio", "live", "embed", "vision", "thinking", "exp", "native", "robotics", "computer", "aqa", "nano")
-    ok = [i for i in ids if ("flash" in i or "gemma" in i) and not any(b in i for b in bad)]
+        print(f"  {pv['name']} model list failed:", e); return []
+    print(f"  {pv['name']} models:", ", ".join(ids)[:600])
+    bad = ("image", "tts", "audio", "live", "embed", "vision", "thinking", "exp", "native", "robotics", "computer", "aqa",
+           "nano", "whisper", "guard", "safeguard", "prompt", "compound", "orpheus", "playai")
+    ids = [i for i in ids if not any(x in i.lower() for x in bad)]
+    if pv["prefer"]:
+        return [i for p in pv["prefer"] for i in ids if p in i][:4]
+    short = [i.split("/")[-1] for i in ids]
     ver = lambda i: [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", i)[:1]] or [0]
-    # daily free quotas: full flash smallest, flash-lite larger, Gemma largest - best first, fall through (15 Dec 2026)
-    flash = sorted([i for i in ok if "flash" in i and "lite" not in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
-    lite = sorted([i for i in ok if "lite" in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
-    gemma = sorted([i for i in ok if "gemma" in i], key=lambda i: (ver(i), "31b" in i or "27b" in i), reverse=True)[:2]
+    flash = sorted([i for i in short if "flash" in i and "lite" not in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
+    lite = sorted([i for i in short if "flash" in i and "lite" in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
+    gemma = sorted([i for i in short if "gemma" in i], key=lambda i: (ver(i), "31b" in i or "27b" in i), reverse=True)[:2]
     return flash + lite + gemma
 
 
-def ask(messages):
-    """One chat call; JSON object back, or None when every model is out for today."""
+def out_of_models():
+    return calls >= MAX_CALLS or all(pv.get("listed") and all((pv["name"], m) in dead for m in pv["models"]) for pv in PROVIDERS)
+
+
+def call(pv, model, messages):
+    """One model: returns dict, {} (bad reply), or None (model out for today / broken)."""
     global calls
-    for model in MODELS:
-        if model in dead:
-            continue
-        if calls >= MAX_CALLS:
-            return None
-        calls += 1
-        print(f"  call {calls}: {model}")
-        body = json.dumps({"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 8000,
-                           "response_format": {"type": "json_object"}}).encode()
-        req = urllib.request.Request(URL, body, {"Authorization": f"Bearer {token()}", "Content-Type": "application/json"})
-        wait = 0
-        for attempt in range(6):   # free tiers limit requests per MINUTE: wait what the server says, never drop the work
-            time.sleep(max(wait, PACE - (time.time() - last[0])))
-            last[0] = time.time()
+    payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 3000, "response_format": {"type": "json_object"}}
+    wait = 0
+    for attempt in range(6):   # per-minute limits: wait what the server says, never drop the work
+        time.sleep(max(wait, PACE - (time.time() - last[0])))
+        last[0] = time.time(); calls += 1
+        print(f"  call {calls}: {pv['name']}/{model}")
+        req = urllib.request.Request(pv["url"], json.dumps(payload).encode(),
+                                     {"Authorization": f"Bearer {pv['key']}", "Content-Type": "application/json"})
+        try:
+            raw = urllib.request.urlopen(req, timeout=240).read().decode()
             try:
-                raw = urllib.request.urlopen(req, timeout=240).read().decode()
-                try:
-                    out = json.loads(raw)
-                except ValueError:
-                    print(f"  {model}: not an API answer ({raw[:40]!r}) - endpoint dead"); break
-                txt = re.sub(r"^```(?:json)?|```$", "", (out["choices"][0]["message"].get("content") or "").strip()).strip()
-                try:
-                    j = json.loads(txt)
-                    return {"clips": j} if isinstance(j, list) else j if isinstance(j, dict) else {}
-                except ValueError:
-                    print(f"  {model}: reply not JSON ({txt[:60]!r})"); return {}
-            except urllib.error.HTTPError as e:
-                msg = e.read().decode()[:3000]
-                if e.code == 429 and "PerDay" not in msg and "limit: 0" not in msg:
-                    m = re.search(r'retryDelay"?\s*:\s*"?(\d+)', msg)
-                    wait = int(e.headers.get("Retry-After") or (m.group(1) if m else 0) or 30 * (attempt + 1)) + 2
-                    print(f"  {model}: 429 per-minute - waiting {wait}s"); continue
-                q = re.findall(r'"quota(?:Id|Value)"\s*:\s*"([^"]+)"', msg)
-                print(f"  {model}: HTTP {e.code} {' '.join(q[:2]) or msg[:200]}")
-                if e.code == 400 and b"response_format" in req.data and re.search(r"json|response_format|mime", msg, re.I):
-                    req.data = req.data.replace(b',"response_format": {"type": "json_object"}', b"").replace(
-                        b', "response_format": {"type": "json_object"}', b""); wait = 0; continue
-                if e.code < 500:
-                    break
-                wait = 20
-            except (KeyError, IndexError, OSError) as e:
-                print(f"  {model}: {e}"); wait = 20
-        dead.add(model)
-    if len(dead) == len(MODELS) and not getattr(ask, "listed", False):
-        ask.listed = True
-        new = [m for m in live_models() if m not in dead]
-        if new:
-            print("  switching to:", ", ".join(new)); MODELS.extend(new); return ask(messages)
+                out = json.loads(raw)
+            except ValueError:
+                print(f"  {model}: not an API answer ({raw[:40]!r})"); return None
+            txt = (out["choices"][0]["message"].get("content") or "").strip()
+            txt = re.sub(r"^```(?:json)?|```$", "", txt).strip()
+            try:
+                j = json.loads(txt)
+                return {"clips": j} if isinstance(j, list) else j if isinstance(j, dict) else {}
+            except ValueError:
+                print(f"  {model}: reply not JSON ({txt[:60]!r})"); return {}
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode()[:3000]
+            daily = re.search(r"PerDay|per day|\(RPD\)|\(TPD\)|limit: 0", msg)
+            if e.code == 429 and not daily:
+                m = re.search(r'retryDelay"?\s*:\s*"?(\d+)|try again in (?:(\d+)m)?([\d.]+)s', msg)
+                ra = e.headers.get("Retry-After")
+                sec = float(ra) if ra else (float(m.group(1)) if m and m.group(1) else
+                                            (int(m.group(2) or 0) * 60 + float(m.group(3)) if m and m.group(3) else 30 * (attempt + 1)))
+                wait = min(sec + 2, 120); print(f"  {model}: 429 per-minute - waiting {wait:.0f}s"); continue
+            q = re.findall(r'"quota(?:Id|Value)"\s*:\s*"([^"]+)"', msg)
+            print(f"  {model}: HTTP {e.code} {' '.join(q[:2]) or msg[:200]}")
+            if e.code == 400 and "response_format" in payload and re.search(r"json|response_format|mime", msg, re.I):
+                payload.pop("response_format"); wait = 0; continue
+            if e.code == 413 or (e.code == 400 and re.search(r"too large|context|tokens", msg, re.I)):
+                return {}          # this request too big for this model; the next chunk is fine
+            if e.code < 500:
+                return None
+            wait = 20
+        except (KeyError, IndexError, OSError) as e:
+            print(f"  {model}: {e}"); wait = 20
+    return None
+
+
+def ask(messages):
+    """First live provider/model in the chain answers; JSON object back, or None when all are out."""
+    for pv in PROVIDERS:
+        while True:
+            for model in pv["models"]:
+                if (pv["name"], model) in dead or calls >= MAX_CALLS:
+                    continue
+                r = call(pv, model, messages)
+                if r is not None:
+                    if model not in USED:
+                        USED.append(model)
+                    return r
+                dead.add((pv["name"], model))
+            if pv.get("listed"):
+                break
+            pv["listed"] = True
+            pv["models"] += [m for m in live_models(pv) if m not in pv["models"]]
     return None
 
 
@@ -235,7 +256,7 @@ def plan_episode(v, title):
     path = os.path.join(PLANS, name + ".json")
     clips, brand_word = [], None
     for k, ch in enumerate(chunks):
-        if calls >= MAX_CALLS or len(MODELS) == len(dead):
+        if out_of_models():
             break
         have = ", ".join(c["slug"] for c in clips) or "none"
         r = ask([{"role": "system", "content": RULES},
@@ -256,7 +277,7 @@ def plan_episode(v, title):
     if not clips:
         return 0
     plan = {"source": f"{v}.mp4", "brand": brand_name(brand_word or title.split()[0]), "test": False,
-            "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner ({MODELS[0]}).", "clips": []}
+            "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner ({', '.join(USED) or 'no AI'}).", "clips": []}
     for rnd in range(TRIES):
         placed = [c for c in clips if not c.get("_why")]
         plan["clips"] = [clean(c) for c in placed]
@@ -303,10 +324,122 @@ def plan_episode(v, title):
     return len(plan["clips"])
 
 
+# ---- NO-AI FALLBACK (15 Dec 2026): when the models give under 3 clips, cut by rule from the transcript ----
+# A window STARTS on a sentence where Kevin himself says a hook-formula opener (FIRST_3_SECONDS rule 2: the hook is
+# his first words), runs 45-120 s and ENDS on a sentence end; ads / plugs / used minutes are skipped; check_plan decides.
+OPEN = (r"^(the secret to|this is why you should|all (?:wealthy|rich|successful|healthy) people|never|stop|be careful|"
+        r"the only (?:\d+|three|two|five)|do these|how to|the rich|rich people|do you know|what is the best)\b")
+ADS = re.compile(r"kevintrudeau\.com|call now|order now|sign up|click|link below|subscribe|sponsor|promo code|"
+                 r"go to my website|visit my website|testimonial|(?:1|one)-800", re.I)
+STOP_END = {"the", "your", "of", "to", "a", "an", "every", "and", "for", "in", "on", "with", "is", "are", "that", "can",
+            "so", "will", "would", "could", "be", "was", "you", "if", "but", "or", "as", "at", "by", "from", "it"}
+VAGUE = {"i", "i'm", "im", "me", "my", "he", "she", "him", "her", "they", "them", "it", "this", "that", "these", "those",
+         "and", "but", "so", "seen", "said", "thing", "things", "stuff", "something", "okay", "yeah", "um", "uh"}
+TAGS = ("#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom" if KT else
+        "#kevintrudeau #health #healthyliving #nutrition #wellness #naturalhealth")
+SEND = ("Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about "
+        "staying broke, hope in a rule that costs nothing" if KT else
+        "Someone sends this to whoever does the shopping at home - one simple thing to check this week")
+
+
+def sentences(v):
+    out = []
+    for blk in re.split(r"\n\s*\n", open(os.path.join(WORK, f"{v}.srt"), errors="ignore").read()):
+        m = re.search(r"(\d+):(\d+):(\d+)[,.](\d+) --> (\d+):(\d+):(\d+)[,.](\d+)\s*\n(.*)", blk, re.S)
+        if not m:
+            continue
+        g = [int(x) for x in m.groups()[:8]]
+        a = g[0] * 3600 + g[1] * 60 + g[2] + g[3] / 1000; b = g[4] * 3600 + g[5] * 60 + g[6] + g[7] / 1000
+        txt = " ".join(m.group(9).split()); pos = 0
+        for sen in re.split(r"(?<=[.!?])\s+", txt):
+            t0 = a + (b - a) * pos / max(len(txt), 1); pos += len(sen) + 1
+            t1 = a + (b - a) * pos / max(len(txt), 1)
+            if out and not re.search(r"[.!?]$", out[-1][0]):
+                out[-1] = (out[-1][0] + " " + sen, out[-1][1], t1)
+            else:
+                out.append((sen, t0, t1))
+    return out
+
+
+def hook_from(sen):
+    w = re.sub(r"[^\w$%,' -]", "", sen).split(",")[0].split()[:8]
+    if len(w) < 4 or any(x.lower().strip("',") in VAGUE for x in w):
+        return None
+    best = None
+    for k in range(2, len(w) - 1):
+        l1, l2 = " ".join(w[:k]), " ".join(w[k:])
+        if len(l1) <= 22 and len(l2) <= 22 and w[k - 1].lower() not in STOP_END and w[-1].lower() not in STOP_END:
+            d = abs(len(l1) - len(l2))
+            best = min(best or (d, [l1, l2]), (d, [l1, l2]))
+    return best and [best[1][0][0].upper() + best[1][0][1:], best[1][1]]
+
+
+def fallback_clips(v, used):
+    ss, clips = sentences(v), []
+    for i, (sen, t0, _) in enumerate(ss):
+        if not re.match(OPEN, sen.lower()) or any(a - 5 <= t0 <= b + 5 for a, b in used):
+            continue
+        hook = hook_from(sen)
+        if not hook:
+            continue
+        j, body = i, [sen]
+        while j + 1 < len(ss) and ss[j][2] - t0 < 45:
+            j += 1; body.append(ss[j][0])
+        t1 = ss[j][2]
+        if not 45 <= t1 - t0 <= 120 or ADS.search(" ".join(body)) or any(t0 < b and t1 > a for a, b in used):
+            continue
+        if KT and len(OFF_LANE.findall(" ".join(body))) > 2:
+            continue
+        quote, rest = "", body[1:]
+        for x in rest:
+            if len(quote) + len(x) > 330:
+                break
+            quote += (" " if quote else "") + x
+        head = 'Comment "WISH" and I\'ll send you Kevin Trudeau\'s free manifesting training.\n\n' if KT else ""
+        cap = f'{head}Kevin Trudeau says: "{quote}"\n\nWould you try this?\n\n{TAGS}'
+        if len(cap) < 400:
+            continue
+        clips.append({"slug": "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(hook)).upper().split()[:7]),
+                      "in": round(t0, 2), "out": round(t1, 2), "approx_start": t0,
+                      "start_words": " ".join(sen.split()[:5]), "end_words": " ".join(ss[j][0].split()[-5:]),
+                      "hook": hook, "send": SEND, "caption": cap})
+        used.append((t0, t1))
+    return clips
+
+
+def fallback_episode(v, title, need):
+    blk = open(os.path.join(WORK, f"{v}_blocks.txt"), errors="ignore").read()
+    used = [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", blk)]
+    words, seen = load_srt(v), set()
+    cand = []
+    for c in fallback_clips(v, used):
+        if c["slug"] in seen or place(c, words):
+            continue
+        seen.add(c["slug"]); cand.append(clean(c))
+    if not cand:
+        return 0
+    name = free_name(v); path = os.path.join(PLANS, name + ".json")
+    plan = {"source": f"{v}.mp4", "brand": brand_name(title.split()[0] if title else "RULE"), "test": False,
+            "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner, no-AI rule cut.", "clips": cand[:need * 3]}
+    for _ in range(12):
+        probs, general = check(path, plan)
+        if not probs and not general:
+            break
+        bad = set(probs) or {plan["clips"][-1]["slug"]}
+        plan["clips"] = [c for c in plan["clips"] if c["slug"] not in bad]
+        if not plan["clips"]:
+            break
+    plan["clips"] = plan["clips"][:need]
+    if plan["clips"]:
+        check(path, plan)
+        print(f"  {v} (rule cut): {len(plan['clips'])} clips -> factory/plans/{name}.json: " + ", ".join(c["slug"] for c in plan["clips"]))
+        return len(plan["clips"])
+    os.path.exists(path) and os.remove(path)
+    print(f"  {v} (rule cut): 0 passed of {len(cand)}")
+    return 0
+
+
 def main():
-    if not (URL and MODELS and token()):
-        print("gh_planner: no model endpoint set (secrets GHP_URL + GHP_KEY, variable GHP_MODELS) - nothing to do")
-        return
     gate = sh(sys.executable, os.path.join(HERE, "queue_gate.py"), cwd=ROOT).stdout.strip()
     print("gate:", gate[:200])
     if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE"):
@@ -321,7 +454,7 @@ def main():
         eps.sort(key=lambda v: bool(OFF_LANE.search(titles.get(v, "")) or re.search(r"gaza|israel|free speech|poison|testosterone", titles.get(v, ""), re.I)))
     total, done = 0, []
     for v in eps:
-        if total >= TARGET or calls >= MAX_CALLS or len(dead) == len(MODELS):
+        if total >= TARGET or out_of_models():
             break
         if not os.path.exists(os.path.join(WORK, f"{v}.srt")):
             continue
@@ -330,6 +463,15 @@ def main():
         total += n
         if n:
             done.append(v)
+    if total < 3:   # the models gave too little (quota, refusals): cut by rule, no AI
+        for v in eps:
+            if total >= TARGET:
+                break
+            if os.path.exists(os.path.join(WORK, f"{v}.srt")):
+                n = fallback_episode(v, titles.get(v, v), min(4, TARGET - total))
+                total += n
+                if n and v not in done:
+                    done.append(v)
     line = f"GitHub planner: {total} clips planned from {len(done)} episode(s), {calls} model calls"
     print(line)
     if os.environ.get("GITHUB_STEP_SUMMARY"):

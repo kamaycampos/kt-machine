@@ -24,6 +24,7 @@ jobs:
       - run: pip install -q opencv-python-headless pillow numpy
       - name: plan
         env:
+          GROQ_KEY: ${{ secrets.GROQ_KEY }}
           GHP_URL: ${{ secrets.GHP_URL }}
           GHP_KEY: ${{ secrets.GHP_KEY }}
           GHP_MODELS: ${{ vars.GHP_MODELS }}
