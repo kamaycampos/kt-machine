@@ -5,6 +5,7 @@ PICK (best first; 0 clips is a correct answer):
 2. One habit + why it works (write goals down, the words you say, who you tell) - something a viewer can do tonight.
 3. Humble start -> the rule that changed it; a famous person's exact habit; a Kevin story with a turn and a payoff (a deal, a sum, a named thing).
 A concrete nameable subject (a card, a list, a book, a dollar figure, a famous person, a place) beats an abstract lesson.
+LANE - STRICT: money, wealth, business, deals, negotiation, success habits and mindset ONLY. Never health, food, the body, teeth, crystals, frequencies, God, religion, spirituality or aliens - those are another brand.
 SKIP: a guest or interviewer talking (Kevin must be the speaker), politics, living politicians, immigration, health/diet, aliens, religion, sales pitches for paid programs, reader testimonials, ads.
 
 EDGES (the #1 thing viewers notice):

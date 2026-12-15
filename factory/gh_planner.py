@@ -21,12 +21,12 @@ PLANS = os.path.join(HERE, "plans"); WORK = os.path.join(ROOT, "work")
 URL = os.environ.get("GHP_URL", "")
 MODELS = [m.strip() for m in os.environ.get("GHP_MODELS", "").split(",") if m.strip()]
 CHUNK = int(os.environ.get("GHP_CHUNK", 16000))     # chars of blocks per call (~4K tokens + rules < 8K)
-MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 30))  # free tier: gpt-4.1 50/day, mini 150/day
+MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 40))  # free tier: gpt-4.1 50/day, mini 150/day
 TARGET = int(os.environ.get("GHP_TARGET", 12))       # clips per run, then stop
 TRIES = 3
 DRY = bool(os.environ.get("GHP_DRY"))
 calls = 0; dead = set(); last = [0.0]
-PACE = float(os.environ.get("GHP_PACE", 7))   # seconds between calls (Gemini free: ~10 a minute)
+PACE = float(os.environ.get("GHP_PACE", 13))  # seconds between calls (Gemini free: ~5 a minute on preview models)
 RULES = open(os.path.join(HERE, "gh_planner_rules.md")).read()
 
 
@@ -65,7 +65,8 @@ def ask(messages):
         body = json.dumps({"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 8000,
                            "response_format": {"type": "json_object"}}).encode()
         req = urllib.request.Request(URL, body, {"Authorization": f"Bearer {token()}", "Content-Type": "application/json"})
-        for wait in (0, 40, 70):   # free tiers limit requests per MINUTE: wait it out before calling a model dead
+        wait = 0
+        for attempt in range(6):   # free tiers limit requests per MINUTE: wait what the server says, never drop the work
             time.sleep(max(wait, PACE - (time.time() - last[0])))
             last[0] = time.time()
             try:
@@ -80,12 +81,17 @@ def ask(messages):
                 except ValueError:
                     print(f"  {model}: reply not JSON ({txt[:60]!r})"); return {}
             except urllib.error.HTTPError as e:
-                msg = e.read().decode()[:200]
-                print(f"  {model}: HTTP {e.code} {msg}")
-                if e.code != 429 and e.code < 500:
+                msg = e.read().decode()[:3000]
+                if e.code == 429 and "PerDay" not in msg:
+                    m = re.search(r'retryDelay"?\s*:\s*"?(\d+)', msg)
+                    wait = int(e.headers.get("Retry-After") or (m.group(1) if m else 0) or 30 * (attempt + 1)) + 2
+                    print(f"  {model}: 429 per-minute - waiting {wait}s"); continue
+                print(f"  {model}: HTTP {e.code} {msg[:200]}")
+                if e.code < 500:
                     break
+                wait = 20
             except (KeyError, IndexError, OSError) as e:
-                print(f"  {model}: {e}")
+                print(f"  {model}: {e}"); wait = 20
         dead.add(model)
     if len(dead) == len(MODELS) and not getattr(ask, "listed", False):
         ask.listed = True
@@ -123,6 +129,20 @@ def find(words, phrase, near=None, after=None):
     if near is not None:
         hits.sort(key=lambda i: abs(words[i][1] - near))
     return [(i, len(p)) for i in hits]
+
+
+KT = not os.path.exists(os.path.join(ROOT, "my_brand", "lane.json"))   # WB has its own lane + law
+OFF_LANE = re.compile(r"\b(health\w*|diet\w*|food\w*|eat\w*|teeth|tooth|crystal\w*|quartz|frequenc\w*|vibration\w*|cancer|vitamin\w*|"
+                      r"disease\w*|doctor\w*|vaccin\w*|weight|fat|sugar|body|heal\w*|god|jesus|bible|church|pray\w*|spirit\w*|"
+                      r"soul\w*|angel\w*|chakra\w*|alien\w*|ufo\w*|astrolog\w*|religio\w*)\b", re.I)
+
+
+def off_lane(c):
+    """KT = money / mindset / success only (15 Dec 2026: a quartz-crystal-teeth clip got planned on KT)."""
+    if not KT:
+        return None
+    m = OFF_LANE.search(" ".join([c.get("slug", "").replace("-", " "), " ".join(c.get("hook") or [])]))
+    return f"off the KT lane ('{m.group(0)}'): KT is money, wealth, business, mindset and success only - pick another moment" if m else None
 
 
 def place(clip, words):
@@ -220,7 +240,9 @@ def plan_episode(v, title):
             c = dict(c); c["slug"] = clean(c)["slug"]
             if c["slug"] in {x["slug"] for x in clips}:
                 c["slug"] += f"-{len(clips) + 1}"
-            c["_why"] = place(c, words)
+            c["_why"] = off_lane(c) or place(c, words)
+            if c["_why"] and c["_why"].startswith("off the KT lane"):
+                print(f"  {c['slug']}: {c['_why'][:60]} - dropped"); continue
             clips.append(c)
     if not clips:
         return 0
@@ -251,7 +273,7 @@ def plan_episode(v, title):
             clips.remove(c)
             if fixed:
                 f = dict(fixed[0]); f["slug"] = c["slug"]; f.setdefault("approx_start", t0)
-                f["_why"] = place(f, words)
+                f["_why"] = off_lane(f) or place(f, words)
                 clips.append(f)
     plan["clips"] = [clean(c) for c in clips if not c.get("_why")]
     if plan["clips"]:

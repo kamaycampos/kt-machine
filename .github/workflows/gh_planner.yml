@@ -5,7 +5,7 @@ name: gh_planner
 on:
   workflow_dispatch:
   schedule:
-    - cron: "45 */6 * * *"
+    - cron: "0 0,6,12,18 * * *"      # WB runs 3 h later: one shared Gemini key
 permissions:
   contents: write
   actions: write
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
