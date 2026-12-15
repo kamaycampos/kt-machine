@@ -18,6 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 PLANS = os.path.join(HERE, "plans"); WORK = os.path.join(ROOT, "work")
 # GitHub Models was RETIRED 30 Jul 2026. PROVIDER CHAIN (15 Dec 2026): Groq first (secret GROQ_KEY), then Gemini
 # (secrets GHP_URL + GHP_KEY, variable GHP_MODELS). Each provider's own /models list fills in when names retire.
+UA = "kt-gh-planner/1.0 (+https://github.com)"   # Groq's Cloudflare refuses Python-urllib (403, code 1010)
 PROVIDERS = []
 if os.environ.get("GROQ_KEY"):
     PROVIDERS.append({"name": "groq", "url": "https://api.groq.com/openai/v1/chat/completions", "key": os.environ["GROQ_KEY"],
@@ -42,7 +43,7 @@ def sh(*a, **k):
 def live_models(pv):
     """The provider's own model list, strongest text models first."""
     try:
-        req = urllib.request.Request(pv["url"].rsplit("/chat/", 1)[0] + "/models", headers={"Authorization": f"Bearer {pv['key']}"})
+        req = urllib.request.Request(pv["url"].rsplit("/chat/", 1)[0] + "/models", headers={"Authorization": f"Bearer {pv['key']}", "User-Agent": UA})
         ids = [m["id"] for m in json.load(urllib.request.urlopen(req, timeout=60)).get("data", [])]
     except (OSError, ValueError, KeyError) as e:
         print(f"  {pv['name']} model list failed:", e); return []
@@ -74,7 +75,7 @@ def call(pv, model, messages):
         last[0] = time.time(); calls += 1
         print(f"  call {calls}: {pv['name']}/{model}")
         req = urllib.request.Request(pv["url"], json.dumps(payload).encode(),
-                                     {"Authorization": f"Bearer {pv['key']}", "Content-Type": "application/json"})
+                                     {"Authorization": f"Bearer {pv['key']}", "Content-Type": "application/json", "User-Agent": UA})
         try:
             raw = urllib.request.urlopen(req, timeout=240).read().decode()
             try:
@@ -288,8 +289,8 @@ def plan_episode(v, title):
         if not probs:
             break
         if rnd == TRIES - 1:
-            for k, v in probs.items():
-                print(f"  drop {k}: {' | '.join(v)[:300]}")
+            for k, pr in probs.items():
+                print(f"  drop {k}: {' | '.join(pr)[:300]}")
             clips = [c for c in clips if c["slug"] not in probs]
             break
         for c in list(clips):
@@ -376,6 +377,7 @@ def hook_from(sen):
 
 def fallback_clips(v, used):
     ss, clips = sentences(v), []
+    print(f"  {v} rule cut: {len(ss)} sentences, {sum(bool(re.match(OPEN, x[0].lower())) for x in ss)} open on a hook phrase")
     for i, (sen, t0, _) in enumerate(ss):
         if not re.match(OPEN, sen.lower()) or any(a - 5 <= t0 <= b + 5 for a, b in used):
             continue
@@ -417,6 +419,7 @@ def fallback_episode(v, title, need):
             continue
         seen.add(c["slug"]); cand.append(clean(c))
     if not cand:
+        print(f"  {v} rule cut: no window passed the edges")
         return 0
     name = free_name(v); path = os.path.join(PLANS, name + ".json")
     plan = {"source": f"{v}.mp4", "brand": brand_name(title.split()[0] if title else "RULE"), "test": False,
