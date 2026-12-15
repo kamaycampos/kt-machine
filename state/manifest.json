@@ -23639,14 +23639,25 @@
    "cta_kind": "offer",
    "links": {
     "instagram": "https://www.instagram.com/reel/Df8GdgDHC1b/",
-    "youtube": "https://youtube.com/shorts/Atb3f0-2oUY"
+    "youtube": "https://youtube.com/shorts/sR5xU840f8k",
+    "facebook": "https://facebook.com/reel/1160462210226086/"
    },
-   "done": false,
-   "posted_at": null,
+   "done": true,
+   "posted_at": "2026-12-15T18:05",
    "encore_of": "2026-11-19T17:02",
    "added_at": "2026-12-15T04:04",
    "scheduled_at": "2026-12-15T17:58",
-   "cta_variant": 4
+   "cta_variant": 4,
+   "posting": false,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
+   "caption_at_post": "Kevin Trudeau says there is one book behind almost every success guru you have ever paid to learn from: The Magic of Believing, written in 1948.\n\nPull apart nearly any modern success teacher's training, he says, and you find the same foundational principles - whether that guru ever read the original or not.\n\nHe calls it one of the foundational books of success: read it, underline it, read it again, and talk about what actually worked when you tried it.\n\nHe says he can name a dozen people who became famous and genuinely wealthy and point to this one book as the reason.\n\nHow many \"new\" success systems have you paid for that were really just this, repackaged?\n\n#kevintrudeau #success #wealthmindset #selfimprovement #moneymindset #richhabits",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_RUNWAY/01_REALTOR-SELLS-IN-ONE-WEEK_140s.mp4",
