@@ -1,28 +1,38 @@
-## ep_v6v9urd_p2_r3: 0 of 1 clip(s) passed every gate
+## ep_vy376de5bb: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-14 13:39
-ep_v6v9urd_p2_r3__s0 (KT_FILEPILER2R2): 1 of 1 passed pre-render gates
+## 2026-12-15 02:14
+  note KT_MINDSET2/QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY: ending kept on the planner's words 'what I'm talking about.' (ends on 'about')
+ep_vy376de5bb__s0 (KT_MINDSET2): 1 of 1 passed pre-render gates
 
-RENDER ep_v6v9urd_p2_r3__s0
-  WARP 01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_75s.mp4: -OLD-WHO-JUST-REMEMBERED_75s.mp4         8 captions vs the sound  median +0.09s  worst-10% 0.87s  | words captioned 102% - re-timing each caption once
-  FAIL 01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_75s.mp4: [FAIL] 01_THE-82-YEAR-OLD-WHO-JUST-REMEMBERED_75s.mp4         8 captions vs the sound  median -0.02s  worst-10% 0.94s  | words captioned 102%
-
-  drop KT_FILEPILER2R2/THE-82-YEAR-OLD-WHO-JUST-REMEMBERED: end words 'You just misfiled it' dropped - ending moved off them
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v6v9urd_p3_r3: 0 of 1 clip(s) passed every gate
+RENDER ep_vy376de5bb__s0
+  WARP 01_QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY_63s.mp4: ALS-AND-TEETH-FREQUENCY_63s.mp4         14 captions vs the sound  median +0.06s  worst-10% 1.15s  | words captioned 102% - re-timing each caption once
+  FAIL 01_QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY_63s.mp4: [FAIL] 01_QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY_63s.mp4         13 captions vs the sound  median +0.01s  worst-10% 0.83s  | words captioned 101%
 
 
-## 2026-12-14 13:22
-  note KT_MISFILER2R2/NOTHING-YOU-LEARN-IS-EVER-LOST: end snapped 827.10 -> 828.17s (after 'it instantly pops back')
-  note KT_MISFILER2R2/NOTHING-YOU-LEARN-IS-EVER-LOST: ending kept on the planner's words 'it instantly pops back' (cuts mid-sentence)
-ep_v6v9urd_p3_r3__s0 (KT_MISFILER2R2): 1 of 1 passed pre-render gates
-
-RENDER ep_v6v9urd_p3_r3__s0
-  FAIL 01_NOTHING-YOU-LEARN-IS-EVER-LOST_130s.mp4: [FAIL] 01_NOTHING-YOU-LEARN-IS-EVER-LOST_130s.mp4             178 captions vs the sound (word-referenced: no clear pauses)  median +0.37s  worst-10% 0.69s  | words captioned 100%  UNCAPTIONED SPEECH [(64.3, 66.0)]
+## ep_vyd247d274: 1 of 1 clip(s) passed every gate
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+## 2026-12-15 02:11
+  note KT_NEGOTIATION/HERB-COHEN-CARE-NOT-THAT-MUCH: end snapped 1017.25 -> 1016.94s (after 'learn the art of negotiation.')
+ep_vyd247d274__s0 (KT_NEGOTIATION): 1 of 1 passed pre-render gates
+
+RENDER ep_vyd247d274__s0
+  PASS 01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s.mp4  01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s.mp4               15 captions vs the sound  median +0
+       FIRST 5s : Herb Cohen, one of the greatest negotiators of all time, | LAST  8s : The movie that I'm talking about, 12 Angry Men, 1957, Black and White. Watch this and learn the art of negotiation.
+TEST MODE - passing clips NOT uploaded or queued: KT_NEGOTIATION
+  test clip kept in previews: TEST_KT_NEGOTIATION--01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s.mp4
+
+
+## UPLOAD
+1 clip(s) to add:
+   KT_NEGOTIATION/01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s.mp4  (10 MB)
+      + 01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s__story.mp4
+      + 01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s__yt59.mp4
+      + 01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s__ytfull.mp4
+      + 01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s__cover.jpg
+      + 01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s__thumb.jpg
+   added KT_NEGOTIATION/01_HERB-COHEN-CARE-NOT-THAT-MUCH_65s.mp4  (release media4)
+
+manifest now holds 888 clips
+commit and push state/manifest.json to let the machine see them
