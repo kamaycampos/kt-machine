@@ -17447,6 +17447,42 @@
     "Never ignore",
     "your crystal power"
    ]
+  },
+  "ep_vy11645459_p2/THE-ORGANIZE-YOUR-CLOSOT-GOAL-SETTING": {
+   "plan": "ep_vy11645459_p2",
+   "source": "vy11645459.mp4",
+   "brand": "KT_MANIFESTATIO",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-ORGANIZE-YOUR-CLOSOT-GOAL-SETTING_50s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-ORGANIZE-YOUR-CLOSOT-GOAL-SETTING",
+   "in": 3070.72,
+   "out": 3129.28,
+   "start_words": "You have to have a specific",
+   "end_words": "organize one closet. Good.",
+   "hook": [
+    "The only 3",
+    "steps to your dream"
+   ]
+  },
+  "ep_vy11645459_p2/THE-WEEKLY-GRAPH-PROGRESS-CHART": {
+   "plan": "ep_vy11645459_p2",
+   "source": "vy11645459.mp4",
+   "brand": "KT_MANIFESTATIO",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-WEEKLY-GRAPH-PROGRESS-CHART_58s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-WEEKLY-GRAPH-PROGRESS-CHART",
+   "in": 2731.12,
+   "out": 2793.28,
+   "start_words": "Confusing activity with accomplishment. Most",
+   "end_words": "trends. And the trend,",
+   "hook": [
+    "Never confuse",
+    "activity with accomplishment"
+   ]
   }
  },
  "attempts": {
@@ -17586,6 +17622,7 @@
   "ep_v6v9urd_p2_r3": 2,
   "ep_v6v9urd_p3_r3": 2,
   "ep_vy376de5bb": 2,
-  "ep_vy11645459_p2": 1
+  "ep_vy11645459_p2": 2,
+  "ep_vy11645459_p3": 1
  }
 }
