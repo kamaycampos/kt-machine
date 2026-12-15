@@ -11,7 +11,7 @@ burn the weekly Claude limit). The issue closes itself once the queue is back ov
 import datetime as dt, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LOW = 6           # ~1 day at 5-6 posts/day: plan + build (~1.5 h) lands well before the queue is empty
+LOW = 0           # OFF 15 Dec 2026: re-fired the planner every 6 h on thin supply = 13 planner runs on 14 Dec, weekly limit 95%. Was 6.
 COOLDOWN_H = 6    # scheduled planners are 8 h apart; this adds at most ~1 extra run on a low day
 TITLE = "PLAN NOW"
 
