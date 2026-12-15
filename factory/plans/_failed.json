@@ -17429,6 +17429,24 @@
     "Never say you forgot",
     "it's just misfiled"
    ]
+  },
+  "ep_vy376de5bb/QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY": {
+   "plan": "ep_vy376de5bb",
+   "source": "vy376de5bb.mp4",
+   "brand": "KT_MINDSET2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY_63s.mp4: [FAIL] 01_QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY_63s.mp4         13 captions vs the sound  median +0.01s  worst-10% 0.83s  | words captioned 101%"
+   ],
+   "slug": "QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY",
+   "in": 151.28,
+   "out": 206.64,
+   "start_words": "Crystal, as you know, holds",
+   "end_words": "what I'm talking about.",
+   "hook": [
+    "Never ignore",
+    "your crystal power"
+   ]
   }
  },
  "attempts": {
@@ -17567,6 +17585,6 @@
   "ep_v6v9urd_p3_r2": 2,
   "ep_v6v9urd_p2_r3": 2,
   "ep_v6v9urd_p3_r3": 2,
-  "ep_vy376de5bb": 1
+  "ep_vy376de5bb": 2
  }
 }
