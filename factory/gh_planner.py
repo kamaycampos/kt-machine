@@ -81,7 +81,8 @@ def ask(messages):
                     print(f"  {model}: not an API answer ({raw[:40]!r}) - endpoint dead"); break
                 txt = re.sub(r"^```(?:json)?|```$", "", (out["choices"][0]["message"].get("content") or "").strip()).strip()
                 try:
-                    return json.loads(txt)
+                    j = json.loads(txt)
+                    return {"clips": j} if isinstance(j, list) else j if isinstance(j, dict) else {}
                 except ValueError:
                     print(f"  {model}: reply not JSON ({txt[:60]!r})"); return {}
             except urllib.error.HTTPError as e:
@@ -244,7 +245,7 @@ def plan_episode(v, title):
         if not r:
             continue
         brand_word = brand_word or r.get("brand_word")
-        for c in r.get("clips", [])[:3]:
+        for c in [x for x in r.get("clips", []) if isinstance(x, dict)][:3]:
             c = dict(c); c["slug"] = clean(c)["slug"]
             if c["slug"] in {x["slug"] for x in clips}:
                 c["slug"] += f"-{len(clips) + 1}"
@@ -279,8 +280,10 @@ def plan_episode(v, title):
                       "{\"clips\": [the fixed clip]} (same slug), or {\"clips\": []} if the moment cannot pass.\n"
                       f"PROBLEMS:\n- " + "\n- ".join(probs[c["slug"]] + general) +
                       f"\nCLIP:\n{json.dumps(clean(c), ensure_ascii=False)}\nTRANSCRIPT AROUND IT:\n{context(blocks, t0, t1)}"}])
-            fixed = (r or {}).get("clips") or []
+            fixed = [x for x in ((r or {}).get("clips") or []) if isinstance(x, dict)]
             clips.remove(c)
+            if not fixed:
+                print(f"  drop {c['slug']}: {' | '.join(probs[c['slug']])[:300]}")
             if fixed:
                 f = dict(fixed[0]); f["slug"] = c["slug"]; f.setdefault("approx_start", t0)
                 f["_why"] = off_lane(f) or place(f, words)
@@ -314,6 +317,8 @@ def main():
     titles = dict(re.findall(r"^\s+(\w+): '(.*?)' \d+ min -> work/", prep, re.M))
     eps = [os.path.basename(f)[:-11] for f in sorted(glob.glob(os.path.join(WORK, "*_blocks.txt")), key=os.path.getmtime)
            if os.path.getmtime(f) >= start and not os.path.basename(f).lower().startswith("ar_")]
+    if KT:   # money / mindset episodes first; health, politics, spiritual titles last (15 Dec 2026)
+        eps.sort(key=lambda v: bool(OFF_LANE.search(titles.get(v, "")) or re.search(r"gaza|israel|free speech|poison|testosterone", titles.get(v, ""), re.I)))
     total, done = 0, []
     for v in eps:
         if total >= TARGET or calls >= MAX_CALLS or len(dead) == len(MODELS):
