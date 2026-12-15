@@ -46,10 +46,14 @@ def live_models():
     except (OSError, ValueError, KeyError) as e:
         print("  model list failed:", e); return []
     print("  models offered:", ", ".join(ids)[:900])
-    bad = ("image", "tts", "audio", "live", "embed", "vision", "thinking", "exp", "native", "robotics", "computer", "aqa")
-    ok = [i for i in ids if "flash" in i and not any(b in i for b in bad)]
+    bad = ("image", "tts", "audio", "live", "embed", "vision", "thinking", "exp", "native", "robotics", "computer", "aqa", "nano")
+    ok = [i for i in ids if ("flash" in i or "gemma" in i) and not any(b in i for b in bad)]
     ver = lambda i: [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", i)[:1]] or [0]
-    return sorted(ok, key=lambda i: (ver(i), "lite" not in i, "preview" not in i), reverse=True)[:3]
+    # daily free quotas: full flash smallest, flash-lite larger, Gemma largest - best first, fall through (15 Dec 2026)
+    flash = sorted([i for i in ok if "flash" in i and "lite" not in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
+    lite = sorted([i for i in ok if "lite" in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
+    gemma = sorted([i for i in ok if "gemma" in i], key=lambda i: (ver(i), "31b" in i or "27b" in i), reverse=True)[:2]
+    return flash + lite + gemma
 
 
 def ask(messages):
@@ -82,11 +86,15 @@ def ask(messages):
                     print(f"  {model}: reply not JSON ({txt[:60]!r})"); return {}
             except urllib.error.HTTPError as e:
                 msg = e.read().decode()[:3000]
-                if e.code == 429 and "PerDay" not in msg:
+                if e.code == 429 and "PerDay" not in msg and "limit: 0" not in msg:
                     m = re.search(r'retryDelay"?\s*:\s*"?(\d+)', msg)
                     wait = int(e.headers.get("Retry-After") or (m.group(1) if m else 0) or 30 * (attempt + 1)) + 2
                     print(f"  {model}: 429 per-minute - waiting {wait}s"); continue
-                print(f"  {model}: HTTP {e.code} {msg[:200]}")
+                q = re.findall(r'"quota(?:Id|Value)"\s*:\s*"([^"]+)"', msg)
+                print(f"  {model}: HTTP {e.code} {' '.join(q[:2]) or msg[:200]}")
+                if e.code == 400 and b"response_format" in req.data and re.search(r"json|response_format|mime", msg, re.I):
+                    req.data = req.data.replace(b',"response_format": {"type": "json_object"}', b"").replace(
+                        b', "response_format": {"type": "json_object"}', b""); wait = 0; continue
                 if e.code < 500:
                     break
                 wait = 20
