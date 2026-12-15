@@ -38,6 +38,20 @@ def token():
     return os.environ.get("GHP_KEY", "")
 
 
+def live_models():
+    """The endpoint's own model list - flash text models first, newest first (names retire: 2.x 404'd on 15 Dec 2026)."""
+    try:
+        req = urllib.request.Request(URL.rsplit("/chat/", 1)[0] + "/models", headers={"Authorization": f"Bearer {token()}"})
+        ids = [m["id"].split("/")[-1] for m in json.load(urllib.request.urlopen(req, timeout=60)).get("data", [])]
+    except (OSError, ValueError, KeyError) as e:
+        print("  model list failed:", e); return []
+    print("  models offered:", ", ".join(ids)[:900])
+    bad = ("image", "tts", "audio", "live", "embed", "vision", "thinking", "exp", "native", "robotics", "computer", "aqa")
+    ok = [i for i in ids if "flash" in i and not any(b in i for b in bad)]
+    ver = lambda i: [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", i)[:1]] or [0]
+    return sorted(ok, key=lambda i: (ver(i), "lite" not in i, "preview" not in i), reverse=True)[:3]
+
+
 def ask(messages):
     """One chat call; JSON object back, or None when every model is out for today."""
     global calls
@@ -73,6 +87,11 @@ def ask(messages):
             except (KeyError, IndexError, OSError) as e:
                 print(f"  {model}: {e}")
         dead.add(model)
+    if len(dead) == len(MODELS) and not getattr(ask, "listed", False):
+        ask.listed = True
+        new = [m for m in live_models() if m not in dead]
+        if new:
+            print("  switching to:", ", ".join(new)); MODELS.extend(new); return ask(messages)
     return None
 
 
