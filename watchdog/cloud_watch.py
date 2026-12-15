@@ -85,7 +85,7 @@ for brand, repo in REPOS.items():
     if not day and waiting:
         red.append((f"noposts-{brand}", f"{brand}: 0 posts in 24 h although {waiting} clips are built"))
     lp = max((t(c["posted_at"]) for c in clips if c.get("posted_at") and t(c["posted_at"])), default=None)
-    if lp and now - lp > dt.timedelta(hours=12):   # DARK BRAND (15 Dec 2026, Kamay): 12 h without a post = alarm email
+    if lp and now - lp > dt.timedelta(hours=8):   # DARK BRAND (15 Dec 2026, Kamay): 8 h without a post = alarm email
         red.append((f"dark-{brand}", f"{brand}: NO POST for {(now - lp).total_seconds() / 3600:.0f} h (last {lp:%a %d %b %H:%M} UTC)"))
     for plat in ("instagram", "youtube", "facebook"):
         bad = [c for c in day if (c.get("status") or {}).get(plat) not in (None, "posted")
