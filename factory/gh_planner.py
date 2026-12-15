@@ -266,6 +266,8 @@ def plan_episode(v, title):
         if not probs:
             break
         if rnd == TRIES - 1:
+            for k, v in probs.items():
+                print(f"  drop {k}: {' | '.join(v)[:300]}")
             clips = [c for c in clips if c["slug"] not in probs]
             break
         for c in list(clips):
