@@ -23598,14 +23598,25 @@
    "cta_kind": "offer",
    "links": {
     "instagram": "https://www.instagram.com/reel/Dfx0fSlDgeJ/",
-    "youtube": "https://youtube.com/shorts/5JWGveAYpX4"
+    "youtube": "https://youtube.com/shorts/TVVqHNZK1i0",
+    "facebook": "https://facebook.com/reel/1889988558691052/",
+    "tiktok": "https://tiktok.com/@what_do_you_wan7t/video/7719521663850646797"
    },
-   "done": false,
-   "posted_at": null,
+   "done": true,
+   "posted_at": "2026-12-15T08:29",
    "encore_of": "2026-11-15T17:13",
    "added_at": "2026-12-15T04:04",
    "scheduled_at": "2026-12-15T08:04",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "posting": false,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
+   "caption_at_post": "Kevin Trudeau says one scene in the movie Patton is a masterclass in leadership.\n\nGeneral Patton's convoy is stuck in the mud, chaos everywhere, tempers flaring. He gets out, stops, looks around, assesses the situation, then calmly says, \"We're going to get this done right now.\" Not I. We. Then he starts directing people and motivating them until the job gets done.\n\nThe speech at the start of that movie isn't fiction either. It's the real speech Patton gave his army before they went into Normandy, men who knew they could die the next day.\n\nWhat would your team do if you led like that?\n\n#kevintrudeau #leadership #success #mindset #business #history",
+   "tiktok_buffer_at": "2026-12-15T13:29"
   },
   {
    "file": "KT_DREAMWORLDR2/01_THE-1948-BOOK-GURUS-COPY_82s.mp4",
