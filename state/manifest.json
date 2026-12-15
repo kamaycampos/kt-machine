@@ -23658,14 +23658,25 @@
    "cta_kind": "offer",
    "links": {
     "instagram": "https://www.instagram.com/reel/Df7KyNojw4F/",
-    "youtube": "https://youtube.com/shorts/OO7irW_pRCM"
+    "youtube": "https://youtube.com/shorts/oqv7Ns-0sgI",
+    "facebook": "https://facebook.com/reel/1195965583009656/",
+    "tiktok": "https://tiktok.com/@what_do_you_wan7t/video/7719609487736196366"
    },
-   "done": false,
-   "posted_at": null,
+   "done": true,
+   "posted_at": "2026-12-15T14:09",
    "encore_of": "2026-11-19T08:21",
    "added_at": "2026-12-15T04:04",
    "scheduled_at": "2026-12-15T13:59",
-   "cta_variant": 3
+   "cta_variant": 3,
+   "posting": false,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
+   "caption_at_post": "Kevin Trudeau tells the story of a house that sat on the market for six months with one realtor, then sold in one week with another: Josh Altman.\n\nSame house. Same buyers out there. What changed was everything the first realtor skipped.\n\nAltman takes different photos, stages the house properly, and writes the listing differently. Then, walking a buyer through, instead of \"this is the living room, this is the kitchen,\" he asks where they're from, what they do, what's bringing them to the area.\n\nHe's building a connection. The other realtor is reciting a floor plan.\n\nWhich one would make you want to buy?\n\n#kevintrudeau #realestatetips #joshaltman #realestate #sellyourhouse #realestateagent",
+   "tiktok_buffer_at": "2026-12-15T19:09"
   },
   {
    "file": "KT_CATALYST/01_UNCLES-WEEKEND-TIP-CHANGED-HIM_67s.mp4",
