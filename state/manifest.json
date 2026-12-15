@@ -23440,12 +23440,9 @@
     "youtube": "https://youtube.com/shorts/XQj0jdpZPaA"
    },
    "done": false,
-   "posted_at": "2026-09-28T20:26",
+   "posted_at": null,
    "encore_of": "2026-09-28T16:26",
-   "added_at": "2026-12-15T01:12",
-   "status": {
-    "recovered": "published; the state commit was lost"
-   }
+   "added_at": "2026-12-15T01:12"
   },
   {
    "file": "KT_ARENA/01_THE-MAN-IN-THE-ARENA_83s.mp4",
@@ -23459,12 +23456,9 @@
     "youtube": "https://youtube.com/shorts/eOSG4FRqa3s"
    },
    "done": false,
-   "posted_at": "2026-10-17T11:37",
+   "posted_at": null,
    "encore_of": "2026-10-17T07:37",
-   "added_at": "2026-12-15T01:12",
-   "status": {
-    "recovered": "published; the state commit was lost"
-   }
+   "added_at": "2026-12-15T01:12"
   },
   {
    "file": "KT_TAXHACK/01_LAND-RICH-CASH-POOR_104s.mp4",
@@ -23479,12 +23473,9 @@
     "youtube": "https://youtube.com/shorts/gchE66ATPBc"
    },
    "done": false,
-   "posted_at": "2026-09-30T07:24",
+   "posted_at": null,
    "encore_of": "2026-09-30T03:24",
-   "added_at": "2026-12-15T01:12",
-   "status": {
-    "recovered": "published; the state commit was lost"
-   }
+   "added_at": "2026-12-15T01:12"
   },
   {
    "file": "KT_MEMORYR2R2R2R2/02_COUNTING-CARDS-250K-RENO_81s.mp4",
@@ -23498,12 +23489,9 @@
     "youtube": "https://youtube.com/shorts/p_QwTx3PF1Y"
    },
    "done": false,
-   "posted_at": "2026-10-24T21:46",
+   "posted_at": null,
    "encore_of": "2026-10-24T17:46",
-   "added_at": "2026-12-15T01:12",
-   "status": {
-    "recovered": "published; the state commit was lost"
-   }
+   "added_at": "2026-12-15T01:12"
   },
   {
    "file": "KT_NUGGET/01_WHAT-ROCKEFELLER-SAID-ABOUT-GETTING-RICH_83s.mp4",
@@ -23517,12 +23505,9 @@
     "youtube": "https://youtube.com/shorts/NHkko48UjDU"
    },
    "done": false,
-   "posted_at": "2026-10-23T12:04",
+   "posted_at": null,
    "encore_of": "2026-10-23T08:04",
-   "added_at": "2026-12-15T01:12",
-   "status": {
-    "recovered": "published; the state commit was lost"
-   }
+   "added_at": "2026-12-15T01:12"
   },
   {
    "file": "KT_NUGGET/01_THE-SECRET-THAT-COST-SIX-FIGURES_110s.mp4",
@@ -23536,12 +23521,9 @@
     "youtube": "https://youtube.com/shorts/MiTtoFIKHDQ"
    },
    "done": false,
-   "posted_at": "2026-10-23T16:08",
+   "posted_at": null,
    "encore_of": "2026-10-23T12:08",
-   "added_at": "2026-12-15T01:12",
-   "status": {
-    "recovered": "published; the state commit was lost"
-   }
+   "added_at": "2026-12-15T01:12"
   }
  ]
 }
