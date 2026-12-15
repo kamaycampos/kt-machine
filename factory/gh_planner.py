@@ -147,7 +147,7 @@ def load_srt(v):
         a = g[0] * 3600 + g[1] * 60 + g[2] + g[3] / 1000; b = g[4] * 3600 + g[5] * 60 + g[6] + g[7] / 1000
         for w in m.group(9).split():
             if norm(w):
-                words.append((norm(w), a, b))
+                words.append((norm(w), a, b, w))
     return words
 
 
@@ -176,18 +176,75 @@ def off_lane(c):
     return f"off the KT lane ('{m.group(0)}'): KT is money, wealth, business, mindset and success only - pick another moment" if m else None
 
 
+def fuzzy(words, phrase, lo, hi):
+    """Best 3-6 word match of the model's phrase among the words spoken between lo and hi s: (index, length) or None."""
+    import difflib
+    p = [norm(w) for w in phrase.split() if norm(w)]
+    if len(p) < 2:
+        return None
+    best = (0.0, None)
+    for i in range(len(words)):
+        if not lo <= words[i][1] <= hi:
+            continue
+        for n in {len(p) - 1, len(p), len(p) + 1} - {0}:
+            r = difflib.SequenceMatcher(None, p, [x[0] for x in words[i:i + n]]).ratio()
+            if r > best[0]:
+                best = (r, (i, n))
+    return best[1] if best[0] >= 0.6 else None
+
+
+def raw(words, i, n):
+    return " ".join(x[3] for x in words[i:i + n]).strip(" ,;:")
+
+
 def place(clip, words):
-    """Set in/out from the words. Returns a problem string or None."""
-    s = find(words, clip.get("start_words", ""), near=float(clip.get("approx_start") or 0))
-    if not s:
-        return f"start_words '{clip.get('start_words')}' not found word for word in the transcript - copy 3-5 consecutive words exactly"
-    i, _ = s[0]; t0 = words[i][1]
-    for j, n in find(words, clip.get("end_words", ""), after=t0):
-        t1 = words[j + n - 1][2]
-        if 20 <= t1 - t0 <= 180:
-            clip["in"], clip["out"] = round(t0, 2), round(t1, 2)
-            return None
-    return f"end_words '{clip.get('end_words')}' not found word for word 20-180 s after the start - copy the last 3-5 words of the payoff exactly"
+    """Snap start_words / end_words to the transcript's exact words + cue times. Returns a problem string or None."""
+    near = float(clip.get("approx_start") or clip.get("in") or 0)
+    s = find(words, clip.get("start_words", ""), near=near)
+    hit = s[0] if s else fuzzy(words, clip.get("start_words", ""), near - 60, near + 60)
+    if not hit:
+        return f"start_words '{clip.get('start_words')}' not found in the transcript - copy 3-5 consecutive words exactly"
+    i, n = hit; t0 = words[i][1]; clip["start_words"] = raw(words, i, max(n, 3))
+    e = [h for h in find(words, clip.get("end_words", ""), after=t0) if 20 <= words[h[0] + h[1] - 1][2] - t0 <= 180]
+    hit = e[0] if e else fuzzy(words, clip.get("end_words", ""), t0 + 15, t0 + 180)
+    if not hit or not 20 <= words[hit[0] + hit[1] - 1][2] - t0 <= 180:
+        return f"end_words '{clip.get('end_words')}' not found 20-180 s after the start - copy the last 3-5 words of the payoff exactly"
+    j, n = hit; clip["end_words"] = raw(words, j, max(n, 3))
+    clip["in"], clip["out"] = round(t0, 2), round(words[j + n - 1][2], 2)
+    return None
+
+
+def trim(clip, words, msgs):
+    """'re-uses Ns of X (a-b s)': move the touching edge off the used minutes to a sentence boundary. True if fixed."""
+    spans = [(float(a), float(b)) for m in msgs for a, b in re.findall(r"re-uses \d+s of \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)s?\)", m)]
+    if not spans:
+        return False
+    t0, t1 = clip["in"], clip["out"]
+    for a, b in spans:
+        if a <= t0 < b:
+            t0 = b + 0.3
+        if a < t1 <= b:
+            t1 = a - 0.3
+        if t0 < a and t1 > b:   # the used minutes sit in the middle: keep the longer side
+            t0, t1 = (t0, a - 0.3) if a - t0 >= t1 - b else (b + 0.3, t1)
+    ends = lambda k: re.search(r"[.!?][\"']?$", words[k][3])
+    st = next((k for k in range(1, len(words)) if words[k][1] >= t0 and ends(k - 1)), None)
+    en = next((k for k in range(len(words) - 1, -1, -1) if words[k][2] <= t1 and ends(k)), None)
+    if st is None or en is None or words[en][2] - words[st][1] < 20:
+        return False
+    clip["start_words"], clip["end_words"] = raw(words, st, 4), raw(words, en - 3, 4)
+    clip["in"], clip["out"] = round(words[st][1], 2), round(words[en][2], 2)
+    return True
+
+
+def used_ranges(v, blocks):
+    r = [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", "\n".join(blocks))]
+    for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")):
+        try:
+            r += [(float(c["in"]), float(c["out"])) for c in json.load(open(f)).get("clips", []) if "in" in c and "out" in c]
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+    return sorted(set((round(a), round(b)) for a, b in r))
 
 
 # ---- plan file + check ----
@@ -246,6 +303,7 @@ def brand_name(word):
 def plan_episode(v, title):
     blocks = [l for l in open(os.path.join(WORK, f"{v}_blocks.txt"), errors="ignore").read().splitlines() if l.strip()]
     words = load_srt(v)
+    used = used_ranges(v, blocks)
     chunks, cur = [], []
     for l in blocks:
         if cur and sum(len(x) for x in cur) + len(l) > CHUNK:
@@ -263,6 +321,7 @@ def plan_episode(v, title):
         r = ask([{"role": "system", "content": RULES},
                  {"role": "user", "content": f"Episode '{title}' ({v}), part {k + 1} of {len(chunks)}. "
                   f"Clips already planned from it: {have}. Lines marked '=== USED' are taken: never cut inside them.\n"
+                  f"ALREADY USED seconds (never overlap these): {', '.join(f'{a}-{b}' for a, b in used) or 'none'}\n"
                   f"TRANSCRIPT (each line starts with its second):\n" + "\n".join(ch)}])
         if not r:
             continue
@@ -296,6 +355,10 @@ def plan_episode(v, title):
         for c in list(clips):
             if c["slug"] not in probs:
                 continue
+            if c.get("in") and trim(c, words, probs[c["slug"]]) and not off_lane(c):
+                print(f"  trimmed {c['slug']} off used minutes -> {c['in']}-{c['out']}"); continue
+            if any("re-uses" in x for x in probs[c["slug"]]):
+                probs[c["slug"]].append("Pick a DIFFERENT moment outside these used seconds: " + ", ".join(f"{a}-{b}" for a, b in used))
             t0 = float(c.get("in") or c.get("approx_start") or 0); t1 = float(c.get("out") or t0 + 90)
             r = ask([{"role": "system", "content": RULES},
                      {"role": "user", "content": "check_plan.py refused this clip. Fix EVERY problem and return "
