@@ -25,7 +25,8 @@ MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 30))  # free tier: gpt-4.1 50/da
 TARGET = int(os.environ.get("GHP_TARGET", 12))       # clips per run, then stop
 TRIES = 3
 DRY = bool(os.environ.get("GHP_DRY"))
-calls = 0; dead = set()
+calls = 0; dead = set(); last = [0.0]
+PACE = float(os.environ.get("GHP_PACE", 7))   # seconds between calls (Gemini free: ~10 a minute)
 RULES = open(os.path.join(HERE, "gh_planner_rules.md")).read()
 
 
@@ -46,26 +47,30 @@ def ask(messages):
         if calls >= MAX_CALLS:
             return None
         calls += 1
-        body = json.dumps({"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 3500,
+        print(f"  call {calls}: {model}")
+        body = json.dumps({"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 8000,
                            "response_format": {"type": "json_object"}}).encode()
-        req = urllib.request.Request(URL, body, {"Authorization": f"Bearer {token()}", "Content-Type": "application/json",
-                                                 "Accept": "application/vnd.github+json"})
-        for wait in (0, 20):
-            time.sleep(wait)
+        req = urllib.request.Request(URL, body, {"Authorization": f"Bearer {token()}", "Content-Type": "application/json"})
+        for wait in (0, 40, 70):   # free tiers limit requests per MINUTE: wait it out before calling a model dead
+            time.sleep(max(wait, PACE - (time.time() - last[0])))
+            last[0] = time.time()
             try:
-                raw = urllib.request.urlopen(req, timeout=180).read().decode()
+                raw = urllib.request.urlopen(req, timeout=240).read().decode()
                 try:
                     out = json.loads(raw)
                 except ValueError:
                     print(f"  {model}: not an API answer ({raw[:40]!r}) - endpoint dead"); break
-                txt = re.sub(r"^```(?:json)?|```$", "", out["choices"][0]["message"]["content"].strip()).strip()
-                return json.loads(txt)
+                txt = re.sub(r"^```(?:json)?|```$", "", (out["choices"][0]["message"].get("content") or "").strip()).strip()
+                try:
+                    return json.loads(txt)
+                except ValueError:
+                    print(f"  {model}: reply not JSON ({txt[:60]!r})"); return {}
             except urllib.error.HTTPError as e:
                 msg = e.read().decode()[:200]
                 print(f"  {model}: HTTP {e.code} {msg}")
-                if e.code in (401, 403, 413) or "quota" in msg.lower() or "daily" in msg.lower():
+                if e.code != 429 and e.code < 500:
                     break
-            except (ValueError, KeyError, OSError) as e:
+            except (KeyError, IndexError, OSError) as e:
                 print(f"  {model}: {e}")
         dead.add(model)
     return None

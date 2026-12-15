@@ -1,5 +1,5 @@
 # THE GITHUB PLANNER (15 Dec 2026): clips planned in Actions by any OpenAI-compatible model - no Claude limit.
-# GitHub Models was RETIRED 30 Jul 2026; needs secrets GHP_URL + GHP_KEY and variable GHP_MODELS. DISABLED until then.
+# GitHub Models was RETIRED 30 Jul 2026; needs secrets GHP_URL + GHP_KEY and variable GHP_MODELS. Gemini free tier since 15 Dec 2026.
 # Every 6 h + dispatched by the pulse (factory/plan_now.py) when queue + plans < 6. See factory/gh_planner.py.
 name: gh_planner
 on:
