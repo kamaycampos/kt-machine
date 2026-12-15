@@ -330,6 +330,18 @@ def plan_episode(v, title):
 # his first words), runs 45-120 s and ENDS on a sentence end; ads / plugs / used minutes are skipped; check_plan decides.
 OPEN = (r"^(the secret to|this is why you should|all (?:wealthy|rich|successful|healthy) people|never|stop|be careful|"
         r"the only (?:\d+|three|two|five)|do these|how to|the rich|rich people|do you know|what is the best)\b")
+# mid-sentence only the strong openers (a lead-in like "and I'll tell you, the secret to ..."); never/stop/do you know
+# must start the sentence - inside one they are mostly asides ("never been a finding of wrongdoing").
+OPEN_ANY = (r"^(?:the secret to|this is why you should|all (?:wealthy|rich|successful|healthy) people|never|stop|be careful|"
+            r"the only (?:\d+|three|two|five)|do these|how to|the rich|rich people|do you know|what is the best)\b|"
+            r"(?<=[\s,])(?:the secret to|this is why you should|all (?:wealthy|rich|successful|healthy) people|"
+            r"the only (?:\d+|three|two|five)|how to (?:make|get|build|save|earn|become|create|eat|sleep|lose|solve|pay|win|think|start|stop|handle|attract|manifest|negotiate|read|grow)|the rich|rich people|what is the best)\b")
+CRUDE = re.compile(r"\b(sex\w*|orgasm|bj|blow ?job|porn\w*|kill\w*|murder\w*|rape|woman|women|wrongdoing|lawsuit|prison|jail|"
+                   r"court|ftc|judge|hell|damn|shit|fuck\w*|stupid|idiot|gaza|israel|trump|biden|democrat\w*|republican\w*)\b", re.I)
+LANE = re.compile(r"\b(money|rich|wealth\w*|million\w*|billion\w*|dollar\w*|\$\d|business\w*|success\w*|income|debt|bank\w*|"
+                  r"credit|invest\w*|cash|house|real estate|deal|sell\w*|salary|job|goal\w*|mind\w*|habit\w*)\b" if KT else
+                  r"\b(food\w*|eat\w*|water|sleep\w*|vitamin\w*|body|health\w*|salt|sugar|oil\w*|diet|label\w*|organic|"
+                  r"meat|fruit\w*|vegetable\w*|energy|breath\w*|walk\w*|weight|fat)\b", re.I)
 ADS = re.compile(r"kevintrudeau\.com|call now|order now|sign up|click|link below|subscribe|sponsor|promo code|"
                  r"go to my website|visit my website|testimonial|(?:1|one)-800", re.I)
 STOP_END = {"the", "your", "of", "to", "a", "an", "every", "and", "for", "in", "on", "with", "is", "are", "that", "can",
@@ -377,12 +389,16 @@ def hook_from(sen):
 
 def fallback_clips(v, used):
     ss, clips = sentences(v), []
-    print(f"  {v} rule cut: {len(ss)} sentences, {sum(bool(re.match(OPEN, x[0].lower())) for x in ss)} open on a hook phrase")
-    for i, (sen, t0, _) in enumerate(ss):
-        if not re.match(OPEN, sen.lower()) or any(a - 5 <= t0 <= b + 5 for a, b in used):
+    print(f"  {v} rule cut: {len(ss)} sentences, {sum(bool(re.search(OPEN_ANY, x[0].lower())) for x in ss)} hold a hook phrase")
+    for i, (full, f0, f1) in enumerate(ss):
+        m = re.search(OPEN_ANY, full.lower())
+        if not m or m.start() > 0.6 * len(full):
+            continue
+        sen = full[m.start():]; t0 = f0 + (f1 - f0) * m.start() / max(len(full), 1)
+        if any(a - 5 <= t0 <= b + 5 for a, b in used):
             continue
         hook = hook_from(sen)
-        if not hook:
+        if not hook or CRUDE.search(" ".join(hook)) or (KT and OFF_LANE.search(" ".join(hook))):
             continue
         j, body = i, [sen]
         while j + 1 < len(ss) and ss[j][2] - t0 < 45:
@@ -390,7 +406,8 @@ def fallback_clips(v, used):
         t1 = ss[j][2]
         if not 45 <= t1 - t0 <= 120 or ADS.search(" ".join(body)) or any(t0 < b and t1 > a for a, b in used):
             continue
-        if KT and len(OFF_LANE.findall(" ".join(body))) > 2:
+        text = " ".join(body)
+        if CRUDE.search(text) or len(LANE.findall(text)) < 2 or (KT and len(OFF_LANE.findall(text)) > 2):
             continue
         quote, rest = "", body[1:]
         for x in rest:
