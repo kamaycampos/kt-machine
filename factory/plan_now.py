@@ -1,19 +1,16 @@
-"""PLAN NOW: fire the planner the moment the queue runs low, not on the clock (13 Dec 2026, Kamay).
+"""PLAN NOW: start the GitHub planner the moment the queue runs low (13 Dec 2026; GitHub Models since 15 Dec).
 
-13 Dec: KT's queue hit 0 and sat dark until the next 8-hourly planner run. Now the pulse (every 20 min)
-runs this: clips waiting + clips in plans not built yet < LOW -> open a GitHub issue "PLAN NOW: ...".
-The claude.ai planner routine has a webhook trigger on issues titled "PLAN NOW", so it starts at once.
-Cooldown: at most one PLAN NOW per COOLDOWN_H hours (a planner that found nothing must not loop and
-burn the weekly Claude limit). The issue closes itself once the queue is back over LOW.
+The pulse (every 20 min) runs this: clips waiting + clips in plans not built yet < LOW -> `gh workflow run
+gh_planner.yml` (gpt-4.1 on GitHub Models, $0, no Claude limit). Cooldown: at most one start per COOLDOWN_H
+hours, so a planner that found nothing does not loop on the free tier's daily request limit.
 
-    python factory/plan_now.py          # needs gh + GH_TOKEN with issues: write
+    python factory/plan_now.py          # needs gh + GH_TOKEN with actions: write
 """
 import datetime as dt, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LOW = 0           # OFF 15 Dec 2026: re-fired the planner every 6 h on thin supply = 13 planner runs on 14 Dec, weekly limit 95%. Was 6.
-COOLDOWN_H = 6    # scheduled planners are 8 h apart; this adds at most ~1 extra run on a low day
-TITLE = "PLAN NOW"
+LOW = 6           # 15 Dec 2026: back on - it now starts the GitHub planner, not a Claude routine
+COOLDOWN_H = 3    # gh_planner also runs every 6 h by itself; this adds at most one start in between
 
 
 def gh(*a):
@@ -25,26 +22,15 @@ m = re.search(r"(\d+) (?:clips )?waiting \+ (\d+) in plans", gate)
 if not m:
     print("plan_now: could not read queue_gate:", gate.strip()[:200]); sys.exit(0)
 have = int(m.group(1)) + int(m.group(2))
-
-r = gh("issue", "list", "--state", "all", "--search", f'"{TITLE}" in:title', "--limit", "5",
-       "--json", "number,state,createdAt,title")
-issues = [i for i in json.loads(r.stdout or "[]") if i["title"].startswith(TITLE)]
-open_ = [i for i in issues if i["state"] == "OPEN"]
-
 if have >= LOW:
-    for i in open_:
-        gh("issue", "close", str(i["number"]), "--comment", f"Queue back to {have} clips (>= {LOW}).")
     print(f"plan_now: {have} clips (>= {LOW}) - nothing to do"); sys.exit(0)
-
+r = gh("run", "list", "--workflow", "gh_planner.yml", "--limit", "1", "--json", "createdAt")
+runs = json.loads(r.stdout or "[]")
 now = dt.datetime.now(dt.timezone.utc)
-last = max((dt.datetime.fromisoformat(i["createdAt"].replace("Z", "+00:00")) for i in issues), default=None)
+last = dt.datetime.fromisoformat(runs[0]["createdAt"].replace("Z", "+00:00")) if runs else None
 if last and now - last < dt.timedelta(hours=COOLDOWN_H):
-    print(f"plan_now: {have} clips, but a PLAN NOW fired {(now - last).seconds // 60} min ago - waiting"); sys.exit(0)
+    print(f"plan_now: {have} clips, but the planner ran {int((now - last).total_seconds() // 60)} min ago - waiting"); sys.exit(0)
 if os.environ.get("PLAN_NOW_DRY"):
-    print(f"plan_now: DRY - would fire ({have} clips)"); sys.exit(0)
-for i in open_:   # an old one left open would not fire the webhook again; close it, open a fresh one
-    gh("issue", "close", str(i["number"]), "--comment", "Superseded by a new PLAN NOW.")
-r = gh("issue", "create", "--title", f"{TITLE}: queue low ({have} clips)",
-       "--body", f"Pulse {now:%Y-%m-%d %H:%M} UTC: {have} clips waiting + planned (< {LOW}). "
-                 "This issue starts the cloud planner (webhook). It closes itself when the queue is refilled.")
-print("plan_now: fired -", (r.stdout or r.stderr).strip())
+    print(f"plan_now: DRY - would start gh_planner ({have} clips)"); sys.exit(0)
+r = gh("workflow", "run", "gh_planner.yml")
+print(f"plan_now: {have} clips - gh_planner started", (r.stdout or r.stderr).strip())

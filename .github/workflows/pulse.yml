@@ -18,7 +18,7 @@ on:
     - cron: "7 */6 * * *"        # restarts the heartbeat if a chain ever breaks
 permissions:
   actions: write
-  issues: write                   # plan_now.py opens/closes PLAN NOW issues (13 Dec 2026)
+  issues: write
   contents: write                 # the DM pass commits state/dms.json
 concurrency:
   group: pulse
@@ -109,7 +109,7 @@ jobs:
             if [ $((i % 3)) -eq 1 ]; then gh workflow run kevin_watch.yml || echo "kevin-watch dispatch failed"; fi
             dm_pass 100                             # the full sweep, once per 20 min (7 days of posts)
 
-            # PLAN NOW (13 Dec 2026, Kamay): queue under ~1 day -> issue -> planner webhook fires at once
+            # PLAN NOW (13 Dec; 15 Dec: GitHub Models): queue + plans < 6 -> gh_planner.yml starts at once
             timeout 90 python factory/plan_now.py || echo "plan_now failed - next try in 20 min"
             # ENCORE (15 Dec 2026): queue under 3 -> re-post top-25% winners 21+ days old. Zero Claude tokens.
             git pull -q --rebase --autostash || git rebase --abort 2>/dev/null || true

@@ -1,0 +1,280 @@
+"""THE GITHUB PLANNER (15 Dec 2026, Kamay: "make it the absolute best way") - plans clips on GitHub Models, $0.
+
+The Claude planner routines used up the weekly Claude limit (13 runs on 14 Dec) and both queues ran dry.
+This does the same job in GitHub Actions with openai/gpt-4.1 (free tier, GITHUB_TOKEN + models: read):
+  1. queue_gate.py - SKIP / MOVIE ONLY -> stop.
+  2. routine_prep.py --max 5 -> work/<id>_blocks.txt + work/<id>.srt.
+  3. per episode: blocks in chunks (free tier ~8K input tokens) + factory/gh_planner_rules.md -> JSON clips.
+     start_words / end_words are looked up in the .srt here, so in/out are exact cue times.
+  4. check_plan.py; its PROBLEMS go back to the model (max 3 tries); clips still failing are dropped.
+  5. factory/plans/ep_<id>[_pN].json -> commit to main -> dispatch factory.yml.
+
+    python factory/gh_planner.py            # env: GITHUB_TOKEN (or gh auth), TRANSCRIPT_KEY
+    GHP_DRY=1 python factory/gh_planner.py  # plan, check, write nothing to git
+"""
+import datetime as dt, glob, json, os, re, subprocess, sys, time, urllib.error, urllib.request
+
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+PLANS = os.path.join(HERE, "plans"); WORK = os.path.join(ROOT, "work")
+URL = "https://models.github.ai/inference/chat/completions"
+MODELS = ["openai/gpt-4.1", "openai/gpt-4.1-mini"]   # 429 / quota on one -> the next (both free)
+CHUNK = int(os.environ.get("GHP_CHUNK", 16000))     # chars of blocks per call (~4K tokens + rules < 8K)
+MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 30))  # free tier: gpt-4.1 50/day, mini 150/day
+TARGET = int(os.environ.get("GHP_TARGET", 12))       # clips per run, then stop
+TRIES = 3
+DRY = bool(os.environ.get("GHP_DRY"))
+calls = 0; dead = set()
+RULES = open(os.path.join(HERE, "gh_planner_rules.md")).read()
+
+
+def sh(*a, **k):
+    return subprocess.run(a, capture_output=True, text=True, **k)
+
+
+def token():
+    return os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or sh("gh", "auth", "token").stdout.strip()
+
+
+def ask(messages):
+    """One chat call; JSON object back, or None when every model is out for today."""
+    global calls
+    for model in MODELS:
+        if model in dead:
+            continue
+        if calls >= MAX_CALLS:
+            return None
+        calls += 1
+        body = json.dumps({"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 3500,
+                           "response_format": {"type": "json_object"}}).encode()
+        req = urllib.request.Request(URL, body, {"Authorization": f"Bearer {token()}", "Content-Type": "application/json",
+                                                 "Accept": "application/vnd.github+json"})
+        for wait in (0, 20):
+            time.sleep(wait)
+            try:
+                out = json.load(urllib.request.urlopen(req, timeout=180))
+                return json.loads(out["choices"][0]["message"]["content"])
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode()[:200]
+                print(f"  {model}: HTTP {e.code} {msg}")
+                if e.code in (401, 403, 413) or "quota" in msg.lower() or "daily" in msg.lower():
+                    break
+            except (ValueError, KeyError, OSError) as e:
+                print(f"  {model}: {e}")
+        dead.add(model)
+    return None
+
+
+# ---- the transcript: find his exact words, return exact cue times ----
+def norm(w):
+    return re.sub(r"[^a-z0-9$%]", "", w.lower())
+
+
+def load_srt(v):
+    words = []   # (word, cue_start, cue_end)
+    for blk in re.split(r"\n\s*\n", open(os.path.join(WORK, f"{v}.srt"), errors="ignore").read()):
+        m = re.search(r"(\d+):(\d+):(\d+)[,.](\d+) --> (\d+):(\d+):(\d+)[,.](\d+)\s*\n(.*)", blk, re.S)
+        if not m:
+            continue
+        g = [int(x) for x in m.groups()[:8]]
+        a = g[0] * 3600 + g[1] * 60 + g[2] + g[3] / 1000; b = g[4] * 3600 + g[5] * 60 + g[6] + g[7] / 1000
+        for w in m.group(9).split():
+            if norm(w):
+                words.append((norm(w), a, b))
+    return words
+
+
+def find(words, phrase, near=None, after=None):
+    p = [norm(w) for w in phrase.split() if norm(w)]
+    if not p:
+        return []
+    hits = [i for i in range(len(words) - len(p) + 1) if [x[0] for x in words[i:i + len(p)]] == p
+            and (after is None or words[i][1] >= after)]
+    if near is not None:
+        hits.sort(key=lambda i: abs(words[i][1] - near))
+    return [(i, len(p)) for i in hits]
+
+
+def place(clip, words):
+    """Set in/out from the words. Returns a problem string or None."""
+    s = find(words, clip.get("start_words", ""), near=float(clip.get("approx_start") or 0))
+    if not s:
+        return f"start_words '{clip.get('start_words')}' not found word for word in the transcript - copy 3-5 consecutive words exactly"
+    i, _ = s[0]; t0 = words[i][1]
+    for j, n in find(words, clip.get("end_words", ""), after=t0):
+        t1 = words[j + n - 1][2]
+        if 20 <= t1 - t0 <= 180:
+            clip["in"], clip["out"] = round(t0, 2), round(t1, 2)
+            return None
+    return f"end_words '{clip.get('end_words')}' not found word for word 20-180 s after the start - copy the last 3-5 words of the payoff exactly"
+
+
+# ---- plan file + check ----
+KEYS = ["slug", "in", "out", "start_words", "end_words", "hook", "send", "caption", "cta_kind"]
+
+
+def clean(c):
+    c = {k: c[k] for k in KEYS if c.get(k) not in (None, "", [])}
+    c["slug"] = re.sub(r"[^A-Z0-9-]", "", str(c.get("slug", "CLIP")).upper().replace(" ", "-"))[:60] or "CLIP"
+    return c
+
+
+def check(path, plan):
+    json.dump(plan, open(path, "w"), indent=1, ensure_ascii=False)
+    out = sh(sys.executable, os.path.join(HERE, "check_plan.py"), path, cwd=ROOT).stdout
+    probs, general = {}, []
+    slugs = {c["slug"] for c in plan["clips"]}
+    for line in out.splitlines():
+        m = re.match(r"\s+- ([A-Z0-9-]+): (.*)", line)
+        if m and m.group(1) in slugs:
+            probs.setdefault(m.group(1), []).append(m.group(2).strip())
+        elif re.match(r"\s+- ", line):
+            general.append(line.strip()[2:])
+    return probs, general
+
+
+def context(blocks, t0, t1):
+    keep = [l for l in blocks if (m := re.match(r"(\d+) ", l)) and t0 - 90 <= int(m.group(1)) <= t1 + 60]
+    return "\n".join(keep)
+
+
+def free_name(v):
+    used = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(PLANS, "*.json"))}
+    if f"ep_{v}" not in used:
+        return f"ep_{v}"
+    n = 2
+    while f"ep_{v}_p{n}" in used:
+        n += 1
+    return f"ep_{v}_p{n}"
+
+
+def brand_name(word):
+    used = set()
+    for f in glob.glob(os.path.join(PLANS, "*.json")):
+        try:
+            used.add(json.load(open(f)).get("brand"))
+        except (OSError, ValueError, AttributeError):
+            pass
+    w = re.sub(r"[^A-Z]", "", str(word).upper())[:12] or "GHPLAN"
+    b, n = f"KT_{w}", 2
+    while b in used:
+        b, n = f"KT_{w}{n}", n + 1
+    return b
+
+
+def plan_episode(v, title):
+    blocks = [l for l in open(os.path.join(WORK, f"{v}_blocks.txt"), errors="ignore").read().splitlines() if l.strip()]
+    words = load_srt(v)
+    chunks, cur = [], []
+    for l in blocks:
+        if cur and sum(len(x) for x in cur) + len(l) > CHUNK:
+            chunks.append(cur); cur = []
+        cur.append(l)
+    if cur:
+        chunks.append(cur)
+    name = free_name(v)
+    path = os.path.join(PLANS, name + ".json")
+    clips, brand_word = [], None
+    for k, ch in enumerate(chunks):
+        if calls >= MAX_CALLS or len(MODELS) == len(dead):
+            break
+        have = ", ".join(c["slug"] for c in clips) or "none"
+        r = ask([{"role": "system", "content": RULES},
+                 {"role": "user", "content": f"Episode '{title}' ({v}), part {k + 1} of {len(chunks)}. "
+                  f"Clips already planned from it: {have}. Lines marked '=== USED' are taken: never cut inside them.\n"
+                  f"TRANSCRIPT (each line starts with its second):\n" + "\n".join(ch)}])
+        if not r:
+            continue
+        brand_word = brand_word or r.get("brand_word")
+        for c in r.get("clips", [])[:3]:
+            c = dict(c); c["slug"] = clean(c)["slug"]
+            if c["slug"] in {x["slug"] for x in clips}:
+                c["slug"] += f"-{len(clips) + 1}"
+            c["_why"] = place(c, words)
+            clips.append(c)
+    if not clips:
+        return 0
+    plan = {"source": f"{v}.mp4", "brand": brand_name(brand_word or title.split()[0]), "test": False,
+            "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner (gpt-4.1, $0).", "clips": []}
+    for rnd in range(TRIES):
+        placed = [c for c in clips if not c.get("_why")]
+        plan["clips"] = [clean(c) for c in placed]
+        probs, general = check(path, plan) if placed else ({}, [])
+        for c in clips:
+            if c.get("_why"):
+                probs.setdefault(c["slug"], []).append(c.pop("_why"))
+        if not probs:
+            break
+        if rnd == TRIES - 1:
+            clips = [c for c in clips if c["slug"] not in probs]
+            break
+        for c in list(clips):
+            if c["slug"] not in probs:
+                continue
+            t0 = float(c.get("in") or c.get("approx_start") or 0); t1 = float(c.get("out") or t0 + 90)
+            r = ask([{"role": "system", "content": RULES},
+                     {"role": "user", "content": "check_plan.py refused this clip. Fix EVERY problem and return "
+                      "{\"clips\": [the fixed clip]} (same slug), or {\"clips\": []} if the moment cannot pass.\n"
+                      f"PROBLEMS:\n- " + "\n- ".join(probs[c["slug"]] + general) +
+                      f"\nCLIP:\n{json.dumps(clean(c), ensure_ascii=False)}\nTRANSCRIPT AROUND IT:\n{context(blocks, t0, t1)}"}])
+            fixed = (r or {}).get("clips") or []
+            clips.remove(c)
+            if fixed:
+                f = dict(fixed[0]); f["slug"] = c["slug"]; f.setdefault("approx_start", t0)
+                f["_why"] = place(f, words)
+                clips.append(f)
+    plan["clips"] = [clean(c) for c in clips if not c.get("_why")]
+    if plan["clips"]:
+        probs, general = check(path, plan)
+        while (probs or general) and plan["clips"]:   # a plan-level rule (e.g. WB's TikTok 3-of-5) - drop until it passes
+            bad = next(iter(probs), plan["clips"][-1]["slug"])
+            plan["clips"] = [c for c in plan["clips"] if c["slug"] != bad]
+            probs, general = check(path, plan) if plan["clips"] else ({}, [])
+    if not plan["clips"]:
+        os.path.exists(path) and os.remove(path)
+        print(f"  {v}: 0 clips passed")
+        return 0
+    print(f"  {v}: {len(plan['clips'])} clips -> factory/plans/{name}.json: " + ", ".join(c["slug"] for c in plan["clips"]))
+    return len(plan["clips"])
+
+
+def main():
+    gate = sh(sys.executable, os.path.join(HERE, "queue_gate.py"), cwd=ROOT).stdout.strip()
+    print("gate:", gate[:200])
+    if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE"):
+        return
+    start = time.time() - 5
+    prep = sh(sys.executable, os.path.join(HERE, "routine_prep.py"), "--max", "5", cwd=ROOT).stdout
+    print("\n".join(l for l in prep.splitlines() if l.startswith(("QUEUE", "READY", "  v"))))
+    titles = dict(re.findall(r"^\s+(\w+): '(.*?)' \d+ min -> work/", prep, re.M))
+    eps = [os.path.basename(f)[:-11] for f in sorted(glob.glob(os.path.join(WORK, "*_blocks.txt")), key=os.path.getmtime)
+           if os.path.getmtime(f) >= start and not os.path.basename(f).lower().startswith("ar_")]
+    total, done = 0, []
+    for v in eps:
+        if total >= TARGET or calls >= MAX_CALLS or len(dead) == len(MODELS):
+            break
+        if not os.path.exists(os.path.join(WORK, f"{v}.srt")):
+            continue
+        print(f"{v} '{titles.get(v, '')[:50]}'")
+        n = plan_episode(v, titles.get(v, v))
+        total += n
+        if n:
+            done.append(v)
+    line = f"GitHub planner: {total} clips planned from {len(done)} episode(s), {calls} model calls"
+    print(line)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(line + "\n")
+    if not total or DRY:
+        return
+    sh("git", "add", "factory/plans", cwd=ROOT)
+    sh("git", "commit", "-m", f"gh planner: {total} clips ({', '.join(done)})", cwd=ROOT)
+    for _ in range(4):
+        sh("git", "pull", "-q", "--rebase", "--autostash", cwd=ROOT)
+        if sh("git", "push", "-q", "origin", "HEAD:main", cwd=ROOT).returncode == 0:
+            print("pushed;", (sh("gh", "workflow", "run", "factory.yml", cwd=ROOT).stderr or "factory dispatched").strip())
+            return
+        time.sleep(10)
+    sys.exit("push failed")
+
+
+if __name__ == "__main__":
+    main()

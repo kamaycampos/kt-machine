@@ -1,0 +1,33 @@
+# THE GITHUB PLANNER (15 Dec 2026): clips planned on GitHub Models (gpt-4.1, free) - no Claude limit.
+# Every 6 h + dispatched by the pulse (factory/plan_now.py) when queue + plans < 6. See factory/gh_planner.py.
+name: gh_planner
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "45 */6 * * *"
+permissions:
+  contents: write
+  actions: write
+  models: read
+concurrency:
+  group: gh_planner
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q opencv-python-headless pillow numpy
+      - name: plan
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+          TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
+          GHP_FORCE: ${{ vars.GHP_FORCE }}
+        run: |
+          git config user.name "gh-planner"; git config user.email "actions@github.com"
+          python factory/gh_planner.py
