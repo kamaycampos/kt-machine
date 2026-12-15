@@ -23655,14 +23655,25 @@
    "cta_kind": "offer",
    "links": {
     "instagram": "https://www.instagram.com/reel/Df8NURqEaCo/",
-    "youtube": "https://youtube.com/shorts/AJTFBid3BhE"
+    "youtube": "https://youtube.com/shorts/80lSelm51XA",
+    "facebook": "https://facebook.com/reel/1481336667458646/",
+    "tiktok": "https://tiktok.com/@what_do_you_wan7t/video/7719402819341634829"
    },
-   "done": false,
-   "posted_at": null,
+   "done": true,
+   "posted_at": "2026-12-15T00:48",
    "encore_of": "2026-11-19T18:00",
    "added_at": "2026-12-15T04:04",
    "scheduled_at": "2026-12-15T00:33",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "posting": false,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "posted"
+   },
+   "caption_at_post": "Kevin Trudeau says one piece of advice from his uncle set off everything that came after.\n\nIn 1979, he was a professional student with no real goals - he loved his training but wasn't applying it. His uncle told him to go to one weekend event in Massachusetts called Dream Weekend.\n\nHe went, and spent the weekend around men who became lifelong friends and mentors - one of them put him in his Rolls Royce at 2am for donuts after a meeting.\n\nKevin calls that single weekend the catalyst to everything that came after.\n\nWho's the one person who pointed you toward the room that changed your life?\n\nComment BRAIN and I'll send you Kevin's free audios.\n\n#kevintrudeau #mindset #successstory #mentorship #motivation #wealthmindset",
+   "tiktok_buffer_at": "2026-12-15T05:48"
   }
  ]
 }
