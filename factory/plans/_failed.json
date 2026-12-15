@@ -17483,6 +17483,42 @@
     "Never confuse",
     "activity with accomplishment"
    ]
+  },
+  "ep_vy11645459_p3/WRITE-DOWN-HABIT-STEP-3": {
+   "plan": "ep_vy11645459_p3",
+   "source": "vy11645459.mp4",
+   "brand": "KT_WEALTH3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WRITE-DOWN-HABIT-STEP-3_85s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "WRITE-DOWN-HABIT-STEP-3",
+   "in": 1423.28,
+   "out": 1513.52,
+   "start_words": "You have to write it",
+   "end_words": "something down changes everything",
+   "hook": [
+    "The secret to step 3",
+    "write goals tonight"
+   ]
+  },
+  "ep_vy625441f3/RICH-PEOPLE-CANT-GO-TO-HEAVEN": {
+   "plan": "ep_vy625441f3",
+   "source": "vy625441f3.mp4",
+   "brand": "KT_IS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_RICH-PEOPLE-CANT-GO-TO-HEAVEN_50s.mp4: ends off the planned words: plan ends 'Deuteronomy and they understand something.', clip ends 'look at deuteronomy and they understand'"
+   ],
+   "slug": "RICH-PEOPLE-CANT-GO-TO-HEAVEN",
+   "in": 114.2,
+   "out": 166.12,
+   "start_words": "Rich people can't go to",
+   "end_words": "Deuteronomy and they understand something.",
+   "hook": [
+    "Rich people can't",
+    "go to heaven"
+   ]
   }
  },
  "attempts": {
@@ -17623,6 +17659,7 @@
   "ep_v6v9urd_p3_r3": 2,
   "ep_vy376de5bb": 2,
   "ep_vy11645459_p2": 2,
-  "ep_vy11645459_p3": 1
+  "ep_vy11645459_p3": 2,
+  "ep_v5hsmvp_p3": 1
  }
 }
