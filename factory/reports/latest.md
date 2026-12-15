@@ -1,13 +1,13 @@
-## ep_vy376de5bb: 0 of 1 clip(s) passed every gate
+## ep_vy11645459_p2: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-15 04:05
-  note KT_MINDSET2/QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY: ending kept on the planner's words 'what I'm talking about.' (ends on 'about')
-ep_vy376de5bb__s0 (KT_MINDSET2): 1 of 1 passed pre-render gates
+## 2026-12-15 04:51
+  note KT_MANIFESTATIO/THE-ORGANIZE-YOUR-CLOSOT-GOAL-SETTING: end snapped 3127.46 -> 3126.11s (after 'organize one closet. Good.')
+  note KT_MANIFESTATIO/THE-WEEKLY-GRAPH-PROGRESS-CHART: end snapped 2792.74 -> 2793.12s (after 'trends. And the trend,')
+  note KT_MANIFESTATIO/THE-WEEKLY-GRAPH-PROGRESS-CHART: ending kept on the planner's words 'trends. And the trend,' (cuts mid-sentence)
+ep_vy11645459_p2__s0 (KT_MANIFESTATIO): 2 of 2 passed pre-render gates
 
-RENDER ep_vy376de5bb__s0
-  WARP 01_QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY_63s.mp4: ALS-AND-TEETH-FREQUENCY_63s.mp4         14 captions vs the sound  median +0.06s  worst-10% 1.15s  | words captioned 102% - re-timing each caption once
-  FAIL 01_QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY_63s.mp4: [FAIL] 01_QUARTZ-CRYSTALS-AND-TEETH-FREQUENCY_63s.mp4         13 captions vs the sound  median +0.01s  worst-10% 0.83s  | words captioned 101%
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+RENDER ep_vy11645459_p2__s0
+  FAIL 01_THE-WEEKLY-GRAPH-PROGRESS-CHART_58s.mp4: not Kevin - his face in only 0 of 8 frames with a face
+  WARP 02_THE-ORGANIZE-YOUR-CLOSOT-GOAL-SETTING_50s.mp4: -YOUR-CLOSOT-GOAL-SETTING_50s.mp4       22 captions vs the sound  median +0.11s  worst-10% 0.64s  | words captioned 100% - re-timing each caption once
+  FAIL 02_THE-ORGANIZE-YOUR-CLOSOT-GOAL-SETTING_50s.mp4: not Kevin - his face in only 0 of 8 frames with a face
