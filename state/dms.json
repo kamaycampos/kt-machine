@@ -562,6 +562,15 @@
    "sent_at": "2026-12-15T11:48:52.709947+00:00",
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTMyNzIwNjIzNzgzNjI0MjozMzE1NDk4NTEyOTg0NTkxOTI4MTE5NTMxODM4NTgzNjAzMgZDZD",
    "public_reply": "ok"
+  },
+  "18151248415595430": {
+   "platform": "instagram",
+   "post": "18113473559357001",
+   "keyword": "MONEY",
+   "comment_at": "2026-12-15T21:12:52+0000",
+   "sent_at": "2026-12-15T21:12:52.962198+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDI0MzUzNDQyNzU2MzY3NjozMzE1NTYwOTIxNzc2NjA3OTgwNTA0NTk4NTk0OTc3NzkyMAZDZD",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -680,7 +689,8 @@
   "17870549256680120": "2026-12-15T13:37:44.227227+00:00",
   "17945334690403061": "2026-12-15T15:53:33.556269+00:00",
   "17957905107039105": "2026-12-15T18:44:00.479644+00:00",
-  "18421241677086053": "2026-12-15T20:41:19.976448+00:00"
+  "18421241677086053": "2026-12-15T20:41:19.976448+00:00",
+  "18151248415595430": "2026-12-15T21:12:52.962198+00:00"
  },
  "errors": [
   {
@@ -923,7 +933,7 @@
   },
   "18113473559357001": {
    "hidden": 42,
-   "counts": 74,
+   "counts": 75,
    "link": "https://www.instagram.com/reel/DgsDHuOPqyL/",
    "posted": "2026-12-08T12:53",
    "noticed": "2026-12-09T20:54"
