@@ -499,6 +499,11 @@ def fallback_clips(v, used):
 
 
 def fallback_episode(v, title, need):
+    # ONE EPISODE, NOT FOREVER (16 Dec 2026): the rule cut kept re-cutting the same windows of a guest
+    # show (v5hsmvp, plans p2-p8) and every clip failed the face check. Two rule cuts per episode at most.
+    prior = [f for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")) if "no-AI rule cut" in open(f, errors="ignore").read()]
+    if len(prior) >= 2:
+        print(f"  {v} rule cut: skipped - {len(prior)} earlier rule cuts of this episode"); return 0
     blk = open(os.path.join(WORK, f"{v}_blocks.txt"), errors="ignore").read()
     used = [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", blk)]
     words, seen = load_srt(v), set()
