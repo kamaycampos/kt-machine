@@ -1,14 +1,15 @@
-# SCENE GEN (13 Nov 2026): one moving scene from a sentence, made in the cloud (factory/scene_gen.py).
-# By hand, to prove or preview a scene. The file goes to the 'previews' release as scene_<name>.mp4.
+# KTSEVA LAB (16 Dec 2026) - ON THE ktseva-lab BRANCH ONLY. main keeps the real scene-gen workflow.
+# Dispatched as scene_gen.yml with ref=ktseva-lab, it makes sample KtSeva reaction clips
+# (factory/ktseva_lab.py) and puts them in the 'previews' release as ktseva_*. Nothing is posted.
 name: scene-gen
 on:
   workflow_dispatch:
     inputs:
-      name: {required: true, description: "short file name, e.g. carnegie_deli"}
-      picture: {required: true, description: "what the picture shows"}
-      move: {required: false, default: "", description: "what moves"}
-      image: {required: false, default: "", description: "a picture in the repo to set moving (then 'picture' is ignored)"}
-      seconds: {required: false, default: "3.5", description: "length when 'image' is given"}
+      name: {required: true, description: "label for this run"}
+      picture: {required: true, description: "KT clip URL to react to"}
+      move: {required: false, default: "", description: "unused"}
+      image: {required: false, default: "", description: "unused"}
+      seconds: {required: false, default: "30", description: "sample length"}
 permissions:
   contents: write
 env:
@@ -17,23 +18,17 @@ env:
 jobs:
   make:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - name: Generate
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Make samples
         env:
-          NAME: ${{ inputs.name }}
-          PICTURE: ${{ inputs.picture }}
-          MOVE: ${{ inputs.move }}
-          IMAGE: ${{ inputs.image }}
+          KT: ${{ inputs.picture }}
           SECS: ${{ inputs.seconds }}
-        run: |
-          mkdir -p /tmp/previews
-          if [ -n "$IMAGE" ]; then python3 factory/scene_gen.py --animate "$IMAGE" "/tmp/previews/scene_${NAME}.mp4" "$MOVE" "$SECS"
-          else python3 factory/scene_gen.py "$PICTURE" "/tmp/previews/scene_${NAME}.mp4" "$MOVE"; fi
-          ls -la /tmp/previews
-          test -s "/tmp/previews/scene_${NAME}.mp4"
+        run: python3 factory/ktseva_lab.py /tmp/ks "$KT" "$SECS"; ls -la /tmp/ks
       - name: Publish to the previews release
+        if: always()
         run: |
-          gh release view previews >/dev/null 2>&1 || gh release create previews --title "Style previews" --notes "Looks for Kamay to choose. Not posted."
-          find /tmp/previews -maxdepth 1 -type f -name "*.mp4" | xargs -r gh release upload previews --clobber
+          gh release view previews >/dev/null 2>&1 || gh release create previews --title "Style previews" --notes "Not posted."
+          find /tmp/ks -maxdepth 1 -type f -name "ktseva_*" | xargs -r gh release upload previews --clobber
