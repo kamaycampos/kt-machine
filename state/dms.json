@@ -895,9 +895,9 @@
    "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
   },
   {
-   "at": "2026-12-14T16:05:46.915083+00:00",
+   "at": "2026-12-16T21:30:56.175715+00:00",
    "platform": "instagram",
-   "comment": "18215937307370276",
+   "comment": "17993817579094152",
    "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
   }
  ],
@@ -1090,6 +1090,7 @@
   "18128631796935313": 1,
   "18102259817237876": 1,
   "17985954189136151": 1,
-  "18215937307370276": 1
+  "18215937307370276": 1,
+  "17993817579094152": 1
  }
 }
