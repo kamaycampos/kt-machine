@@ -68,7 +68,7 @@ def out_of_models():
 def call(pv, model, messages):
     """One model: returns dict, {} (bad reply), or None (model out for today / broken)."""
     global calls
-    payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": 3000, "response_format": {"type": "json_object"}}
+    payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": int(os.environ.get("GHP_MAX_TOKENS", 8192)), "response_format": {"type": "json_object"}}
     wait = 0
     for attempt in range(6):   # per-minute limits: wait what the server says, never drop the work
         time.sleep(max(wait, PACE - (time.time() - last[0])))
