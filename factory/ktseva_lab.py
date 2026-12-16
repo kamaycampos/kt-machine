@@ -21,8 +21,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import scene_gen as sg  # noqa: E402
 
 ROOM = ("Candid photo taken at night on an iPhone, a real {who}, sitting on an old comfy couch in a warm, cozy, "
-        "lived-in living room, framed from the waist up in the centre of the frame, her face lit by the soft glow "
-        "of a TV just off-camera to her left, she is watching it, relaxed and attentive. A floor lamp with a linen "
+        "lived-in living room, framed from the waist up in the centre of the frame, her face and eyes turned slightly "
+        "to her left, looking past the camera at a TV we cannot see (no TV in the picture), lit by its soft cool "
+        "glow, relaxed and attentive, lips gently closed. A floor lamp with a linen "
         "shade glows warm amber behind her, a knit blanket, two cushions, a mug on a side table, deep cozy shadows. "
         "Natural skin texture with pores, natural phone noise, unstaged, a real person at home, not a model, not a "
         "render, not CGI, not 3D, no text, no watermark.")
@@ -32,15 +33,20 @@ WOMEN = {
     "b": "woman in her late thirties with shoulder-length light brown hair, wearing a soft grey hoodie",
 }
 
-STILL = "The camera is completely still, natural and subtle movement, real person."
+STILL = ("Her lips stay closed the whole time, she does not talk, the camera is completely still, natural subtle "
+         "movement, a real person.")
+# Lightning Wan makes tongues and talking mouths when a mouth is asked to move: every reaction keeps the
+# lips closed and the hands away from the face (16 Dec 2026, first run).
+sg.NEG = sg.NEG + ", tongue, open mouth, talking, singing, licking lips, hand near mouth, looking at camera"
 REACTIONS = [
-    ("listen", "She watches the TV attentively, blinks naturally and slowly nods twice, breathing softly. " + STILL),
-    ("wow", "She watches the TV and her eyebrows rise in surprise, her mouth opens slightly, she leans forward a "
-            "little, impressed. " + STILL),
-    ("agree", "She watches the TV, brings her hand to her chin thinking, then nods firmly in agreement with a "
-              "knowing smile. " + STILL),
-    ("laugh", "She watches the TV and breaks into a warm genuine smile and laughs softly, her shoulders move. "
-              + STILL),
+    ("listen", "She keeps watching the TV off to her left, blinks naturally and slowly nods twice, breathing softly. "
+               + STILL),
+    ("wow", "She keeps watching the TV off to her left, her eyebrows rise and her eyes widen in surprise, she leans "
+            "forward a little, impressed. " + STILL),
+    ("agree", "She keeps watching the TV off to her left, tilts her head thinking, then nods firmly in agreement with a "
+              "knowing closed-lip smile. " + STILL),
+    ("smile", "She keeps watching the TV off to her left and a warm genuine closed-lip smile spreads across her face, "
+              "she chuckles silently, her shoulders move. " + STILL),
 ]
 
 
@@ -107,7 +113,7 @@ def main():
             continue
         sh("ffmpeg", "-v", "error", "-y", "-i", src, still)
         reacts = []
-        for name, motion in (REACTIONS if key == "a" else REACTIONS[:2]):
+        for name, motion in REACTIONS:
             dest = os.path.join(outdir, f"ktseva_{key}_{name}.mp4")
             if sg.animate(still, motion, dest, seconds=4.0):
                 reacts.append(dest)
