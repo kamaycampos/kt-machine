@@ -23781,7 +23781,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -23798,8 +23798,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says his one\u2011week retreat at the world\u2011famous Golden Door Spa is limited to just 30 people. He explains the program costs $15,000 per spot, with the contribution going to his legal defense fund.\n\nHe notes his monthly legal bills run around $100,000 and he\u2019s already cut his legal fees from $1.5\u202fmillion to about $750,000. The limited spots mean only a handful can join and experience the wealth\u2011magnetic environment.\n\nThe offer ties a $15,000 contribution to a week of exclusive access and daily work with him. Would you pay $15,000 for a chance to be among those 30?\n\n#kevintrudeau #wealth #legaldefense #goldendoor #retreat #success",
    "posted_at": "2026-12-16T12:09",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-16T17:28",
+   "tiktok_buffer_at": "2026-12-16T17:28",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_IS/02_RICH-PEOPLE-ARE-MISERS_47s.mp4",
@@ -23855,7 +23857,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-17T00:40",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
