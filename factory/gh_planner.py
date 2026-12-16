@@ -28,6 +28,9 @@ if os.environ.get("GHP_URL") and os.environ.get("GHP_KEY"):
                       "models": [m.strip() for m in os.environ.get("GHP_MODELS", "").split(",") if m.strip()], "prefer": None})
 CHUNK = int(os.environ.get("GHP_CHUNK", 9000))     # chars of blocks per call: Groq free caps tokens PER MINUTE (~8K)
 MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 60))
+# WALL CLOCK (16 Dec 2026): busy (5xx) retries no longer count as calls, so the run also stops asking
+# after GHP_MINUTES and still commits what it planned before the job's 60-minute limit kills it.
+T0 = time.time(); MINUTES = float(os.environ.get("GHP_MINUTES", 42))
 TARGET = int(os.environ.get("GHP_TARGET", 12))       # clips per run, then stop
 TRIES = 3
 DRY = bool(os.environ.get("GHP_DRY"))
@@ -62,7 +65,7 @@ def live_models(pv):
 
 
 def out_of_models():
-    return calls >= MAX_CALLS or all(pv.get("listed") and all((pv["name"], m) in dead for m in pv["models"]) for pv in PROVIDERS)
+    return calls >= MAX_CALLS or time.time() - T0 > MINUTES * 60 or all(pv.get("listed") and all((pv["name"], m) in dead for m in pv["models"]) for pv in PROVIDERS)
 
 
 def call(pv, model, messages):
@@ -123,7 +126,7 @@ def ask(messages):
     for pv in PROVIDERS:
         while True:
             for model in pv["models"]:
-                if (pv["name"], model) in dead or calls >= MAX_CALLS:
+                if (pv["name"], model) in dead or calls >= MAX_CALLS or time.time() - T0 > MINUTES * 60:
                     continue
                 r = call(pv, model, messages)
                 if r is not None:
