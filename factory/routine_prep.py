@@ -399,6 +399,16 @@ try:
             MAX += len(_eps)
 except (OSError, ValueError, KeyError, TypeError) as _e:
     print(f"winners skipped: {_e}")
+# every minute any plan already uses, per source, so each transcript below shows only unused talk (16 Dec 2026)
+_taken_all = {}
+for _f in os.listdir(os.path.join(HERE, "plans")):
+    if _f.endswith(".json") and not _f.startswith("_"):
+        try:
+            _q = json.load(open(os.path.join(HERE, "plans", _f)))
+            _taken_all.setdefault(_q["source"][:-4], []).extend((float(c["in"]), float(c["out"]), c["slug"]) for c in _q["clips"])
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+_taken_all = {k: sorted(x) for k, x in _taken_all.items()}
 print(f"READY TO PLAN: {len(ready)} episode(s); preparing {min(MAX, len(ready))}")
 # the second-chance episodes' cues come too, after the new ones (they need only work/<id>.srt)
 for v in ready[:MAX] + [v for v in again if v not in ready[:MAX] and v in idx and idx[v].get("transcript")]:
@@ -412,8 +422,8 @@ for v in ready[:MAX] + [v for v in again if v not in ready[:MAX] and v in idx an
     blk, shown = {}, []
     for h, m, s, _ms, t in cues:
         x = int(h) * 3600 + int(m) * 60 + int(s)
-        # a second pass reads only what no clip has used; the used stretches are one line each
-        cut = next((c for c in second.get(v, []) if c[0] - 2 <= x <= c[1]), None)
+        # every episode reads only what no clip has used; the used stretches are one line each (16 Dec 2026)
+        cut = next((c for c in (second.get(v) or _taken_all.get(v, [])) if c[0] - 2 <= x <= c[1]), None)
         if cut:
             if cut not in shown:
                 shown.append(cut)
@@ -496,7 +506,8 @@ if len(_left) < 6:
     extra = [v for v, e in idx.items() if v not in order and v not in _other and not e.get("test")
              and f'"{v}.mp4"' not in plans_txt
              and e.get("status") not in ("fetch_failed", "rejected")]       # never downloaded: not stock
-    print("ALREADY STOCKED, not in the month list:", ", ".join(f"{v} '{idx[v]['title'][:60]}'" for v in extra) or "none")
+    if "--lean" not in sys.argv:  # the long list costs the planner tokens (16 Dec 2026)
+        print("ALREADY STOCKED, not in the month list:", ", ".join(f"{v} '{idx[v]['title'][:60]}'" for v in extra) or "none")
     if AR:
         print(f"MONTH LIST RUNNING OUT - APPEND 6 to {PLAN_FILE} (AR_PLANNING.md step 2d). HER LANE ONLY: "
               "prayer, the Brotherhood, the subconscious, energy, meditation, manifesting, disclosure. "

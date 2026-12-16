@@ -10,7 +10,7 @@ KT's daily movie clip is kept: full queue but under 3 movie clips in stock -> "M
 import json, os
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-FULL = 42   # 11 Dec: 30 -> 42 = ~7-8 days at 5-6 posts a day, the longest a used-up weekly Claude limit can stop the planner
+FULL = int(os.environ.get("QUEUE_FULL", 42))   # 11 Dec: 30 -> 42 = ~7-8 days at 5-6 posts a day, the longest a used-up weekly Claude limit can stop the planner
 AR = lambda f: str(f).startswith(("AR_", "ar_")) or os.path.basename(str(f)).startswith(("AR_", "ar_"))
 man = json.load(open(os.path.join(ROOT, "state", "manifest.json")))["clips"]
 queue = [c for c in man if not c.get("done") and not c.get("posted_at") and not AR(c["file"])]
