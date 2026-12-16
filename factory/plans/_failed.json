@@ -17735,6 +17735,24 @@
     "How to manifest",
     "your goals"
    ]
+  },
+  "ep_vy11645459_p4/THE-SECRET-ASSOCIATION-OF-MILLIONAIRES": {
+   "plan": "ep_vy11645459_p4",
+   "source": "vy11645459.mp4",
+   "brand": "KT_MANIFESTATIO2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-ASSOCIATION-OF-MILLIONAIRES_95s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-SECRET-ASSOCIATION-OF-MILLIONAIRES",
+   "in": 4118.56,
+   "out": 4217.6,
+   "start_words": "What you just described is",
+   "end_words": "member of a wealthy family",
+   "hook": [
+    "The secret to building",
+    "a 100 million"
+   ]
   }
  },
  "attempts": {
@@ -17882,6 +17900,6 @@
   "ep_v5hsmvp_p6": 2,
   "ep_v5hsmvp_p7": 2,
   "ep_v5hsmvp_p8": 2,
-  "ep_vy11645459_p4": 1
+  "ep_vy11645459_p4": 2
  }
 }
