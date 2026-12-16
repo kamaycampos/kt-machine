@@ -1,0 +1,22 @@
+{
+ "source": "v7k00rg.mp4",
+ "brand": "KT_CHIEFAIMR2",
+ "test": false,
+ "note": "16 Dec 2026 - evening re-cut of the newest upload's second chance (NEVER-TELL failed 'captions vs the sound', worst-10% 0.64s). Same opening sentence, ending moved earlier to 'They actually want you to fail' so the fast social-media aside (1097-1116) falls outside and every caption re-times.",
+ "clips": [
+  {
+   "slug": "NEVER-TELL-ANYONE-YOUR-GOALS",
+   "retry_of": "ep_v7k00rg/NEVER-TELL-ANYONE-YOUR-GOALS",
+   "in": 1044.32,
+   "out": 1102.96,
+   "start_words": "Don't tell your dream or",
+   "end_words": "They actually want you to fail",
+   "hook": [
+    "Never tell anyone",
+    "your dream or your goal"
+   ],
+   "caption": "Want the full recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nKevin Trudeau says Bruce Lee wrote one word across the top of his written goal: secret.\n\nWhen you share what you are going for, people smile and say that's great. Then comes the question: what makes you think you can do that? Seeds of doubt.\n\nHis point: friends, family and co-workers often don't want you to get ahead of them.\n\nSo keep your chief aim to yourself.\n\nWho was the first person to doubt your dream?\n\n#kevintrudeau #brucelee #goals #manifesting #mindset #yourwishisyourcommand",
+   "send": "Someone who keeps getting talked out of their plans sends it to a friend chasing something big: a protective warning, with a sting of anger at the people who doubted them."
+  }
+ ]
+}
