@@ -23565,7 +23565,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -23582,8 +23582,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says legendary negotiator Herb Cohen once smoked a cigar in a non-smoking hotel because he simply negotiated permission.\n\nCohen's golden rule for every deal was simple: you have to care, but not that much. To teach master persuasion, he made his students study the 1957 classic 12 Angry Men.\n\nCould caring a little less give you the upper hand in your next deal?\n\n#kevintrudeau #negotiation #persuasion #mindset #successhabits #wish",
    "posted_at": "2026-12-15T20:07",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-16T02:07",
+   "tiktok_buffer_at": "2026-12-16T02:07",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MODELER/01_WINNERS-WORDS-AFTER-FAILURE_105s.mp4",
