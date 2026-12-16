@@ -16,6 +16,11 @@ MIN, ADD, AGE_D, GAP_D = 1, 6, 21, 45   # MIN 1 (15 Dec 2026): fresh clips flow 
 MAN = os.path.join(ROOT, "state", "manifest.json")
 AR = lambda f: str(f).startswith(("AR_", "ar_"))
 
+# ENCORE OFF (16 Dec 2026, Kamay: "I do not want older clips ... new clips are the ones that produce
+# results, old clips only disrupt"). New clips only. To switch back on: repository variable ENCORE=on.
+if os.environ.get("ENCORE", "off") != "on":
+    print("encore: off (Kamay 16 Dec 2026: new clips only)"); sys.exit(0)
+
 man = json.load(open(MAN))
 clips = man["clips"]
 queue = [c for c in clips if not c.get("done") and not c.get("posted_at") and not AR(c["file"])]
