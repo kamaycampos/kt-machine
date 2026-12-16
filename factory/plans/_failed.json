@@ -17663,6 +17663,42 @@
     "How to manifest",
     "your goals"
    ]
+  },
+  "ep_v5hsmvp_p7/HOW-TO-GET-RICH-OR-HOW-TO": {
+   "plan": "ep_v5hsmvp_p7",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_THE5",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-GET-RICH-OR-HOW-TO_48s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-GET-RICH-OR-HOW-TO",
+   "in": 359.88,
+   "out": 410.44,
+   "start_words": "how to get rich or",
+   "end_words": "to manifest out of nothing.",
+   "hook": [
+    "How to get rich",
+    "or how to manifest"
+   ]
+  },
+  "ep_v5hsmvp_p7/HOW-TO-MANIFEST-YOUR-GOALS": {
+   "plan": "ep_v5hsmvp_p7",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_THE5",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-MANIFEST-YOUR-GOALS_46s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-MANIFEST-YOUR-GOALS",
+   "in": 1160.62,
+   "out": 1207.12,
+   "start_words": "how to manifest your goals",
+   "end_words": "late 60s and early 70s.",
+   "hook": [
+    "How to manifest",
+    "your goals"
+   ]
   }
  },
  "attempts": {
@@ -17808,6 +17844,7 @@
   "ep_v5hsmvp_p4": 2,
   "ep_v5hsmvp_p5": 2,
   "ep_v5hsmvp_p6": 2,
-  "ep_v5hsmvp_p7": 1
+  "ep_v5hsmvp_p7": 2,
+  "ep_v5hsmvp_p8": 1
  }
 }
