@@ -8,6 +8,22 @@
 > politics, a guest or already mined; (4) write all plans, then run check_plan on all of them in ONE call;
 > (5) no `git log` archaeology - the prep prints what you need. Same quality, fewer turns.
 
+> **THE HOOK IS ONE PLAIN SENTENCE A STRANGER UNDERSTANDS (16 Dec 2026, Kamay on "Never miss / 30 people, one
+> week", 31 views: "one of the worst hooks I ever seeing ... we have so many bad hooks").** Measured on 176 KT clips
+> posted 10 Nov - 15 Dec (Instagram median 245): these shapes filled the bottom quarter, and `check_plan.py`
+> (factory/hook_sense.py) now REFUSES each one:
+> 1. A number fragment: a number and a noun with no sentence ("30 people, one week", "$50,000 a week. Two strangers appeared" 43).
+> 2. Two fragments glued together ("First check $52,000 Never worked again" 168).
+> 3. A verb left hanging: line 1 ends on a verb that line 2 does not finish ("Never miss / 30 people, one week").
+> 4. A 1-2 word line that means nothing alone ("Never miss").
+> 5. A story about someone else with nothing for the viewer ("Why he was rich at fifteen" 70, "The guru's love was a lie" 69).
+> 6. ALL-CAPS shouting ("THE VEGETARIAN MONK who ate steak" 83).
+> A GOOD HOOK: one whole plain sentence, 5-10 words, a proven opener + the viewer's own thing + the result, that makes
+> sense with no video. Any number sits inside the sentence and says what it means for YOU. Proof: "The rich get in
+> before you" 39,627; "The secret to money fits in one small book" 7,235; "How to turn $3,000 into millions" 3,376;
+> "How to stop anyone from pushing your buttons" 3,741. Read it aloud to someone who never saw Kevin: if they ask
+> "what?", rewrite it.
+
 > **THE HOOK FORMULA - THIS OVERRIDES EVERY OTHER HOOK NOTE BELOW (3 Dec 2026, Kamay: "the hooks ... are nonsense
 > and weak ... not taking full use of what is certain to work ... go and prove it yourself").** Proved by reading
 > the on-screen hook of the 16 most-watched videos of the two biggest Kevin TikTok accounts (median 32,500 and
