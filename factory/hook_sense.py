@@ -67,3 +67,27 @@ GOOD = ("A GOOD HOOK: one whole plain sentence, 5-10 words, that a stranger unde
         "a proven opener (How to / The secret to / Never / This is why / Rich people ...) + the viewer's own "
         "thing (money, debt, body, sleep) + the result. Any number sits inside the sentence and says what it "
         "means for YOU. Line 1 already makes sense alone.")
+
+
+# WB: THE VAGUE HEALTH HOOK (16 Dec 2026). "What oxygen does for your body", "What music does to
+# your brain" (9 views), "The 4-step trick for your body" (1): the payoff is the whole body or brain,
+# so a stranger learns nothing and recognises nothing of their own day. WB's Instagram numbers cannot
+# rank hook shapes (the same shape got 5 and 960 views), so this rule rests on the shapes that win on
+# TikTok (PLANNING.md, 2 Dec): ONE everyday complaint + ONE natural fix ("Two ways to relieve
+# heartburn"), or a common belief turned over with a fact ("Why your milk never goes bad").
+_VAGUE_END = re.compile(r"\b(to|for|in|on|with)\s+(your|the|you(r)?\s+whole)\s+(body|brain|health|system|cells|organs|mind|insides|life)\b\W*$", re.I)
+_VAGUE_DOES = re.compile(r"^(what|how)\b.{0,30}\b(does|do|is doing|affects?|changes?)\b.{0,6}\b(to|for)\s+(your|the)\s+\w+\W*$", re.I)
+_COMPLAINT = re.compile(r"\b(tired|fatigue|energy|bloat\w*|heartburn|sleep\w*|insomnia|belly|fat|weight|brain fog|headaches?|"
+                        r"migraines?|pain|stress|anxiety|blood pressure|cholesterol|sugar|cravings?|constipation|acne|skin|"
+                        r"hair|aging|wrinkles|joints?|inflammation|immune|colds?|digestion|gut|mood|focus|memory)\b", re.I)
+
+
+def vague_health(lines):
+    t = " ".join(str(x).strip() for x in (lines or []) if str(x).strip())
+    if not t:
+        return []
+    if _VAGUE_END.search(t) and not _COMPLAINT.search(t) and not re.search(r"\d", t):
+        return ["vague health hook - 'your body / your brain / your health' tells a stranger nothing. Name ONE everyday "
+                "complaint and Kevin's ONE fix (\"2 things that stop heartburn\"), or ONE common belief he turns over "
+                "with a fact (\"Why your milk never goes bad\")"]
+    return []
