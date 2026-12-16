@@ -26,6 +26,11 @@ if os.environ.get("GROQ_KEY"):
 if os.environ.get("GHP_URL") and os.environ.get("GHP_KEY"):
     PROVIDERS.append({"name": "gemini", "url": os.environ["GHP_URL"], "key": os.environ["GHP_KEY"],
                       "models": [m.strip() for m in os.environ.get("GHP_MODELS", "").split(",") if m.strip()], "prefer": None})
+# GEMINI FIRST, WHOLE EPISODE AT ONCE (16 Dec 2026, Kamay: run fully, never a cent). Gemini's free models read
+# a million tokens per call, so an episode goes in 1-2 calls instead of 7-10 Groq-sized ones: each model's
+# 20 free requests a day plan far more clips. Groq (8K tokens a minute) keeps the small chunks, as fallback.
+PROVIDERS.sort(key=lambda pv: pv["name"] != "gemini")
+BIG_CHUNK = int(os.environ.get("GHP_BIG_CHUNK", 60000))
 CHUNK = int(os.environ.get("GHP_CHUNK", 9000))     # chars of blocks per call: Groq free caps tokens PER MINUTE (~8K)
 MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 60))
 # WALL CLOCK (16 Dec 2026): busy (5xx) retries no longer count as calls, so the run also stops asking
@@ -314,8 +319,11 @@ def plan_episode(v, title):
     words = load_srt(v)
     used = used_ranges(v, blocks)
     chunks, cur = [], []
+    gem = any(pv["name"] == "gemini" and not (pv.get("listed") and all(("gemini", m) in dead for m in pv["models"]))
+              for pv in PROVIDERS)
+    size = BIG_CHUNK if gem else CHUNK
     for l in blocks:
-        if cur and sum(len(x) for x in cur) + len(l) > CHUNK:
+        if cur and sum(len(x) for x in cur) + len(l) > size:
             chunks.append(cur); cur = []
         cur.append(l)
     if cur:
@@ -335,7 +343,7 @@ def plan_episode(v, title):
         if not r:
             continue
         brand_word = brand_word or r.get("brand_word")
-        for c in [x for x in r.get("clips", []) if isinstance(x, dict)][:3]:
+        for c in [x for x in r.get("clips", []) if isinstance(x, dict)][:8 if size > CHUNK else 3]:
             c = dict(c); c["slug"] = clean(c)["slug"]
             if c["slug"] in {x["slug"] for x in clips}:
                 c["slug"] += f"-{len(clips) + 1}"

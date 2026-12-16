@@ -34,7 +34,7 @@ OUTPUT exactly:
 {"brand_word": "<one plain word for this episode>",
  "clips": [{"slug": "...", "approx_start": 0, "start_words": "...", "end_words": "...",
             "hook": ["line one", "line two"], "send": "...", "caption": "..."}]}
-At most 3 clips per part; only moments that truly pass every rule.
+Up to 3 clips per 10 minutes of transcript, at most 8 per part; only moments that truly pass every rule. Each clip a DIFFERENT moment.
 
 EXAMPLE of a passing clip:
 {"slug": "THE-10000-SQUARE-FOOT-WINNING-DAY", "approx_start": 139, "start_words": "Would you like to", "end_words": "missing one of them",
