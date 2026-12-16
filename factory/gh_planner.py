@@ -69,7 +69,7 @@ def call(pv, model, messages):
     """One model: returns dict, {} (bad reply), or None (model out for today / broken)."""
     global calls
     payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": int(os.environ.get("GHP_MAX_TOKENS", 8192)), "response_format": {"type": "json_object"}}
-    wait = 0
+    wait = 0; busy = 0
     for attempt in range(6):   # per-minute limits: wait what the server says, never drop the work
         time.sleep(max(wait, PACE - (time.time() - last[0])))
         last[0] = time.time(); calls += 1
@@ -106,6 +106,12 @@ def call(pv, model, messages):
                 return {}          # this request too big for this model; the next chunk is fine
             if e.code < 500:
                 return None
+            # A BUSY SERVER IS NOT AN ANSWER (16 Dec 2026): Gemini's 503 "overloaded" ate 36 of WB's 60
+            # calls and the run planned nothing. A 5xx no longer uses up the run's calls, and after 3 in
+            # a row this model rests for the run so the next free model answers instead.
+            calls -= 1; busy += 1
+            if busy >= 3:
+                print(f"  {model}: busy 3 times - next model"); return None
             wait = 20
         except (KeyError, IndexError, OSError) as e:
             print(f"  {model}: {e}"); wait = 20
