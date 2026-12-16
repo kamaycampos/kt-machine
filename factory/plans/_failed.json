@@ -17753,6 +17753,24 @@
     "The secret to building",
     "a 100 million"
    ]
+  },
+  "ep_v7k00rg/NEVER-TELL-ANYONE-YOUR-GOALS": {
+   "plan": "ep_v7k00rg",
+   "source": "v7k00rg.mp4",
+   "brand": "KT_CHIEFAIM",
+   "tries": 1,
+   "why": [
+    "FAIL 02_NEVER-TELL-ANYONE-YOUR-GOALS_56s.mp4: [FAIL] 02_NEVER-TELL-ANYONE-YOUR-GOALS_56s.mp4                18 captions vs the sound  median +0.01s  worst-10% 0.64s  | words captioned 100%"
+   ],
+   "slug": "NEVER-TELL-ANYONE-YOUR-GOALS",
+   "in": 1044.32,
+   "out": 1116.16,
+   "start_words": "Don't tell your dream or",
+   "end_words": "They want you to fail",
+   "hook": [
+    "Never tell anyone",
+    "your dream or your goal"
+   ]
   }
  },
  "attempts": {
@@ -17900,6 +17918,7 @@
   "ep_v5hsmvp_p6": 2,
   "ep_v5hsmvp_p7": 2,
   "ep_v5hsmvp_p8": 2,
-  "ep_vy11645459_p4": 2
+  "ep_vy11645459_p4": 2,
+  "ep_v7j9ofw_p7": 1
  }
 }
