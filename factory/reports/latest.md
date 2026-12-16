@@ -1,28 +1,28 @@
-## ep_v5hsmvp_p3: 0 of 2 clip(s) passed every gate
-
-
-## 2026-12-16 02:10
-  note KT_THE/HOW-TO-GET-RICH-OR-HOW-TO: end snapped 410.31 -> 409.97s (after 'to manifest out of nothing.')
-  note KT_THE/HOW-TO-MANIFEST-YOUR-GOALS: end snapped 1207.35 -> 1207.51s (after 'late 60s and early 70s.')
-  note KT_THE/HOW-TO-MANIFEST-YOUR-GOALS: ending kept on the planner's words 'late 60s and early 70s.' (cuts mid-sentence)
-ep_v5hsmvp_p3__s0 (KT_THE): 2 of 2 passed pre-render gates
-
-RENDER ep_v5hsmvp_p3__s0
-  FAIL 01_HOW-TO-GET-RICH-OR-HOW-TO_48s.mp4: not Kevin - his face in only 0 of 8 frames with a face
-  FAIL 02_HOW-TO-MANIFEST-YOUR-GOALS_46s.mp4: not Kevin - his face in only 0 of 8 frames with a face
-
-
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
 ## ep_v5hsmvp_p4: 0 of 2 clip(s) passed every gate
 
 
-## 2026-12-16 02:08
+## 2026-12-16 02:36
   note KT_THE2/HOW-TO-GET-RICH-OR-HOW-TO: end snapped 410.31 -> 409.97s (after 'to manifest out of nothing.')
   note KT_THE2/HOW-TO-MANIFEST-YOUR-GOALS: end snapped 1207.35 -> 1207.51s (after 'late 60s and early 70s.')
   note KT_THE2/HOW-TO-MANIFEST-YOUR-GOALS: ending kept on the planner's words 'late 60s and early 70s.' (cuts mid-sentence)
 ep_v5hsmvp_p4__s0 (KT_THE2): 2 of 2 passed pre-render gates
 
 RENDER ep_v5hsmvp_p4__s0
+  FAIL 01_HOW-TO-GET-RICH-OR-HOW-TO_48s.mp4: not Kevin - his face in only 0 of 8 frames with a face
+  FAIL 02_HOW-TO-MANIFEST-YOUR-GOALS_46s.mp4: not Kevin - his face in only 0 of 8 frames with a face
+
+
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
+## ep_v5hsmvp_p5: 0 of 2 clip(s) passed every gate
+
+
+## 2026-12-16 02:36
+  note KT_THE3/HOW-TO-GET-RICH-OR-HOW-TO: end snapped 410.31 -> 409.97s (after 'to manifest out of nothing.')
+  note KT_THE3/HOW-TO-MANIFEST-YOUR-GOALS: end snapped 1207.35 -> 1207.51s (after 'late 60s and early 70s.')
+  note KT_THE3/HOW-TO-MANIFEST-YOUR-GOALS: ending kept on the planner's words 'late 60s and early 70s.' (cuts mid-sentence)
+ep_v5hsmvp_p5__s0 (KT_THE3): 2 of 2 passed pre-render gates
+
+RENDER ep_v5hsmvp_p5__s0
   FAIL 01_HOW-TO-GET-RICH-OR-HOW-TO_48s.mp4: not Kevin - his face in only 0 of 8 frames with a face
   FAIL 02_HOW-TO-MANIFEST-YOUR-GOALS_46s.mp4: not Kevin - his face in only 0 of 8 frames with a face
