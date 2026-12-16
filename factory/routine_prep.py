@@ -141,8 +141,8 @@ if len(again) > AGAIN:
     again = {v: again[v] for v in keep}
 if again:
     n = sum(len(v) for v in again.values())
-    print(f"SECOND CHANCES: {n} clip(s) on {len(again)} episode(s) failed a gate - re-cut these FIRST "
-          f"(PLANNING.md step 2c). Cues for each: work/<id>.srt")
+    print(f"SECOND CHANCES: {n} clip(s) on {len(again)} episode(s) failed a gate - re-cut these AFTER the new "
+          f"episodes (PLANNING.md step 2c: new episodes come first). Cues for each: work/<id>.srt")
     for v, items in sorted(again.items(), key=lambda kv: (kv[0] not in undercut, -len(kv[1]))):
         print(f"  {v}  ({items[0][1]['plan']}, brand {items[0][1]['brand']})")
         for k, e in items:
@@ -259,6 +259,13 @@ if not AR:
     # last as if it were the oldest thing in stock. yt_drop only sends what is new and on this lane.
     _drops = [v for v, e in idx.items() if str(e.get("from", "")).startswith("youtube") and e.get("transcript")
               and not e.get("test") and v not in _theirs and v not in fresh and f'"{v}.mp4"' not in plans_txt]
+    # KT'S LANE APPLIES TO THE DROPS TOO (14 Dec 2026). The drops jumped the queue with no lane check, so
+    # KT's reading opened on testosterone, salt, Gaza and Hollywood shows the planner rightly refused; its
+    # runs on 13-14 Dec then only re-cut one memory episode's refusals (11 plans, all refused) and the queue
+    # hit 0 on 14 Dec. Same rule as the top-up below (kt_lane.py); off-lane drops stay stocked, not offered.
+    if not AR and not LANE:
+        from kt_lane import KT_LANE as _ktd
+        _drops = [v for v in _drops if _ktd.search(idx[v].get("title", ""))]
     if _drops:
         print("HD YOUTUBE VIDEOS THE MAC SENT - PLAN THESE FIRST (1080p, never planned): " + ", ".join(
             f"{v} '{idx[v]['title'][:50]}'" for v in _drops))
