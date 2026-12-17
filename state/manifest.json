@@ -23937,15 +23937,31 @@
    "caption": "Want this faster? Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says \"I want more money\" is not a goal. It is not specific.\n\nBruce Lee did not write \"more money.\" He wrote $10 million.\n\nKevin's recipe: make it specific. Write it down, ideally in cursive. Put a time limit on it. And keep it reasonable, a target you can actually hit, not a fantasy.\n\nWhat is your exact number, and by when?\n\n#kevintrudeau #money #goals #brucelee #napoleonhill #manifesting",
    "hook": "Stop telling the universe you want more money",
    "bytes": 10583180,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-17T11:07",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/926749260462704/",
+    "instagram": "https://www.instagram.com/reel/DhDkhQtxSuf/",
+    "youtube": "https://youtube.com/shorts/zTLhUKUNMjQ"
+   },
+   "caption_at_post": "Want this faster? Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says \"I want more money\" is not a goal. It is not specific.\n\nBruce Lee did not write \"more money.\" He wrote $10 million.\n\nKevin's recipe: make it specific. Write it down, ideally in cursive. Put a time limit on it. And keep it reasonable, a target you can actually hit, not a fantasy.\n\nWhat is your exact number, and by when?\n\n#kevintrudeau #money #goals #brucelee #napoleonhill #manifesting",
+   "posted_at": "2026-12-17T11:09",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_CHIEFAIM/01_THE-CRIMINAL-EXCHANGE-WITH-THE-UNIVERSE_142s.mp4",
