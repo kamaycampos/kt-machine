@@ -6,7 +6,8 @@
   "freewish": "https://freeyourwish.kevintrudeau.com/?ref=a43c8j",
   "herpes": "https://herpescurebook.com/?ref=a43c8j",
   "freecall": "https://freecallwithkevin.com/?ref=a43c8j",
-  "gin": "https://globalinformationnetwork.com/?ref=a43c8j"
+  "gin": "https://globalinformationnetwork.com/?ref=a43c8j",
+  "freecall_success": "https://freecallwithkevin.com/exclusive?ref=a43c8j"
  },
  "youtube": {
   "always": [
@@ -49,8 +50,21 @@
    ],
    "from": "2026-11-09",
    "until": "2026-12-31",
-   "line": "Kevin Trudeau's Global Information Network: the initiation dues go up in January. Join before they do: {gin}",
-   "_note": "Kamay 10 Nov 2026: 'its certain, 100% sure'. His source, no amount or date given - so the line names neither."
+   "line": "Kevin Trudeau's Global Information Network: the initiation goes from $1,500 to $2,500 on January 1. Monthly dues stay the same: {gin}",
+   "_note": "17 Dec 2026: amounts from Dustin (KT affiliate team): initiation $1,500 -> $2,500 on Jan 1, monthly $150 unchanged. Was: no amount (Kamay 10 Nov)."
+  },
+  {
+   "name": "free_call_success",
+   "platforms": [
+    "youtube",
+    "facebook",
+    "dm"
+   ],
+   "from": "2026-12-17",
+   "until": "2026-12-31",
+   "line": "FREE training with Kevin Trudeau: why people fail, and how to neutralize what stops them. Watch it free: {freecall_success}",
+   "dm_line": "P.S. Kevin has a free training right now on why people fail, and how to neutralize what stops them. Watch it free: {freecall_success}",
+   "_note": "17 Dec 2026, Kamay's yes ('Switch it on'): Dustin's new free page 'How to Manifest Success' (Kevin's recorded call). Registering through this link ties the person to us. Runs to 31 Dec (GIN initiation goes up Jan 1). Its own name so the daily free_call dating never moves it. Value first, no income promise."
   }
  ],
  "instagram": {

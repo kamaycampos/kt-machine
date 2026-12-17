@@ -306,6 +306,30 @@ def private_reply(page, tok, comment_id, text):
     return j.get("message_id", "sent")
 
 
+# A DATED P.S. UNDER THE DM (17 Dec 2026, Kamay: "switch it on ... the comments back and dms").
+# A state/extra_links.json "dated" item whose platforms hold "dm" adds its dm_line under the
+# message while today (New York) is inside from..until: Kevin's free success call until 31 Dec.
+# Kevin's account only; a fenced brand (AR_, Yaren's) never gets it. Any read error = no P.S.
+def dated_ps():
+    if BRAND:
+        return ""
+    try:
+        d = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                        "state", "extra_links.json")))
+        try:
+            from zoneinfo import ZoneInfo
+            today = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+        except Exception:
+            today = datetime.now(timezone.utc).date().isoformat()
+        out = [i["dm_line"].format(**(d.get("links") or {}))
+               for i in d.get("dated") or []
+               if "dm" in i.get("platforms", []) and i.get("dm_line") and i.get("from") and i.get("until")
+               and i["from"] <= today <= i["until"]]
+        return "\n\n".join(out)
+    except Exception:
+        return ""
+
+
 def run(dry=False):
     if os.environ.get("DM_AUTO", "").lower() != "on" and not dry:
         print("comment -> DM is off (repository variable DM_AUTO is not 'on')")
@@ -317,6 +341,9 @@ def run(dry=False):
     # DM_TEXT is Kevin's (his links are written into it); a brand uses its own or the plain line
     text = (env("DM_TEXT") or (BRAND and "Hey! Thanks for commenting. Here it is: {link}")
             or DEFAULT_TEXT).format(link=link, disclosure="").strip()
+    ps = dated_ps()
+    if ps and ps not in text and len(text) + len(ps) + 2 <= 950:   # Instagram caps a DM at 1,000
+        text = f"{text}\n\n{ps}"
     kws, d, now = keywords(), load(), datetime.now(timezone.utc)
     if not kws:
         print(f"comment -> DM ({BRAND or 'KT'}): no keywords set ({BRAND}CTA_KEYWORDS)")
