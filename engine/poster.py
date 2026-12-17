@@ -1655,15 +1655,22 @@ def already_on_instagram(caption, brand=""):
     (ig, tok), missing = _cfg("IG_USER_ID", "IG_ACCESS_TOKEN", brand=brand)
     if missing or not caption:
         return None                      # cannot tell - do not claim either way
-    lines = body_lines(caption)
+    # THE NEEDLE IS THE CLIP'S OWN WORDS (17 Dec 2026). It was the first 45 characters of the first
+    # line body_lines kept - and that was the "Want the full recipe? Comment WISH ..." ask (it does not
+    # START with "Comment") on KT, or "On the Kevin Trudeau Show, Kevin Trudeau poin..." on WB, both
+    # shared by many clips. Any earlier reel matched, the clip was marked "posted" and never reached
+    # Instagram (the Bruce Lee clip, 17 Dec, carried the cursive reel's link). Now: the caption's text
+    # without the comment ask, links or hashtags, first 100 characters - one clip's words.
+    lines = [l for l in body_lines(caption)
+             if not ("comment" in l.lower() and any(q in l for q in '"\u201c\u201d'))]
     if not lines:
         return None
-    needle = lines[0][:45].lower()
-    if len(needle) < 12:
+    needle = " ".join(lines)[:100].lower()
+    if len(needle) < 30:
         return None
     try:
         for m in recent_instagram(tok, ig):
-            if needle in (m.get("caption") or "").lower():
+            if needle in " ".join((m.get("caption") or "").split()).lower():
                 return m.get("permalink") or "already posted"
     except Exception:
         return None
