@@ -68,7 +68,66 @@ def main():
                   + ("   <-- NOTHING CAME BACK" if not got else ""))
     except Exception:
         pass
+    try:
+        winner_stories(clips)
+    except Exception as e:                 # a story pass must never break measuring
+        print(f"winner stories skipped: {type(e).__name__}: {e}")
     return 0
+
+
+# STORIES ONLY FOR WINNERS (17 Dec 2026, Kamay: "Yes, switch it"). Every reel used to go to his
+# stories as it posted. Now a reel goes to stories once, the first time it passes STORY_MIN_VIEWS
+# Instagram views, checked after each sample. One try per clip; the result is kept on the clip.
+STORY_MIN_VIEWS = int(os.environ.get("STORY_MIN_VIEWS", "2000"))
+STORY_DAYS = 10                            # only reels posted in the last 10 days
+
+
+def winner_stories(clips, dry=False):
+    hist = json.load(open(METRICS))
+    views = {}
+    for r in hist:
+        v = (r.get("instagram") or {}).get("views")
+        if v is not None:
+            views[r["file"]] = v               # the newest sample wins
+    cut = time.strftime("%Y-%m-%dT%H:%M", time.localtime(time.time() - STORY_DAYS * 86400))
+    # one reel id = one reel: a clip that only borrowed another clip's link (the duplicate-check
+    # bug fixed 17 Dec) never reached Instagram and must not ride that reel's numbers into stories
+    ids = {}
+    for r in hist:
+        i = (r.get("instagram") or {}).get("id")
+        if i:
+            ids.setdefault(i, set()).add(r["file"])
+    shared = {f for fs in ids.values() if len(fs) > 1 for f in fs}
+    due = [c for c in clips
+           if (c.get("status") or {}).get("instagram") == "posted"
+           and not str((c.get("status") or {}).get("instagram_story", "")).startswith(("story posted", "winner story"))
+           and (c.get("posted_at") or "") >= cut
+           and views.get(c["file"], 0) >= STORY_MIN_VIEWS
+           and c["file"] not in shared]
+    if not due:
+        print(f"winner stories: none past {STORY_MIN_VIEWS} views")
+        return []
+    if dry:
+        return [c["file"] for c in due]
+    import poster                                             # noqa: E402
+    import media_store                                        # noqa: E402
+    repo = os.environ.get("GH_REPO") or os.environ.get("GITHUB_REPOSITORY", "")
+    man = json.load(open(STATE))
+    byfile = {c["file"]: c for c in man.get("clips", [])}
+    done = []
+    for c in due[:3]:                          # at most 3 a pass
+        url = media_store.url(repo, media_store.tag_for(c["file"]), c["file"])
+        try:
+            res = poster.instagram_story(None, url, c)
+        except Exception as e:
+            res = f"error: {type(e).__name__}"
+        byfile[c["file"]].setdefault("status", {})["instagram_story"] = f"winner story: {res}"
+        print(f"winner story {c['file']} ({views[c['file']]} views): {res}")
+        done.append(c["file"])
+    tmp = STATE + ".tmp"
+    json.dump(man, open(tmp, "w"), indent=1)
+    os.replace(tmp, STATE)
+    return done
 
 
 if __name__ == "__main__":

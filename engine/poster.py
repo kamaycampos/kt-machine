@@ -35,7 +35,11 @@ import time
 import requests
 
 T = 120
-STORIES_ON = os.environ.get("KT_STORIES", "1") != "0"
+# STORIES ONLY FOR WINNERS (17 Dec 2026, Kamay: "Yes, switch it"). Ten auto clips a day in his stories
+# taught people to tap past them, so the one story with the free-call link got skipped too. A reel no
+# longer goes to stories when it posts; measure.py shares it once it passes 2,000 Instagram views.
+# KT_STORIES=1 brings back the old story-on-every-post.
+STORIES_ON = os.environ.get("KT_STORIES", "0") == "1"
 CHUNK = 60 * 1024 * 1024          # TikTok caps a chunk at 64MB
 
 
