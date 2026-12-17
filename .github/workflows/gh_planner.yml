@@ -4,8 +4,8 @@
 name: gh_planner
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 0,6,12,18 * * *"      # WB runs 3 h later: one shared Gemini key
+  # schedule:   # off 17 Dec 2026: Claude picks (runner thread) now land and build; run by hand if ever needed
+  #   - cron: "0 0,6,12,18 * * *"      # WB runs 3 h later: one shared Gemini key
 permissions:
   contents: write
   actions: write
