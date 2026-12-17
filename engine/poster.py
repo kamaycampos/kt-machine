@@ -1447,6 +1447,52 @@ def _buffer_gql(key, q, v=None):
     return _j(r)
 
 
+def buffer_settle(clips):
+    """BUFFER'S LATE ANSWER (17 Dec 2026). A TikTok Buffer had not shown live after 4 minutes kept
+    "processing via Buffer" for good - nobody looked again, so a post Buffer later refused stayed
+    invisible. Each run asks Buffer once (one call per account) about those clips, up to 6 times
+    each: live -> posted with its link; refused -> back to the normal TikTok retry. Returns how
+    many clips changed."""
+    import re as _re
+    waiting = [c for c in clips
+               if str((c.get("status") or {}).get("tiktok", "")).startswith("processing via Buffer")
+               and c.get("buffer_checks", 0) < 6]
+    changed = 0
+    by = {}
+    for c in waiting:
+        by.setdefault(_buf_prefix(c), []).append(c)
+    q = """query($o:OrganizationId!,$c:ChannelId!){ posts(first:50, input:{ organizationId:$o
+           filter:{ channelIds:[$c] } }) { edges { node { id status externalLink error { message } } } } }"""
+    for p, cs in by.items():
+        key, chan, org = (os.environ.get(p + k, "").strip() for k in ("BUFFER_API_KEY", "BUFFER_TIKTOK_CHANNEL", "BUFFER_ORG_ID"))
+        if not (key and chan and org):
+            continue
+        try:
+            nodes = {e["node"]["id"]: e["node"] for e in
+                     ((_buffer_gql(key, q, {"o": org, "c": chan}).get("data") or {}).get("posts") or {}).get("edges", [])}
+        except Exception as e:
+            print(f"  buffer settle: {type(e).__name__}: {str(e)[:120]}", flush=True)
+            continue
+        for c in cs:
+            m = _re.search(r"Buffer post (\w+)", c["status"]["tiktok"])
+            n = nodes.get(m.group(1)) if m else None
+            c["buffer_checks"] = c.get("buffer_checks", 0) + 1
+            changed += 1
+            if n and n.get("status") == "sent" and n.get("externalLink"):
+                c["status"]["tiktok"] = "posted"
+                c.setdefault("links", {})["tiktok"] = n["externalLink"]
+                print(f"  buffer settle: {c['file']} is live on TikTok", flush=True)
+            elif n and n.get("status") == "error":
+                msg = ((n.get("error") or {}).get("message") or "")[:100]
+                c["status"]["tiktok"] = f"Buffer refused it later ({msg}) - sending again"
+                c["tiktok_retry"] = True
+                print(f"  buffer settle: {c['file']} refused by Buffer - {msg}", flush=True)
+            elif c["buffer_checks"] >= 6:
+                c["status"]["tiktok"] = c["status"]["tiktok"].replace(
+                    "not confirmed live after 4 min", "Buffer never confirmed it live (checked 6 times)")
+    return changed
+
+
 def _buffer_upload(key, org, path):
     """Upload a file to Buffer (tus) and return the asset id, or raise."""
     import base64

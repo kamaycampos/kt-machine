@@ -203,6 +203,14 @@ def main():
     if recovered:
         engine.save(man)
 
+    # BUFFER'S LATE ANSWER (17 Dec 2026): see poster.buffer_settle.
+    if not dry:
+        try:
+            if poster.buffer_settle(man["clips"]):
+                engine.save(man)
+        except Exception as e:
+            log(f"buffer settle skipped: {e}")
+
     # TIKTOK FAILS ON ITS OWN AND USED TO STAY FAILED.
     #
     # 22 Sept 2026, Kamay: "send me a new one so i can post in tiktok". The
