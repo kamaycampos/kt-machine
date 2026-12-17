@@ -1,16 +1,16 @@
 {
- "at": "2026-12-17T12:47",
+ "at": "2026-12-17T13:44",
  "account": "what_do_you_wan7t",
  "profile": {
-  "likes_count": 14503,
   "video_count": 214,
   "follower_count": 640,
-  "following_count": 2
+  "following_count": 2,
+  "likes_count": 14504
  },
  "videos": {
   "KT_MEMORY2/01_REMEMBER-NAMES-WIN-EVERY-DEAL_50s.mp4": {
    "id": "7720093901448547615",
-   "view_count": 289,
+   "view_count": 291,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 2,
@@ -30,8 +30,8 @@
   },
   "KT_WEALTH2/01_GOLDEN-DOOR-30-PEOPLE-RETREAT_83s.mp4": {
    "id": "7719779476619529486",
-   "view_count": 272,
-   "like_count": 23,
+   "view_count": 273,
+   "like_count": 24,
    "comment_count": 2,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7719779476619529486?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -40,7 +40,7 @@
   },
   "KT_MINDSET3/01_HUMBLE-START-MEMORY-10M_68s.mp4": {
    "id": "7719898475344743694",
-   "view_count": 163,
+   "view_count": 164,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -120,7 +120,7 @@
   },
   "KT_SIXTIMES/02_THE-STOCK-HE-SOLD-TOO-EARLY_152s.mp4": {
    "id": "7719000052563332365",
-   "view_count": 996,
+   "view_count": 997,
    "like_count": 51,
    "comment_count": 0,
    "share_count": 1,
@@ -170,7 +170,7 @@
   },
   "KT_ROBETOOR2/01_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_101s.mp4": {
    "id": "7718623380424936718",
-   "view_count": 721,
+   "view_count": 723,
    "like_count": 53,
    "comment_count": 0,
    "share_count": 2,
@@ -430,7 +430,7 @@
   },
   "KT_SIDEGIG/01_PIZZA-COOK-TO-150-MILLION-A-YEAR_55s.mp4": {
    "id": "7716370146721271053",
-   "view_count": 250,
+   "view_count": 251,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 0,
@@ -920,7 +920,7 @@
   },
   "KT_RUNWAYR2/01_FULL-THROTTLE-TO-CRUISING-ALTITUDE_57s.mp4": {
    "id": "7710320752909716767",
-   "view_count": 44,
+   "view_count": 45,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -1000,7 +1000,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4620,
+   "view_count": 4621,
    "like_count": 399,
    "comment_count": 9,
    "share_count": 32,
@@ -1140,7 +1140,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14401,
+   "view_count": 14402,
    "like_count": 1592,
    "comment_count": 27,
    "share_count": 78,
