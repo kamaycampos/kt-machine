@@ -24038,7 +24038,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24055,8 +24055,10 @@
    },
    "caption_at_post": "Want the full recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nIn 1969, washing dishes with no acting jobs, Bruce Lee wrote down his definite chief aim.\n\nKevin Trudeau reads it: the first highest paid Oriental superstar in the United States, world fame from 1970, and $10 million by the end of 1980.\n\nBut the line most people miss is two words: in return. He wrote what he would give: the most exciting performances and the best quality as an actor.\n\nKevin says he reached that $10 million.\n\nWhat would you write after 'in return'?\n\n#kevintrudeau #brucelee #thinkandgrowrich #goals #manifesting #napoleonhill",
    "posted_at": "2026-12-17T14:48",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-17T20:28",
+   "tiktok_buffer_at": "2026-12-17T20:28",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_BRUCELEE/01_STOP-WAITING-FOR-THE-UNIVERSE_126s.mp4",
