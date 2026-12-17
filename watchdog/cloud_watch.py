@@ -50,16 +50,26 @@ def t(s):
         return None
 
 
+def tm(s):
+    """A manifest time. The engine writes scheduled_at / posted_at in New York local time (now_local),
+    not UTC - read as UTC every clip looked 5 h older, so a 3 h gap raised "NO POST for 8 h" (17 Dec 2026)."""
+    x = t(s)
+    if x is None:
+        return None
+    from zoneinfo import ZoneInfo
+    return x.replace(tzinfo=ZoneInfo("America/New_York")).astimezone(dt.timezone.utc).replace(tzinfo=None)
+
+
 for brand, repo in REPOS.items():
-    # 1. QUEUE: hours of booked posts ahead (times in the manifest are UTC)
+    # 1. QUEUE: hours of booked posts ahead (times in the manifest are New York local: tm())
     try:
         clips = [c for c in raw(repo, "state/manifest.json")["clips"] if not str(c["file"]).startswith("AR_")]
     except Exception as e:
         red.append((f"manifest-{brand}", f"{brand}: cannot read its manifest ({type(e).__name__})"))
         continue
-    ahead = [c for c in clips if not c.get("posted_at") and c.get("scheduled_at") and (t(c["scheduled_at"]) or now) >= now]
+    ahead = [c for c in clips if not c.get("posted_at") and c.get("scheduled_at") and (tm(c["scheduled_at"]) or now) >= now]
     waiting = sum(1 for c in clips if not c.get("done") and not c.get("posted_at"))
-    last = max((t(c["scheduled_at"]) for c in ahead), default=None)
+    last = max((tm(c["scheduled_at"]) for c in ahead), default=None)
     hours = (last - now).total_seconds() / 3600 if last else 0
     line = f"{brand} queue: {len(ahead)} booked ({waiting} built, not posted), last post {last:%a %d %b %H:%M} UTC" \
         if last else f"{brand} queue: EMPTY ({waiting} built, not posted)"
@@ -81,10 +91,10 @@ for brand, repo in REPOS.items():
                     "most likely the weekly Claude limit is used up (planner runs refused). Posting continues "
                     "from stock; stop heavy Claude chats until the weekly reset, or plan by hand in one short chat"))
     # 2. POSTING in 24 h
-    day = [c for c in clips if c.get("posted_at") and (t(c["posted_at"]) or now) >= now - dt.timedelta(hours=24)]
+    day = [c for c in clips if c.get("posted_at") and (tm(c["posted_at"]) or now) >= now - dt.timedelta(hours=24)]
     if not day and waiting:
         red.append((f"noposts-{brand}", f"{brand}: 0 posts in 24 h although {waiting} clips are built"))
-    lp = max((t(c["posted_at"]) for c in clips if c.get("posted_at") and t(c["posted_at"])), default=None)
+    lp = max((tm(c["posted_at"]) for c in clips if c.get("posted_at") and tm(c["posted_at"])), default=None)
     if lp and now - lp > dt.timedelta(hours=8):   # DARK BRAND (15 Dec 2026, Kamay): 8 h without a post = alarm email
         red.append((f"dark-{brand}", f"{brand}: NO POST for {(now - lp).total_seconds() / 3600:.0f} h (last {lp:%a %d %b %H:%M} UTC)"))
     for plat in ("instagram", "youtube", "facebook"):
@@ -147,7 +157,7 @@ for repo, who in MEMBERS.items():
         c = raw(repo, "state/manifest.json")
         c = c.get("clips", c) if isinstance(c, dict) else c
         newest = max((str(x.get("posted_at"))[:16] for x in c if isinstance(x, dict) and x.get("posted_at")), default="")
-        age = (now - t(newest)).total_seconds() / 3600 if newest else 1e9
+        age = (now - tm(newest)).total_seconds() / 3600 if newest else 1e9
         (amber.append((f"member-{repo}", f"Member factory {who}: no post for {age:.0f} h")) if age > 36
          else green.append(f"Member factory {who}: last post {age:.0f} h ago"))
     except Exception as e:
