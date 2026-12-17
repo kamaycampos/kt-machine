@@ -17789,6 +17789,60 @@
     "The rich told me",
     "to buy Bitcoin at $1"
    ]
+  },
+  "ep_v7j9ofw_p8/THE-DUMB-COMPANIES-THAT-WENT-UP-1000X": {
+   "plan": "ep_v7j9ofw_p8",
+   "source": "v7j9ofw.mp4",
+   "brand": "KT_DUMBCOMPANY",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-DUMB-COMPANIES-THAT-WENT-UP-1000X_69s.mp4: ends off the planned words: plan ends 'was beyond comparison', clip ends 'generating by doing nothing was beyond'"
+   ],
+   "slug": "THE-DUMB-COMPANIES-THAT-WENT-UP-1000X",
+   "in": 223.2,
+   "out": 295.04,
+   "start_words": "I remember the Internet industry",
+   "end_words": "was beyond comparison",
+   "hook": [
+    "The rich bought what everyone",
+    "called a dumb company"
+   ]
+  },
+  "ep_vy9181eaad/STOP-STARTING-SENTENCES-WITH-SO": {
+   "plan": "ep_vy9181eaad",
+   "source": "vy9181eaad.mp4",
+   "brand": "KT_SPEAKERS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_STOP-STARTING-SENTENCES-WITH-SO_62s.mp4` - sentence starts with no stop: \"blah These\""
+   ],
+   "slug": "STOP-STARTING-SENTENCES-WITH-SO",
+   "in": 469.0,
+   "out": 531.0,
+   "start_words": "They actually know how to",
+   "end_words": "um, and, and ah",
+   "hook": [
+    "Stop starting every sentence",
+    "with the word so"
+   ]
+  },
+  "ep_vyfd7ed5ba/HOW-TO-STOP-BAD-THINGS-REPEATING": {
+   "plan": "ep_vyfd7ed5ba",
+   "source": "vyfd7ed5ba.mp4",
+   "brand": "KT_BADLUCK",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-STOP-BAD-THINGS-REPEATING_101s.mp4: ends off the planned words: plan ends 'It does things for you', clip ends 'universe does do things to you'"
+   ],
+   "slug": "HOW-TO-STOP-BAD-THINGS-REPEATING",
+   "in": 1382.0,
+   "out": 1483.0,
+   "start_words": "If something that happens to",
+   "end_words": "It does things for you",
+   "hook": [
+    "How to stop bad things",
+    "from happening again"
+   ]
   }
  },
  "attempts": {
