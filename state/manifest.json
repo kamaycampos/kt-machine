@@ -21500,7 +21500,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "processing via Buffer - not confirmed live after 4 min (Buffer post 6b14b9961c202fc1dc407233)"
+    "tiktok": "processing via Buffer - Buffer never confirmed it live (checked 6 times) (Buffer post 6b14b9961c202fc1dc407233)"
    },
    "media_tag": "media3",
    "cover": true,
@@ -21520,7 +21520,7 @@
    "tt_copy": "2026-12-06T01:29",
    "tiktok_at": "2026-12-06T01:29",
    "tiktok_tries": 1,
-   "buffer_checks": 5
+   "buffer_checks": 6
   },
   {
    "file": "KT_ALGORITHM/02_ROCKEFELLER-DO-IT-NOW_47s.mp4",
