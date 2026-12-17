@@ -23877,7 +23877,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -23894,8 +23894,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says he hated having to constantly work just to keep his income from collapsing. He wanted to travel the world doing nothing while having fifty thousand dollars pouring into his bank account every week without lifting a finger.\n\nHe knew it was possible because his trust fund friends collected millions in dividends without doing a thing.\n\nWhat would you do if that much cash arrived every week?\n\n#kevintrudeau #manifestation #wealthmindset #successhabits #financialfreedom",
    "posted_at": "2026-12-16T20:08",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-17T02:29",
+   "tiktok_buffer_at": "2026-12-17T02:29",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MEMORY2/01_REMEMBER-NAMES-WIN-EVERY-DEAL_50s.mp4",
