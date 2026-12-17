@@ -1,4 +1,4 @@
-# Copy Lab - what the words did (17 Dec 2026, last 45 days, 212 KT clips with Instagram numbers)
+# Copy Lab - what the words did (17 Dec 2026, last 45 days, 214 KT clips with Instagram numbers)
 
 Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before writing a hook or a caption: lean toward the shapes on top, test the others less.
 
@@ -6,30 +6,30 @@ Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before 
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| plain claim hook | 131 | 242 | 2.4 | 11.6 | 19.9 | **34.0** |
-| number in the hook | 81 | 232 | 2.3 | 7.4 | 17.3 | **27.0** |
+| plain claim hook | 132 | 241 | 2.4 | 12.2 | 20.3 | **34.9** |
+| number in the hook | 82 | 232 | 2.2 | 8.2 | 18.7 | **29.1** |
 
 ## Caption first line
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| 'Kevin Trudeau says' first | 108 | 256 | 2.9 | 11.1 | 25.4 | **39.5** |
-| story first | 57 | 189 | 2.1 | 7.4 | 20.4 | **29.9** |
-| keyword first | 44 | 244 | 1.9 | 11.2 | 12.4 | **25.5** |
+| 'Kevin Trudeau says' first | 108 | 256 | 2.9 | 11.1 | 25.4 | **39.4** |
+| story first | 57 | 189 | 2.0 | 7.4 | 20.5 | **30.0** |
+| keyword first | 46 | 246 | 1.9 | 12.5 | 14.2 | **28.6** |
 
 ## Keyword
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| - | 11 | 198 | 4.0 | 11.7 | 20.0 | **35.7** |
-| MONEY | 94 | 232 | 2.5 | 11.9 | 19.2 | **33.6** |
-| WISH | 38 | 236 | 3.0 | 8.4 | 20.1 | **31.6** |
+| WISH | 39 | 239 | 2.7 | 11.7 | 24.4 | **38.7** |
+| - | 11 | 198 | 4.0 | 11.7 | 20.0 | **35.6** |
+| MONEY | 95 | 232 | 2.4 | 12.2 | 19.3 | **34.0** |
 | BRAIN | 69 | 251 | 1.8 | 8.1 | 19.1 | **29.0** |
 
 ## Length
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| over 90 s | 72 | 247 | 1.9 | 10.3 | 23.7 | **35.8** |
-| 90 s or less | 140 | 232 | 2.6 | 10.8 | 17.6 | **30.9** |
+| over 90 s | 72 | 248 | 1.9 | 10.3 | 23.7 | **35.8** |
+| 90 s or less | 142 | 232 | 2.5 | 11.5 | 18.4 | **32.5** |
 
