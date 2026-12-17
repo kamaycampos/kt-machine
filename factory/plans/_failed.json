@@ -17771,6 +17771,24 @@
     "Never tell anyone",
     "your dream or your goal"
    ]
+  },
+  "ep_v7j9ofw_p7/THE-RICH-SAID-BUY-BITCOIN-AT-ONE-DOLLAR": {
+   "plan": "ep_v7j9ofw_p7",
+   "source": "v7j9ofw.mp4",
+   "brand": "KT_DOLLARCOIN",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-RICH-SAID-BUY-BITCOIN-AT-ONE-DOLLAR_112s.mp4: [FAIL] 01_THE-RICH-SAID-BUY-BITCOIN-AT-ONE-DOLLAR_112s.mp4    42 captions vs the sound  median +0.00s  worst-10% 0.53s  | words captioned 100%"
+   ],
+   "slug": "THE-RICH-SAID-BUY-BITCOIN-AT-ONE-DOLLAR",
+   "in": 516.72,
+   "out": 634.64,
+   "start_words": "Back in the day when Bitcoin",
+   "end_words": "in those circles, you didn't",
+   "hook": [
+    "The rich told me",
+    "to buy Bitcoin at $1"
+   ]
   }
  },
  "attempts": {
@@ -17919,6 +17937,6 @@
   "ep_v5hsmvp_p7": 2,
   "ep_v5hsmvp_p8": 2,
   "ep_vy11645459_p4": 2,
-  "ep_v7j9ofw_p7": 1
+  "ep_v7j9ofw_p7": 2
  }
 }
