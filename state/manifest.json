@@ -23871,15 +23871,31 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says he hated having to constantly work just to keep his income from collapsing. He wanted to travel the world doing nothing while having fifty thousand dollars pouring into his bank account every week without lifting a finger.\n\nHe knew it was possible because his trust fund friends collected millions in dividends without doing a thing.\n\nWhat would you do if that much cash arrived every week?\n\n#kevintrudeau #manifestation #wealthmindset #successhabits #financialfreedom",
    "hook": "The secret to making 50000 a week without work",
    "bytes": 13637743,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "instagram_story": "story posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-16T19:51",
    "cta_keyword": "WISH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/927149713752763/",
+    "instagram": "https://www.instagram.com/reel/DhB9cLKB493/",
+    "youtube": "https://youtube.com/shorts/VqIqLnPIulM"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says he hated having to constantly work just to keep his income from collapsing. He wanted to travel the world doing nothing while having fifty thousand dollars pouring into his bank account every week without lifting a finger.\n\nHe knew it was possible because his trust fund friends collected millions in dividends without doing a thing.\n\nWhat would you do if that much cash arrived every week?\n\n#kevintrudeau #manifestation #wealthmindset #successhabits #financialfreedom",
+   "posted_at": "2026-12-16T20:08",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_MEMORY2/01_REMEMBER-NAMES-WIN-EVERY-DEAL_50s.mp4",
