@@ -195,7 +195,10 @@ def due_clips(man):
         # It keeps its posted_at (it really did publish), so the normal guard
         # would skip it forever - this is the one case that overrides it.
         if c.get("retry_only") and not c.get("posting"):
-            out.append(i)
+            # retry_at (17 Dec 2026): a re-run can wait for its own slot instead of firing at once,
+            # so clips that missed Instagram go back out spaced between the normal posts.
+            if (c.get("retry_at") or "") <= now.strftime("%Y-%m-%dT%H:%M"):
+                out.append(i)
             continue
         if not when or c.get("done") or c.get("posting") or c.get("posted_at"):
             continue
