@@ -1,32 +1,42 @@
 {
- "at": "2026-12-17T22:27",
+ "at": "2026-12-18T00:08",
  "account": "what_do_you_wan7t",
  "profile": {
   "follower_count": 641,
   "following_count": 2,
-  "likes_count": 14521,
+  "likes_count": 14524,
   "video_count": 216
  },
  "videos": {
-  "KT_CHIEFAIM/01_STOP-ASKING-FOR-MORE-MONEY_48s.mp4": {
-   "id": "7720155554567572750",
-   "view_count": 119,
-   "like_count": 8,
+  "KT_LISTENMORE/01_WHY-YOURE-NOT-SUCCESSFUL-YET_46s.mp4": {
+   "id": "7720331034327436574",
+   "view_count": 3,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
-   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7720155554567572750?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 49,
-   "posted": "2026-12-17T06:27"
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7720331034327436574?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 48,
+   "posted": "2026-12-17T17:47"
   },
   "KT_CHIEFAIM/01_THIS-IS-WHY-YOU-SHOULD-WRITE-IN-CURSIVE_38s.mp4": {
    "id": "7720274378604268814",
-   "view_count": 3,
-   "like_count": 0,
+   "view_count": 4,
+   "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7720274378604268814?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 37,
    "posted": "2026-12-17T14:07"
+  },
+  "KT_CHIEFAIM/01_STOP-ASKING-FOR-MORE-MONEY_48s.mp4": {
+   "id": "7720155554567572750",
+   "view_count": 123,
+   "like_count": 9,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7720155554567572750?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 49,
+   "posted": "2026-12-17T06:27"
   },
   "KT_MEMORY2/01_REMEMBER-NAMES-WIN-EVERY-DEAL_50s.mp4": {
    "id": "7720093901448547615",
@@ -50,7 +60,7 @@
   },
   "KT_WEALTH2/01_GOLDEN-DOOR-30-PEOPLE-RETREAT_83s.mp4": {
    "id": "7719779476619529486",
-   "view_count": 277,
+   "view_count": 280,
    "like_count": 24,
    "comment_count": 3,
    "share_count": 0,
@@ -60,7 +70,7 @@
   },
   "KT_MINDSET3/01_HUMBLE-START-MEMORY-10M_68s.mp4": {
    "id": "7719898475344743694",
-   "view_count": 170,
+   "view_count": 173,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -140,7 +150,7 @@
   },
   "KT_SIXTIMES/02_THE-STOCK-HE-SOLD-TOO-EARLY_152s.mp4": {
    "id": "7719000052563332365",
-   "view_count": 1003,
+   "view_count": 1007,
    "like_count": 51,
    "comment_count": 0,
    "share_count": 1,
@@ -640,7 +650,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 466,
+   "view_count": 467,
    "like_count": 23,
    "comment_count": 5,
    "share_count": 0,
@@ -1160,7 +1170,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14412,
+   "view_count": 14414,
    "like_count": 1595,
    "comment_count": 27,
    "share_count": 78,
@@ -1680,7 +1690,7 @@
   },
   "unmatched/7701873632363957535": {
    "id": "7701873632363957535",
-   "view_count": 47,
+   "view_count": 49,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 1,
