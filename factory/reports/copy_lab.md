@@ -1,4 +1,4 @@
-# Copy Lab - what the words did (18 Dec 2026, last 45 days, 213 KT clips with Instagram numbers)
+# Copy Lab - what the words did (18 Dec 2026, last 45 days, 214 KT clips with Instagram numbers)
 
 Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before writing a hook or a caption: lean toward the shapes on top, test the others less.
 
@@ -6,31 +6,31 @@ Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before 
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| number in the hook | 80 | 234 | 2.2 | 10.2 | 26.0 | **38.5** |
-| plain claim hook | 133 | 248 | 2.4 | 12.5 | 20.7 | **35.6** |
+| number in the hook | 80 | 234 | 2.2 | 12.3 | 29.7 | **44.2** |
+| plain claim hook | 134 | 250 | 2.4 | 12.4 | 20.9 | **35.7** |
 
 ## Caption first line
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| 'Kevin Trudeau says' first | 109 | 255 | 3.0 | 11.1 | 25.5 | **39.5** |
-| keyword first | 46 | 254 | 1.9 | 13.7 | 19.4 | **35.0** |
-| question first | 4 | 286 | 1.1 | 4.7 | 25.3 | **31.1** |
+| 'Kevin Trudeau says' first | 109 | 264 | 2.9 | 11.1 | 25.5 | **39.5** |
+| keyword first | 47 | 255 | 1.9 | 14.6 | 22.4 | **39.0** |
+| question first | 4 | 313 | 1.0 | 4.6 | 25.7 | **31.3** |
 | story first | 54 | 189 | 2.1 | 7.7 | 20.8 | **30.6** |
 
 ## Keyword
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| WISH | 40 | 238 | 2.5 | 15.1 | 36.8 | **54.4** |
-| - | 11 | 198 | 4.0 | 11.6 | 19.9 | **35.4** |
-| MONEY | 95 | 232 | 2.5 | 12.3 | 19.4 | **34.2** |
-| BRAIN | 67 | 251 | 1.8 | 8.2 | 19.3 | **29.3** |
+| WISH | 40 | 239 | 2.5 | 17.2 | 40.9 | **60.6** |
+| - | 11 | 198 | 4.0 | 11.6 | 19.8 | **35.3** |
+| MONEY | 95 | 236 | 2.4 | 12.3 | 19.4 | **34.2** |
+| BRAIN | 68 | 252 | 1.8 | 8.2 | 19.4 | **29.5** |
 
 ## Length
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| 90 s or less | 142 | 234 | 2.5 | 12.4 | 21.6 | **36.5** |
-| over 90 s | 71 | 248 | 1.9 | 10.3 | 23.8 | **36.0** |
+| 90 s or less | 143 | 235 | 2.5 | 13.1 | 23.4 | **39.0** |
+| over 90 s | 71 | 252 | 1.9 | 10.3 | 23.7 | **35.9** |
 
