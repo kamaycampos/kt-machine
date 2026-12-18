@@ -24041,7 +24041,7 @@
    "done": true,
    "status": {
     "facebook": "posted",
-    "instagram": "waiting to go out on Instagram 7:10 PM - the duplicate check wrongly skipped it",
+    "instagram": "posted",
     "youtube": "posted",
     "tiktok": "posted"
    },
@@ -24055,17 +24055,15 @@
    "posting": false,
    "links": {
     "facebook": "https://facebook.com/reel/3831529363666858/",
-    "youtube": "https://youtube.com/shorts/RuvwmrCjtg4"
+    "youtube": "https://youtube.com/shorts/RuvwmrCjtg4",
+    "instagram": "https://www.instagram.com/reel/DhEdy5vxguo/"
    },
    "caption_at_post": "Want the full recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nIn 1969, washing dishes with no acting jobs, Bruce Lee wrote down his definite chief aim.\n\nKevin Trudeau reads it: the first highest paid Oriental superstar in the United States, world fame from 1970, and $10 million by the end of 1980.\n\nBut the line most people miss is two words: in return. He wrote what he would give: the most exciting performances and the best quality as an actor.\n\nKevin says he reached that $10 million.\n\nWhat would you write after 'in return'?\n\n#kevintrudeau #brucelee #thinkandgrowrich #goals #manifesting #napoleonhill",
-   "posted_at": "2026-12-17T14:48",
+   "posted_at": "2026-12-17T19:28",
    "tiktok_resend": true,
    "tt_copy": "2026-12-17T20:28",
-   "tiktok_buffer_at": "2026-12-17T20:28",
+   "tiktok_buffer_at": "2026-12-18T00:28",
    "tiktok_tries": 1,
-   "retry_only": [
-    "instagram"
-   ],
    "retry_at": "2026-12-17T19:10"
   },
   {
@@ -24242,7 +24240,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-19T20:54",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_GOGETTER/01_THE-BLUE-VASE-GO-GETTER_46s.mp4",
@@ -24253,7 +24255,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-20T08:37",
+   "cta_keyword": "WISH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_MONEYGOOD/01_SAY-MONEY-IS-GOOD-EVERY-DAY_84s.mp4",
@@ -24264,7 +24270,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-20T00:05",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
