@@ -24213,7 +24213,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24230,8 +24230,10 @@
    },
    "caption_at_post": "Kevin Trudeau says it has never been easier to become successful. You have more information in your hand than any generation before you.\n\nSo why not you? Because you are too busy on social media, too busy complaining, too busy watching stupid videos. You do not even believe in your own dream.\n\nSuccessful people invest their time wisely.\n\nWant to start? Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nHow many hours did your phone take today?\n\n#kevintrudeau #success #timemanagement #mindset #discipline #money",
    "posted_at": "2026-12-17T17:49",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-18T06:51",
+   "tiktok_buffer_at": "2026-12-18T06:51",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_LISTENMORE/02_THE-SECRET-TO-PEOPLE-LIKING-YOU_154s.mp4",
