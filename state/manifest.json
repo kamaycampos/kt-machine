@@ -24136,7 +24136,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24153,8 +24153,10 @@
    },
    "caption_at_post": "Kevin Trudeau says good people who practise the law of attraction still go bankrupt, still get divorced, still crash the car. So does it work or not?\n\nHis answer: you look at someone else's life and call it bad. How do you know it is bad?\n\nWe do not manifest the specific things. We manifest the ideal scene, and the universe picks the route to get us there. Sometimes the route looks like a disaster.\n\nWant the full method? Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nWhat looked like the worst thing in your life that turned out to be the best?\n\n#kevintrudeau #lawofattraction #manifesting #mindset #success #yourwishisyourcommand",
    "posted_at": "2026-12-17T20:49",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-18T02:50",
+   "tiktok_buffer_at": "2026-12-18T02:50",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_BLESSWORDS/01_CURSING-THEM-HURTS-YOU-100-TIMES-MORE_115s.mp4",
