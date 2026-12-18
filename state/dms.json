@@ -971,9 +971,9 @@
    "error": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
-   "at": "2026-12-18T04:22:33.067768+00:00",
+   "at": "2026-12-18T13:23:16.992689+00:00",
    "platform": "instagram",
-   "comment": "18107602586166490",
+   "comment": "18027708431717713",
    "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
   }
  ],
@@ -1196,6 +1196,7 @@
   "17985954189136151": 1,
   "18215937307370276": 1,
   "17993817579094152": 1,
-  "18107602586166490": 1
+  "18107602586166490": 1,
+  "18027708431717713": 1
  }
 }
