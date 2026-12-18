@@ -24119,15 +24119,30 @@
    "caption": "Want the full recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nKevin Trudeau says success works like a recipe: 40 ingredients, all important, some more than others.\n\nBake a cake and flour is most of it. The cinnamon matters too, but without the flour there is no cake.\n\nThe flour of success, he says, is knowing exactly what you want. Definite and specific.\n\nAnd most people don't have it.\n\nCan you say exactly what you want in one sentence?\n\n#kevintrudeau #success #goals #mindset #manifesting #yourwishisyourcommand",
    "hook": "The secret to success has 40 ingredients",
    "bytes": 13539651,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-18T14:12",
    "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1717069523146420/",
+    "instagram": "https://www.instagram.com/reel/DhGghMKIOWU/",
+    "youtube": "https://youtube.com/shorts/YNL3CjSsd1g"
+   },
+   "caption_at_post": "Want the full recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nKevin Trudeau says success works like a recipe: 40 ingredients, all important, some more than others.\n\nBake a cake and flour is most of it. The cinnamon matters too, but without the flour there is no cake.\n\nThe flour of success, he says, is knowing exactly what you want. Definite and specific.\n\nAnd most people don't have it.\n\nCan you say exactly what you want in one sentence?\n\n#kevintrudeau #success #goals #mindset #manifesting #yourwishisyourcommand",
+   "posted_at": "2026-12-18T14:31",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_CHIEFAIMR2/01_NEVER-TELL-ANYONE-YOUR-GOALS_42s.mp4",
