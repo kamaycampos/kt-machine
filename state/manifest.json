@@ -24150,15 +24150,30 @@
    "caption": "Want the full recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nKevin Trudeau says Bruce Lee wrote one word across the top of his written goal: secret.\n\nWhen you share what you are going for, people smile and say that's great. Then comes the question: what makes you think you can do that? Seeds of doubt.\n\nHis point: friends, family and co-workers often don't want you to get ahead of them.\n\nSo keep your chief aim to yourself.\n\nWho was the first person to doubt your dream?\n\n#kevintrudeau #brucelee #goals #manifesting #mindset #yourwishisyourcommand",
    "hook": "Never tell anyone your dream or your goal",
    "bytes": 9927003,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-18T17:29",
    "cta_keyword": "BRAIN",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1875742280342054/",
+    "instagram": "https://www.instagram.com/reel/DhG1BvSOSO7/",
+    "youtube": "https://youtube.com/shorts/u4DJLd5USaQ"
+   },
+   "caption_at_post": "Want the full recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nKevin Trudeau says Bruce Lee wrote one word across the top of his written goal: secret.\n\nWhen you share what you are going for, people smile and say that's great. Then comes the question: what makes you think you can do that? Seeds of doubt.\n\nHis point: friends, family and co-workers often don't want you to get ahead of them.\n\nSo keep your chief aim to yourself.\n\nWho was the first person to doubt your dream?\n\n#kevintrudeau #brucelee #goals #manifesting #mindset #yourwishisyourcommand",
+   "posted_at": "2026-12-18T17:30",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_AUTHORITY/01_BE-CAREFUL-HOW-YOU-ASK-THE-UNIVERSE_99s.mp4",
