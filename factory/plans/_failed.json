@@ -17843,6 +17843,24 @@
     "How to stop bad things",
     "from happening again"
    ]
+  },
+  "ep_vyc09118b5_p4/ATTITUDE-NOT-APTITUDE-BOOK": {
+   "plan": "ep_vyc09118b5_p4",
+   "source": "vyc09118b5.mp4",
+   "brand": "KT_GOGETTER",
+   "tries": 1,
+   "why": [
+    "drop KT_GOGETTER/ATTITUDE-NOT-APTITUDE-BOOK: runs into the channel outro at 1095s - dropped"
+   ],
+   "slug": "ATTITUDE-NOT-APTITUDE-BOOK",
+   "in": 1010.24,
+   "out": 1092.72,
+   "start_words": "Next is See You",
+   "end_words": "So check that out.",
+   "hook": [
+    "The secret to success fits",
+    "in one classic book"
+   ]
   }
  },
  "attempts": {
