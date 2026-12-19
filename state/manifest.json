@@ -24246,15 +24246,30 @@
    "caption": "Kevin Trudeau says when you curse somebody, even in your head, yes it affects them. But it hits you a hundred times harder.\n\nHe shows it on stage: a room sends one person negative thoughts without him knowing which is which, and his arm drops every time.\n\nThe flip side is the good news. I forgive you. I want the best for you. I love you regardless. Send that, and it lifts you a hundred times more than them.\n\nWant more on the power of your words? Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nWho do you need to bless today?\n\n#kevintrudeau #powerofwords #mindset #forgiveness #lawofattraction #success",
    "hook": "Never curse the person who hurt you",
    "bytes": 29388818,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-19T12:01",
    "cta_keyword": "BRAIN",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1724186992680088/",
+    "instagram": "https://www.instagram.com/reel/DhI1fiRIsbm/",
+    "youtube": "https://youtube.com/shorts/Lvjrmq6zoYY"
+   },
+   "caption_at_post": "Kevin Trudeau says when you curse somebody, even in your head, yes it affects them. But it hits you a hundred times harder.\n\nHe shows it on stage: a room sends one person negative thoughts without him knowing which is which, and his arm drops every time.\n\nThe flip side is the good news. I forgive you. I want the best for you. I love you regardless. Send that, and it lifts you a hundred times more than them.\n\nWant more on the power of your words? Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nWho do you need to bless today?\n\n#kevintrudeau #powerofwords #mindset #forgiveness #lawofattraction #success",
+   "posted_at": "2026-12-19T12:13",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_CANCELCHECK/01_YESTERDAY-IS-A-CANCELLED-CHECK_83s.mp4",
