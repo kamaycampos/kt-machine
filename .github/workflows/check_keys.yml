@@ -4,8 +4,11 @@
 name: check_keys
 on:
   workflow_dispatch:
+  schedule:   # WEEKLY (19 Dec 2026, no-Mac audit): a dead key opens an issue = an email to Kamay
+    - cron: "23 11 * * 1"
 permissions:
   contents: read
+  issues: write
 jobs:
   check:
     runs-on: ubuntu-24.04
@@ -22,6 +25,9 @@ jobs:
       TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
       TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
       TT_REFRESH_TOKEN: ${{ secrets.TT_REFRESH_TOKEN }}
+      GHP_URL: ${{ secrets.GHP_URL }}
+      GHP_KEY: ${{ secrets.GHP_KEY }}
+      GROQ_KEY: ${{ secrets.GROQ_KEY }}
     steps:
       - name: Which accounts do the keys reach?
         shell: python
@@ -78,5 +84,20 @@ jobs:
               if "error" in r:
                   r2 = get(f"{G}/me?fields=name,id&access_token={e['FB_ACCESS_TOKEN']}")
                   print("  key belongs to:", r2)
+          # THE FREE PLANNER'S KEYS (19 Dec 2026): clips are planned with them, so they are checked too.
+          UA = {"User-Agent": "kt-gh-planner/1.0 (+https://github.com)"}
+          for name, url, key in (("Gemini (planner)", (e.get("GHP_URL") or "").rsplit("/chat/", 1)[0] + "/models", e.get("GHP_KEY")),
+                                 ("Groq (planner backup)", "https://api.groq.com/openai/v1/models", e.get("GROQ_KEY"))):
+              if key:
+                  r = get(url, {"Authorization": "Bearer " + key, **UA})
+                  n = len(r.get("data") or [])
+                  print(name + ":", f"works ({n} models)" if n else "FAILED (key refused)"); ok &= bool(n)
           if not ok:
               raise SystemExit("A key does not work - see FAILED above")
+      - name: Alarm - a key is dead
+        if: failure() && github.event_name == 'schedule'
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          t="Keys: a platform or planner key stopped working"
+          gh issue list -R "$GITHUB_REPOSITORY" --state open --search "$t in:title" --json number -q '.[0].number' | grep -q . ||
+          gh issue create -R "$GITHUB_REPOSITORY" -t "$t" -b "The weekly check_keys run failed: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID - open it, the FAILED line names the key."
