@@ -73,7 +73,7 @@ def live_models(pv):
         print(f"  {pv['name']} model list failed:", e); return []
     print(f"  {pv['name']} models:", ", ".join(ids)[:600])
     bad = ("image", "tts", "audio", "live", "embed", "vision", "thinking", "exp", "native", "robotics", "computer", "aqa",
-           "nano", "whisper", "guard", "safeguard", "prompt", "compound", "orpheus", "playai")
+           "nano", "lyria", "whisper", "guard", "safeguard", "prompt", "compound", "orpheus", "playai")
     ids = [i for i in ids if not any(x in i.lower() for x in bad)]
     if pv["prefer"]:
         return [i for p in pv["prefer"] for i in ids if p in i][:4]
@@ -96,7 +96,9 @@ def out_of_models():
 def call(pv, model, messages):
     """One model: returns dict, {} (bad reply), or None (model out for today / broken)."""
     global calls
-    payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": int(os.environ.get("GHP_MAX_TOKENS", 8192)), "response_format": {"type": "json_object"}}
+    payload = {"model": model, "messages": messages, "temperature": 0.4, "max_tokens": int(os.environ.get("GHP_MAX_TOKENS", 16384 if pv["name"] == "gemini" else 8192)), "response_format": {"type": "json_object"}}
+    if pv["name"] == "gemini":   # thinking eats the reply's room (19 Dec 2026: a 3.7-flash answer was cut mid-JSON)
+        payload["reasoning_effort"] = "low"
     wait = 0; busy = 0
     for attempt in range(6):   # per-minute limits: wait what the server says, never drop the work
         time.sleep(max(wait, PACE - (time.time() - last[0])))
@@ -114,8 +116,18 @@ def call(pv, model, messages):
             txt = re.sub(r"^```(?:json)?|```$", "", txt).strip()
             try:
                 j = json.loads(txt)
-                return {"clips": j} if isinstance(j, list) else j if isinstance(j, dict) else {}
+                j = {"clips": j} if isinstance(j, list) else j if isinstance(j, dict) else {}
+                print(f"  {model}: {len(j.get('clips') or [])} clip(s) offered")
+                return j
             except ValueError:
+                # A CUT-OFF REPLY KEEPS ITS WHOLE CLIPS (19 Dec 2026): the model ran out of room mid-JSON;
+                # every clip object that closed before the cut is still good work.
+                for k in [m.start() for m in re.finditer(r"\}", txt)][::-1][:40]:
+                    try:
+                        j = json.loads(txt[:k + 1] + "]}")
+                        print(f"  {model}: reply cut off - kept {len(j.get('clips') or [])} whole clip(s)"); return j
+                    except ValueError:
+                        continue
                 print(f"  {model}: reply not JSON ({txt[:60]!r})"); return {}
         except urllib.error.HTTPError as e:
             msg = e.read().decode()[:3000]
@@ -128,6 +140,8 @@ def call(pv, model, messages):
                 wait = min(sec + 2, 120); print(f"  {model}: 429 per-minute - waiting {wait:.0f}s"); continue
             q = re.findall(r'"quota(?:Id|Value)"\s*:\s*"([^"]+)"', msg)
             print(f"  {model}: HTTP {e.code} {' '.join(q[:2]) or msg[:200]}")
+            if e.code == 400 and "reasoning_effort" in payload and re.search(r"reasoning|thinking", msg, re.I):
+                payload.pop("reasoning_effort"); wait = 0; continue
             if e.code == 400 and "response_format" in payload and re.search(r"json|response_format|mime", msg, re.I):
                 payload.pop("response_format"); wait = 0; continue
             if e.code == 413 or (e.code == 400 and re.search(r"too large|context|tokens", msg, re.I)):
@@ -324,7 +338,7 @@ def fit_caption(cap, top=600):
         if not mid:
             break
         k = max(mid, key=lambda k: len(ps[k]))
-        sen = re.split(r"(?<=[.!?][\"']?)\s+(?=[A-Z\"])", ps[k])
+        sen = re.split(r"(?:(?<=[.!?])|(?<=[.!?][\"']))\s+(?=[A-Z\"])", ps[k])
         if len(sen) > 1:
             ps[k] = " ".join(sen[:-1])
         elif len(mid) > 1:
