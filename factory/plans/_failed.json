@@ -17879,6 +17879,42 @@
     "How to raise your awareness",
     "of your money blocks"
    ]
+  },
+  "ep_v5a1yc5_p2/INFLATION-IS-YOUR-HIDDEN-PAY-CUT": {
+   "plan": "ep_v5a1yc5_p2",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_INFLATION",
+   "tries": 1,
+   "why": [
+    "FAIL 01_INFLATION-IS-YOUR-HIDDEN-PAY-CUT_49s.mp4: [FAIL] 01_INFLATION-IS-YOUR-HIDDEN-PAY-CUT_49s.mp4            20 captions vs the sound  median +0.00s  worst-10% 0.53s  | words captioned 100%"
+   ],
+   "slug": "INFLATION-IS-YOUR-HIDDEN-PAY-CUT",
+   "in": 752.2,
+   "out": 804.48,
+   "start_words": "We are being scammed when",
+   "end_words": "standard of living has gone down.",
+   "hook": [
+    "Be careful, inflation data",
+    "is hiding your pay cut"
+   ]
+  },
+  "ep_v6w8h8e_p4/TRAIN-YOUR-MIND-LIKE-BUFFETT-SAID": {
+   "plan": "ep_v6w8h8e_p4",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_TRAINED",
+   "tries": 1,
+   "why": [
+    "FAIL 01_TRAIN-YOUR-MIND-LIKE-BUFFETT-SAID_60s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "TRAIN-YOUR-MIND-LIKE-BUFFETT-SAID",
+   "in": 1020.88,
+   "out": 1086.16,
+   "start_words": "If you want to become successful",
+   "end_words": "So focus on training.",
+   "hook": [
+    "This is why you should",
+    "train your mind first"
+   ]
   }
  },
  "attempts": {
@@ -18028,7 +18064,7 @@
   "ep_v5hsmvp_p8": 2,
   "ep_vy11645459_p4": 2,
   "ep_v7j9ofw_p7": 2,
-  "ep_v5a1yc5_p2": 1,
-  "ep_v6w8h8e_p4": 1
+  "ep_v5a1yc5_p2": 2,
+  "ep_v6w8h8e_p4": 2
  }
 }
