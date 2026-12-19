@@ -1,4 +1,4 @@
-# Copy Lab - what the words did (18 Dec 2026, last 45 days, 216 KT clips with Instagram numbers)
+# Copy Lab - what the words did (19 Dec 2026, last 45 days, 215 KT clips with Instagram numbers)
 
 Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before writing a hook or a caption: lean toward the shapes on top, test the others less.
 
@@ -6,31 +6,31 @@ Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before 
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| number in the hook | 81 | 235 | 2.3 | 12.5 | 31.0 | **45.9** |
-| plain claim hook | 135 | 252 | 2.5 | 12.5 | 21.2 | **36.1** |
+| number in the hook | 81 | 235 | 2.3 | 12.8 | 31.8 | **46.9** |
+| plain claim hook | 134 | 254 | 2.5 | 12.5 | 21.5 | **36.5** |
 
 ## Caption first line
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| keyword first | 49 | 265 | 2.1 | 14.7 | 24.0 | **40.8** |
-| 'Kevin Trudeau says' first | 109 | 266 | 3.0 | 11.0 | 25.4 | **39.4** |
-| question first | 4 | 332 | 1.0 | 5.5 | 25.7 | **32.2** |
-| story first | 54 | 189 | 2.1 | 7.7 | 20.8 | **30.6** |
+| keyword first | 50 | 295 | 2.2 | 14.6 | 25.1 | **41.9** |
+| 'Kevin Trudeau says' first | 110 | 266 | 3.0 | 11.1 | 25.4 | **39.4** |
+| question first | 4 | 342 | 1.0 | 6.0 | 25.4 | **32.4** |
+| story first | 51 | 189 | 2.0 | 7.8 | 20.5 | **30.3** |
 
 ## Keyword
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| WISH | 42 | 241 | 2.7 | 16.9 | 41.1 | **60.7** |
-| - | 11 | 198 | 4.0 | 11.6 | 19.8 | **35.3** |
-| MONEY | 95 | 236 | 2.5 | 12.3 | 19.3 | **34.1** |
-| BRAIN | 68 | 252 | 1.8 | 8.3 | 19.4 | **29.6** |
+| WISH | 42 | 241 | 2.8 | 16.7 | 41.8 | **61.3** |
+| - | 11 | 198 | 4.0 | 11.5 | 19.8 | **35.3** |
+| MONEY | 93 | 241 | 2.5 | 12.3 | 19.2 | **33.9** |
+| BRAIN | 69 | 253 | 1.8 | 8.4 | 19.4 | **29.7** |
 
 ## Length
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| 90 s or less | 144 | 238 | 2.6 | 13.2 | 24.1 | **39.9** |
-| over 90 s | 72 | 252 | 2.0 | 10.4 | 24.5 | **36.9** |
+| 90 s or less | 146 | 238 | 2.5 | 13.3 | 24.6 | **40.4** |
+| over 90 s | 69 | 254 | 2.2 | 10.4 | 25.3 | **37.9** |
 
