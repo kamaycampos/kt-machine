@@ -24105,15 +24105,30 @@
    "caption": "Want the real recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nSit back, think about it, and the universe hands it to you. Kevin Trudeau says that is not how it works at all.\n\nHe points to Bruce Lee: shunned by Hollywood, no acting jobs. Bruce Lee read Think and Grow Rich, and unlike most readers, he applied it.\n\nThe first thing he did, straight out of the book: a specific chief aim. Your number one goal. Specific, and written down.\n\nWhich book have you read but never applied?\n\n#kevintrudeau #brucelee #thinkandgrowrich #manifesting #goals #napoleonhill",
    "hook": "Stop thinking you can attract whatever you want",
    "bytes": 28849286,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-19T00:04",
    "cta_keyword": "WISH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2157250331821763/",
+    "instagram": "https://www.instagram.com/reel/DhHjFBhPAAM/",
+    "youtube": "https://youtube.com/shorts/buyteSGgyv8"
+   },
+   "caption_at_post": "Want the real recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nSit back, think about it, and the universe hands it to you. Kevin Trudeau says that is not how it works at all.\n\nHe points to Bruce Lee: shunned by Hollywood, no acting jobs. Bruce Lee read Think and Grow Rich, and unlike most readers, he applied it.\n\nThe first thing he did, straight out of the book: a specific chief aim. Your number one goal. Specific, and written down.\n\nWhich book have you read but never applied?\n\n#kevintrudeau #brucelee #thinkandgrowrich #manifesting #goals #napoleonhill",
+   "posted_at": "2026-12-19T00:13",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_BRUCELEE/02_THE-SECRET-INGREDIENT-OF-SUCCESS_56s.mp4",
