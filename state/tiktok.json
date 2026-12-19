@@ -1,16 +1,26 @@
 {
- "at": "2026-12-19T05:42",
+ "at": "2026-12-19T10:11",
  "account": "what_do_you_wan7t",
  "profile": {
+  "likes_count": 14617,
+  "video_count": 220,
   "follower_count": 652,
-  "following_count": 2,
-  "likes_count": 14609,
-  "video_count": 219
+  "following_count": 2
  },
  "videos": {
+  "KT_BRUCELEE/01_STOP-WAITING-FOR-THE-UNIVERSE_126s.mp4": {
+   "id": "7720909204252413197",
+   "view_count": 48,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7720909204252413197?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 125,
+   "posted": "2026-12-19T07:11"
+  },
   "KT_CANCELCHECK/01_YESTERDAY-IS-A-CANCELLED-CHECK_83s.mp4": {
    "id": "7720847390332177677",
-   "view_count": 59,
+   "view_count": 60,
    "like_count": 2,
    "comment_count": 0,
    "share_count": 0,
@@ -80,8 +90,8 @@
   },
   "KT_WEALTH2/01_GOLDEN-DOOR-30-PEOPLE-RETREAT_83s.mp4": {
    "id": "7719779476619529486",
-   "view_count": 300,
-   "like_count": 29,
+   "view_count": 303,
+   "like_count": 30,
    "comment_count": 4,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7719779476619529486?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -180,7 +190,7 @@
   },
   "KT_WALLETLOAD/01_30-CENTS-TO-THOUSANDS-OF-DOLLARS_54s.mp4": {
    "id": "7718845109302791454",
-   "view_count": 878,
+   "view_count": 885,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 0,
@@ -530,8 +540,8 @@
   },
   "KT_CRUNCHR2/01_WHY-ASKING-WHY-MAKES-YOU-SMARTER_50s.mp4": {
    "id": "7715881740232969485",
-   "view_count": 213,
-   "like_count": 7,
+   "view_count": 214,
+   "like_count": 8,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7715881740232969485?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1010,7 +1020,7 @@
   },
   "KT_EPISODE/06_THE-BOWLING-ALLEY-SECRET_138s.mp4": {
    "id": "7710076296591707423",
-   "view_count": 378,
+   "view_count": 379,
    "like_count": 21,
    "comment_count": 0,
    "share_count": 1,
@@ -1050,8 +1060,8 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4647,
-   "like_count": 403,
+   "view_count": 4651,
+   "like_count": 404,
    "comment_count": 9,
    "share_count": 32,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7709620031541316894?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1180,7 +1190,7 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 7127,
+   "view_count": 7130,
    "like_count": 539,
    "comment_count": 18,
    "share_count": 84,
@@ -1190,8 +1200,8 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14437,
-   "like_count": 1599,
+   "view_count": 14441,
+   "like_count": 1600,
    "comment_count": 27,
    "share_count": 78,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708198574059736351?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1200,10 +1210,10 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 65537,
-   "like_count": 2832,
+   "view_count": 65544,
+   "like_count": 2833,
    "comment_count": 84,
-   "share_count": 279,
+   "share_count": 280,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 61,
    "posted": "2026-11-14T22:08"
@@ -1707,16 +1717,6 @@
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7702259513398660383?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 49,
    "posted": "2026-10-30T01:00"
-  },
-  "unmatched/7701873632363957535": {
-   "id": "7701873632363957535",
-   "view_count": 64,
-   "like_count": 1,
-   "comment_count": 0,
-   "share_count": 1,
-   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7701873632363957535?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 151,
-   "posted": "2026-10-29T00:03"
   }
  }
 }
