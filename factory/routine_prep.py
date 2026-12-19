@@ -302,6 +302,15 @@ if not AR:
             # Off-lane titles no longer take a reading slot; the second pass gets them.
             from kt_lane import KT_LANE as _kt     # one rule, shared with yt_drop.py (12 Dec 2026)
             _spare = [v for v in _spare if _kt.search(idx[v].get("title", ""))]
+        # THE SAME SHOW UPLOADED TWICE (19 Dec 2026): a second upload of an episode already planned (same title,
+        # new id) is not new footage - its moments are already clips.
+        _norm = lambda x: re.sub(r"[^a-z0-9]+", " ", (x or "").lower()).strip()
+        _done_titles = {_norm(idx[q.get("source", "")[:-4]].get("title")) for q in _allplans.values()
+                        if q.get("source", "")[:-4] in idx}
+        _twice = [v for v in _spare if _norm(idx[v].get("title")) in _done_titles]
+        _spare = [v for v in _spare if v not in _twice]
+        if _twice:
+            print(f"(skipped {len(_twice)} re-upload(s) of episodes already planned: {', '.join(_twice[:5])})")
         if _spare:    # WB was handed 62 money episodes here, ignored them, and never reached its second pass)
             print(f"MONTH LIST USED UP - also ready (stocked, transcribed, never planned): {len(_spare)}")
         ready += _spare[:MAX - len(ready)]
@@ -353,6 +362,38 @@ if AR:
     except (OSError, ValueError, KeyError) as _e:
         print(f"second pass skipped: {_e}")
 MAX = max(MAX, 6) if (not AR and not LANE and len(queue) < 12) else MAX   # 22 Nov: a low queue reads six
+# TIKTOK TAKEDOWN REPLACEMENTS FOR KT (19 Dec 2026). The takedowns were printed (26 of them) but their
+# episodes were never read, so no replacement was cut. Each run now reads up to TT_REPL of those episodes
+# (HD, transcribed, nothing of it waiting to post), money stretches only, with the minutes already used marked.
+if not AR and not LANE:
+    try:
+        TT_REPL = int(os.environ.get("TT_REPL", "3"))
+        _bsrc = {q.get("brand"): q.get("source", "")[:-4] for k, q in _allplans.items() if k.startswith(MINE)}
+        _gone_src = []
+        for g in reversed(globals().get("_gone") or []):
+            v = _bsrc.get(g["file"].split("/")[0])
+            if v and v not in _gone_src:
+                _gone_src.append(v)
+        _qsrc = {_bsrc.get(c["file"].split("/")[0]) for c in queue}
+        _unbuilt = {q.get("source", "")[:-4] for k, q in _allplans.items() if k.startswith(MINE) and k not in _builtplans} \
+            if "_builtplans" in globals() else set()
+        _gone_src = [v for v in _gone_src if v in idx and idx[v].get("transcript") and idx[v].get("height", 0) >= 720
+                     and v not in _qsrc and v not in _unbuilt and v not in again and v not in ready]
+        for _i, v in enumerate(_gone_src[:TT_REPL]):
+            second[v] = sorted((float(c["in"]), float(c["out"]), c["slug"]) for k, q in _allplans.items()
+                               if k.startswith(MINE) and q.get("source", "")[:-4] == v for c in q.get("clips", []))
+            _p = 2
+            while f"{MINE}{v}_p{_p}" in _allplans:
+                _p += 1
+            print(f"TIKTOK REPLACEMENT - PLAN THIS: {v} '{idx[v]['title'][:50]}': TikTok took a clip of this episode "
+                  f"down. Write factory/plans/{MINE}{v}_p{_p}.json with 2-4 NEW arcs, a different angle, no minutes "
+                  f"already used (USED stretches are marked).")
+            ready.insert(_i, v)
+        MAX += len(_gone_src[:TT_REPL])
+        if len(_gone_src) > TT_REPL:
+            print(f"  ({len(_gone_src) - TT_REPL} more takedown episode(s) wait for the next run)")
+    except Exception as ex:
+        print(f"(takedown replacements skipped: {ex})")
 # DOUBLE DOWN ON WINNERS (Kamay, 13 Dec 2026: "we MUST DUPLICATE SUCCESSFUL ACTIONS so we create more
 # momentum ... this should be automatic"). KT's median clip over 21 days: ~480 views. THEY-GET-IN-BEFORE-
 # YOU-EVER-HEAR: 21,328 views and 411 shares, and its episode made two more top-10 clips. Every run now
