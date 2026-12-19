@@ -321,8 +321,9 @@ def fix_hook(h):
     now = hook_errs(h)
     if not now and not " ".join(h).endswith("."):
         return h
-    best = min(([" ".join(w[:k]), " ".join(w[k:])] for k in range(1, len(w))),
-               key=lambda c: (len(hook_errs(c)), abs(len(c[0]) - len(c[1]))))
+    cands = [[" ".join(w)]] + [[" ".join(w[:k]), " ".join(w[k:])] for k in range(1, len(w))]   # one line if it fits
+    best = min(cands,
+               key=lambda c: (len(hook_errs(c)), len(c) == 1, abs(len(c[0]) - len(c[-1]))))
     return best if len(hook_errs(best)) < len(now) or " ".join(h).endswith(".") else h
 
 
@@ -383,6 +384,11 @@ def repair(c, words, used):
         if k is not None and clear(c["in"], words[k][2], used):
             fx.append(f"length {c['out'] - c['in']:.0f}->{words[k][2] - c['in']:.0f}s")
             c["out"], c["end_words"] = round(words[k][2], 2), raw(words, max(i, k - 3), 4)
+    j = max([k for k in range(len(words)) if words[k][2] <= c["out"] + 0.01] or [0])
+    if not ends(words, j):   # never stop mid-sentence: run on to the sentence end (up to 20 s more)
+        k = next((k for k in range(j, len(words)) if ends(words, k)), None)
+        if k is not None and words[k][2] - c["out"] <= 20 and words[k][2] - c["in"] <= HI and clear(c["in"], words[k][2], used):
+            c["out"], c["end_words"] = round(words[k][2], 2), raw(words, max(i, k - 3), 4); fx.append("end finishes the sentence")
     if "#kevintrudeau" not in c.get("caption", "") and c.get("caption"):
         c["caption"] = c["caption"].rstrip() + " #kevintrudeau"
 
