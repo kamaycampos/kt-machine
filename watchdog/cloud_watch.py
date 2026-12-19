@@ -114,9 +114,16 @@ for brand, repo in REPOS.items():
             amber.append((f"dm-{brand}", f"{brand} DM bot: {len(errs)} errors in 6 h ({errs[-1].get('platform')})"))
         hid = sum(int(v.get("hidden") or 0) for v in (d.get("withheld") or {}).values()
                   if v and (t(v.get("noticed")) or dt.datetime.min) >= now - dt.timedelta(days=3))
-        if hid:
-            amber.append((f"withheld-{brand}", f"{brand} Instagram hid {hid} comment(s) from the bot in 3 days - "
-                          "Meta's own keyword rule should answer them; spot-check in the Instagram app"))
+        # A GAP, NOT UNANSWERED COMMENTS (19 Dec 2026, Kamay): Instagram's comment total minus what the API lists,
+        # our own replies included. Meta's Muse AI answers hidden comments (Kamay, 13 Dec; MASTER.md on his Mac,
+        # which the cloud cannot read) - so while MUSE_ANSWERS is True this is green, not amber.
+        MUSE_ANSWERS = True
+        if hid and MUSE_ANSWERS:
+            green.append(f"{brand} Instagram: comment-count gap of {hid} in 3 days (not unanswered comments; "
+                         "Meta's Muse answers hidden ones)")
+        elif hid:
+            amber.append((f"withheld-{brand}", f"{brand} Instagram: comment-count gap of {hid} in 3 days (Instagram "
+                          "counts more than it shows the bot; not unanswered comments) - spot-check in the app"))
     except Exception:
         pass
     # 4. CLOUD JOBS failed in 12 h
