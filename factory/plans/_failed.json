@@ -17861,6 +17861,24 @@
     "The secret to success fits",
     "in one classic book"
    ]
+  },
+  "ep_v7aqp6u_p2/BEAT-THE-FORCE-AGAINST-YOUR-MONEY": {
+   "plan": "ep_v7aqp6u_p2",
+   "source": "v7aqp6u.mp4",
+   "brand": "KT_UNSAFE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_BEAT-THE-FORCE-AGAINST-YOUR-MONEY_59s.mp4: ends off the planned words: plan ends 'The power of your will.', clip ends 'do like it it called willpower'"
+   ],
+   "slug": "BEAT-THE-FORCE-AGAINST-YOUR-MONEY",
+   "in": 1190.0,
+   "out": 1248.0,
+   "start_words": "The average person has to,",
+   "end_words": "The power of your will.",
+   "hook": [
+    "How to raise your awareness",
+    "of your money blocks"
+   ]
   }
  },
  "attempts": {
@@ -18009,6 +18027,8 @@
   "ep_v5hsmvp_p7": 2,
   "ep_v5hsmvp_p8": 2,
   "ep_vy11645459_p4": 2,
-  "ep_v7j9ofw_p7": 2
+  "ep_v7j9ofw_p7": 2,
+  "ep_v5a1yc5_p2": 1,
+  "ep_v6w8h8e_p4": 1
  }
 }
