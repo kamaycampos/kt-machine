@@ -4,6 +4,11 @@
 name: gh_planner
 on:
   workflow_dispatch:
+    inputs:
+      dry:
+        description: "1 = plan + check only, commit nothing (test)"
+        required: false
+        default: ""
   # schedule:   # off 17 Dec 2026: Claude picks (runner thread) now land and build; run by hand if ever needed
   #   - cron: "0 0,6,12,18 * * *"      # WB runs 3 h later: one shared Gemini key
 permissions:
@@ -31,6 +36,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
           GHP_FORCE: ${{ vars.GHP_FORCE }}
+          GHP_DRY: ${{ inputs.dry }}
         run: |
           git config user.name "gh-planner"; git config user.email "actions@github.com"
           python factory/gh_planner.py

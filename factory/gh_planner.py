@@ -42,6 +42,22 @@ DRY = bool(os.environ.get("GHP_DRY"))
 calls = 0; dead = set(); last = [0.0]; USED = []
 PACE = float(os.environ.get("GHP_PACE", 8))
 RULES = open(os.path.join(HERE, "gh_planner_rules.md")).read()
+# THE CHECK'S OWN HOOK RULES, HERE (19 Dec 2026): small failures are repaired in code, not thrown away.
+sys.path[:0] = [HERE, os.path.join(HERE, "pipeline")]
+try:
+    import hook_spoken as HS
+except Exception:
+    HS = None
+try:
+    import kt_hooks
+    kt_hooks.problems(["How rich people", "actually buy houses"], "KT_TEST")
+    HOOKLINT = kt_hooks.problems
+except Exception:
+    HOOKLINT = None
+try:
+    import hook_sense
+except Exception:
+    hook_sense = None
 
 
 def sh(*a, **k):
@@ -63,10 +79,14 @@ def live_models(pv):
         return [i for p in pv["prefer"] for i in ids if p in i][:4]
     short = [i.split("/")[-1] for i in ids]
     ver = lambda i: [float(x) for x in re.findall(r"(\d+(?:\.\d+)?)", i)[:1]] or [0]
-    flash = sorted([i for i in short if "flash" in i and "lite" not in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
-    lite = sorted([i for i in short if "flash" in i and "lite" in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:3]
+    # STRONGEST FREE MODEL FIRST (19 Dec 2026): on 16 Dec flash-latest was spent by call 1 and flash-lite wrote most
+    # clips (all failed). Each Gemini model has its OWN 20 free calls a day, so pro (if the free tier serves it),
+    # then every full flash, then lite and gemma: more calls a day AND the better writer first.
+    pro = sorted([i for i in short if "pro" in i and "customtools" not in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:2]
+    flash = sorted([i for i in short if "flash" in i and "lite" not in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:5]
+    lite = sorted([i for i in short if "flash" in i and "lite" in i], key=lambda i: (ver(i), "preview" not in i), reverse=True)[:2]
     gemma = sorted([i for i in short if "gemma" in i], key=lambda i: (ver(i), "31b" in i or "27b" in i), reverse=True)[:2]
-    return flash + lite + gemma
+    return pro + flash + lite + gemma
 
 
 def out_of_models():
@@ -222,10 +242,135 @@ def place(clip, words):
     e = [h for h in find(words, clip.get("end_words", ""), after=t0) if 20 <= words[h[0] + h[1] - 1][2] - t0 <= 180]
     hit = e[0] if e else fuzzy(words, clip.get("end_words", ""), t0 + 15, t0 + 180)
     if not hit or not 20 <= words[hit[0] + hit[1] - 1][2] - t0 <= 180:
-        return f"end_words '{clip.get('end_words')}' not found 20-180 s after the start - copy the last 3-5 words of the payoff exactly"
+        # END WORDS MISSED (19 Dec 2026): the end goes to the sentence end nearest the model's approx_end
+        # (else ~60 s in) instead of throwing the clip away; check_plan still judges it.
+        k = end_near(words, i, float(clip.get("approx_end") or 0) or t0 + 60)
+        if k is None:
+            return f"end_words '{clip.get('end_words')}' not found 20-180 s after the start - copy the last 3-5 words of the payoff exactly"
+        clip["end_words"] = raw(words, max(i, k - 3), 4); clip["in"], clip["out"] = round(t0, 2), round(words[k][2], 2)
+        clip.setdefault("_fixed", []).append("end snapped to a sentence end")
+        return None
     j, n = hit; clip["end_words"] = raw(words, j, max(n, 3))
     clip["in"], clip["out"] = round(t0, 2), round(words[j + n - 1][2], 2)
     return None
+
+
+# ---- REPAIR, NOT REJECT (19 Dec 2026, Kamay: the free planner must pass real clips at $0) ----
+# On 16 Dec the free models' clips died on small things: 22-38 s long, captions of 780-870 chars, a hook line
+# ending on "to", end words not found, a start a sentence before the hook line. Each is fixed here with his own
+# words and cue times; what code cannot fix honestly (a weak hook, no stakes) still goes back to the model.
+LO, HI = 45, 150
+WEAK_END = {"the", "a", "an", "your", "my", "his", "her", "our", "their", "its", "this", "that", "these", "those", "of",
+            "to", "in", "on", "at", "for", "with", "from", "by", "into", "and", "or", "but", "so", "as", "than", "every",
+            "each", "no", "any", "some"}
+WIND_UP = re.compile(r"(well|so|and|but|now|because|okay|ok|um|uh|look|listen|anyway|alright|all right)\b"
+                     r"|let me (tell|explain|show)|here'?s the thing|the reason (is|why)|that'?s why"
+                     r"|there'?s (two|three|four|five|six|seven|\d+) (reasons|things|ways|steps|keys)"
+                     r"|there are (two|three|four|five|six|seven|\d+) (reasons|things|ways|steps|keys)"
+                     r"|(first|number one|step one)\b", re.I)
+
+
+def ends(words, k):
+    return bool(re.search(r"[.!?][\"')]*$", words[k][3]))
+
+
+def starts(words, k):
+    return k == 0 or ends(words, k - 1)
+
+
+def end_near(words, i, want):
+    """Index of the sentence end nearest `want` s, 45-150 s after word i; None if there is none."""
+    t0 = words[i][1]
+    ks = [k for k in range(i, len(words)) if words[k][2] - t0 <= HI and words[k][2] - t0 >= LO and ends(words, k)]
+    return min(ks, key=lambda k: abs(words[k][2] - want)) if ks else None
+
+
+def hook_errs(lines):
+    e = []
+    try:
+        e += HOOKLINT(lines, "KT_GHPLAN") if HOOKLINT else []
+        e += hook_sense.problems(lines) if hook_sense else []
+    except Exception:
+        pass
+    w0 = str(lines[0]).split() if lines else []
+    if w0 and not w0[-1].endswith((".", "!", "?", ":", ",")) and re.sub(r"[^a-z']", "", w0[-1].lower()) in WEAK_END:
+        e.append("line 1 ends weak")
+    return e
+
+
+def fix_hook(h):
+    """Same words, better line break: line 1 never ends on 'to'/'a', no 1-2 word line, no full stop."""
+    h = [str(x).strip() for x in (h or []) if str(x).strip()]
+    w = " ".join(h).rstrip(".").split()
+    if len(w) < 3:
+        return h
+    now = hook_errs(h)
+    if not now and not " ".join(h).endswith("."):
+        return h
+    best = min(([" ".join(w[:k]), " ".join(w[k:])] for k in range(1, len(w))),
+               key=lambda c: (len(hook_errs(c)), abs(len(c[0]) - len(c[1]))))
+    return best if len(hook_errs(best)) < len(now) or " ".join(h).endswith(".") else h
+
+
+def fit_caption(cap, top=600):
+    """Over 600 chars: drop whole sentences from the story paragraphs; keep the CTA line, the question, the tags."""
+    cap = str(cap or "").strip()
+    if len(cap) <= top:
+        return cap
+    ps = [p.strip() for p in re.split(r"\n\s*\n", cap) if p.strip()]
+    keep = lambda k: (k == 0 and ps[0].lower().startswith("comment")) or "#" in ps[k] or ps[k].rstrip().endswith("?")
+    while len("\n\n".join(ps)) > top:
+        mid = [k for k in range(len(ps)) if not keep(k)]
+        if not mid:
+            break
+        k = max(mid, key=lambda k: len(ps[k]))
+        sen = re.split(r"(?<=[.!?][\"']?)\s+(?=[A-Z\"])", ps[k])
+        if len(sen) > 1:
+            ps[k] = " ".join(sen[:-1])
+        elif len(mid) > 1:
+            ps.pop(k)
+        else:
+            break
+    out = "\n\n".join(ps)
+    return out if len(out) >= 320 else cap
+
+
+def at(words, t):
+    return next((k for k in range(len(words)) if words[k][1] >= t - 0.01), len(words) - 1)
+
+
+def clear(t0, t1, used):
+    return all(min(t1, b) - max(t0, a) <= 10 for a, b in used)
+
+
+def repair(c, words, used):
+    """Fix what code can fix honestly; log it. c has in/out from place()."""
+    fx = c.setdefault("_fixed", [])
+    h = fix_hook(c.get("hook"))
+    if h != c.get("hook"):
+        c["hook"] = h; fx.append("hook line break")
+    cap = fit_caption(c.get("caption"))
+    if cap != c.get("caption"):
+        fx.append(f"caption {len(c.get('caption') or '')}->{len(cap)}"); c["caption"] = cap
+    i = at(words, c["in"])
+    good = lambda k: (not WIND_UP.match(raw(words, k, 5)) and
+                      (HS is None or not KT or HS.spoken(c.get("hook"), raw(words, k, 12))))
+    if not good(i):   # the hook line is said a little later (or earlier): start the clip on it
+        ks = [k for k in range(len(words)) if starts(words, k) and c["in"] - 30 <= words[k][1] <= c["out"] - 30
+              and good(k) and clear(words[k][1], words[k][1] + LO, used)]
+        if ks:
+            keys = HS.subject_keys(c.get("hook")) if HS else set()
+            first = lambda k: next((n for n in range(1, 13) if keys & {HS._key(w) for w in HS._toks(raw(words, k, n))}), 13) if keys else 0
+            i = min(ks, key=lambda k: (first(k) > 6, abs(words[k][1] - c["in"])))   # he says it in his first ~6 words
+            c["in"], c["start_words"] = round(words[i][1], 2), raw(words, i, 5)
+            fx.append(f"start moved to '{c['start_words']}'")
+    if not LO <= c["out"] - c["in"] <= HI or c["out"] <= c["in"]:
+        k = end_near(words, i, min(max(c["out"], c["in"] + LO + 5), c["in"] + HI))
+        if k is not None and clear(c["in"], words[k][2], used):
+            fx.append(f"length {c['out'] - c['in']:.0f}->{words[k][2] - c['in']:.0f}s")
+            c["out"], c["end_words"] = round(words[k][2], 2), raw(words, max(i, k - 3), 4)
+    if "#kevintrudeau" not in c.get("caption", "") and c.get("caption"):
+        c["caption"] = c["caption"].rstrip() + " #kevintrudeau"
 
 
 def trim(clip, words, msgs):
@@ -350,6 +495,8 @@ def plan_episode(v, title):
             c["_why"] = off_lane(c) or place(c, words)
             if c["_why"] and c["_why"].startswith("off the KT lane"):
                 print(f"  {c['slug']}: {c['_why'][:60]} - dropped"); continue
+            if not c["_why"]:
+                repair(c, words, used)
             clips.append(c)
     if not clips:
         return 0
@@ -389,6 +536,8 @@ def plan_episode(v, title):
             if fixed:
                 f = dict(fixed[0]); f["slug"] = c["slug"]; f.setdefault("approx_start", t0)
                 f["_why"] = off_lane(f) or place(f, words)
+                if not f["_why"]:
+                    repair(f, words, used)
                 clips.append(f)
     plan["clips"] = [clean(c) for c in clips if not c.get("_why")]
     if plan["clips"]:
@@ -401,6 +550,11 @@ def plan_episode(v, title):
         os.path.exists(path) and os.remove(path)
         print(f"  {v}: 0 clips passed")
         return 0
+    for c in clips:
+        if c.get("_fixed") and c["slug"] in {x["slug"] for x in plan["clips"]}:
+            print(f"  repaired {c['slug']}: {'; '.join(c['_fixed'])}")
+    if DRY:
+        print(json.dumps(plan, indent=1, ensure_ascii=False))
     print(f"  {v}: {len(plan['clips'])} clips -> factory/plans/{name}.json: " + ", ".join(c["slug"] for c in plan["clips"]))
     return len(plan["clips"])
 
@@ -545,9 +699,12 @@ def fallback_episode(v, title, need):
 
 
 def main():
+    for pv in PROVIDERS:   # the live list leads; GHP_MODELS is only the fallback when the list call fails (19 Dec 2026)
+        if pv["name"] == "gemini":
+            pv["models"] = [m for m in live_models(pv) if m not in pv["models"]] + pv["models"]; pv["listed"] = True
     gate = sh(sys.executable, os.path.join(HERE, "queue_gate.py"), cwd=ROOT).stdout.strip()
     print("gate:", gate[:200])
-    if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE"):
+    if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE") and not DRY:   # a dry test always plans
         return
     start = time.time() - 5
     prep = sh(sys.executable, os.path.join(HERE, "routine_prep.py"), "--max", "5", cwd=ROOT).stdout

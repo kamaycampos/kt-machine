@@ -12,7 +12,7 @@ EDGES (the #1 thing viewers notice):
 - 45-90 s (never under 30 or over 150). One idea = one clip.
 - start_words: the first 4-6 words of the clip copied EXACTLY, word for word, from the transcript. Start on the sentence where Kevin SAYS the claim, number or question. Never start on And / But / So / Now / Because / Well / "Let me tell you" / "There's three reasons" / "First", nor on a line that points back ("this", "that").
 - end_words: the last 4-6 words of the payoff sentence, copied EXACTLY. End where the lesson lands; never on a setup, mid-list, or running into an ad or testimonial.
-- approx_start: the second number of the transcript line where start_words are.
+- approx_start: the second number of the transcript line where start_words are. approx_end: the second number of the line where end_words are.
 
 HOOK = two short lines, 5-9 words in all, each line at most 20 characters. It MUST start with one of these openers:
 "The secret to ...", "This is why you should ...", "All wealthy people ...", "Never ...", "Stop ...", "Be careful ...", "The only 3 ...", "Do these 3 things if you want ...", "How to ...", "The rich ...", "Rich people ...", "Do you know why ...".
@@ -32,7 +32,7 @@ SLUG: UPPER-DASHED-NAME, 3-7 words, about the clip.
 
 OUTPUT exactly:
 {"brand_word": "<one plain word for this episode>",
- "clips": [{"slug": "...", "approx_start": 0, "start_words": "...", "end_words": "...",
+ "clips": [{"slug": "...", "approx_start": 0, "approx_end": 0, "start_words": "...", "end_words": "...",
             "hook": ["line one", "line two"], "send": "...", "caption": "..."}]}
 Up to 3 clips per 10 minutes of transcript, at most 8 per part; only moments that truly pass every rule. Each clip a DIFFERENT moment.
 
