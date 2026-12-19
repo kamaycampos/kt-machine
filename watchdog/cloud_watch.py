@@ -163,6 +163,28 @@ for repo, who in MEMBERS.items():
     except Exception as e:
         amber.append((f"member-{repo}", f"Member factory {who}: manifest not readable ({type(e).__name__})"))
 
+# 7. EVERY MEMBER RUNS THE NEWEST KIT (moved here from the Mac watchdog 19 Dec 2026; public reads only).
+# The original's KIT.json version vs each member's; behind more than 12 h after a release = their kit_update stopped.
+try:
+    _up = raw(f"{OWNER}/affiliate-factory", "KIT.json")["version"]
+    _rel = gh(f"repos/{OWNER}/affiliate-factory/commits?path=KIT.json&per_page=1")[0]["commit"]["committer"]["date"]
+    _relh = (now - t(_rel)).total_seconds() / 3600
+    _vt = lambda v: tuple(int(x) for x in v.split("."))
+    for repo, who in MEMBERS.items():
+        try:
+            _mv = raw(repo, "KIT.json")["version"]
+        except Exception:
+            _mv = "0.0.0"
+        if _vt(_mv) >= _vt(_up):
+            green.append(f"Member factory {who}: kit {_mv} = newest")
+        elif _relh > 12:
+            amber.append((f"kit-{repo}", f"Member factory {who}: kit {_mv}, original {_up} released "
+                          f"{_relh:.0f} h ago - its kit_update is not installing"))
+        else:
+            green.append(f"Member factory {who}: kit {_mv}, {_up} released {_relh:.0f} h ago (installs within hours)")
+except Exception as e:
+    amber.append(("kit-version", f"kit version check failed ({type(e).__name__})"))
+
 report = "\n".join([f"Cloud watchdog {now:%a %d %b %H:%M} UTC: {len(red)} red, {len(amber)} amber", "",
                     "RED"] + [f"- {s}" for _, s in red] + ["", "AMBER"] + [f"- {s}" for _, s in amber]
                    + ["", "GREEN"] + [f"- {s}" for s in green])
