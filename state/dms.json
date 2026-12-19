@@ -1162,9 +1162,9 @@
    "error": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
-   "at": "2026-12-19T06:54:35.172504+00:00",
+   "at": "2026-12-19T13:32:20.385656+00:00",
    "platform": "instagram",
-   "comment": "18130875617477436",
+   "comment": "18132273149488641",
    "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
   }
  ],
@@ -1374,7 +1374,7 @@
   },
   "18000647769065761": {
    "hidden": 5,
-   "counts": 59,
+   "counts": 60,
    "link": "https://www.instagram.com/reel/DhGQauoqXvs/",
    "posted": "2026-12-18T17:10",
    "noticed": "2026-12-19T06:43"
@@ -1401,6 +1401,7 @@
   "17868586368695508": 1,
   "18180678823456473": 1,
   "18108843452376654": 1,
-  "18130875617477436": 1
+  "18130875617477436": 1,
+  "18132273149488641": 1
  }
 }
