@@ -24155,7 +24155,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24172,8 +24172,10 @@
    },
    "caption_at_post": "Want the full recipe? Comment \"WISH\" and Kevin's free Your Wish Is Your Command audios are in your messages in seconds.\n\nKevin Trudeau says Bruce Lee wrote one word across the top of his written goal: secret.\n\nWhen you share what you are going for, people smile and say that's great. Then comes the question: what makes you think you can do that? Seeds of doubt.\n\nHis point: friends, family and co-workers often don't want you to get ahead of them.\n\nSo keep your chief aim to yourself.\n\nWho was the first person to doubt your dream?\n\n#kevintrudeau #brucelee #goals #manifesting #mindset #yourwishisyourcommand",
    "posted_at": "2026-12-18T17:30",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-19T00:30",
+   "tiktok_buffer_at": "2026-12-19T00:30",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_AUTHORITY/01_BE-CAREFUL-HOW-YOU-ASK-THE-UNIVERSE_99s.mp4",
@@ -24368,7 +24370,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-21T00:57",
+   "cta_keyword": "MONEY",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_CREATION/01_NEVER-SHRINK-YOUR-DREAMS_64s.mp4",
@@ -24379,7 +24385,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-20T17:04",
+   "cta_keyword": "MONEY",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_CREATION/02_RICH-PEOPLE-NEVER-ASK-HOW_43s.mp4",
@@ -24390,7 +24400,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-20T12:01",
+   "cta_keyword": "MONEY",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_FEELGOOD/01_NEVER-WAIT-TO-FEEL-GOOD_67s.mp4",
@@ -24401,7 +24415,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-20T14:38",
+   "cta_keyword": "WISH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_INRETURN/01_HOW-BRUCE-LEE-PAID-FOR-10-MILLION_82s.mp4",
@@ -24412,7 +24430,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-21T11:59",
+   "cta_keyword": "MONEY",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SEEDBED/01_COUNTER-INTENTION-SEED-IN-THE-WIND_92s.mp4",
@@ -24423,7 +24445,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-21T14:55",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 7,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SETBACKS/01_RICH-PEOPLE-HAVE-MORE-PROBLEMS_39s.mp4",
@@ -24434,7 +24460,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-20T20:21",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_UNSAFE/01_WHY-MONEY-FEELS-UNSAFE-TO-HAVE_58s.mp4",
@@ -24445,7 +24475,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-21T07:57",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 5,
+   "cta_kind": "question"
   }
  ]
 }
