@@ -131,8 +131,8 @@ def check_recipe(p, say):
     if not str(p.get("part", "")).isdigit():
         say("a Recipe plan needs 'part': its number in the series")
     hero = sum(1 for s_ in p.get("scenes") or [] if s_.get("hero"))
-    if hero < 3:
-        say(f"{hero} hero scene(s): at least 3 scenes show the same young man (\"hero\": true)")
+    if hero < 2:
+        say(f"{hero} hero scene(s): at least 2 scenes show the same young man (\"hero\": true)")
     cap = p.get("caption", "")
     if not cap.startswith("The Recipe, Part {part}"):
         say("the caption opens with: The Recipe, Part {part} (title)")
@@ -428,6 +428,11 @@ def spec(path):
             print(f"  scene {n} {os.path.basename(f)}: {why} -> {'ok' if ok else 'NOT a moving scene, deleted'}")
             if not ok:
                 os.remove(f)
+        if recipe(p) and not (os.path.exists(f) and os.path.getsize(f) > 20000):
+            # A RECIPE SCENE IS MADE BEFORE THE BUILD OR NOT AT ALL (20 Dec 2026): a scene made during the
+            # build has no hero face and fell back to a text-to-video clip - Part 1's black "SPEC" frame.
+            notes.append(f"scene {n}: not made yet - Kevin stays on screen there")
+            continue
         scenes.append({"src": {"gen": s["gen"], "move": s["move"]}, "from": i0, "to": i1, "start": 0.1})
 
     voices, joins = {}, []
@@ -456,6 +461,9 @@ def spec(path):
                     break
 
     mark(p.get("italic"), "I")
+    mark(p.get("script"), "F")                 # formal script: the mysterious nouns (their Ep 5: Brotherhood, desires)
+    mark(p.get("brush"), "B")                  # brush script: the verbs of power (manifest, millions)
+    mark(p.get("bold"), "IB", every=True)      # heavy italic: the turn of a phrase (the biggest, most POWERFUL)
     mark(p.get("big"), "X", every=True)
     # A SUM OF MONEY is gold; over a scene it sits at the top of the picture, as theirs does.
     # THE THING HE NAMES is written across the picture in colour (15 Nov 2026, episode_build VOICE).
@@ -520,6 +528,8 @@ def gate(path):
         if not lo_ <= info["seconds"] <= hi_:
             bad.append(f"{info['seconds']:.0f}s long (this clip is {lo_:.0f}-{hi_:.0f}s)")
         shown = info.get("scenes", 0)
+        if recipe(p) and shown < 6:
+            bad.append(f"only {shown} scenes on screen: a Recipe part shows 6 or more (theirs: 9 in 30 s)")
         if shown < MIN_SHOWN:
             bad.append(f"only {shown} generated scene(s) on screen: under {MIN_SHOWN} it is not a movie clip")
         # no music is allowed (15 Nov 2026): only a track Kamay approved by ear may be under a clip

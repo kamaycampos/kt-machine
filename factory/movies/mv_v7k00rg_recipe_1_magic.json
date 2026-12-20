@@ -38,6 +38,16 @@
    "move": "the camera glides slowly along the shelves as light glints on the jars"
   },
   {
+   "on": "and each point is critical",
+   "gen": "Close view of a hand setting a small numbered brass weight onto an antique balance scale on a wooden table, warm lamplight, 1970s",
+   "move": "the scale tips gently as the weight is set down"
+  },
+  {
+   "on": "If you're baking a cake,",
+   "gen": "A golden cake rising inside a vintage oven seen through the warm glowing oven window, a 1970s kitchen at night",
+   "move": "the cake rises slowly and the oven light glows"
+  },
+  {
    "on": "flour is a pretty critical ingredient",
    "gen": "White flour pouring in a slow soft stream onto a worn wooden table, a beam of warm window light, fine flour dust floating in the air, close view",
    "move": "the flour pours and a soft cloud of dust rises through the light"
@@ -48,16 +58,15 @@
    "move": "the cinnamon drifts down onto the batter in slow motion"
   },
   {
+   "on": "they make it fantastic",
+   "gen": "A finished golden cake on a wooden kitchen table, a thin wisp of steam, warm window light, a 1970s kitchen, close view",
+   "move": "steam drifts up slowly from the warm cake"
+  },
+  {
    "on": "the recipe of success is",
    "hero": true,
    "gen": "A young man writes slowly in a worn brown leather notebook with a fountain pen at a wooden kitchen table at night, warm lamplight on the page, 1970s",
    "move": "his pen moves across the page in cursive while the lamp flickers"
-  },
-  {
-   "on": "It's got to be definite, specific.",
-   "hero": true,
-   "gen": "A young man looks up from his open leather notebook with a calm, determined face, a bright warm lamp lighting his face clearly, a cozy kitchen at night, 1970s",
-   "move": "he raises his eyes slowly toward the camera as the lamplight breathes"
   }
  ],
  "big": [
@@ -85,5 +94,17 @@
  "poster": 1,
  "cta_keyword": "WISH",
  "caption": "The Recipe, Part {part} (What Is The Magic?)\n\nKevin Trudeau says success has 40 points, and each one is critical. Like a recipe: some ingredients matter more than others.\n\nBake a cake and flour is most of it. A little cinnamon makes it fantastic, but with no flour there is no cake.\n\nThe flour of success, he says, is knowing exactly what you want. Definite. Specific. And most people don't have that.\n\nCan you say exactly what you want in one sentence?\n\nComment \"WISH\" and I'll send you Kevin's free Your Wish Is Your Command audios.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.",
- "send": "Someone who works hard but drifts gets this from a friend: a gentle jolt to write down exactly what they want tonight."
+ "send": "Someone who works hard but drifts gets this from a friend: a gentle jolt to write down exactly what they want tonight.",
+ "script": [
+  "the magic",
+  "the recipe of success"
+ ],
+ "brush": [
+  "baking a cake",
+  "cinnamon",
+  "fantastic"
+ ],
+ "bold": [
+  "critical"
+ ]
 }
