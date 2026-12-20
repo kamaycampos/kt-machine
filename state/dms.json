@@ -1242,11 +1242,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-09T22:01:24.167479+00:00",
-   "platform": "instagram",
-   "error": "An unexpected error has occurred. Please retry your request later."
-  },
-  {
    "at": "2026-12-11T02:46:51.335394+00:00",
    "platform": "instagram",
    "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
@@ -1389,6 +1384,11 @@
   },
   {
    "at": "2026-12-20T19:24:24.291247+00:00",
+   "platform": "instagram",
+   "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
+  },
+  {
+   "at": "2026-12-20T19:24:30.966596+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
   }
