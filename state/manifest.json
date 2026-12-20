@@ -24470,15 +24470,30 @@
    "caption": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau asks a caller a simple question: is having a lot of money good or bad?\n\nYour head says good. You can pay your bills, take care of your family, give to charity. But say \"money is good\" and \"money is bad\" out loud and notice: one should ring true instantly. For most people it does not.\n\nHis one daily habit: every day, say to yourself, having money is good. Keep at it until it rings true.\n\nDoes it ring true for you yet?\n\n#kevintrudeau #moneymindset #manifesting #wealthmindset #money #yourwishisyourcommand",
    "hook": "Do this every day if you want more money",
    "bytes": 16532706,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-20T00:05",
    "cta_keyword": "BRAIN",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1205707951910419/",
+    "instagram": "https://www.instagram.com/reel/DhKHZH8TQPi/",
+    "youtube": "https://youtube.com/shorts/4TsoYoS3o6k"
+   },
+   "caption_at_post": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau asks a caller a simple question: is having a lot of money good or bad?\n\nYour head says good. You can pay your bills, take care of your family, give to charity. But say \"money is good\" and \"money is bad\" out loud and notice: one should ring true instantly. For most people it does not.\n\nHis one daily habit: every day, say to yourself, having money is good. Keep at it until it rings true.\n\nDoes it ring true for you yet?\n\n#kevintrudeau #moneymindset #manifesting #wealthmindset #money #yourwishisyourcommand",
+   "posted_at": "2026-12-20T00:08",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_CREATION/01_ALL-WEALTHY-PEOPLE-JOIN-A-CLUB_71s.mp4",
