@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-20T17:39Z",
+ "made_at": "2026-12-20T17:42Z",
  "days": 30,
  "clips": 148,
  "dms": 87,
@@ -253,6 +253,16 @@
     "median_ig_views": 0
    }
   ]
+ },
+ "platform_views": {
+  "instagram": 231280,
+  "youtube": 41526,
+  "facebook": 0,
+  "tiktok": 23168
+ },
+ "last_7_days": {
+  "clips": 28,
+  "dms": 42
  },
  "winners": [
   {

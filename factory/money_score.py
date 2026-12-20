@@ -16,12 +16,14 @@ changes no clip. Runs on its own or from gh_planner.py.
 import datetime as dt, json, os, re, statistics as st, sys
 from collections import defaultdict
 
-HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.environ.get("MONEY_ROOT") or os.path.dirname(HERE)   # MONEY_ROOT: score another factory's checkout (wb-factory, awakened-rise)
 DAYS = int(os.environ.get("MONEY_DAYS") or 30)
 AR = "--brand" in sys.argv and sys.argv[sys.argv.index("--brand") + 1].lower() == "ar"
 MIN_N = 4          # a group smaller than this is shown but never called a winner
-OUT_MD = os.path.join(HERE, "reports", "money_score" + ("_ar" if AR else "") + ".md")
-OUT_JS = os.path.join(HERE, "reports", "money_score" + ("_ar" if AR else "") + ".json")
+OUT_DIR = os.environ.get("MONEY_OUT") or os.path.join(HERE, "reports")
+OUT_MD = os.path.join(OUT_DIR, "money_score" + ("_ar" if AR else "") + ".md")
+OUT_JS = os.path.join(OUT_DIR, "money_score" + ("_ar" if AR else "") + ".json")
 
 # Topic buckets, read from the hook + slug + first caption lines. First match wins, so order matters.
 TOPICS = [
@@ -103,6 +105,7 @@ def build():
         f = ig_id.get(str(d.get("post"))) or fb_id.get(str(d.get("post")))
         if f and mine(f):
             dms[f] += 1; kw[d.get("keyword") or "?"] += 1
+    tt = (load("state/tiktok.json", {}).get("videos") or {})   # TikTok views live here, not in metrics.json
     rows = []
     for c in man:
         f = c.get("file", "")
@@ -110,12 +113,14 @@ def build():
             continue
         r = last.get(f, {})
         ig = r.get("instagram") or {}
-        views = sum(((r.get(p) or {}).get("views") or 0) for p in ("instagram", "youtube", "facebook", "tiktok"))
+        ttv = (tt.get(f) or {}).get("view_count") or 0
+        views = sum(((r.get(p) or {}).get("views") or 0) for p in ("instagram", "youtube", "facebook")) + ttv
         h = hook_text(c.get("hook"))
         cap = " ".join(str(c.get("caption") or "").splitlines()[1:4])
         rows.append({"file": f, "posted_at": c["posted_at"], "hook": h, "dms": dms.get(f, 0),
                      "ig_views": ig.get("views") or 0, "views": views, "skip": ig.get("reels_skip_rate"),
-                     "shares": ig.get("shares") or 0, "len": length_of(f), "series": f.split("/")[0],
+                     "shares": ig.get("shares") or 0,
+                     "pv": dict({p: ((r.get(p) or {}).get("views") or 0) for p in ("instagram", "youtube", "facebook")}, tiktok=ttv), "len": length_of(f), "series": f.split("/")[0],
                      "topic": topic(" ".join([h, f.split("/")[-1].replace("-", " "), cap])), "opener": opener(h)})
     recent = [x for x in rows if x["posted_at"] >= since]
     return rows, recent, kw
@@ -135,6 +140,7 @@ def groups(rows, key):
 
 def main():
     rows, recent, kw = build()
+    wk = (dt.datetime.now(dt.timezone.utc).replace(tzinfo=None) - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M")
     base = recent if len(recent) >= 20 else rows
     allpc = round(sum(x["dms"] for x in base) / max(len(base), 1), 2)
     top = sorted(base, key=lambda x: (-x["dms"], -x["ig_views"]))
@@ -153,6 +159,8 @@ def main():
         "winning_topics": good(by["topic"]), "losing_topics": bad(by["topic"]),
         "winning_openers": good(by["opener"]), "losing_openers": bad(by["opener"]),
         "best_length": (good(by["len_b"]) or [None])[0], "by": by,
+        "platform_views": {p: sum(x["pv"][p] for x in base) for p in ("instagram", "youtube", "facebook", "tiktok")},
+        "last_7_days": {"clips": sum(1 for x in base if x["posted_at"] >= wk), "dms": sum(x["dms"] for x in base if x["posted_at"] >= wk)},
         "winners": [{k: x[k] for k in ("file", "hook", "dms", "ig_views", "skip", "len", "topic")} for x in winners],
         "losers": [{k: x[k] for k in ("file", "hook", "ig_views", "skip", "len", "topic")} for x in losers],
     }
@@ -160,7 +168,7 @@ def main():
     json.dump(rep, open(OUT_JS, "w"), indent=1, ensure_ascii=False)
     L = [f"# Money score ({'Awakened Rise' if AR else os.path.basename(ROOT)}) - {rep['made_at']}", "",
          f"Last {rep['days']} days: {rep['clips']} clips, {rep['dms']} link DMs ({rep['dms_per_clip']} a clip), "
-         f"{rep['clips_with_dms']} clips brought any DM. Keywords: " + ", ".join(f"{k} {v}" for k, v in rep["keywords"].items()), "",
+         f"{rep['clips_with_dms']} clips brought any DM. Views by platform: " + ", ".join(f"{k} {v:,}" for k, v in rep["platform_views"].items()) + ". Keywords: " + ", ".join(f"{k} {v}" for k, v in rep["keywords"].items()), "",
          "## Winners (link DMs first)"]
     L += [f"- {x['dms']} DMs, {x['ig_views']:,} IG views, skip {x['skip']}%, {x['len']} s, {x['topic']}: \"{x['hook']}\"" for x in winners] or ["- none yet"]
     L += ["", "## Losers (0 DMs, fewest views)"]
