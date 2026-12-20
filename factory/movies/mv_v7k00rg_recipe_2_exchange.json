@@ -1,0 +1,97 @@
+{
+ "series": "recipe",
+ "part": 2,
+ "movie": true,
+ "source": "v7k00rg.mp4",
+ "title": "The Criminal Exchange",
+ "in": 351.6,
+ "out": 497.2,
+ "why_movie": "Recipe Part 2: the exchange with the universe - the plain single clip of this stretch brought 18 link DMs (Dec 18).",
+ "keep": [
+  [
+   "If you want something in life",
+   "you can get it."
+  ],
+  [
+   "But you have to give something",
+   "in return."
+  ],
+  [
+   "So you give a dollar",
+   "There's an equal exchange."
+  ],
+  [
+   "And here's 20 cents tip,",
+   "You gave more than what you promised."
+  ],
+  [
+   "Then there's the worst one,",
+   "you don't even get your cheeseburger."
+  ],
+  [
+   "Most of you are involved",
+   "give something for what you want."
+  ]
+ ],
+ "scenes": [
+  {
+   "on": "If you want something in life",
+   "gen": "Deep space at night, a slow push toward a bright spiral galaxy, glowing nebula clouds of violet and gold, real stars, cinematic",
+   "move": "the camera drifts slowly toward the galaxy while the stars twinkle"
+  },
+  {
+   "on": "So you give a dollar",
+   "hero": true,
+   "gen": "A young man at a 1970s diner counter lays one dollar bill on the counter, chrome trim and red vinyl stools, warm neon light at night",
+   "move": "he slides the dollar bill across the counter"
+  },
+  {
+   "on": "There's an equal exchange.",
+   "gen": "A cheeseburger on a white plate slides across a 1970s diner counter, steam rising, a chrome napkin holder, warm diner light",
+   "move": "the plate slides forward and steam rises from the burger"
+  },
+  {
+   "on": "And here's 20 cents tip,",
+   "hero": true,
+   "gen": "A young man drops two coins onto a small saucer beside a diner plate, close view of his hand and smile, warm light glinting on the coins, 1970s",
+   "move": "the coins fall and spin on the saucer"
+  },
+  {
+   "on": "The man takes the dollar,",
+   "gen": "A man in a 1970s jacket grabs a dollar bill from a diner counter and runs out through the glass door into the night, seen from behind",
+   "move": "he runs through the door and it swings shut behind him"
+  },
+  {
+   "on": "in criminal exchanges with the universe",
+   "hero": true,
+   "gen": "A young man stands alone outside a diner at night looking up at a sky full of stars, a soft neon glow behind him, 1970s",
+   "move": "he slowly tilts his head up as the stars brighten"
+  }
+ ],
+ "big": [
+  "criminal exchange",
+  "something for what you want"
+ ],
+ "italic": [
+  "the universe"
+ ],
+ "names": [
+  {
+   "say": "equal exchange",
+   "color": "gold"
+  }
+ ],
+ "payoff": "give something for what you want",
+ "mood": [
+  "mysterious",
+  "tense"
+ ],
+ "hook": [
+  "If you want something",
+  "in life"
+ ],
+ "poster": 1,
+ "cta_keyword": "WISH",
+ "caption": "The Recipe, Part {part} (The Criminal Exchange)\n\nKevin Trudeau says you can get what you ask the universe for, but you have to give something in return.\n\nHe explains it with a cheeseburger. Pay a dollar, get the burger: an equal exchange. Tip 20 percent: an exchange in abundance. Take the burger and run: a criminal exchange. Most people, he says, are in a criminal exchange with the universe.\n\nWhich exchange are you in right now?\n\nComment \"WISH\" and I'll send you Kevin's free Your Wish Is Your Command audios.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.",
+ "send": "A friend who keeps asking the universe for more gets this: a laugh at the cheeseburger, then a real question."
+}

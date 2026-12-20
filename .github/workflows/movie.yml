@@ -49,9 +49,27 @@ jobs:
           git add factory/movies/_done.json 2>/dev/null || true
           git diff --cached --quiet || { git commit -qm "movie: plan refused"; bash factory/save_state.sh; }
 
-  scenes:
+  hero:
+    # THE RECIPE'S ONE FACE (20 Dec 2026): made once, kept in the repo, used by every hero scene.
     needs: pick
     if: needs.pick.outputs.nscenes != '0'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: The series' hero (only if not made yet)
+        run: |
+          if [ -s factory/assets/recipe_hero.jpg ]; then echo "hero already made"; exit 0; fi
+          python3 factory/scene_gen.py --hero-ref factory/assets/recipe_hero.jpg
+          git config user.name kt-machine; git config user.email kt-machine@users.noreply.github.com
+          git add factory/assets/recipe_hero.jpg
+          git diff --cached --quiet || { git commit -qm "recipe: the series' hero, made once"; bash factory/save_state.sh; }
+
+  scenes:
+    needs: [pick, hero]
+    if: ${{ !cancelled() && needs.pick.outputs.nscenes != '0' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     continue-on-error: true
@@ -67,9 +85,11 @@ jobs:
           NAME: ${{ matrix.name }}
           GEN: ${{ matrix.gen }}
           MOVE: ${{ matrix.move }}
+          HERO: ${{ matrix.hero }}
         run: |
           mkdir -p /tmp/sc
-          python3 factory/scene_gen.py "$GEN" "/tmp/sc/$NAME" "$MOVE"
+          git pull -q origin main || true
+          python3 factory/scene_gen.py "$GEN" "/tmp/sc/$NAME" "$MOVE" "$HERO"
           ls -la /tmp/sc
           test -s "/tmp/sc/$NAME"
       - uses: actions/upload-artifact@v4

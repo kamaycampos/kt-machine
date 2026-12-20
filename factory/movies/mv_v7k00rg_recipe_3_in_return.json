@@ -1,0 +1,86 @@
+{
+ "series": "recipe",
+ "part": 3,
+ "movie": true,
+ "source": "v7k00rg.mp4",
+ "title": "In Return",
+ "in": 531.28,
+ "out": 614.96,
+ "why_movie": "Recipe Part 3: the written goal and the two words 'in return' - the plain single clip of this stretch brought 12 link DMs (Dec 17).",
+ "compliance": "earnings claim: '$10 million' and 'highest-paid' about a real person - needs a compliance look before posting",
+ "keep": [
+  [
+   "Bruce Lee said, \"In return,",
+   "in the capacity of an actor."
+  ],
+  [
+   "Starting in 1970,",
+   "I will have in my possession $10 million."
+  ],
+  [
+   "He wrote that, by the way,",
+   "didn't have any acting jobs."
+  ],
+  [
+   "he achieved that $10 million.",
+   "but he achieved his goal."
+  ]
+ ],
+ "scenes": [
+  {
+   "on": "Bruce Lee said, \"In return,",
+   "hero": true,
+   "gen": "A young man writes the words in return in cursive with a fountain pen on lined paper, close view of his hand and face, 1969, warm desk lamp at night",
+   "move": "his pen moves slowly across the paper"
+  },
+  {
+   "on": "the most exciting performances",
+   "hero": true,
+   "gen": "A young man reads an old handwritten letter at a small kitchen table at night, 1969, lamplight falling on the paper",
+   "move": "he lifts the letter closer to the lamp"
+  },
+  {
+   "on": "Starting in 1970, I will achieve world fame",
+   "gen": "Stage lights snap on one after another over an empty theater stage, 1970, dust glowing in the beams, red velvet curtains",
+   "move": "the spotlights switch on one by one"
+  },
+  {
+   "on": "I will have in my possession",
+   "gen": "A tall stack of banknotes on a dark wooden desk lit by a single brass lamp, 1970s study at night",
+   "move": "the lamplight slowly brightens over the stack"
+  },
+  {
+   "on": "when he was washing dishes",
+   "gen": "Hands washing dishes in a steamy kitchen sink at night, a small dark window above, 1969, warm bulb light",
+   "move": "water runs and steam rises from the sink"
+  },
+  {
+   "on": "but he achieved his goal.",
+   "hero": true,
+   "gen": "A young man closes his worn leather notebook and looks up with quiet certainty, one warm lamp, a dark kitchen at night, 1970s",
+   "move": "he closes the notebook slowly and looks up"
+  }
+ ],
+ "big": [
+  "he achieved his goal"
+ ],
+ "italic": [
+  "In return"
+ ],
+ "money": [
+  "$10 million"
+ ],
+ "payoff": "but he achieved his goal",
+ "mood": [
+  "inspiring",
+  "warm"
+ ],
+ "hook": [
+  "Bruce Lee said,",
+  "In return"
+ ],
+ "poster": 1,
+ "cta_keyword": "WISH",
+ "caption": "The Recipe, Part {part} (In Return)\n\nIn 1969, washing dishes with no acting jobs, Bruce Lee wrote down his definite chief aim. Kevin Trudeau reads it.\n\nThe line most people miss is two words: in return. Bruce Lee wrote what he would give, not only what he wanted.\n\nWhat would you write after \"in return\"?\n\nComment \"WISH\" and I'll send you Kevin's free Your Wish Is Your Command audios.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.",
+ "send": "A martial arts fan sends it to a friend chasing a big goal: the two words that turn a wish into a deal."
+}

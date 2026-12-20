@@ -62,6 +62,13 @@ MIN_SHOWN = 4                # fewer generated scenes on screen than this = not 
 MIN_SECS, MAX_SECS = 50.0, 110.0  # 22 Nov: the 40-65 s cap of 19 Nov cut Episodes 8 and 10 to 41 / 46 s and the
                                   # want and the result were what fell out. The five beats decide (PLANNING.md
                                   # "WHAT AN EPISODE IS"); ONE-GINSU-AD ran 162 s and was watched 52.6 s on average.
+# THE RECIPE (20 Dec 2026, Kamay: "find top 10 kt accounts and use them to make us the best one ... as if our
+# factory was going to make them automatically"). A plan with "series": "recipe" is a Recipe part, measured
+# against kevins_apprentice's two hits (Ep 2 22,477 likes, Ep 5 8,800, both ~45 s) and our own 16 episodes
+# (median 82 s, 62.8% swiped away at the start, 16 comments): 38-52 s, no title band, the same young man in
+# the hero scenes (one fixed face, factory/assets/recipe_hero.jpg), the caption gives before it asks.
+# It never enters the posting queue unless RECIPE_POST=on (Kamay looks at the first one himself).
+REC_MIN, REC_MAX = 38.0, 52.0
 SCENE_MIN, SCENE_MAX = 2.2, 3.2        # a generated scene is 3.5 s long
 # The words Meta's rule and our bot both answer on KT, and the line each one may promise.
 # Only what Kamay has confirmed is here (14 Nov: WISH = all 14 audios + the ebook, free).
@@ -111,6 +118,32 @@ def load(path):
     return p
 
 
+def recipe(p):
+    return str(p.get("series", "")).lower() == "recipe"
+
+
+def secs_range(p):
+    return (REC_MIN, REC_MAX) if recipe(p) else (MIN_SECS, MAX_SECS)
+
+
+def check_recipe(p, say):
+    """The Recipe's own rules (the movie rules that do not apply are skipped by check)."""
+    if not str(p.get("part", "")).isdigit():
+        say("a Recipe plan needs 'part': its number in the series")
+    hero = sum(1 for s_ in p.get("scenes") or [] if s_.get("hero"))
+    if hero < 3:
+        say(f"{hero} hero scene(s): at least 3 scenes show the same young man (\"hero\": true)")
+    cap = p.get("caption", "")
+    if not cap.startswith("The Recipe, Part {part}"):
+        say("the caption opens with: The Recipe, Part {part} (title)")
+    if cap.lstrip().startswith("Comment"):
+        say("the caption gives before it asks: the WISH line comes after the story and the question")
+    if '"WISH"' not in cap:
+        say('the caption ends on: Comment "WISH" ...')
+    if "?" not in cap:
+        say("one question to the viewer before the WISH line")
+
+
 def done():
     try:
         return json.load(open(DONE))
@@ -154,13 +187,15 @@ def check(path):
     if not p["slug"].startswith(f"mv_{vid}_"):
         say("the file name's episode id is not the plan's source")
     a, b = float(p["in"]), float(p["out"])
-    if not 60 <= b - a <= 260:
+    if recipe(p):
+        check_recipe(p, say)
+    if not (40 if recipe(p) else 60) <= b - a <= 260:
         say(f"the stretch is {b - a:.0f}s: a movie clip reads 60-260 s of the episode (it is tightened to {MIN_SECS:.0f}-{MAX_SECS:.0f})")
     # AN EPISODE IS A RESULT STORY (22 Nov 2026, Kamay: "the happiest inmate ... so horrible"; ONE GINSU AD
     # "the perfect example"). Episodes 4, 8, 9 had a place, people and a turn - and no result, so nobody
     # watching wanted the method. The planner's check is the factory's check (RULES 27): no counted result
     # or no answers to the three questions = not an Episode.
-    if not (p.get("money") or p.get("names")):
+    if not recipe(p) and not (p.get("money") or p.get("names")):
         say("an Episode is a RESULT story: 'money' (a sum he says) or 'names' (the thing he got) must not be empty "
             "- a story whose turn is a feeling (happy, amazed, calm) is an ordinary clip, not an Episode")
     # NOT KEVIN'S CAMERA (25 Nov 2026): Episode 11 was built from v5hsmvp, a split screen with a radio host's face
@@ -175,7 +210,7 @@ def check(path):
         say(f"{vid} is not Kevin's camera ({_nk} clips of it refused 'not Kevin' - a split screen or a guest): pick another episode")
     _why = str(p.get("why_movie", ""))
     for _q in ("RESULT:", "METHOD:", "WISH:"):
-        if _q not in _why:
+        if _q not in _why and not recipe(p):
             say(f"why_movie must answer {_q} (PLANNING.md 'WHAT AN EPISODE IS': the result he got, how his mind / a "
                 "decision / a technique did it, why a stranger would want the audios after this story)")
     if re.search(r"\b(prison|inmate|warden|jail|monk|guru)\b", str(p.get("title", "")) + " " + " ".join(map(str, p.get("hook") or [])), re.I):
@@ -208,9 +243,9 @@ def check(path):
     key = (p.get("cta_keyword") or "WISH").upper()
     if key not in OFFERS:
         say(f"cta_keyword {key}: only {', '.join(OFFERS)} is confirmed to deliver what a movie clip's end card promises")
-    if not cap.startswith(f'Comment "{key}"'):
+    if not recipe(p) and not cap.startswith(f'Comment "{key}"'):
         say(f'the caption opens with: Comment "{key}" ...')
-    if "{episode}" not in cap:
+    if not recipe(p) and "{episode}" not in cap:
         say("the caption must hold the token {episode} on its own line (it becomes 'Episode N: Title.')")
     if re.search(r"\bcures?\b|link below", cap, re.I):
         say("caption: never 'cure', never 'link below'")
@@ -231,6 +266,8 @@ def check(path):
         phrases += [("big", x) for x in p.get("big") or []] + [("italic", x) for x in p.get("italic") or []]
         phrases += [("money", x) for x in p.get("money") or []]
         phrases += [("names", x.get("say") if isinstance(x, dict) else x) for x in p.get("names") or []]
+        if recipe(p):
+            phrases += [("hook", " ".join(p["hook"]))]
         for name, ph in phrases:
             if ph and not find(tr, ph):
                 say(f"{name}: he does not say \"{ph}\" between {a:.0f} and {b:.0f} s")
@@ -274,7 +311,8 @@ def pick(only=None):
             for i, s in enumerate(p["scenes"]):
                 f = scene_file(p["slug"], s)
                 if not (os.path.exists(f) and os.path.getsize(f) > 20000):
-                    out["scenes"].append({"n": i + 1, "name": os.path.basename(f), "gen": s["gen"], "move": s["move"]})
+                    out["scenes"].append({"n": i + 1, "name": os.path.basename(f), "gen": s["gen"], "move": s["move"],
+                                          "hero": "1" if s.get("hero") else ""})
             print(f"NEXT MOVIE: {p['slug']} - {len(out['scenes'])} of {len(p['scenes'])} scene(s) still to make")
     gh = os.environ.get("GITHUB_OUTPUT")
     if gh:
@@ -440,6 +478,10 @@ def spec(path):
                post={"title": p["title"]},
                title_top={"tag": f"EPISODE {int((done()['built'].get(slug) or {}).get('episode') or done()['next_episode'])}",
                           "line": p["title"]})
+    if recipe(p):
+        out.pop("title_top", None)             # no headline on screen: his hits open on the story itself
+        out["tighten"] = 1.0                   # pauses over a second cut to a third of one (EPISODE_PATTERN 6b)
+        out["post"] = {"title": f"The Recipe, Part {p.get('part')} ({p['title']})"}
     if p.get("payoff"):
         hit = find(wn, p["payoff"], lo=keeps[-1][0], hi=keeps[-1][1] + 1, last=True)
         if hit:
@@ -474,8 +516,9 @@ def gate(path):
         info = {}
     else:
         info = json.load(open(info_f))
-        if not MIN_SECS <= info["seconds"] <= MAX_SECS:
-            bad.append(f"{info['seconds']:.0f}s long (a movie clip is {MIN_SECS:.0f}-{MAX_SECS:.0f}s)")
+        lo_, hi_ = secs_range(p)
+        if not lo_ <= info["seconds"] <= hi_:
+            bad.append(f"{info['seconds']:.0f}s long (this clip is {lo_:.0f}-{hi_:.0f}s)")
         shown = info.get("scenes", 0)
         if shown < MIN_SHOWN:
             bad.append(f"only {shown} generated scene(s) on screen: under {MIN_SHOWN} it is not a movie clip")
@@ -516,6 +559,10 @@ def queue(path):
     n = int(was.get("episode") or d["next_episode"])
     name = re.sub(r"[^A-Z0-9]+", "-", p["title"].upper()).strip("-")[:48]
     rel = was.get("file") or f"KT_EPISODE/{n:02d}_{name}_{round(info['seconds'])}s.mp4"
+    tag_line = f"EPISODE {n}"
+    if recipe(p):
+        rel = was.get("file") or f"KT_RECIPE/{int(p['part']):02d}_{name}_{round(info['seconds'])}s.mp4"
+        tag_line = f"THE RECIPE  ·  PART {int(p['part'])}"
     stem = os.path.join(OUT, rel.replace("/", "--")[:-4])
     shutil.copy(film, stem + ".mp4")
     # the cover: a movie poster from the first scene that is on screen
@@ -534,10 +581,10 @@ def queue(path):
             subprocess.run([FF, "-y", "-loglevel", "error", "-ss", "1.0", "-i", os.path.join(OUT, f"{slug}.mp4"),
                             "-frames:v", "1", still])
         if os.environ.get("EP_LOOK", "film") != "cosmos":
-            c, t = poster.make(still, f"EPISODE {n}", p["title"], stem)
+            c, t = poster.make(still, tag_line, p["title"], stem)
         else:                                   # the cosmos look (25 Nov 2026, factory/cosmos.py)
             import cosmos
-            c, t = cosmos.cover(still, f"EPISODE {n}", p["title"], stem)
+            c, t = cosmos.cover(still, tag_line, p["title"], stem)
         covers = [f for f in (c, t) if f and os.path.exists(f)]
     except Exception as e:
         print("cover failed:", type(e).__name__, e)
@@ -571,7 +618,7 @@ def queue(path):
         raise SystemExit(f"UPLOADED BUT NOT FETCHABLE {rel}: HTTP {code}")
     key = (p.get("cta_keyword") or "WISH").upper()
     json.dump({"slug": slug, "episode": n, "scenes": info.get("scenes"), "entry": {
-        "file": rel, "caption": p["caption"].replace("{episode}", f"Episode {n}: {p['title']}."),
+        "file": rel, "caption": p["caption"].replace("{episode}", f"Episode {n}: {p['title']}.").replace("{part}", str(p.get("part", ""))),
         "hook": " ".join(p["hook"]), "bytes": os.path.getsize(stem + ".mp4"), "done": False, "status": {},
         "media_tag": tag, **({"cover": True} if len(covers) == 2 else {}), "look": "movie", "solo": True, "solo_hours": [3, 3], "wide": True,
         "cta_keyword": key, "cta_variant": 0, "cta_kind": "offer",
@@ -587,7 +634,11 @@ def queue(path):
 def enter(path):
     """The uploaded film goes into the posting queue. Run on main AS IT IS NOW (the poster
     rewrites the manifest every few minutes), so the workflow can simply try again."""
-    slug = load(path)["slug"]
+    p_ = load(path)
+    slug = p_["slug"]
+    if recipe(p_) and os.environ.get("RECIPE_POST", "off").lower() != "on":
+        print(f"RECIPE PART NOT QUEUED {slug}: posting the Recipe waits for Kamay's look (RECIPE_POST=on to switch it on)")
+        return 0
     e = json.load(open(os.path.join(OUT, f"{slug}_entry.json")))
     mp = os.path.join(ROOT, "state", "manifest.json")
     man = json.load(open(mp))

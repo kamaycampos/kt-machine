@@ -47,6 +47,18 @@ IMAGE_SPACES = ["https://black-forest-labs-flux-1-schnell.hf.space"]
 I2V_SPACES = ["https://saravutw-wan2-2-i2v-lightning-4-8step-custom.hf.space"]
 T2V_SPACES = ["https://lightricks-ltx-video-distilled.hf.space"]
 
+# ONE FACE FOR THE WHOLE SERIES (20 Dec 2026, The Recipe). kevins_apprentice's hits keep the same "young Kevin"
+# in every scene; ours changed face from scene to scene (14 of 108 planned scenes even showed him). The hero is
+# made ONCE (factory/assets/recipe_hero.jpg, kept in the repo) and every hero scene is that same man, edited into
+# the new place by an image-editing model that keeps the face (FLUX.1 Kontext). If that model is busy, the scene is
+# drawn from the same written description with one fixed seed, which keeps him close.
+HERO = ("the same young man in every picture: about 25 years old, 1970s, short neatly combed light-brown hair, "
+        "clean-shaven, warm hazel eyes, white dress shirt with the sleeves rolled up, a loosened dark navy tie, "
+        "a worn brown leather notebook")
+HERO_REF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "recipe_hero.jpg")
+HERO_SEED = 1970
+EDIT_SPACES = ["https://black-forest-labs-flux-1-kontext-dev.hf.space"]
+
 
 ANON = [False]     # True once the account's daily GPU allowance is spent: the runner's own
                    # address has a fresh anonymous allowance on every cloud machine (14 Nov 2026)
@@ -120,6 +132,66 @@ def picture(prompt, dest, log=print):
     return None
 
 
+def _info(base):
+    """The Space's own list of endpoints and their inputs (so a call never guesses an order)."""
+    r = urllib.request.Request(base + "/gradio_api/info", headers=_hdr())
+    return json.load(urllib.request.urlopen(r, timeout=60))
+
+
+def _ordered(base, endpoint, named):
+    """The inputs in the Space's own order: a value by its parameter name, the Space's default otherwise."""
+    eps = _info(base).get("named_endpoints", {})
+    ep = eps.get("/" + endpoint) or next(iter(eps.values()))
+    data = []
+    for prm in ep["parameters"]:
+        nm = prm.get("parameter_name") or prm.get("label", "")
+        if nm in named:
+            data.append(named[nm])
+        elif prm.get("parameter_has_default"):
+            data.append(prm.get("parameter_default"))
+        else:
+            data.append(None)
+    return data
+
+
+def picture_seeded(prompt, dest, seed=HERO_SEED, log=print):
+    for base in IMAGE_SPACES:
+        def go():
+            out = _call(base, "infer", [STYLE + prompt, seed, False, 1344, 768, 4], timeout=180)
+            return _save(_urls(out, "(?:webp|png|jpg|jpeg)")[0], dest)
+        if _try(go, "picture (fixed seed) " + base.split("//")[1].split(".")[0], log=log):
+            return dest
+    return None
+
+
+def hero_ref(dest=HERO_REF, log=print):
+    """The series' one face, made once and kept."""
+    if os.path.exists(dest) and os.path.getsize(dest) > 20000:
+        return dest
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    return picture_seeded("A portrait of " + HERO + ", seated at a wooden kitchen table at night, warm lamplight, "
+                          "looking just past the camera, calm and determined, head and shoulders, sharp focus on the face",
+                          dest, log=log)
+
+
+def picture_hero(prompt, dest, ref=HERO_REF, log=print):
+    """The scene with the series' hero in it: the reference man, edited into the new place."""
+    if ref and os.path.exists(ref):
+        for base in EDIT_SPACES:
+            def go():
+                p = _upload(base, ref)
+                img = {"path": p, "meta": {"_type": "gradio.FileData"}}
+                text = ("Keep this exact man, the same face, hair and clothes. Place him in a new scene: " + prompt +
+                        ". " + STYLE.rstrip(": ") + ". Widescreen film frame.")
+                data = _ordered(base, "infer", {"input_image": img, "prompt": text, "seed": HERO_SEED,
+                                                "randomize_seed": False, "guidance_scale": 2.5})
+                out = _call(base, "infer", data, timeout=300)
+                return _save(_urls(out, "(?:webp|png|jpg|jpeg)")[0], dest)
+            if _try(go, "hero edit " + base.split("//")[1].split(".")[0], log=log):
+                return dest
+    return picture_seeded(prompt + ". The man is " + HERO, dest, log=log)
+
+
 def animate(image, motion, dest, seconds=3.5, log=print):
     for base in I2V_SPACES:
         def go():
@@ -146,7 +218,7 @@ def text_to_video(prompt, dest, seconds=4, log=print):
     return None
 
 
-def make(prompt, dest, motion=None, log=print):
+def make(prompt, dest, motion=None, log=print, hero=False):
     """prompt -> a moving scene at dest (mp4). Returns dest, or None when every route failed.
 
     The still is kept as dest + '.jpg': a builder can fall back to it (a slow push on a still)
@@ -155,9 +227,12 @@ def make(prompt, dest, motion=None, log=print):
         return dest
     still = dest + ".src"
     motion = motion or "slow cinematic camera push in, natural subtle movement, light flickers"
-    if picture(prompt, still, log=log):
-        if animate(still, motion + ". Smooth, cinematic.", dest, log=log):
+    got = picture_hero(prompt, still, log=log) if hero else picture(prompt, still, log=log)
+    if got:
+        if animate(still, motion + ". Smooth, cinematic. The man's face stays the same.", dest, log=log):
             return dest
+    if hero:
+        return None                     # a hero scene without his face is not one: the builder leaves it out
     if text_to_video(prompt + ". " + motion, dest, log=log):
         return dest
     return None
@@ -165,8 +240,13 @@ def make(prompt, dest, motion=None, log=print):
 
 if __name__ == "__main__":
     a = sys.argv
+    if a[1] == "--hero-ref":         # the series' one face: --hero-ref [path]
+        r = hero_ref(a[2] if len(a) > 2 else HERO_REF)
+        print(r)
+        sys.exit(0 if r else 1)
     if a[1] == "--animate":          # our OWN picture set moving: --animate picture out.mp4 "what moves" [seconds]
         r = animate(a[2], a[4] + ". Smooth, cinematic.", a[3], seconds=float(a[5]) if len(a) > 5 else 3.5)
         print(r)
         sys.exit(0 if r else 1)
-    print(make(a[1], a[2], a[3] if len(a) > 3 else None))
+    hero = len(a) > 4 and a[4] not in ("", "0")
+    print(make(a[1], a[2], a[3] if len(a) > 3 else None, hero=hero))

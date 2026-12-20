@@ -1,0 +1,89 @@
+{
+ "series": "recipe",
+ "part": 1,
+ "movie": true,
+ "source": "v7k00rg.mp4",
+ "title": "What Is The Magic?",
+ "in": 722.4,
+ "out": 781.0,
+ "why_movie": "Recipe Part 1: Kevin's own frame for the series - success is 40 points, a recipe; the flour is knowing exactly what you want. Desire topic (goals), from the upload behind our two best DM clips of December.",
+ "keep": [
+  [
+   "What is the magic? Well,",
+   "each point is critical"
+  ],
+  [
+   "If you're baking a cake,",
+   "the majority of the ingredient"
+  ],
+  [
+   "like a little bit of cinnamon,",
+   "they make it fantastic"
+  ],
+  [
+   "But if you look at the critical,",
+   "Most of you don't have that"
+  ]
+ ],
+ "scenes": [
+  {
+   "on": "What is the magic? Well,",
+   "hero": true,
+   "gen": "A young man opens a huge old leather-bound recipe book at a candlelit wooden kitchen table at night, 1970s farmhouse kitchen, warm gold lamplight, dust floating in the air",
+   "move": "he slowly opens the heavy book and the candle flames flicker"
+  },
+  {
+   "on": "there's 40 points of an algorithm",
+   "gen": "Forty small glass jars of spices and powders standing in neat rows on old wooden kitchen shelves, 1970s farmhouse kitchen at night, warm lamplight glinting on the glass",
+   "move": "the camera glides slowly along the shelves as light glints on the jars"
+  },
+  {
+   "on": "flour is a pretty critical ingredient",
+   "gen": "White flour pouring in a slow soft stream onto a worn wooden table, a beam of warm window light, fine flour dust floating in the air, close view",
+   "move": "the flour pours and a soft cloud of dust rises through the light"
+  },
+  {
+   "on": "like a little bit of cinnamon",
+   "gen": "A pinch of cinnamon falling from fingertips onto a bowl of cake batter, close view, warm kitchen lamplight, 1970s wooden counter",
+   "move": "the cinnamon drifts down onto the batter in slow motion"
+  },
+  {
+   "on": "the recipe of success is",
+   "hero": true,
+   "gen": "A young man writes slowly in a worn brown leather notebook with a fountain pen at a wooden kitchen table at night, warm lamplight on the page, 1970s",
+   "move": "his pen moves across the page in cursive while the lamp flickers"
+  },
+  {
+   "on": "It's got to be definite, specific.",
+   "hero": true,
+   "gen": "A young man looks up from his open leather notebook with a calm, determined face, one warm lamp beside him in a dark kitchen at night, 1970s",
+   "move": "he raises his eyes slowly toward the camera as the lamplight breathes"
+  }
+ ],
+ "big": [
+  "exactly what you want",
+  "Most of you don't have that"
+ ],
+ "italic": [
+  "the magic"
+ ],
+ "names": [
+  {
+   "say": "40 points",
+   "color": "gold"
+  }
+ ],
+ "payoff": "you have to know exactly what you want",
+ "mood": [
+  "mysterious",
+  "warm"
+ ],
+ "hook": [
+  "What is",
+  "the magic?"
+ ],
+ "poster": 1,
+ "cta_keyword": "WISH",
+ "caption": "The Recipe, Part {part} (What Is The Magic?)\n\nKevin Trudeau says success has 40 points, and each one is critical. Like a recipe: some ingredients matter more than others.\n\nBake a cake and flour is most of it. A little cinnamon makes it fantastic, but with no flour there is no cake.\n\nThe flour of success, he says, is knowing exactly what you want. Definite. Specific. And most people don't have that.\n\nCan you say exactly what you want in one sentence?\n\nComment \"WISH\" and I'll send you Kevin's free Your Wish Is Your Command audios.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.",
+ "send": "Someone who works hard but drifts gets this from a friend: a gentle jolt to write down exactly what they want tonight."
+}
