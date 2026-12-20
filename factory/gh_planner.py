@@ -224,6 +224,73 @@ def off_lane(c):
     return f"off the KT lane ('{m.group(0)}'): KT is money, wealth, business, mindset and success only - pick another moment" if m else None
 
 
+# ---- HIS WORDS ONLY (20 Dec 2026, Kamay: "every word comes from what Kevin actually says in that clip") ----
+# The free models wrote hooks like "The rich never set targets this high" over a clip where he says "you need to
+# set targets that are low", and "How to cleanse your liver" over a clip where nobody says how. Every word of the
+# hook must now be spoken inside the clip (start_words..end_words); only a/an/the/and/of/to may be added. No added
+# number, claim or phrase. Checked here because only the planner holds the transcript.
+GLUE = {"a", "an", "the", "and", "of", "to"}
+NUMWORD = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8",
+           "nine": "9", "ten": "10", "twenty": "20", "fifty": "50", "hundred": "100", "thousand": "1000"}
+# WB, NO HEALTH-CLAIM HOOKS (20 Dec 2026): a hook naming one of these passes only if the speaker says every word,
+# and then the clip carries "compliance_review" - the factory queues it HELD (done) until a person clears it.
+HEALTH = re.compile(r"\b(cleans\w*|detox\w*|testosteron\w*|burn\w*|belly fat|fat loss|lose weight|weight loss|"
+                    r"vitamin\w*|supplement\w*|cur(?:e|es|ed|ing)|heal\w*|immun\w*|disease\w*|cancer\w*|liver\w*|"
+                    r"kidney\w*|blood pressure|cholesterol|diabet\w*|hormon\w*|inflamm\w*|metabolism|cramp\w*)\b", re.I)
+
+
+def _wtok(text):
+    out = []
+    for w in re.findall(r"[$]?[0-9][0-9,.]*%?|[a-z][a-z'’]*", str(text).lower()):
+        w = w.replace("’", "'")
+        if w[0] in "$0123456789":
+            w = w.lstrip("$").rstrip(".%").replace(",", "")
+        else:
+            w = NUMWORD.get(w, w)
+            w = re.sub(r"'s$", "", w)
+            for suf in ("ing", "es", "s", "ed"):
+                if len(w) > 4 and w.endswith(suf):
+                    w = w[:-len(suf)]; break
+        out.append(w)
+    return out
+
+
+def own_words(c, words):
+    """None if every hook word is spoken inside the clip; else the problem, for the model to fix."""
+    if c.get("in") is None or c.get("out") is None:
+        return None
+    said = {t for w in words if float(c["in"]) - 0.5 <= w[1] and w[2] <= float(c["out"]) + 0.5 for t in _wtok(w[3])}
+    hook = " ".join(str(x) for x in (c.get("hook") or []))
+    extra = [t for t in dict.fromkeys(_wtok(hook)) if t not in GLUE and t not in said]
+    if not extra:
+        return None
+    return (f"hook uses words he never says in this clip ({', '.join(extra)}) - write the hook ONLY from his own "
+            f"words between start_words and end_words: no added number, claim or phrase")
+
+
+def health_flag(c):
+    """WB only: the health word a hook names (it already passed own_words), or None."""
+    if KT:
+        return None
+    m = HEALTH.search(" ".join(str(x) for x in (c.get("hook") or [])))
+    return m.group(0).lower() if m else None
+
+
+def gate_words(clips, words):
+    """Last word on a plan's clips: drop any hook not made of his words; flag (WB) health words for review."""
+    out = []
+    for c in clips:
+        ow = own_words(c, words)
+        if ow:
+            print(f"  drop {c.get('slug')}: {ow}"); continue
+        hf = health_flag(c)
+        if hf:
+            c["compliance_review"] = f"health word '{hf}' in the hook (the speaker's own words) - check before posting"
+            print(f"  COMPLIANCE REVIEW {c.get('slug')}: hook {c.get('hook')} names '{hf}' - queued HELD until cleared")
+        out.append(c)
+    return out
+
+
 def fuzzy(words, phrase, lo, hi):
     """Best 3-6 word match of the model's phrase among the words spoken between lo and hi s: (index, length) or None."""
     import difflib
@@ -427,7 +494,7 @@ def used_ranges(v, blocks):
 
 
 # ---- plan file + check ----
-KEYS = ["slug", "in", "out", "start_words", "end_words", "hook", "send", "caption", "cta_kind"]
+KEYS = ["slug", "in", "out", "start_words", "end_words", "hook", "send", "caption", "cta_kind", "compliance_review"]
 
 
 def clean(c):
@@ -526,6 +593,10 @@ def plan_episode(v, title):
         placed = [c for c in clips if not c.get("_why")]
         plan["clips"] = [clean(c) for c in placed]
         probs, general = check(path, plan) if placed else ({}, [])
+        for c in placed:
+            ow = own_words(c, words)
+            if ow:
+                probs.setdefault(c["slug"], []).append(ow)
         for c in clips:
             if c.get("_why"):
                 probs.setdefault(c["slug"], []).append(c.pop("_why"))
@@ -560,6 +631,7 @@ def plan_episode(v, title):
                     repair(f, words, used)
                 clips.append(f)
     plan["clips"] = [clean(c) for c in clips if not c.get("_why")]
+    plan["clips"] = gate_words(plan["clips"], words)
     if plan["clips"]:
         probs, general = check(path, plan)
         while (probs or general) and plan["clips"]:   # a plan-level rule (e.g. WB's TikTok 3-of-5) - drop until it passes
@@ -694,6 +766,7 @@ def fallback_episode(v, title, need):
         if c["slug"] in seen or place(c, words):
             continue
         seen.add(c["slug"]); cand.append(clean(c))
+    cand = gate_words(cand, words)
     if not cand:
         print(f"  {v} rule cut: no window passed the edges")
         return 0
