@@ -1242,12 +1242,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-20T17:34:03.450334+00:00",
-   "platform": "instagram",
-   "comment": "18098623085188687",
-   "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
-  },
-  {
    "at": "2026-12-20T19:21:55.587878+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
@@ -1389,6 +1383,11 @@
   },
   {
    "at": "2026-12-20T19:24:57.685361+00:00",
+   "platform": "instagram",
+   "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
+  },
+  {
+   "at": "2026-12-20T19:25:08.710683+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
   }
