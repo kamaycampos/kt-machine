@@ -18025,6 +18025,60 @@
     "The secret to manifesting",
     "goals and dreams"
    ]
+  },
+  "ep_v5a1yc5_p3/THE-TRIFECTA-OF-SUCCESS-ENERGY": {
+   "plan": "ep_v5a1yc5_p3",
+   "source": "v5a1yc5.mp4",
+   "brand": "KT_SUCCESS",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-TRIFECTA-OF-SUCCESS-ENERGY_50s.mp4: ends off the planned words: plan ends 'be just kicking themselves.', clip ends 'i know people going to be'"
+   ],
+   "slug": "THE-TRIFECTA-OF-SUCCESS-ENERGY",
+   "in": 1877.0,
+   "out": 1929.64,
+   "start_words": "you have the three, the",
+   "end_words": "be just kicking themselves.",
+   "hook": [
+    "The only 3",
+    "success energy fields"
+   ]
+  },
+  "ep_v6zdmb0_p3/NEVER-PUT-DEADLINES-ON-RESULTS": {
+   "plan": "ep_v6zdmb0_p3",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_HOW",
+   "tries": 1,
+   "why": [
+    "FAIL 02_NEVER-PUT-DEADLINES-ON-RESULTS_45s.mp4: ends off the planned words: plan ends 'it will then manifest easier.', clip ends 'still put that desire out there'"
+   ],
+   "slug": "NEVER-PUT-DEADLINES-ON-RESULTS",
+   "in": 1707.84,
+   "out": 1755.52,
+   "start_words": "you can't put a deadline",
+   "end_words": "it will then manifest easier.",
+   "hook": [
+    "Never put a deadline",
+    "on your income goals"
+   ]
+  },
+  "ep_v6zdmb0_p3/YOUR-FRIENDS-DETERMINE-YOUR-INCOME": {
+   "plan": "ep_v6zdmb0_p3",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_HOW",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOUR-FRIENDS-DETERMINE-YOUR-INCOME_47s.mp4: [FAIL] 01_YOUR-FRIENDS-DETERMINE-YOUR-INCOME_47s.mp4          14 captions vs the sound  median +0.00s  worst-10% 0.55s  | words captioned 100%"
+   ],
+   "slug": "YOUR-FRIENDS-DETERMINE-YOUR-INCOME",
+   "in": 3784.72,
+   "out": 3839.6,
+   "start_words": "Your income will always be",
+   "end_words": "just like them too.\"",
+   "hook": [
+    "This is why you should",
+    "change your 5 friends"
+   ]
   }
  },
  "attempts": {
@@ -18177,6 +18231,8 @@
   "ep_v5a1yc5_p2": 2,
   "ep_v6w8h8e_p4": 2,
   "ep_v5o7ea5_p3": 2,
-  "ep_vy11645459_p5": 2
+  "ep_vy11645459_p5": 2,
+  "ep_v5hsmvp_p9": 1,
+  "ep_vy11645459_p6": 1
  }
 }
