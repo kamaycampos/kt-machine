@@ -24428,7 +24428,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24445,8 +24445,10 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau asked the same question most people ask: can I just take my Bitcoin and put it in my safe?\n\nThe answer is a wallet. A small plastic device. You plug it in, move your coins onto it from your exchange account, unplug it, and it sits offline in your safe or safety deposit box.\n\nWant cash? Plug it back in, send the coins to the exchange, sell, and move the money to your bank. Seconds.\n\nWhere do you keep yours?\n\n#kevintrudeau #bitcoin #crypto #cryptowallet #money #wealth",
    "posted_at": "2026-12-19T21:13",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-20T03:35",
+   "tiktok_buffer_at": "2026-12-20T03:35",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_GOGETTER/01_THE-BLUE-VASE-GO-GETTER_46s.mp4",
