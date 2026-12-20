@@ -497,7 +497,14 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     if (platform == "tiktok" and cred_prefix(brand) != "AR"
             and os.environ.get("TIKTOK_ASK", "off").lower() != "on"):
         words = [w for l in tags for w in l.split() if w.startswith("#")][:5]
-        out = [soften(l) for l in body] + ([""] + [" ".join(words)] if words else [])
+        # THE ROAD TO THE LINK (20 Dec 2026, Kamay "Both"): TikTok brought 23,168 KT views in 30 days and
+        # 0 link DMs - a TikTok caption cannot carry a link and nothing answers a TikTok comment. One line
+        # after the story sends viewers where the free training IS delivered: a WISH comment on any
+        # Instagram reel gets the link from our DM bot. It asks for nothing on TikTok itself (the 12 Dec
+        # finding above stays respected). TIKTOK_IG_LINE=off takes it out; money_score.py watches TikTok views.
+        ig_line = [] if os.environ.get("TIKTOK_IG_LINE", "on").lower() == "off" else \
+            ["", "Kevin Trudeau's free manifesting training: comment WISH under any reel on our Instagram, @kevin_trudeau_student"]
+        out = [soften(l) for l in body] + ig_line + ([""] + [" ".join(words)] if words else [])
         return with_disclosure("\n".join(out).strip())
 
     (url,), missing = _cfg("OFFER_URL", brand=brand)

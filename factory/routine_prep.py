@@ -26,7 +26,8 @@ queue = [c for c in man if not c.get("done") and not c.get("posted_at")
          and c["file"].startswith("AR_") == AR]
 print(f"QUEUE: {len(queue)} clips waiting (~{len(queue) / 6:.1f} days at 6/day)")
 
-if not AR and not LANE:                 # THE DAILY MOVIE CLIP (14 Nov 2026, factory/movie.py, PLANNING.md)
+# THE DAILY MOVIE CLIP IS OFF (20 Dec 2026, Kamay "Both": 10 KT_EPISODE movie clips in 30 days brought 0 link DMs and 224 median IG views against 365 for single clips - their slots go to single clips. MOVIES=on brings them back)
+if not AR and not LANE and os.environ.get("MOVIES", "off").lower() == "on":   # THE DAILY MOVIE CLIP (14 Nov 2026, factory/movie.py, PLANNING.md)
     try:
         _md = json.load(open(os.path.join(HERE, "movies", "_done.json")))
     except (OSError, ValueError):

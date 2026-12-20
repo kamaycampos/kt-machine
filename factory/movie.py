@@ -252,6 +252,9 @@ def pick(only=None):
     if only:
         todo = [f for f in plans if os.path.basename(f)[:-5] == only]
     out = {"slug": "", "scenes": [], "count": 0}
+    # DAILY MOVIE CLIP OFF (20 Dec 2026, Kamay "Both": 10 KT_EPISODE movie clips in 30 days brought 0 link DMs and 224 median IG views against 365 for single clips - their slots go to single clips. MOVIES=on brings them back). A plan named by hand (workflow input slug) still builds.
+    if not only and os.environ.get("MOVIES", "off").lower() != "on":
+        print("movie clips off (Kamay 20 Dec 2026: 0 link DMs in 30 days) - nothing to build"); todo = []
     if not todo:
         print("no movie plan waiting")
     elif not only and len(waiting_solos()) >= RUNWAY:

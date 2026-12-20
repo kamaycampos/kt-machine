@@ -24,7 +24,8 @@ for f in os.listdir(plans) if os.path.isdir(plans) else []:
         except (OSError, ValueError, AttributeError):
             pass
 movies_low = False
-if not os.path.exists(os.path.join(ROOT, "my_brand", "lane.json")) and os.path.isdir(os.path.join(HERE, "movies")):
+# MOVIE ONLY IS OFF WITH THE MOVIE CLIPS (20 Dec 2026, Kamay "Both": 10 KT_EPISODE movie clips in 30 days brought 0 link DMs and 224 median IG views against 365 for single clips - their slots go to single clips. MOVIES=on brings them back)
+if os.environ.get("MOVIES", "off").lower() == "on" and not os.path.exists(os.path.join(ROOT, "my_brand", "lane.json")) and os.path.isdir(os.path.join(HERE, "movies")):
     try:
         md = json.load(open(os.path.join(HERE, "movies", "_done.json")))
     except (OSError, ValueError):
