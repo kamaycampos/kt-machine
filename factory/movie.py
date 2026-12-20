@@ -131,7 +131,7 @@ def check_recipe(p, say):
     if not str(p.get("part", "")).isdigit():
         say("a Recipe plan needs 'part': its number in the series")
     hero = sum(1 for s_ in p.get("scenes") or [] if s_.get("hero"))
-    if hero < 2:
+    if hero < 2 and not p.get("real"):
         say(f"{hero} hero scene(s): at least 2 scenes show the same young man (\"hero\": true)")
     cap = p.get("caption", "")
     if not cap.startswith("The Recipe, Part {part}"):
@@ -179,7 +179,7 @@ def check(path):
     if not re.fullmatch(r"mv_v[a-z0-9]+_[a-z0-9_]{3,40}", p["slug"]):
         say("file name must be mv_<episode id>_<short_name>.json (small letters, digits, _)")
     for k in ("source", "in", "out", "title", "hook", "caption", "scenes", "send", "mood"):
-        if not p.get(k):
+        if not p.get(k) and not (k == "scenes" and p.get("real") and recipe(p)):
             say(f"missing '{k}'")
     if bad:
         return bad
@@ -218,7 +218,7 @@ def check(path):
     if not (p.get("keep") or (p.get("start_words") and p.get("end_words"))):
         say("give start_words + end_words, or keep [[first words, last words], ..]")
     sc = p["scenes"]
-    if not MIN_SCENES <= len(sc) <= MAX_SCENES:
+    if not (recipe(p) and p.get("real")) and not MIN_SCENES <= len(sc) <= MAX_SCENES:
         say(f"{len(sc)} scenes: write {MIN_SCENES} to {MAX_SCENES} - a story picture every 6-8 seconds")
     # THE COLD OPEN (19 Nov 2026, Kamay: "the suspense, the emotion"). Theirs opens on a scene of
     # the story ("I WAS...", a boy in a chandelier hall); ours opened on Kevin at a desk mid-sentence.
@@ -489,6 +489,11 @@ def spec(path):
     if recipe(p):
         out.pop("title_top", None)             # no headline on screen: his hits open on the story itself
         out["tighten"] = 1.0                   # pauses over a second cut to a third of one (EPISODE_PATTERN 6b)
+        if p.get("real"):
+            # REAL KEVIN ONLY (20 Dec 2026, Kamay on the AI young-Kevin Part 1: "pure garbage"). No generated
+            # scenes: every kept piece is its own shot, and every other shot is punched in, so his own
+            # footage cuts like theirs (14 shots in 45 s) with the same five caption voices on top.
+            out["punch"] = 0.86
         out["post"] = {"title": f"The Recipe, Part {p.get('part')} ({p['title']})"}
     if p.get("payoff"):
         hit = find(wn, p["payoff"], lo=keeps[-1][0], hi=keeps[-1][1] + 1, last=True)
@@ -528,9 +533,9 @@ def gate(path):
         if not lo_ <= info["seconds"] <= hi_:
             bad.append(f"{info['seconds']:.0f}s long (this clip is {lo_:.0f}-{hi_:.0f}s)")
         shown = info.get("scenes", 0)
-        if recipe(p) and shown < 6:
+        if recipe(p) and not p.get("real") and shown < 6:
             bad.append(f"only {shown} scenes on screen: a Recipe part shows 6 or more (theirs: 9 in 30 s)")
-        if shown < MIN_SHOWN:
+        if shown < MIN_SHOWN and not (recipe(p) and p.get("real")):
             bad.append(f"only {shown} generated scene(s) on screen: under {MIN_SHOWN} it is not a movie clip")
         # no music is allowed (15 Nov 2026): only a track Kamay approved by ear may be under a clip
         if not info.get("end_card"):

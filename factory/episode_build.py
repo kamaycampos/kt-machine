@@ -452,7 +452,10 @@ for k_, (s0, e0, o, i0, i1) in enumerate(segs):
     # on GitHub's 16 GB server; the first automatic movie clip (about 105 s) was killed there.
     # Now each piece is read on its own, in turn, and nothing waits.
     seg_inputs += ["-ss", f"{a + s0:.3f}", "-t", f"{e0 - s0:.3f}", "-i", src]
-    graph += (f"[{k_}:v]setpts=PTS-STARTPTS,{KCROP}" + (f"scale=-2:{H}:flags=lanczos,crop={W}:{H}," if UPRIGHT else f"scale={W}:{H}:flags=lanczos,") + "setsar=1,fps=30,"
+    # "punch": 0.86 = every other shot is a punch-in (the middle 86% of the picture, a little high, on his face)
+    _pu = float(SP.get("punch") or 0)
+    PUNCH = (f"crop=iw*{_pu}:ih*{_pu}:iw*{(1 - _pu) / 2:.3f}:ih*{(1 - _pu) / 4:.3f}," if _pu and k_ % 2 else "")
+    graph += (f"[{k_}:v]setpts=PTS-STARTPTS,{KCROP}{PUNCH}" + (f"scale=-2:{H}:flags=lanczos,crop={W}:{H}," if UPRIGHT else f"scale={W}:{H}:flags=lanczos,") + "setsar=1,fps=30,"
               f"trim=duration={e0 - s0:.3f}[v{k_}];"
               f"[{k_}:a]atrim=duration={e0 - s0:.3f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:st=0:d=0.02,afade=t=out:st={max(0, e0 - s0 - (0.25 if k_ == len(segs) - 1 else 0.03)):.3f}"

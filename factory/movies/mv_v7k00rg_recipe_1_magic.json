@@ -9,66 +9,47 @@
  "why_movie": "Recipe Part 1: Kevin's own frame for the series - success is 40 points, a recipe; the flour is knowing exactly what you want. Desire topic (goals), from the upload behind our two best DM clips of December.",
  "keep": [
   [
-   "What is the magic? Well,",
+   "What is the magic?",
+   "What is the magic?"
+  ],
+  [
+   "Well, there's 40 points",
    "each point is critical"
   ],
   [
    "If you're baking a cake,",
+   "a pretty critical ingredient"
+  ],
+  [
+   "because that's the majority",
    "the majority of the ingredient"
   ],
   [
    "like a little bit of cinnamon,",
+   "a little bit of that,"
+  ],
+  [
+   "but they're still important",
    "they make it fantastic"
   ],
   [
    "But if you look at the critical,",
-   "Most of you don't have that"
+   "in the recipe of success"
+  ],
+  [
+   "is you have to know",
+   "exactly what you want"
+  ],
+  [
+   "It's got to be definite,",
+   "That's number one."
+  ],
+  [
+   "Most of you",
+   "don't have that"
   ]
  ],
- "scenes": [
-  {
-   "on": "What is the magic? Well,",
-   "hero": true,
-   "gen": "A young man opens a huge old leather-bound recipe book at a candlelit wooden kitchen table at night, 1970s farmhouse kitchen, warm gold lamplight, dust floating in the air",
-   "move": "he slowly opens the heavy book and the candle flames flicker"
-  },
-  {
-   "on": "there's 40 points of an algorithm",
-   "gen": "Forty small glass jars of spices and powders standing in neat rows on old wooden kitchen shelves, 1970s farmhouse kitchen at night, warm lamplight glinting on the glass",
-   "move": "the camera glides slowly along the shelves as light glints on the jars"
-  },
-  {
-   "on": "and each point is critical",
-   "gen": "Close view of a hand setting a small numbered brass weight onto an antique balance scale on a wooden table, warm lamplight, 1970s",
-   "move": "the scale tips gently as the weight is set down"
-  },
-  {
-   "on": "If you're baking a cake,",
-   "gen": "A golden cake rising inside a vintage oven seen through the warm glowing oven window, a 1970s kitchen at night",
-   "move": "the cake rises slowly and the oven light glows"
-  },
-  {
-   "on": "flour is a pretty critical ingredient",
-   "gen": "White flour pouring in a slow soft stream onto a worn wooden table, a beam of warm window light, fine flour dust floating in the air, close view",
-   "move": "the flour pours and a soft cloud of dust rises through the light"
-  },
-  {
-   "on": "like a little bit of cinnamon",
-   "gen": "A pinch of cinnamon falling from fingertips onto a bowl of cake batter, close view, warm kitchen lamplight, 1970s wooden counter",
-   "move": "the cinnamon drifts down onto the batter in slow motion"
-  },
-  {
-   "on": "they make it fantastic",
-   "gen": "A finished golden cake on a wooden kitchen table, a thin wisp of steam, warm window light, a 1970s kitchen, close view",
-   "move": "steam drifts up slowly from the warm cake"
-  },
-  {
-   "on": "the recipe of success is",
-   "hero": true,
-   "gen": "A young man writes slowly in a worn brown leather notebook with a fountain pen at a wooden kitchen table at night, warm lamplight on the page, 1970s",
-   "move": "his pen moves across the page in cursive while the lamp flickers"
-  }
- ],
+ "scenes": [],
  "big": [
   "exactly what you want",
   "Most of you don't have that"
@@ -80,6 +61,14 @@
   {
    "say": "40 points",
    "color": "gold"
+  },
+  {
+   "say": "definite",
+   "color": "red"
+  },
+  {
+   "say": "specific",
+   "color": "blue"
   }
  ],
  "payoff": "you have to know exactly what you want",
@@ -106,5 +95,6 @@
  ],
  "bold": [
   "critical"
- ]
+ ],
+ "real": true
 }
