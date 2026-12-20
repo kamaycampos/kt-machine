@@ -1242,11 +1242,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-06T02:44:02.739051+00:00",
-   "platform": "facebook",
-   "error": "(#100) Object does not exist, cannot be loaded due to missing permission or reviewable feature, or does not support this operation. This endpoint requires the 'pages_read_engagement' permission or the"
-  },
-  {
    "at": "2026-12-06T02:52:11.561814+00:00",
    "platform": "facebook",
    "comment": "122116771143530817_1813721713177787",
@@ -1390,6 +1385,11 @@
   },
   {
    "at": "2026-12-20T19:24:04.188671+00:00",
+   "platform": "instagram",
+   "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
+  },
+  {
+   "at": "2026-12-20T19:24:10.941263+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
   }
