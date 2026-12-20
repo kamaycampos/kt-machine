@@ -1,0 +1,118 @@
+{
+ "slug": "mv_v7k00rg_recipe_1_magic",
+ "vid": "v7k00rg",
+ "t_in": 720.9,
+ "t_out": 783.5,
+ "keeps": [
+  [
+   15,
+   30
+  ],
+  [
+   79,
+   96
+  ],
+  [
+   110,
+   134
+  ],
+  [
+   135,
+   174
+  ]
+ ],
+ "scenes": [
+  {
+   "src": {
+    "gen": "A young man opens a huge old leather-bound recipe book at a candlelit wooden kitchen table at night, 1970s farmhouse kitchen, warm gold lamplight, dust floating in the air",
+    "move": "he slowly opens the heavy book and the candle flames flicker"
+   },
+   "from": 15,
+   "to": 19,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "Forty small glass jars of spices and powders standing in neat rows on old wooden kitchen shelves, 1970s farmhouse kitchen at night, warm lamplight glinting on the glass",
+    "move": "the camera glides slowly along the shelves as light glints on the jars"
+   },
+   "from": 20,
+   "to": 25,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "White flour pouring in a slow soft stream onto a worn wooden table, a beam of warm window light, fine flour dust floating in the air, close view",
+    "move": "the flour pours and a soft cloud of dust rises through the light"
+   },
+   "from": 84,
+   "to": 91,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A pinch of cinnamon falling from fingertips onto a bowl of cake batter, close view, warm kitchen lamplight, 1970s wooden counter",
+    "move": "the cinnamon drifts down onto the batter in slow motion"
+   },
+   "from": 110,
+   "to": 122,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A young man writes slowly in a worn brown leather notebook with a fountain pen at a wooden kitchen table at night, warm lamplight on the page, 1970s",
+    "move": "his pen moves across the page in cursive while the lamp flickers"
+   },
+   "from": 148,
+   "to": 152,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A young man looks up from his open leather notebook with a calm, determined face, one warm lamp beside him in a dark kitchen at night, 1970s",
+    "move": "he raises his eyes slowly toward the camera as the lamplight breathes"
+   },
+   "from": 161,
+   "to": 166,
+   "start": 0.1
+  }
+ ],
+ "voices": {
+  "17": "I",
+  "18": "I",
+  "157": "X",
+  "158": "X",
+  "159": "X",
+  "160": "X",
+  "170": "X",
+  "171": "X",
+  "172": "X",
+  "173": "X",
+  "174": "X",
+  "21": "N:gold",
+  "22": "N:gold"
+ },
+ "join": [
+  [
+   17,
+   18
+  ],
+  [
+   21,
+   22
+  ]
+ ],
+ "fix": {},
+ "tighten": 1.0,
+ "cap_y": 800,
+ "end_card": "end_kamay.png",
+ "end_secs": 4.0,
+ "music_db": -27,
+ "fx": true,
+ "fx_db": -31,
+ "post": {
+  "title": "The Recipe, Part 1 (What Is The Magic?)"
+ },
+ "big_from": 153,
+ "music": "movie_ambient_piano_thesilentthunder.mp3"
+}
