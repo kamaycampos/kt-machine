@@ -24205,7 +24205,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24222,8 +24222,10 @@
    },
    "caption_at_post": "Kevin Trudeau says when you have a goal, speak it with authority: definite, specific, no maybe.\n\nBut be careful what you put in the order. Say only 'I want a financially prosperous career' and the universe may give you exactly that: lots of money and work you hate every day.\n\nThat is what you asked for. So he puts every piece in: prosperous, successful, fulfilling, and loving the work.\n\nWant his full way to place the order? Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nHow would you say your goal, word for word?\n\n#kevintrudeau #goals #manifesting #career #lawofattraction #mindset",
    "posted_at": "2026-12-19T17:34",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-20T00:34",
+   "tiktok_buffer_at": "2026-12-20T00:34",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_BADLUCK/01_WHY-GOOD-PEOPLE-STILL-GO-BANKRUPT_89s.mp4",
