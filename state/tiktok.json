@@ -1,17 +1,27 @@
 {
- "at": "2026-12-19T21:40",
+ "at": "2026-12-20T03:12",
  "account": "what_do_you_wan7t",
  "profile": {
-  "follower_count": 655,
+  "follower_count": 656,
   "following_count": 2,
-  "likes_count": 14677,
-  "video_count": 222
+  "likes_count": 14690,
+  "video_count": 223
  },
  "videos": {
+  "KT_AUTHORITY/01_BE-CAREFUL-HOW-YOU-ASK-THE-UNIVERSE_99s.mp4": {
+   "id": "7721177579297803534",
+   "view_count": 29,
+   "like_count": 1,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7721177579297803534?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 99,
+   "posted": "2026-12-20T00:32"
+  },
   "KT_BLESSWORDS/01_CURSING-THEM-HURTS-YOU-100-TIMES-MORE_115s.mp4": {
    "id": "7721079632526576910",
-   "view_count": 378,
-   "like_count": 40,
+   "view_count": 434,
+   "like_count": 46,
    "comment_count": 0,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7721079632526576910?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,8 +30,8 @@
   },
   "KT_LISTENMORE/02_THE-SECRET-TO-PEOPLE-LIKING-YOU_154s.mp4": {
    "id": "7721022864098397454",
-   "view_count": 141,
-   "like_count": 9,
+   "view_count": 152,
+   "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7721022864098397454?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +40,7 @@
   },
   "KT_BRUCELEE/01_STOP-WAITING-FOR-THE-UNIVERSE_126s.mp4": {
    "id": "7720909204252413197",
-   "view_count": 49,
+   "view_count": 51,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -80,7 +90,7 @@
   },
   "KT_CHIEFAIM/01_STOP-ASKING-FOR-MORE-MONEY_48s.mp4": {
    "id": "7720155554567572750",
-   "view_count": 323,
+   "view_count": 327,
    "like_count": 42,
    "comment_count": 2,
    "share_count": 0,
@@ -200,7 +210,7 @@
   },
   "KT_SIXTIMES/02_THE-STOCK-HE-SOLD-TOO-EARLY_152s.mp4": {
    "id": "7719000052563332365",
-   "view_count": 1023,
+   "view_count": 1024,
    "like_count": 52,
    "comment_count": 0,
    "share_count": 1,
@@ -250,7 +260,7 @@
   },
   "KT_ROBETOOR2/01_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_101s.mp4": {
    "id": "7718623380424936718",
-   "view_count": 786,
+   "view_count": 788,
    "like_count": 63,
    "comment_count": 0,
    "share_count": 2,
@@ -330,7 +340,7 @@
   },
   "KT_SCHOOLED/01_BAROMETER-RIDDLE-TWO-RIGHT-ANSWERS_60s.mp4": {
    "id": "7717875019552017678",
-   "view_count": 397,
+   "view_count": 399,
    "like_count": 25,
    "comment_count": 0,
    "share_count": 0,
@@ -700,7 +710,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 489,
+   "view_count": 491,
    "like_count": 23,
    "comment_count": 5,
    "share_count": 0,
@@ -790,7 +800,7 @@
   },
   "KT_JETSTREAM/01_NOT-QUITTING-NEW-INFORMATION_83s.mp4": {
    "id": "7713266766436207903",
-   "view_count": 564,
+   "view_count": 565,
    "like_count": 37,
    "comment_count": 2,
    "share_count": 4,
@@ -1020,7 +1030,7 @@
   },
   "KT_RUNWAYR2/02_AI-REPLACES-100K-COPYWRITER_44s.mp4": {
    "id": "7709900772766534943",
-   "view_count": 342,
+   "view_count": 343,
    "like_count": 15,
    "comment_count": 2,
    "share_count": 0,
@@ -1030,7 +1040,7 @@
   },
   "KT_DREAMWORLDR2/01_THE-1948-BOOK-GURUS-COPY_82s.mp4": {
    "id": "7710368198218075406",
-   "view_count": 579,
+   "view_count": 580,
    "like_count": 52,
    "comment_count": 0,
    "share_count": 5,
@@ -1080,7 +1090,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4661,
+   "view_count": 4662,
    "like_count": 405,
    "comment_count": 9,
    "share_count": 32,
@@ -1210,8 +1220,8 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 7153,
-   "like_count": 542,
+   "view_count": 7160,
+   "like_count": 543,
    "comment_count": 18,
    "share_count": 84,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708240192460606751?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1220,7 +1230,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14456,
+   "view_count": 14458,
    "like_count": 1602,
    "comment_count": 27,
    "share_count": 78,
@@ -1230,8 +1240,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 65549,
-   "like_count": 2833,
+   "view_count": 65559,
+   "like_count": 2835,
    "comment_count": 84,
    "share_count": 280,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1260,7 +1270,7 @@
   },
   "KT_MASONRY/01_RICH-TOWN-ONLY-HAD-BUSINESS-OWNERS_87s.mp4": {
    "id": "7707879220852149535",
-   "view_count": 13388,
+   "view_count": 13390,
    "like_count": 225,
    "comment_count": 2,
    "share_count": 13,
@@ -1550,7 +1560,7 @@
   },
   "KT_VERDICTR2R2/02_THE-JUDGE-DODGED-PRISON_51s.mp4": {
    "id": "7704805835121151262",
-   "view_count": 296,
+   "view_count": 297,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 1,
@@ -1659,14 +1669,14 @@
    "posted": "2026-11-02T18:11"
   },
   "KT_LODESTAR/02_HE-ASKED-FOR-200K-A-WEEK_81s.mp4": {
-   "id": "7702820505870454047",
-   "view_count": 145,
-   "like_count": 5,
-   "comment_count": 2,
-   "share_count": 0,
-   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7702820505870454047?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 80,
-   "posted": "2026-10-31T13:18"
+   "id": "7703388147685592334",
+   "view_count": 305,
+   "like_count": 14,
+   "comment_count": 0,
+   "share_count": 1,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7703388147685592334?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 81,
+   "posted": "2026-11-02T02:00"
   },
   "KT_FOGLIGHT/01_THE-ONE-MISTAKE-KEEPING-YOU-BROKE_60s.mp4": {
    "id": "7703243692118658335",
