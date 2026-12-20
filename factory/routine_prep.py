@@ -411,9 +411,20 @@ try:
     _rows = [(sum(((_r.get(p) or {}).get("views") or 0) for p in ("instagram", "youtube", "facebook", "tiktok")),
               (_r.get("instagram") or {}).get("shares") or 0, f)
              for f, _r in _lastm.items() if (_r.get("posted_at") or "") >= _since]
+    # LINK DMS LEAD (20 Dec 2026, Kamay: "what we want is not followers ... is profit"): a clip that brought 3+
+    # link DMs is a winner whatever its views, and winners are ranked by DMs first, views second.
+    _dm = {}
+    try:
+        sys.path.insert(0, HERE)
+        import money_score as _ms
+        _ms.AR = AR
+        _dm = {x["file"]: x["dms"] for x in _ms.build()[0]}
+    except Exception as _e:
+        print(f"(link DMs not read: {_e})")
     if len(_rows) >= 10:
         _med = sorted(x[0] for x in _rows)[len(_rows) // 2]
-        _win = sorted((x for x in _rows if x[0] >= max(3 * _med, 1500)), reverse=True)
+        _win = sorted((x for x in _rows if x[0] >= max(3 * _med, 1500) or _dm.get(x[2], 0) >= 3),
+                      key=lambda x: (_dm.get(x[2], 0), x[0]), reverse=True)
         _eps = []
         for _v, _sh, f in _win:
             e = _src.get(f.split("/")[0])
@@ -424,7 +435,7 @@ try:
             print(f"WINNERS - DOUBLE DOWN (median clip {_med:,} views in 21 days). Copy what worked - same episode, "
                   f"same angle, same hook shape:")
             for _v, _sh, f in _win[:6]:
-                print(f"  {_v:,} views, {_sh} shares ({_v / max(_med, 1):.0f}x): {f.split('/')[-1][:60]}  "
+                print(f"  {_dm.get(f, 0)} link DMs, {_v:,} views, {_sh} shares ({_v / max(_med, 1):.0f}x): {f.split('/')[-1][:60]}  "
                       f"hook '{_hk.get(f, '')[:70]}'  episode {_src.get(f.split('/')[0], '?')}")
         for e in _eps:
             second[e] = sorted((float(c["in"]), float(c["out"]), c["slug"]) for k, q in _allplans.items()

@@ -718,7 +718,26 @@ def fallback_episode(v, title, need):
     return 0
 
 
+def money_rules():
+    """THE MONEY SCORE IN FRONT OF THE MODEL (20 Dec 2026, Kamay: "stop what doesn't, do more of what does, NOW").
+    factory/money_score.py scores every posted clip by link DMs (the money signal), then views and early skip.
+    Its winners' topics and hook shapes go after the rules, so the model picks more moments like the ones that
+    brought DMs. No score, or any error: the rules stay exactly as they were."""
+    global RULES
+    try:
+        import contextlib, io, money_score
+        with contextlib.redirect_stdout(io.StringIO()):
+            money_score.main()
+        add = money_score.planner_block(rules=RULES)
+        if add:
+            RULES = RULES + add
+            print("money score added to the rules:", add.strip().splitlines()[0][:160])
+    except Exception as e:
+        print("money score skipped:", e)
+
+
 def main():
+    money_rules()
     for pv in PROVIDERS:   # the live list leads; GHP_MODELS is only the fallback when the list call fails (19 Dec 2026)
         if pv["name"] == "gemini":
             pv["models"] = [m for m in live_models(pv) if m not in pv["models"]] + pv["models"]; pv["listed"] = True
@@ -761,6 +780,7 @@ def main():
     if not total or DRY:
         return
     sh("git", "add", "factory/plans", cwd=ROOT)
+    sh("git", "add", "factory/reports/money_score.md", "factory/reports/money_score.json", cwd=ROOT)   # the day's score is kept
     sh("git", "commit", "-m", f"gh planner: {total} clips ({', '.join(done)})", cwd=ROOT)
     for _ in range(4):
         sh("git", "pull", "-q", "--rebase", "--autostash", cwd=ROOT)
