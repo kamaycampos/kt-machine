@@ -1252,11 +1252,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-20T19:25:08.710683+00:00",
-   "platform": "instagram",
-   "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
-  },
-  {
    "at": "2026-12-20T19:25:15.446170+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
@@ -1400,6 +1395,12 @@
    "at": "2026-12-20T19:28:18.896598+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
+  },
+  {
+   "at": "2026-12-20T21:00:17.307902+00:00",
+   "platform": "instagram",
+   "comment": "18090582554323889",
+   "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
   }
  ],
  "withheld": {
@@ -1608,7 +1609,7 @@
   },
   "18000647769065761": {
    "hidden": 4,
-   "counts": 88,
+   "counts": 89,
    "link": "https://www.instagram.com/reel/DhGQauoqXvs/",
    "posted": "2026-12-18T17:10",
    "noticed": "2026-12-19T06:43"
@@ -1656,6 +1657,7 @@
   "17971065162211351": 1,
   "18291630526294876": 1,
   "18086122226451033": 1,
-  "18098623085188687": 1
+  "18098623085188687": 1,
+  "18090582554323889": 1
  }
 }
