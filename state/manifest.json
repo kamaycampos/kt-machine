@@ -24456,15 +24456,30 @@
    "caption": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says in life, things have a tendency not to happen. It is up to you to make them happen.\n\nThat is the whole idea of a little book called The Go-Getter. A kid wants a job and is given a test: find a blue vase. The test was set up so he could not find it.\n\nHe finds it anyway and delivers it. His motto: it shall be done.\n\nWhat would you do if no was not an answer?\n\n#kevintrudeau #thegogetter #successbooks #mindset #success #selfimprovement",
    "hook": "How to make things happen in your own life",
    "bytes": 7610626,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-20T08:37",
    "cta_keyword": "WISH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1155704860618524/",
+    "instagram": "https://www.instagram.com/reel/DhLDg2Ch1lo/",
+    "youtube": "https://youtube.com/shorts/ZW3lEbE5Rxw"
+   },
+   "caption_at_post": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says in life, things have a tendency not to happen. It is up to you to make them happen.\n\nThat is the whole idea of a little book called The Go-Getter. A kid wants a job and is given a test: find a blue vase. The test was set up so he could not find it.\n\nHe finds it anyway and delivers it. His motto: it shall be done.\n\nWhat would you do if no was not an answer?\n\n#kevintrudeau #thegogetter #successbooks #mindset #success #selfimprovement",
+   "posted_at": "2026-12-20T08:54",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_MONEYGOOD/01_SAY-MONEY-IS-GOOD-EVERY-DAY_84s.mp4",
