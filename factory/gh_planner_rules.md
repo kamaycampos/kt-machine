@@ -16,6 +16,7 @@ EDGES (the #1 thing viewers notice):
 
 HOOK = two short lines, 5-9 words in all, each line at most 20 characters. It MUST start with one of these openers:
 "The secret to ...", "This is why you should ...", "All wealthy people ...", "Never ...", "Stop ...", "Be careful ...", "The only 3 ...", "Do these 3 things if you want ...", "How to ...", "The rich ...", "Rich people ...", "Do you know why ...".
+- HIS WORDS ONLY (checked in code against the transcript; a hook that breaks it is dropped): EVERY word of the hook must be a word the speaker SAYS between start_words and end_words. You may add only a / an / the / and / of / to. Never add a number, a sum, a claim, "rich", "secret", "never" or any phrase he does not say there. So choose moments where he himself says an opener like the ones below, and cut his own sentence into the two lines. If no honest hook fits, return no clip.
 - Plus ONE concrete thing from the clip (a number, a sum, a named thing). No wordplay, riddle, story teaser or names.
 - The hook must use a subject word or number that Kevin says in his first ~12 words of the clip: hook and voice say the same thing at second zero.
 - Must have stakes: you/your, money, a loss, a result. Line 1 never ends on the/your/of/to/a/every/and.
