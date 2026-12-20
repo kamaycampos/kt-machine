@@ -1242,11 +1242,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-04T23:03:13.776669+00:00",
-   "platform": "facebook",
-   "error": "(#200) Missing Permissions"
-  },
-  {
    "at": "2026-12-04T23:23:59.447896+00:00",
    "platform": "facebook",
    "error": "(#200) Missing Permissions"
@@ -1390,6 +1385,11 @@
   },
   {
    "at": "2026-12-20T19:22:09.137771+00:00",
+   "platform": "instagram",
+   "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
+  },
+  {
+   "at": "2026-12-20T19:22:15.847789+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
   }
