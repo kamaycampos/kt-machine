@@ -18079,6 +18079,112 @@
     "This is why you should",
     "change your 5 friends"
    ]
+  },
+  "ep_v5hsmvp_p9/THE-STEVE-JOBS-WALKING-CURE": {
+   "plan": "ep_v5hsmvp_p9",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_MASTERY",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-STEVE-JOBS-WALKING-CURE_99s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-STEVE-JOBS-WALKING-CURE",
+   "in": 3207.16,
+   "out": 3306.12,
+   "start_words": "Anytime a person has a",
+   "end_words": "would do that very often.",
+   "hook": [
+    "Stop overthinking your problems"
+   ]
+  },
+  "ep_v5hsmvp_p9/THE-11-MILLION-DOLLAR-DEPOSIT": {
+   "plan": "ep_v5hsmvp_p9",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_MASTERY",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-11-MILLION-DOLLAR-DEPOSIT_47s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-11-MILLION-DOLLAR-DEPOSIT",
+   "in": 3561.68,
+   "out": 3608.28,
+   "start_words": "He goes, \"Now, last year",
+   "end_words": "to find your work.",
+   "hook": [
+    "How to deposit 11 million"
+   ]
+  },
+  "ep_v5hsmvp_p9/THE-SECRET-TO-BRAINWAVE-MANIFESTING": {
+   "plan": "ep_v5hsmvp_p9",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_MASTERY",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-TO-BRAINWAVE-MANIFESTING_61s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-SECRET-TO-BRAINWAVE-MANIFESTING",
+   "in": 990.2,
+   "out": 1050.96,
+   "start_words": "the one thing that makes",
+   "end_words": "nothing vibrates in the physical",
+   "hook": [
+    "The one thing",
+    "that makes $10,000"
+   ]
+  },
+  "ep_vy11645459_p6/THE-CHIEF-AIM-VS-DELUSION": {
+   "plan": "ep_vy11645459_p6",
+   "source": "vy11645459.mp4",
+   "brand": "KT_MANIFESTING",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-CHIEF-AIM-VS-DELUSION_90s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-CHIEF-AIM-VS-DELUSION",
+   "in": 2086.16,
+   "out": 2180.32,
+   "start_words": "The next step is you",
+   "end_words": "with a negative attitude.",
+   "hook": [
+    "The only 3",
+    "steps to stop delusion"
+   ]
+  },
+  "ep_vy11645459_p6/THE-SECRET-SAUCE-OF-SURRENDER": {
+   "plan": "ep_vy11645459_p6",
+   "source": "vy11645459.mp4",
+   "brand": "KT_MANIFESTING",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-SAUCE-OF-SURRENDER_70s.mp4: [FAIL] 01_THE-SECRET-SAUCE-OF-SURRENDER_70s.mp4               15 captions vs the sound  median +0.00s  worst-10% 0.53s  | words captioned 103%"
+   ],
+   "slug": "THE-SECRET-SAUCE-OF-SURRENDER",
+   "in": 1918.16,
+   "out": 1989.2,
+   "start_words": "I'm actually in possession of",
+   "end_words": "but wait a minute.",
+   "hook": [
+    "The secret to possession",
+    "of a Porsche"
+   ]
+  },
+  "ep_vy11645459_p6/THE-MOMENTUM-CYCLE-OF-WINS": {
+   "plan": "ep_vy11645459_p6",
+   "source": "vy11645459.mp4",
+   "brand": "KT_MANIFESTING",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-MOMENTUM-CYCLE-OF-WINS_52s.mp4: not Kevin - his face in only 0 of 8 frames with a face",
+    "drop KT_MANIFESTING/THE-MOMENTUM-CYCLE-OF-WINS: end words 'you know you can.' dropped - ending moved off them"
+   ],
+   "slug": "THE-MOMENTUM-CYCLE-OF-WINS",
+   "in": 2397.68,
+   "out": 2453.6,
+   "start_words": "Write the rules so that",
+   "end_words": "you know you can.",
+   "hook": [
+    "How to always win"
+   ]
   }
  },
  "attempts": {
@@ -18232,7 +18338,7 @@
   "ep_v6w8h8e_p4": 2,
   "ep_v5o7ea5_p3": 2,
   "ep_vy11645459_p5": 2,
-  "ep_v5hsmvp_p9": 1,
-  "ep_vy11645459_p6": 1
+  "ep_v5hsmvp_p9": 2,
+  "ep_vy11645459_p6": 2
  }
 }
