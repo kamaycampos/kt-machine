@@ -17915,6 +17915,60 @@
     "This is why you should",
     "train your mind first"
    ]
+  },
+  "ep_v5v95gt_p2/A-MILLIONAIRE-MEANT-100-MILLION": {
+   "plan": "ep_v5v95gt_p2",
+   "source": "v5v95gt.mp4",
+   "brand": "KT_BABYLON",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_A-MILLIONAIRE-MEANT-100-MILLION_67s.mp4` - stray full stop: \"bank. bank\""
+   ],
+   "slug": "A-MILLIONAIRE-MEANT-100-MILLION",
+   "in": 260.8,
+   "out": 335.36,
+   "start_words": "My point is, real",
+   "end_words": "That's what a millionaire was.",
+   "hook": [
+    "This is why real money",
+    "means $100 million"
+   ]
+  },
+  "ep_v5v95gt_p2/ADVERSITY-REVEALS-YOUR-CHARACTER": {
+   "plan": "ep_v5v95gt_p2",
+   "source": "v5v95gt.mp4",
+   "brand": "KT_BABYLON",
+   "tries": 1,
+   "why": [
+    "FAIL 02_ADVERSITY-REVEALS-YOUR-CHARACTER_68s.mp4: [FAIL] 02_ADVERSITY-REVEALS-YOUR-CHARACTER_68s.mp4            21 captions vs the sound  median -0.00s  worst-10% 0.61s  | words captioned 100%"
+   ],
+   "slug": "ADVERSITY-REVEALS-YOUR-CHARACTER",
+   "in": 821.12,
+   "out": 889.44,
+   "start_words": "You tell the character of",
+   "end_words": "but winners ultimately win",
+   "hook": [
+    "This is why adversity reveals",
+    "your real character"
+   ]
+  },
+  "ep_v7h6jyi_p3/STOP-RACING-THROUGH-SUCCESS-BOOKS": {
+   "plan": "ep_v7h6jyi_p3",
+   "source": "v7h6jyi.mp4",
+   "brand": "KT_ONEPHRASE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_STOP-RACING-THROUGH-SUCCESS-BOOKS_76s.mp4` - opens mid-sentence on \"at that particular\""
+   ],
+   "slug": "STOP-RACING-THROUGH-SUCCESS-BOOKS",
+   "in": 350.96,
+   "out": 427.64,
+   "start_words": "I was reading things very",
+   "end_words": "the critical aspect of success.",
+   "hook": [
+    "Stop reading success books",
+    "as fast as you can"
+   ]
   }
  },
  "attempts": {
