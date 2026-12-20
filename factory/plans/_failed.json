@@ -17969,6 +17969,25 @@
     "Stop reading success books",
     "as fast as you can"
    ]
+  },
+  "ep_v7j9ofw_p10/WHY-THE-RICH-POUR-TRILLIONS-INTO-CRYPTO": {
+   "plan": "ep_v7j9ofw_p10",
+   "source": "v7j9ofw.mp4",
+   "brand": "KT_CRYPTO2",
+   "tries": 1,
+   "why": [
+    "drop KT_CRYPTO2/WHY-THE-RICH-POUR-TRILLIONS-INTO-CRYPTO: end words 'which are gonna happen' dropped - ending moved off them",
+    "NOT QUEUED** `01_WHY-THE-RICH-POUR-TRILLIONS-INTO-CRYPTO_66s.mp4` - opens mid-sentence on \"with cash.\""
+   ],
+   "slug": "WHY-THE-RICH-POUR-TRILLIONS-INTO-CRYPTO",
+   "in": 1372.68,
+   "out": 1437.24,
+   "start_words": "They're putting their money in",
+   "end_words": "which are gonna happen",
+   "hook": [
+    "The rich are putting",
+    "trillions into this"
+   ]
   }
  },
  "attempts": {
@@ -18119,6 +18138,8 @@
   "ep_vy11645459_p4": 2,
   "ep_v7j9ofw_p7": 2,
   "ep_v5a1yc5_p2": 2,
-  "ep_v6w8h8e_p4": 2
+  "ep_v6w8h8e_p4": 2,
+  "ep_v5o7ea5_p3": 1,
+  "ep_vy11645459_p5": 1
  }
 }
