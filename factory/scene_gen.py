@@ -182,7 +182,7 @@ def picture_hero(prompt, dest, ref=HERO_REF, log=print):
                 p = _upload(base, ref)
                 img = {"path": p, "meta": {"_type": "gradio.FileData"}}
                 text = ("Keep this exact man, the same face, hair and clothes. Place him in a new scene: " + prompt +
-                        ". " + STYLE.rstrip(": ") + ". Widescreen film frame.")
+                        ". " + STYLE.rstrip(": ") + ". Widescreen film frame, his face clearly lit and easy to see.")
                 data = _ordered(base, "infer", {"input_image": img, "prompt": text, "seed": HERO_SEED,
                                                 "randomize_seed": False, "guidance_scale": 2.5})
                 out = _call(base, "infer", data, timeout=300)
