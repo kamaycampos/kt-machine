@@ -1242,11 +1242,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-12T16:49:07.183189+00:00",
-   "platform": "instagram",
-   "error": "Please reduce the amount of data you're asking for, then retry your request"
-  },
-  {
    "at": "2026-12-14T04:28:04.684931+00:00",
    "platform": "instagram",
    "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
@@ -1389,6 +1384,11 @@
   },
   {
    "at": "2026-12-20T19:24:37.594711+00:00",
+   "platform": "instagram",
+   "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
+  },
+  {
+   "at": "2026-12-20T19:24:44.254307+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
   }
