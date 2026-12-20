@@ -17988,6 +17988,43 @@
     "The rich are putting",
     "trillions into this"
    ]
+  },
+  "ep_v5o7ea5_p3/SUCCESSFUL-PEOPLE-ALWAYS-WILLING-TO-DO": {
+   "plan": "ep_v5o7ea5_p3",
+   "source": "v5o7ea5.mp4",
+   "brand": "KT_WEALTH5",
+   "tries": 1,
+   "why": [
+    "FAIL 01_SUCCESSFUL-PEOPLE-ALWAYS-WILLING-TO-DO_40s.mp4: not Kevin - his face in only 2 of 6 frames with a face"
+   ],
+   "slug": "SUCCESSFUL-PEOPLE-ALWAYS-WILLING-TO-DO",
+   "in": 2270.8,
+   "out": 2323.04,
+   "start_words": "Successful people are always willing to",
+   "end_words": "it's a done deal.",
+   "hook": [
+    "The rich always",
+    "do whatever it takes"
+   ]
+  },
+  "ep_vy11645459_p5/THE-POWER-OF-HATING-YOUR-CURRENT-SITUATION": {
+   "plan": "ep_vy11645459_p5",
+   "source": "vy11645459.mp4",
+   "brand": "KT_MANIFEST",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-POWER-OF-HATING-YOUR-CURRENT-SITUATION_83s.mp4: not Kevin - his face in only 0 of 8 frames with a face",
+    "drop KT_MANIFEST/THE-POWER-OF-HATING-YOUR-CURRENT-SITUATION: end words 'and start despising it.' dropped - ending moved off them"
+   ],
+   "slug": "THE-POWER-OF-HATING-YOUR-CURRENT-SITUATION",
+   "in": 698.08,
+   "out": 784.48,
+   "start_words": "If you want to achieve",
+   "end_words": "and start despising it.",
+   "hook": [
+    "The secret to manifesting",
+    "goals and dreams"
+   ]
   }
  },
  "attempts": {
@@ -18139,7 +18176,7 @@
   "ep_v7j9ofw_p7": 2,
   "ep_v5a1yc5_p2": 2,
   "ep_v6w8h8e_p4": 2,
-  "ep_v5o7ea5_p3": 1,
-  "ep_vy11645459_p5": 1
+  "ep_v5o7ea5_p3": 2,
+  "ep_vy11645459_p5": 2
  }
 }
