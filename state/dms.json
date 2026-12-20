@@ -1242,11 +1242,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-20T19:24:24.291247+00:00",
-   "platform": "instagram",
-   "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
-  },
-  {
    "at": "2026-12-20T19:24:30.966596+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
@@ -1388,6 +1383,11 @@
   },
   {
    "at": "2026-12-20T19:27:37.705885+00:00",
+   "platform": "instagram",
+   "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
+  },
+  {
+   "at": "2026-12-20T19:27:44.837590+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
   }
