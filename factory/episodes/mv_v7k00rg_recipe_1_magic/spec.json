@@ -42,11 +42,20 @@
   },
   {
    "src": {
-    "gen": "White flour pouring in a slow soft stream onto a worn wooden table, a beam of warm window light, fine flour dust floating in the air, close view",
-    "move": "the flour pours and a soft cloud of dust rises through the light"
+    "gen": "Close view of a hand setting a small numbered brass weight onto an antique balance scale on a wooden table, warm lamplight, 1970s",
+    "move": "the scale tips gently as the weight is set down"
    },
-   "from": 84,
-   "to": 91,
+   "from": 26,
+   "to": 30,
+   "start": 0.1
+  },
+  {
+   "src": {
+    "gen": "A golden cake rising inside a vintage oven seen through the warm glowing oven window, a 1970s kitchen at night",
+    "move": "the cake rises slowly and the oven light glows"
+   },
+   "from": 79,
+   "to": 88,
    "start": 0.1
   },
   {
@@ -60,26 +69,38 @@
   },
   {
    "src": {
+    "gen": "A finished golden cake on a wooden kitchen table, a thin wisp of steam, warm window light, a 1970s kitchen, close view",
+    "move": "steam drifts up slowly from the warm cake"
+   },
+   "from": 128,
+   "to": 134,
+   "start": 0.1
+  },
+  {
+   "src": {
     "gen": "A young man writes slowly in a worn brown leather notebook with a fountain pen at a wooden kitchen table at night, warm lamplight on the page, 1970s",
     "move": "his pen moves across the page in cursive while the lamp flickers"
    },
    "from": 148,
    "to": 152,
    "start": 0.1
-  },
-  {
-   "src": {
-    "gen": "A young man looks up from his open leather notebook with a calm, determined face, a bright warm lamp lighting his face clearly, a cozy kitchen at night, 1970s",
-    "move": "he raises his eyes slowly toward the camera as the lamplight breathes"
-   },
-   "from": 161,
-   "to": 166,
-   "start": 0.1
   }
  ],
  "voices": {
-  "17": "I",
-  "18": "I",
+  "17": "F",
+  "18": "F",
+  "148": "F",
+  "149": "F",
+  "150": "F",
+  "151": "F",
+  "81": "B",
+  "82": "B",
+  "83": "B",
+  "115": "B",
+  "134": "B",
+  "30": "IB",
+  "88": "IB",
+  "141": "IB",
   "157": "X",
   "158": "X",
   "159": "X",
@@ -96,6 +117,10 @@
   [
    17,
    18
+  ],
+  [
+   81,
+   83
   ],
   [
    21,
