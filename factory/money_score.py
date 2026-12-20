@@ -101,7 +101,9 @@ def build():
             fb_id[m.group(1)] = c["file"]
     dms = defaultdict(int); kw = defaultdict(int)
     dmfile = "state/dms_ar.json" if AR and os.path.exists(os.path.join(ROOT, "state", "dms_ar.json")) else "state/dms.json"
-    for d in (load(dmfile, {}).get("sent") or {}).values():
+    sent = dict(load(dmfile, {}).get("sent") or {})
+    sent.update(load(dmfile.replace(".json", "_withheld.json"), {}).get("sent") or {})   # answered by id (dm/answer_ids.py)
+    for d in sent.values():
         f = ig_id.get(str(d.get("post"))) or fb_id.get(str(d.get("post")))
         if f and mine(f):
             dms[f] += 1; kw[d.get("keyword") or "?"] += 1
