@@ -24537,15 +24537,30 @@
    "caption": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says most people dream, notice the dream is bigger than their income, and start shrinking the dream to fit. That is how you stay broke.\n\nRich people do the opposite. They keep the dream and ask for the income to grow.\n\nHe asks what you would do with $300 million. If your answer is \"I can't think that big,\" he says you just found what is holding you back.\n\nHow big is your dream right now?\n\n#kevintrudeau #dreambig #moneymindset #manifesting #success #wealth",
    "hook": "Never shrink your dreams to fit your income",
    "bytes": 13356236,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-20T17:04",
    "cta_keyword": "MONEY",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1856145045596667/",
+    "instagram": "https://www.instagram.com/reel/DhL8z_yB-yw/",
+    "youtube": "https://youtube.com/shorts/X5trV-cSWBk"
+   },
+   "caption_at_post": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says most people dream, notice the dream is bigger than their income, and start shrinking the dream to fit. That is how you stay broke.\n\nRich people do the opposite. They keep the dream and ask for the income to grow.\n\nHe asks what you would do with $300 million. If your answer is \"I can't think that big,\" he says you just found what is holding you back.\n\nHow big is your dream right now?\n\n#kevintrudeau #dreambig #moneymindset #manifesting #success #wealth",
+   "posted_at": "2026-12-20T17:14",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_CREATION/02_RICH-PEOPLE-NEVER-ASK-HOW_43s.mp4",
