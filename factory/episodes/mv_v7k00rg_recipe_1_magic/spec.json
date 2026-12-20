@@ -6,86 +6,46 @@
  "keeps": [
   [
    15,
+   18
+  ],
+  [
+   19,
    30
   ],
   [
    79,
+   89
+  ],
+  [
+   90,
    96
   ],
   [
    110,
+   125
+  ],
+  [
+   126,
    134
   ],
   [
    135,
+   151
+  ],
+  [
+   152,
+   160
+  ],
+  [
+   161,
+   169
+  ],
+  [
+   170,
    174
   ]
  ],
- "scenes": [
-  {
-   "src": {
-    "gen": "A young man opens a huge old leather-bound recipe book at a candlelit wooden kitchen table at night, 1970s farmhouse kitchen, warm gold lamplight, dust floating in the air",
-    "move": "he slowly opens the heavy book and the candle flames flicker"
-   },
-   "from": 15,
-   "to": 19,
-   "start": 0.1
-  },
-  {
-   "src": {
-    "gen": "Forty small glass jars of spices and powders standing in neat rows on old wooden kitchen shelves, 1970s farmhouse kitchen at night, warm lamplight glinting on the glass",
-    "move": "the camera glides slowly along the shelves as light glints on the jars"
-   },
-   "from": 20,
-   "to": 25,
-   "start": 0.1
-  },
-  {
-   "src": {
-    "gen": "Close view of a hand setting a small numbered brass weight onto an antique balance scale on a wooden table, warm lamplight, 1970s",
-    "move": "the scale tips gently as the weight is set down"
-   },
-   "from": 26,
-   "to": 30,
-   "start": 0.1
-  },
-  {
-   "src": {
-    "gen": "A golden cake rising inside a vintage oven seen through the warm glowing oven window, a 1970s kitchen at night",
-    "move": "the cake rises slowly and the oven light glows"
-   },
-   "from": 79,
-   "to": 88,
-   "start": 0.1
-  },
-  {
-   "src": {
-    "gen": "A pinch of cinnamon falling from fingertips onto a bowl of cake batter, close view, warm kitchen lamplight, 1970s wooden counter",
-    "move": "the cinnamon drifts down onto the batter in slow motion"
-   },
-   "from": 110,
-   "to": 122,
-   "start": 0.1
-  },
-  {
-   "src": {
-    "gen": "A finished golden cake on a wooden kitchen table, a thin wisp of steam, warm window light, a 1970s kitchen, close view",
-    "move": "steam drifts up slowly from the warm cake"
-   },
-   "from": 128,
-   "to": 134,
-   "start": 0.1
-  },
-  {
-   "src": {
-    "gen": "A young man writes slowly in a worn brown leather notebook with a fountain pen at a wooden kitchen table at night, warm lamplight on the page, 1970s",
-    "move": "his pen moves across the page in cursive while the lamp flickers"
-   },
-   "from": 148,
-   "to": 152,
-   "start": 0.1
-  }
- ],
+ "scenes": [],
  "voices": {
   "17": "F",
   "18": "F",
@@ -111,7 +71,9 @@
   "173": "X",
   "174": "X",
   "21": "N:gold",
-  "22": "N:gold"
+  "22": "N:gold",
+  "165": "N:red",
+  "166": "N:blue"
  },
  "join": [
   [
@@ -133,11 +95,10 @@
  "end_card": "end_kamay.png",
  "end_secs": 4.0,
  "music_db": -27,
- "fx": true,
+ "fx": false,
  "fx_db": -31,
  "post": {
   "title": "The Recipe, Part 1 (What Is The Magic?)"
  },
- "big_from": 153,
- "music": "movie_ambient_piano_thesilentthunder.mp3"
+ "punch": 0.86
 }
