@@ -1,0 +1,24 @@
+{
+ "source": "v7dfhw8.mp4",
+ "brand": "KT_WEALTH6H",
+ "test": false,
+ "note": "20 Dec 2026 - HOOK REBUILD: same cut; hook and caption rewritten ONLY from Kevin's own words in this clip (read off the built clip's burned-in captions). The free planner's hook used words he never says. Replaces the queued file in its slot; the old file is held (done) until then.",
+ "replaces": {
+  "WHAT-EVERY-MILLIONAIRE-DID-FIRST": "KT_WEALTH6/01_WHAT-EVERY-MILLIONAIRE-DID-FIRST_73s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "WHAT-EVERY-MILLIONAIRE-DID-FIRST",
+   "in": 0.0,
+   "out": 72.8,
+   "start_words": "There's one thing that every",
+   "end_words": "your five best friends.\"",
+   "hook": [
+    "The one thing",
+    "every millionaire did"
+   ],
+   "send": "An ambitious friend sends this to the group chat late at night, fired up to look hard at who they spend their time with.",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says there's one thing every millionaire, including himself, did before they started making lots of money. It's not in any of the books, and it's not taught by any of the success gurus.\n\nHis answer: change the room you're in. You become what you think about most of the time, so the question is how you get your thoughts right most of the time.\n\nBack in the 20s and 30s, he says, the phrase was: your income is the average of your five best friends.\n\nWho is in your room right now?\n\n#kevintrudeau #mindset #wealthmindset #successhabits #manifestation #wish"
+  }
+ ]
+}

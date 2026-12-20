@@ -1,0 +1,24 @@
+{
+ "source": "v6zdmb0.mp4",
+ "brand": "KT_HOWH",
+ "test": false,
+ "note": "20 Dec 2026 - HOOK REBUILD: same cut; hook and caption rewritten ONLY from Kevin's own words in this clip (read off the built clip's burned-in captions). The free planner's hook used words he never says. Replaces the queued file in its slot; the old file is held (done) until then.",
+ "replaces": {
+  "HOW-THE-RICH-SET-TARGETS": "KT_HOW/01_HOW-THE-RICH-SET-TARGETS_56s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "HOW-THE-RICH-SET-TARGETS",
+   "in": 1648.24,
+   "out": 1712.56,
+   "start_words": "You want to set up",
+   "end_words": "put deadlines on achievement.",
+   "hook": [
+    "You need to set",
+    "targets that are low"
+   ],
+   "send": "Someone who keeps missing big monthly goals sends this to a friend in the same spot - relief at a rule that builds wins instead of guilt.",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says you want to set up the rules so you win. You need to create momentum.\n\nHis picture: a football game. The quarterback throws a two-yard pass to get some success under his belt.\n\nSo he says you need to set targets that are low, so you beat your deadline, you're ahead of schedule, you have another win, and you start building momentum. He still has the dream. The nuance, he says, is in the deadlines: most people put deadlines on achievement.\n\nWhere do you set your targets?\n\n#kevintrudeau #mindset #manifestation #goalsetting #successhabits #wish"
+  }
+ ]
+}

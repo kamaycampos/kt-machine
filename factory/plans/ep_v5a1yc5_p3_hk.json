@@ -1,0 +1,24 @@
+{
+ "source": "v5a1yc5.mp4",
+ "brand": "KT_SUCCESSH",
+ "test": false,
+ "note": "20 Dec 2026 - HOOK REBUILD: same cut; hook and caption rewritten ONLY from Kevin's own words in this clip (read off the built clip's burned-in captions). The free planner's hook used words he never says. Replaces the queued file in its slot; the old file is held (done) until then.",
+ "replaces": {
+  "THE-FIVE-YEAR-SUCCESS-RULE": "KT_SUCCESS/01_THE-FIVE-YEAR-SUCCESS-RULE_51s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "THE-FIVE-YEAR-SUCCESS-RULE",
+   "in": 594.28,
+   "out": 658.68,
+   "start_words": "five years from now the",
+   "end_words": "productive, abundant, prosperous life.",
+   "hook": [
+    "Five years from now,",
+    "the person you will become"
+   ],
+   "send": "A mentor sends this to someone who spends too much time scrolling - a nudge about who and what will shape them in five years.",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau passes on a line he was given: five years from now, the person you will become is based mostly on the people you associate with and the books you read. Think about that.\n\nThen he turns to the movies he has recommended on his show. He says these movies contain secrets of success: they are entertaining, and they teach skills and techniques of what it takes to become successful in life.\n\nWho are you spending your time with, and what are you reading?\n\n#kevintrudeau #successhabits #mindset #personaldevelopment #books #wish"
+  }
+ ]
+}
