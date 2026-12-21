@@ -18185,6 +18185,42 @@
    "hook": [
     "How to always win"
    ]
+  },
+  "ep_v5o7ea5_p4/SUCCESSFUL-PEOPLE-INVEST-IN-THEMSELVES": {
+   "plan": "ep_v5o7ea5_p4",
+   "source": "v5o7ea5.mp4",
+   "brand": "KT_WEALTH7",
+   "tries": 1,
+   "why": [
+    "FAIL 01_SUCCESSFUL-PEOPLE-INVEST-IN-THEMSELVES_46s.mp4: speaker not in the posted frame (face in only 1 of 4 moments of the posted frame)"
+   ],
+   "slug": "SUCCESSFUL-PEOPLE-INVEST-IN-THEMSELVES",
+   "in": 2368.96,
+   "out": 2430.62,
+   "start_words": "Successful people sacrifice. They invest in",
+   "end_words": "your life will be easy.",
+   "hook": [
+    "Successful people sacrifice",
+    "to invest in themselves"
+   ]
+  },
+  "ep_v6z25lm_p2/THE-SLAVE-WAVE-VS-WEALTH-WAVE": {
+   "plan": "ep_v6z25lm_p2",
+   "source": "v6z25lm.mp4",
+   "brand": "KT_YOUR",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SLAVE-WAVE-VS-WEALTH-WAVE_47s.mp4: [FAIL] 01_THE-SLAVE-WAVE-VS-WEALTH-WAVE_47s.mp4               14 captions vs the sound  median +0.00s  worst-10% 0.58s  | words captioned 100%"
+   ],
+   "slug": "THE-SLAVE-WAVE-VS-WEALTH-WAVE",
+   "in": 2120.96,
+   "out": 2171.12,
+   "start_words": "You're broadcasting on the beta",
+   "end_words": "earning an average wage.",
+   "hook": [
+    "The rich broadcast",
+    "on the theta wave"
+   ]
   }
  },
  "attempts": {
@@ -18340,7 +18376,7 @@
   "ep_vy11645459_p5": 2,
   "ep_v5hsmvp_p9": 2,
   "ep_vy11645459_p6": 2,
-  "ep_v5o7ea5_p4": 1,
-  "ep_v6z25lm_p2": 1
+  "ep_v5o7ea5_p4": 2,
+  "ep_v6z25lm_p2": 2
  }
 }
