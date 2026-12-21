@@ -24652,7 +24652,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24669,8 +24669,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau reads Bruce Lee's written goal: $10 million, and to be the first highest paid oriental superstar in the United States, starting in 1970.\n\nThen the part most people skip. In return, Bruce Lee wrote, he would give the most exciting performances and the best of quality as an actor.\n\nHe worked tirelessly. He gave more so he could get.\n\nWhat are you willing to give for what you want?\n\n#kevintrudeau #brucelee #definitechiefaim #thinkandgrowrich #goals #success",
    "posted_at": "2026-12-21T12:15",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-21T18:57",
+   "tiktok_buffer_at": "2026-12-21T18:57",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_SEEDBED/01_COUNTER-INTENTION-SEED-IN-THE-WIND_92s.mp4",
