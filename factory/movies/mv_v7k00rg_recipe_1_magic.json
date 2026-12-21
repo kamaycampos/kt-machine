@@ -5,8 +5,8 @@
   "source": "v7k00rg.mp4",
   "title": "What Is The Magic?",
   "in": 722.4,
-  "out": 781.0,
-  "why_movie": "Recipe Part 1: Kevin's own frame for the series - success is 40 points, a recipe; the flour is knowing exactly what you want. Desire topic (goals), from the upload behind our two best DM clips of December.",
+  "out": 841.0,
+  "why_movie": "Recipe Part 1: Kevin's own frame for the series - success is 40 points, a recipe; the flour is knowing exactly what you want. Desire topic (goals), from the upload behind our two best DM clips of December. v5 (21 Dec): Kevin's full thought (number one specific, two written down, three a reasonable time limit), real stock shots under his voice, cinema grade, popping and karaoke captions, new music.",
   "keep": [
     [
       "What is the magic?",
@@ -39,11 +39,73 @@
     [
       "is you have to know",
       "exactly what you want."
+    ],
+    [
+      "What do you want?",
+      "What exactly do you want?"
+    ],
+    [
+      "Some people say,",
+      "That's not specific."
+    ],
+    [
+      "You got to be specific",
+      "That's number one."
+    ],
+    [
+      "Number two,",
+      "be written down"
+    ],
+    [
+      "You have to write your goals down.",
+      "You have to write your goals down."
+    ],
+    [
+      "Number three,",
+      "a reasonable time limit."
+    ],
+    [
+      "Your goal, your chief aim,",
+      "has to be reasonable."
     ]
   ],
-  "scenes": [],
+  "scenes": [
+    {
+      "on": "40 points of an algorithm",
+      "q": "digital network data abstract"
+    },
+    {
+      "on": "If you're baking a cake,",
+      "q": "baking cake flour"
+    },
+    {
+      "on": "like a little bit of cinnamon,",
+      "q": "cinnamon sticks spice"
+    },
+    {
+      "on": "they make it fantastic",
+      "q": "chocolate cake dessert"
+    },
+    {
+      "on": "Some people say,",
+      "q": "counting money dollar bills"
+    },
+    {
+      "on": "You got to be specific",
+      "q": "arrow target bullseye"
+    },
+    {
+      "on": "it has to be written down",
+      "q": "writing notebook pen"
+    },
+    {
+      "on": "you have to have a time limit",
+      "q": "hourglass sand time"
+    }
+  ],
   "big": [
-    "exactly what you want"
+    "exactly what you want",
+    "has to be reasonable"
   ],
   "italic": [
     "the magic"
@@ -52,12 +114,25 @@
     {
       "say": "40 points",
       "color": "gold"
+    },
+    {
+      "say": "number one",
+      "color": "gold"
+    },
+    {
+      "say": "Number two",
+      "color": "blue"
+    },
+    {
+      "say": "Number three",
+      "color": "red"
     }
   ],
-  "payoff": "you have to know exactly what you want",
+  "payoff": "your chief aim, has to be reasonable",
   "mood": [
-    "mysterious",
-    "warm"
+    "luxury",
+    "warm",
+    "hypnotic"
   ],
   "hook": [
     "What is",
@@ -77,12 +152,17 @@
     "fantastic"
   ],
   "bold": [
-    "critical"
+    "critical",
+    "specific"
   ],
   "real": true,
-  "music": "movie_ambient_piano_thesilentthunder.mp3",
+  "music": "luxury_life_deep_kulakovka.mp3",
   "xpos": {
     "0": 0.72
   },
-  "poster_at": 17.5
+  "poster_at": 17.5,
+  "look": "cinema",
+  "push": 0.05,
+  "cap_fx": "pop",
+  "karaoke": true
 }

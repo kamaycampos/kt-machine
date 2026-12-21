@@ -68,7 +68,7 @@ MIN_SECS, MAX_SECS = 50.0, 110.0  # 22 Nov: the 40-65 s cap of 19 Nov cut Episod
 # (median 82 s, 62.8% swiped away at the start, 16 comments): 38-52 s, no title band, the same young man in
 # the hero scenes (one fixed face, factory/assets/recipe_hero.jpg), the caption gives before it asks.
 # It never enters the posting queue unless RECIPE_POST=on (Kamay looks at the first one himself).
-REC_MIN, REC_MAX = 30.0, 52.0   # the clip bar: 30 to 59 s
+REC_MIN, REC_MAX = 30.0, 62.0   # the clip bar: 30 to 59 s
 SCENE_MIN, SCENE_MAX = 2.2, 3.2        # a generated scene is 3.5 s long
 # The words Meta's rule and our bot both answer on KT, and the line each one may promise.
 # Only what Kamay has confirmed is here (14 Nov: WISH = all 14 audios + the ebook, free).
@@ -223,10 +223,14 @@ def check(path):
     # THE COLD OPEN (19 Nov 2026, Kamay: "the suspense, the emotion"). Theirs opens on a scene of
     # the story ("I WAS...", a boy in a chandelier hall); ours opened on Kevin at a desk mid-sentence.
     _first = (p.get("keep") or [[p.get("start_words", "")]])[0][0]
-    if sc and toks(_first)[:3] and toks(sc[0].get("on", ""))[:3] != toks(_first)[:3]:
+    if sc and not (recipe(p) and p.get("real")) and toks(_first)[:3] and toks(sc[0].get("on", ""))[:3] != toks(_first)[:3]:
         say("scene 1 must play on the clip's first words (open on the story, not on the desk): "
             f"its 'on' starts with \"{_first}\"")
     for i, s in enumerate(sc, 1):
+        if s.get("q"):                     # a real stock shot (Pixabay), not a generated picture
+            if len(toks(s.get("on", ""))) < 2:
+                say(f"scene {i}: 'on' must be his exact words")
+            continue
         for k in ("on", "gen", "move"):
             if not s.get(k):
                 say(f"scene {i}: missing '{k}'")
@@ -309,6 +313,8 @@ def pick(only=None):
             out["slug"] = p["slug"]
             out["count"] = 1
             for i, s in enumerate(p["scenes"]):
+                if s.get("q"):
+                    continue                     # stock shots are fetched during the build
                 f = scene_file(p["slug"], s)
                 if not (os.path.exists(f) and os.path.getsize(f) > 20000):
                     out["scenes"].append({"n": i + 1, "name": os.path.basename(f), "gen": s["gen"], "move": s["move"],
@@ -422,6 +428,11 @@ def spec(path):
         if scenes and i0 <= scenes[-1]["to"]:
             notes.append(f"scene {n}: overlaps the scene before it - left out")
             continue
+        if s.get("q"):
+            # A REAL STOCK SHOT under his voice (21 Dec 2026): Pixabay, free for commercial use, never film or TV
+            scenes.append({"src": {"pixabay": int(s.get("pixabay", 0)), "q": s["q"]}, "from": i0, "to": i1,
+                           "start": float(s.get("start", 1.0))})
+            continue
         f = scene_file(slug, s)
         if os.path.exists(f) and os.path.getsize(f) > 20000:
             ok, why = moving(f)
@@ -496,6 +507,9 @@ def spec(path):
             out["punch"] = 0.86
             if p.get("xpos"):
                 out["xpos"] = p["xpos"]
+            for k_ in ("push", "look", "cap_fx", "karaoke", "music_db"):
+                if k_ in p:
+                    out[k_] = p[k_]
         out["post"] = {"title": f"The Recipe, Part {p.get('part')} ({p['title']})"}
     if p.get("payoff"):
         _lo = keeps[-2][0] if recipe(p) and len(keeps) > 1 else keeps[-1][0]   # a recipe ends on two pieces

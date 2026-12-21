@@ -30,6 +30,7 @@ K = os.path.expanduser("~/Kamay")
 sys.path = [p_ for p_ in sys.path if os.path.abspath(p_ or ".") != HERE]
 sys.path.insert(0, K)
 sys.path.append(HERE)
+sys.path.append(os.path.join(os.path.dirname(HERE), "shared"))   # kt_opener (stock shots) on the cloud runner
 
 spec_path = os.path.abspath(sys.argv[1])
 LIST = len(sys.argv) > 2 and sys.argv[2] == "list"
@@ -193,6 +194,7 @@ VOICE = {            # font file, size, look, capitals. Re-measured frame by fra
     "XI": ("jost900i.ttf", 176, "plain", True),
     "T": ("poppins900.ttf", 96, "teal", False),
     "FL": ("titanone400.ttf", 150, "plain", False),
+    "sH": ("poppins700.ttf", 84 if UPRIGHT else 64, "gold", False),   # the plain word being spoken right now (karaoke)
 }
 # WHERE THE WORDS SIT (14 Nov 2026, Kamay on the Episode 2 draft: captions "off Kevin's face").
 # In the centre (560) a line lies across his chin and mouth whenever he fills the picture.
@@ -264,15 +266,24 @@ def flag(code, w, h):
     return im
 
 
-def draw_state(els, path, fresh=None, k=1.0):
-    """fresh = the elements that are new in this card; k = how far their fade-in has come."""
-    if fresh is not None and k < 1.0:
+def draw_state(els, path, fresh=None, k=1.0, sc=1.0):
+    """fresh = the elements that are new in this card; k = how far their fade-in has come;
+    sc = how large they are drawn this frame (the "pop": 0.6 -> 1.12 -> 1.0)."""
+    if fresh is not None and (k < 1.0 or sc != 1.0):
         old = [e for e in els if json.dumps(e) not in fresh]
         new = [e for e in els if json.dumps(e) in fresh]
         a_p, b_p = path + ".a.png", path + ".b.png"
         draw_state(old, a_p)
         draw_state(new, b_p)
         A, B = Image.open(a_p), Image.open(b_p)
+        if sc != 1.0:
+            bb = B.getbbox()
+            if bb:
+                cx_, cy_ = (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2
+                piece = B.crop(bb)
+                piece = piece.resize((max(1, int(piece.width * sc)), max(1, int(piece.height * sc))), Image.LANCZOS)
+                B = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+                B.alpha_composite(piece, (int(cx_ - piece.width / 2), int(cy_ - piece.height / 2)))
         B.putalpha(B.getchannel("A").point(lambda v: int(v * k)))
         Image.alpha_composite(A, B).save(path)
         os.remove(a_p); os.remove(b_p)
@@ -342,6 +353,9 @@ def draw_state(els, path, fresh=None, k=1.0):
                     full = Image.new("RGBA", (W, H), (0, 0, 0, 0))
                     full.paste(tex.convert("RGBA"), (bb[0], bb[1]))
                     img.paste(full, (0, 0), mask)
+            elif look == "gold":                          # the word he is saying now: gold with a soft gold glow
+                dg.text((x, base), t, font=fo, fill=(255, 190, 40, 170), anchor="ls")
+                ImageDraw.Draw(img).text((x, base), t, font=fo, fill=(255, 206, 64, 255), anchor="ls")
             else:
                 ImageDraw.Draw(img).text((x, base), t, font=fo, fill=(255, 255, 255, 255), anchor="ls")
             x += wd + gap
@@ -374,7 +388,12 @@ def txt(i):
     return t.strip().strip(",.;:\"").replace("’", "'") if voice(i) != "s" or True else t
 
 
-events = []                               # (start, end or None, elements)
+# "cap_fx": "pop" = every new caption pops in (small, overshoot, settle) over four frames instead of
+# fading; "karaoke": true = in the small two-or-three-word lines the word being said lights up gold.
+CAPFX = SP.get("cap_fx", "")
+KARAOKE = bool(SP.get("karaoke"))
+POP = [(0.55, 0.62), (0.9, 0.92), (1.0, 1.12), (1.0, 1.05)]
+events = []                               # (start, end or None, elements, continues the line before)
 i, n = 0, len(words)
 while i < n:
     if not at(i) or i in drop or i in in_state:
@@ -398,17 +417,32 @@ while i < n:
             pieces[-1][0] += " " + txt(j)
         else:
             pieces.append([txt(j), voice(j)])
-    events.append((at(grp[0])[0], at(grp[-1])[1], [[next((vplace[j] for j in grp if j in vplace), "C"), pieces]]))
+    _pl = next((vplace[j] for j in grp if j in vplace), "C")
+    if KARAOKE and len(grp) > 1 and all(voice(j) == "s" for j in grp):
+        # KARAOKE (21 Dec 2026, Kamay: captions with effects that hypnotize). The two or three words stay
+        # on screen together and the one he is saying lights up gold, word by word.
+        for q_, j in enumerate(grp):
+            pc = []
+            for j2 in grp:
+                v2 = "sH" if j2 == j else "s"
+                if pc and pc[-1][1] == v2:
+                    pc[-1][0] += " " + txt(j2)
+                else:
+                    pc.append([txt(j2), v2])
+            events.append((at(j)[0] if q_ else at(grp[0])[0], at(j)[1] if q_ < len(grp) - 1 else at(grp[-1])[1],
+                           [[_pl, pc]], q_ > 0))
+    else:
+        events.append((at(grp[0])[0], at(grp[-1])[1], [[_pl, pieces]], False))
     i = grp[-1] + 1
 for st in states:
     s0 = at(st["from"])[0]
     e0 = at(st["to"])[1]
-    events.append((s0, e0, st["show"]))
+    events.append((s0, e0, st["show"], False))
 events.sort(key=lambda e: e[0])
 caps, t_prev = [], 0.0                   # (file, seconds) back to back from 0 to DUR
 blank = os.path.join(TMP, "blank.png")
 Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(blank)
-for k_, (s0, e0, els) in enumerate(events):
+for k_, (s0, e0, els, _cont) in enumerate(events):
     nxt = events[k_ + 1][0] if k_ + 1 < len(events) else DUR
     end = nxt if nxt - e0 <= 0.9 else e0 + 0.45
     end = max(end, s0 + 0.12)
@@ -419,12 +453,15 @@ for k_, (s0, e0, els) in enumerate(events):
     span = end - max(s0, t_prev)
     prev_els = {json.dumps(e) for e in events[k_ - 1][2]} if k_ and abs(events[k_ - 1][0] - s0) < 6 and caps and caps[-1][0] != blank else set()
     fresh = {json.dumps(e) for e in els} - prev_els
-    if fresh and span > 0.2:                 # two soft frames, then the full line
-        for n_, kk in enumerate((0.38, 0.74)):
+    if _cont:
+        fresh = set()                        # the next word of the same line lighting up: no new entrance
+    _steps = POP if CAPFX == "pop" else [(0.38, 1.0), (0.74, 1.0)]
+    if fresh and span > 0.06 * len(_steps) + 0.1:   # the entrance frames, then the full line
+        for n_, (kk, ss) in enumerate(_steps):
             pf = os.path.join(TMP, f"cap{k_:03d}_f{n_}.png")
-            draw_state(els, pf, fresh, kk)
+            draw_state(els, pf, fresh, kk, ss)
             caps.append((pf, 1 / 30))
-        span -= 2 / 30
+        span -= len(_steps) / 30
     caps.append((p, span))
     t_prev = max(end, t_prev)
     if nxt - t_prev > 0.02 and k_ + 1 < len(events) and end < nxt:
@@ -459,7 +496,12 @@ for k_, (s0, e0, o, i0, i1) in enumerate(segs):
     # middle, 1 right). For a shot where Kevin stands off-centre, so his face is never cut in half.
     _xp = (SP.get("xpos") or {}).get(str(k_))
     UCROP = f"crop={W}:{H}:(in_w-{W})*{float(_xp):.3f}:0," if _xp is not None else f"crop={W}:{H},"
-    graph += (f"[{k_}:v]setpts=PTS-STARTPTS,{KCROP}{PUNCH}" + (f"scale=-2:{H}:flags=lanczos,{UCROP}" if UPRIGHT else f"scale={W}:{H}:flags=lanczos,") + "setsar=1,fps=30,"
+    # "push": 0.05 = every shot slowly pushes in 5% over its length (a camera move on a locked-off shot)
+    _ps = float(SP.get("push") or 0)
+    _nf = max(1, int((e0 - s0) * 30))
+    PUSH = (f"scale={2 * W}:{2 * H}:flags=lanczos,zoompan=z='1+{_ps}*on/{_nf}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+            f":d=1:s={W}x{H}:fps=30," if _ps and UPRIGHT else "")
+    graph += (f"[{k_}:v]setpts=PTS-STARTPTS,{KCROP}{PUNCH}" + (f"scale=-2:{H}:flags=lanczos,{UCROP}" if UPRIGHT else f"scale={W}:{H}:flags=lanczos,") + PUSH + "setsar=1,fps=30,"
               f"trim=duration={e0 - s0:.3f}[v{k_}];"
               f"[{k_}:a]atrim=duration={e0 - s0:.3f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:st=0:d=0.02,afade=t=out:st={max(0, e0 - s0 - (0.25 if k_ == len(segs) - 1 else 0.03)):.3f}"
@@ -540,6 +582,13 @@ for k_, sc in enumerate(SP.get("scenes") or []):
     print(f"  scene {s_ if not isinstance(s_, dict) else s_.get('pixabay')}: {t0:.2f}-{t1:.2f}s")
 # captions on top
 inputs += ["-f", "concat", "-safe", "0", "-i", cl]
+# THE CINEMA GRADE (21 Dec 2026, Kamay: "no visual effects like movies"): warm highlights, cool shadows,
+# a little more contrast, a soft vignette and fine film grain over Kevin and the shots, under the captions.
+if SP.get("look") == "cinema":
+    graph += (f"[{last}]curves=preset=medium_contrast,eq=saturation=1.15:brightness=-0.02,"
+              f"colorbalance=rs=-0.02:bs=0.03:rh=0.03:bh=-0.02,"
+              f"vignette=angle=PI/3.6,noise=alls=6:allf=t,format=yuv420p[graded];")
+    last = "graded"
 graph += f"[{n_in}:v]fps=30,format=rgba[cap];[{last}][cap]overlay=0:0:eof_action=pass,format=yuv420p[vmain];"
 n_in += 1
 # the end card
