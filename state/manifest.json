@@ -24542,7 +24542,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24559,8 +24559,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says most people dream, notice the dream is bigger than their income, and start shrinking the dream to fit. That is how you stay broke.\n\nRich people do the opposite. They keep the dream and ask for the income to grow.\n\nHe asks what you would do with $300 million. If your answer is \"I can't think that big,\" he says you just found what is holding you back.\n\nHow big is your dream right now?\n\n#kevintrudeau #dreambig #moneymindset #manifesting #success #wealth",
    "posted_at": "2026-12-20T17:14",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-21T00:56",
+   "tiktok_buffer_at": "2026-12-21T00:56",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_CREATION/02_RICH-PEOPLE-NEVER-ASK-HOW_43s.mp4",
