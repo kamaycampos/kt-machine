@@ -994,6 +994,15 @@
    "sent_at": "2026-12-21T04:25:15.524433+00:00",
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM1MzQ0MDM1NTE2MDg5ODozMzE2NDA1NjczNjAxNjg1MzY5NTI0MzM2NzMyNDA1NzYwMAZDZD",
    "public_reply": "ok"
+  },
+  "18134278880491424": {
+   "platform": "instagram",
+   "post": "18000647769065761",
+   "keyword": "WISH",
+   "comment_at": "2026-12-21T10:30:38+0000",
+   "sent_at": "2026-12-21T10:30:43.090872+00:00",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM2Nzk3MDA3MDM1ODI2NDozMzE2NDQ2MTI2MTE2MzYzMDEwNDA2OTQyNTc3MDUyODc2OAZDZD",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -1273,7 +1282,8 @@
   "17993832672080460": "2026-12-21T05:07:32.235733+00:00",
   "18112427489578486": "2026-12-21T06:13:20.932719+00:00",
   "17923193412539531": "2026-12-21T06:34:21.054329+00:00",
-  "17923627785539661": "2026-12-21T07:53:39.127986+00:00"
+  "17923627785539661": "2026-12-21T07:53:39.127986+00:00",
+  "18134278880491424": "2026-12-21T10:30:43.090872+00:00"
  },
  "errors": [
   {
@@ -1634,7 +1644,7 @@
   },
   "18000647769065761": {
    "hidden": 4,
-   "counts": 92,
+   "counts": 93,
    "link": "https://www.instagram.com/reel/DhGQauoqXvs/",
    "posted": "2026-12-18T17:10",
    "noticed": "2026-12-19T06:43"
