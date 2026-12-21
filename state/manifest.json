@@ -24679,15 +24679,30 @@
    "caption": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says he sits with people in their 20s, 30s and early 40s who have hundreds of millions of dollars in cash. Were they born under a lucky star?\n\nHe says no. They used the techniques, and nothing was pushing against them. He calls that counter intention.\n\nPlant a seed with no rain, 120 degrees and a strong wind, and it never grows. Money works the same way, he says.\n\nWhat feels like it is blowing against you right now?\n\n#kevintrudeau #counterintention #moneymindset #success #mindset #wealth",
    "hook": "The rich in their 20s aren't just lucky",
    "bytes": 20160488,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-21T14:55",
    "cta_keyword": "BRAIN",
    "cta_variant": 7,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1711528560669715/",
+    "instagram": "https://www.instagram.com/reel/DhOUH89Blfd/",
+    "youtube": "https://youtube.com/shorts/F105dyGAwRA"
+   },
+   "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says he sits with people in their 20s, 30s and early 40s who have hundreds of millions of dollars in cash. Were they born under a lucky star?\n\nHe says no. They used the techniques, and nothing was pushing against them. He calls that counter intention.\n\nPlant a seed with no rain, 120 degrees and a strong wind, and it never grows. Money works the same way, he says.\n\nWhat feels like it is blowing against you right now?\n\n#kevintrudeau #counterintention #moneymindset #success #mindset #wealth",
+   "posted_at": "2026-12-21T15:17",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_SETBACKS/01_RICH-PEOPLE-HAVE-MORE-PROBLEMS_39s.mp4",
