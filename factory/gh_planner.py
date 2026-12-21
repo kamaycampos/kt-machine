@@ -296,9 +296,8 @@ def gate_words(clips, words):
         if ow:
             print(f"  drop {c.get('slug')}: {ow}"); continue
         hf = health_flag(c)
-        if hf:
-            c["compliance_review"] = f"health word '{hf}' in the hook (the speaker's own words) - check before posting"
-            print(f"  COMPLIANCE REVIEW {c.get('slug')}: hook {c.get('hook')} names '{hf}' - queued HELD until cleared")
+        if hf:   # 21 Dec 2026, Kamay: nothing waits on him - a health-word hook is dropped, never held or posted
+            print(f"  drop {c.get('slug')}: hook {c.get('hook')} names '{hf}' (health word) - other moments instead"); continue
         out.append(c)
     return out
 
@@ -822,6 +821,12 @@ def money_rules():
 
 
 def main():
+    global RULES
+    if not KT:   # 21 Dec 2026: health-word hooks are dropped (gate_words), so the model is told up front
+        RULES += ("\n\nHOOK WORDS THAT DROP A CLIP: never put any of these in a hook: cleanse, detox, testosterone, burn, "
+                  "belly fat, fat loss, lose weight, weight loss, vitamin, supplement, cure, heal, immune, disease, cancer, "
+                  "liver, kidney, blood pressure, cholesterol, diabetes, hormone, inflammation, metabolism, cramp. Choose "
+                  "moments whose hook (his own words) is about food, ingredients, labels, cooking, water, sleep or habits.\n")
     money_rules()
     for pv in PROVIDERS:   # the live list leads; GHP_MODELS is only the fallback when the list call fails (19 Dec 2026)
         if pv["name"] == "gemini":
