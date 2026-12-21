@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-21T22:03Z",
+ "made_at": "2026-12-21T23:03Z",
  "days": 30,
- "clips": 148,
+ "clips": 149,
  "dms": 91,
  "dms_per_clip": 0.61,
  "clips_with_dms": 21,
@@ -64,11 +64,11 @@
    },
    {
     "group": "rich people habits",
-    "clips": 14,
+    "clips": 15,
     "dms": 7,
-    "dms_per_clip": 0.5,
+    "dms_per_clip": 0.47,
     "clips_with_dms": 1,
-    "median_ig_views": 219
+    "median_ig_views": 201
    },
    {
     "group": "other",
@@ -161,20 +161,20 @@
     "median_ig_views": 385
    },
    {
-    "group": "rich people",
-    "clips": 5,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "median_ig_views": 1768
-   },
-   {
     "group": "what",
     "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "median_ig_views": 1146
+   },
+   {
+    "group": "rich people",
+    "clips": 6,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "median_ig_views": 1010
    },
    {
     "group": "stop",
@@ -196,11 +196,11 @@
    },
    {
     "group": "45-59 s",
-    "clips": 42,
+    "clips": 43,
     "dms": 33,
-    "dms_per_clip": 0.79,
+    "dms_per_clip": 0.77,
     "clips_with_dms": 7,
-    "median_ig_views": 598
+    "median_ig_views": 593
    },
    {
     "group": "60-89 s",
@@ -246,7 +246,7 @@
    },
    {
     "group": "unknown",
-    "clips": 1,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -261,7 +261,7 @@
   "tiktok": 23053
  },
  "last_7_days": {
-  "clips": 33,
+  "clips": 34,
   "dms": 44
  },
  "winners": [

@@ -1,6 +1,6 @@
-# Money score (kt-machine) - 2026-12-21T22:03Z
+# Money score (kt-machine) - 2026-12-21T23:03Z
 
-Last 30 days: 148 clips, 91 link DMs (0.61 a clip), 21 clips brought any DM. Views by platform: instagram 249,399, youtube 44,711, facebook 0, tiktok 23,053. Keywords: WISH 50, MONEY 35, BRAIN 24, KT 1
+Last 30 days: 149 clips, 91 link DMs (0.61 a clip), 21 clips brought any DM. Views by platform: instagram 249,399, youtube 44,711, facebook 0, tiktok 23,053. Keywords: WISH 50, MONEY 35, BRAIN 24, KT 1
 
 ## Winners (link DMs first)
 - 20 DMs, 23,550 IG views, skip 48.4%, 142 s, goals, asking, wishes: "The secret to getting what you ask for"
@@ -27,7 +27,7 @@ Last 30 days: 148 clips, 91 link DMs (0.61 a clip), 21 clips brought any DM. Vie
 | secrets | 12 | 11 | 0.92 | 1,520 |
 | money system (banks, credit, taxes) | 9 | 5 | 0.56 | 580 |
 | words and thoughts | 26 | 13 | 0.5 | 957 |
-| rich people habits | 14 | 7 | 0.5 | 219 |
+| rich people habits | 15 | 7 | 0.47 | 201 |
 | other | 45 | 15 | 0.33 | 266 |
 | famous person story | 11 | 1 | 0.09 | 245 |
 
@@ -43,15 +43,15 @@ Last 30 days: 148 clips, 91 link DMs (0.61 a clip), 21 clips brought any DM. Vie
 | this is why | 12 | 5 | 0.42 | 339 |
 | other | 48 | 8 | 0.17 | 246 |
 | why | 15 | 2 | 0.13 | 385 |
-| rich people | 5 | 0 | 0.0 | 1,768 |
 | what | 2 | 0 | 0.0 | 1,146 |
+| rich people | 6 | 0 | 0.0 | 1,010 |
 | stop | 8 | 0 | 0.0 | 534 |
 
 ## Length
 | group | clips | DMs | DMs a clip | median IG views |
 |---|---|---|---|---|
 | 90 s and up | 47 | 39 | 0.83 | 485 |
-| 45-59 s | 42 | 33 | 0.79 | 598 |
+| 45-59 s | 43 | 33 | 0.77 | 593 |
 | 60-89 s | 44 | 16 | 0.36 | 274 |
 | under 45 s | 15 | 3 | 0.2 | 300 |
 
@@ -61,7 +61,7 @@ Last 30 days: 148 clips, 91 link DMs (0.61 a clip), 21 clips brought any DM. Vie
 | skip under 40% | 18 | 19 | 1.06 | 2,042 |
 | skip 40-60% | 107 | 70 | 0.65 | 374 |
 | skip over 60% | 22 | 2 | 0.09 | 211 |
-| unknown | 1 | 0 | 0.0 | 0 |
+| unknown | 2 | 0 | 0.0 | 0 |
 
 DO MORE: topics ['goals, asking, wishes', 'secrets']; openers ['the secret to', 'how to']; length -.
 DO LESS: topics ['famous person story']; openers ['why', 'rich people', 'stop'].
