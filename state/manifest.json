@@ -24527,7 +24527,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24544,8 +24544,10 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau calls it one of the best-kept money secrets: wealthy people belong to a group, a club or an association where they sit with people more successful than them.\n\nIt's not only the information. Your friends want you to do well, he says, but not that well. Do better than them and they get jealous.\n\nIn the right group, everyone is pulling for you instead.\n\nWho in your life is really pulling for you?\n\n#kevintrudeau #mastermind #wealthhabits #success #association #mindset",
    "posted_at": "2026-12-21T01:15",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-21T07:55",
+   "tiktok_buffer_at": "2026-12-21T07:55",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_CREATION/01_NEVER-SHRINK-YOUR-DREAMS_64s.mp4",
