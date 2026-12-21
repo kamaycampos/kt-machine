@@ -36,18 +36,21 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           workingDirectory: dm/worker
           command: deploy
-          secrets: |
-            APP_SECRET
-            PAGE_TOKEN
-            PAGE_ID
-            IG_USER_ID
-            KEYWORDS
+      - name: Give the Worker its keys (after the first deploy made it)
+        if: steps.keys.outputs.ready == '1'
+        working-directory: dm/worker
         env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           APP_SECRET: ${{ secrets.META_APP_SECRET }}
           PAGE_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
           PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
+        run: |
+          python3 -c "import json,os; json.dump({k: os.environ[k] for k in ('APP_SECRET','PAGE_TOKEN','PAGE_ID','IG_USER_ID','KEYWORDS') if os.environ.get(k)}, open('/tmp/s.json','w')); print('keys:', sorted(k for k in ('APP_SECRET','PAGE_TOKEN','PAGE_ID','IG_USER_ID','KEYWORDS') if os.environ.get(k)))"
+          npx --yes wrangler@4 secret bulk /tmp/s.json
+          rm -f /tmp/s.json
       - name: Subscribe the Page to Meta's push and record the address
         if: steps.keys.outputs.ready == '1'
         env:
