@@ -2,7 +2,7 @@
  "slug": "mv_v7k00rg_recipe_1_magic",
  "vid": "v7k00rg",
  "t_in": 720.9,
- "t_out": 783.5,
+ "t_out": 843.5,
  "keeps": [
   [
    15,
@@ -35,9 +35,110 @@
   [
    152,
    160
+  ],
+  [
+   175,
+   183
+  ],
+  [
+   184,
+   193
+  ],
+  [
+   208,
+   222
+  ],
+  [
+   223,
+   230
+  ],
+  [
+   234,
+   240
+  ],
+  [
+   244,
+   263
+  ],
+  [
+   283,
+   291
   ]
  ],
- "scenes": [],
+ "scenes": [
+  {
+   "src": {
+    "pixabay": 0,
+    "q": "digital network data abstract"
+   },
+   "from": 21,
+   "to": 26,
+   "start": 1.0
+  },
+  {
+   "src": {
+    "pixabay": 0,
+    "q": "baking cake flour"
+   },
+   "from": 79,
+   "to": 88,
+   "start": 1.0
+  },
+  {
+   "src": {
+    "pixabay": 0,
+    "q": "cinnamon sticks spice"
+   },
+   "from": 110,
+   "to": 122,
+   "start": 1.0
+  },
+  {
+   "src": {
+    "pixabay": 0,
+    "q": "chocolate cake dessert"
+   },
+   "from": 128,
+   "to": 134,
+   "start": 1.0
+  },
+  {
+   "src": {
+    "pixabay": 0,
+    "q": "counting money dollar bills"
+   },
+   "from": 184,
+   "to": 188,
+   "start": 1.0
+  },
+  {
+   "src": {
+    "pixabay": 0,
+    "q": "arrow target bullseye"
+   },
+   "from": 208,
+   "to": 213,
+   "start": 1.0
+  },
+  {
+   "src": {
+    "pixabay": 0,
+    "q": "writing notebook pen"
+   },
+   "from": 224,
+   "to": 230,
+   "start": 1.0
+  },
+  {
+   "src": {
+    "pixabay": 0,
+    "q": "hourglass sand time"
+   },
+   "from": 246,
+   "to": 253,
+   "start": 1.0
+  }
+ ],
  "voices": {
   "17": "F",
   "18": "F",
@@ -53,12 +154,32 @@
   "30": "IB",
   "88": "IB",
   "141": "IB",
+  "193": "IB",
+  "211": "IB",
+  "219": "IB",
   "157": "X",
   "158": "X",
   "159": "X",
   "160": "X",
+  "180": "X",
+  "181": "X",
+  "182": "X",
+  "183": "X",
+  "257": "X",
+  "258": "X",
+  "259": "X",
+  "260": "X",
+  "261": "X",
+  "288": "X",
+  "289": "X",
+  "290": "X",
+  "291": "X",
   "21": "N:gold",
-  "22": "N:gold"
+  "22": "N:gold",
+  "221": "N:blue",
+  "222": "N:blue",
+  "244": "N:red",
+  "245": "N:red"
  },
  "join": [
   [
@@ -72,6 +193,14 @@
   [
    21,
    22
+  ],
+  [
+   221,
+   222
+  ],
+  [
+   244,
+   245
   ]
  ],
  "fix": {},
@@ -89,6 +218,10 @@
  "xpos": {
   "0": 0.72
  },
- "big_from": 153,
- "music": "movie_ambient_piano_thesilentthunder.mp3"
+ "push": 0.05,
+ "look": "cinema",
+ "cap_fx": "pop",
+ "karaoke": true,
+ "big_from": 285,
+ "music": "luxury_life_deep_kulakovka.mp3"
 }
