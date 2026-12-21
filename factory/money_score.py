@@ -197,16 +197,9 @@ def planner_block(path=None, rules=""):
         L.append("- PREFER moments on: " + "; ".join(r["winning_topics"]) + ". When two moments pass every rule, pick the one on these.")
     if r.get("losing_topics"):
         L.append("- These bring almost no DMs: " + "; ".join(r["losing_topics"]) + ". Pick one only when it is plainly the best moment in the part.")
-    ok = [o for o in r.get("winning_openers") or [] if not rules or f'"{o}' in rules.lower()]   # only openers the rules allow
-    if ok:
-        L.append("- Of the allowed openers, these brought the most DMs: " + ", ".join(f'"{o}"' for o in ok) + ".")
-    if r.get("losing_openers"):
-        L.append("- Openers that brought few DMs (use only when nothing else fits): " + ", ".join(f'"{o}"' for o in r["losing_openers"]) + ".")
     if r.get("best_length"):
         L.append(f"- Best length: {r['best_length']}.")
-    L.append("- Viewers who stay past second 3 are where DMs come from: the clip must open on the promise to the viewer, never on a story or a famous life.")
-    L.append("- The hooks that brought the most DMs (shape to copy, never the words of a different clip):")
-    L += [f"  {x['dms']} DMs: \"{x['hook']}\"" for x in r["winners"][:5]]
+    L.append("- Viewers who stay past second 3 are where DMs come from: start the clip on the sentence where Kevin himself says the promise to the viewer, never on a story or a famous life. The hook stays his own words.")
     return "\n".join(L) + "\n"
 
 
