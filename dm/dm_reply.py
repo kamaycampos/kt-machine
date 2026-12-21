@@ -532,6 +532,13 @@ def run(dry=False):
         save(d)
         if flow_state is not None:
             _flow.save(flow_state)
+            # taps are also answered on the ordinary pass (every ~2.5 min), so a running heartbeat
+            # that started before flow_pass existed still answers them
+            if not FAST:
+                try:
+                    _flow.run()
+                except Exception as fe:
+                    print(f"button flow failed - {_safe(fe)}")
     print(f"comment -> DM{' (' + BRAND.strip('_') + ')' if BRAND else ''}: {sent} sent this run, {len(d['sent'])} total | "
           + ", ".join(f"{k} {v}" for k, v in tally.items()))
     return 0
