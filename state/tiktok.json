@@ -1,27 +1,37 @@
 {
- "at": "2026-12-21T01:53",
+ "at": "2026-12-21T06:16",
  "account": "what_do_you_wan7t",
  "profile": {
   "follower_count": 659,
   "following_count": 2,
-  "likes_count": 14836,
-  "video_count": 228
+  "likes_count": 14898,
+  "video_count": 229
  },
  "videos": {
+  "KT_SETBACKS/01_RICH-PEOPLE-HAVE-MORE-PROBLEMS_39s.mp4": {
+   "id": "7721600615742197005",
+   "view_count": 274,
+   "like_count": 17,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7721600615742197005?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 38,
+   "posted": "2026-12-21T03:54"
+  },
   "KT_CREATION/01_NEVER-SHRINK-YOUR-DREAMS_64s.mp4": {
    "id": "7721554143269211405",
-   "view_count": 142,
-   "like_count": 10,
+   "view_count": 285,
+   "like_count": 29,
    "comment_count": 0,
-   "share_count": 1,
+   "share_count": 4,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7721554143269211405?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 63,
    "posted": "2026-12-21T00:53"
   },
   "KT_CREATION/02_RICH-PEOPLE-NEVER-ASK-HOW_43s.mp4": {
    "id": "7721399438178045197",
-   "view_count": 169,
-   "like_count": 16,
+   "view_count": 219,
+   "like_count": 26,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7721399438178045197?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -30,7 +40,7 @@
   },
   "KT_MONEYGOOD/01_SAY-MONEY-IS-GOOD-EVERY-DAY_84s.mp4": {
    "id": "7721285754571296013",
-   "view_count": 414,
+   "view_count": 420,
    "like_count": 48,
    "comment_count": 2,
    "share_count": 0,
@@ -40,8 +50,8 @@
   },
   "KT_COLDWALLET/01_HOW-TO-KEEP-BITCOIN-IN-YOUR-SAFE_74s.mp4": {
    "id": "7721224091021085965",
-   "view_count": 289,
-   "like_count": 16,
+   "view_count": 314,
+   "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7721224091021085965?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -60,7 +70,7 @@
   },
   "KT_BLESSWORDS/01_CURSING-THEM-HURTS-YOU-100-TIMES-MORE_115s.mp4": {
    "id": "7721079632526576910",
-   "view_count": 486,
+   "view_count": 491,
    "like_count": 54,
    "comment_count": 0,
    "share_count": 7,
@@ -130,7 +140,7 @@
   },
   "KT_CHIEFAIM/01_STOP-ASKING-FOR-MORE-MONEY_48s.mp4": {
    "id": "7720155554567572750",
-   "view_count": 331,
+   "view_count": 332,
    "like_count": 42,
    "comment_count": 2,
    "share_count": 1,
@@ -170,7 +180,7 @@
   },
   "KT_MINDSET3/01_HUMBLE-START-MEMORY-10M_68s.mp4": {
    "id": "7719898475344743694",
-   "view_count": 185,
+   "view_count": 187,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
@@ -210,7 +220,7 @@
   },
   "KT_CATALYST/01_UNCLES-WEEKEND-TIP-CHANGED-HIM_67s.mp4": {
    "id": "7719402819341634829",
-   "view_count": 279,
+   "view_count": 280,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 1,
@@ -250,8 +260,8 @@
   },
   "KT_SIXTIMES/02_THE-STOCK-HE-SOLD-TOO-EARLY_152s.mp4": {
    "id": "7719000052563332365",
-   "view_count": 1027,
-   "like_count": 52,
+   "view_count": 1030,
+   "like_count": 53,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7719000052563332365?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -270,7 +280,7 @@
   },
   "KT_ONEINCHR2/01_ONE-INCH-PUNCH-BEATS-A-HEAVYWEIGHT_65s.mp4": {
    "id": "7718819325389311246",
-   "view_count": 229,
+   "view_count": 230,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 0,
@@ -300,7 +310,7 @@
   },
   "KT_ROBETOOR2/01_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_101s.mp4": {
    "id": "7718623380424936718",
-   "view_count": 808,
+   "view_count": 815,
    "like_count": 66,
    "comment_count": 0,
    "share_count": 2,
@@ -320,7 +330,7 @@
   },
   "KT_SCHOOLED/01_HARVARD-PROFESSOR-NEVER-RAN-A-BUSINESS_123s.mp4": {
    "id": "7718432702726245645",
-   "view_count": 72,
+   "view_count": 73,
    "like_count": 0,
    "comment_count": 0,
    "share_count": 0,
@@ -610,7 +620,7 @@
   },
   "KT_CRUNCHR2/01_WHY-ASKING-WHY-MAKES-YOU-SMARTER_50s.mp4": {
    "id": "7715881740232969485",
-   "view_count": 220,
+   "view_count": 221,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 0,
@@ -660,7 +670,7 @@
   },
   "KT_MASTERROOM/02_HOW-TO-STOP-ANYONE-PUSHING-YOUR-BUTTONS_126s.mp4": {
    "id": "7715445402740296991",
-   "view_count": 968,
+   "view_count": 970,
    "like_count": 56,
    "comment_count": 6,
    "share_count": 3,
@@ -750,7 +760,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 507,
+   "view_count": 511,
    "like_count": 23,
    "comment_count": 5,
    "share_count": 0,
@@ -790,7 +800,7 @@
   },
   "KT_EPISODE/14_THE-1-3-BILLION-PIZZA_67s.mp4": {
    "id": "7713431463080873246",
-   "view_count": 98,
+   "view_count": 99,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 1,
@@ -1060,7 +1070,7 @@
   },
   "KT_BELLAGIO/01_87500-SHOWED-UP-IN-BELLAGIO_51s.mp4": {
    "id": "7710451752587283743",
-   "view_count": 397,
+   "view_count": 398,
    "like_count": 32,
    "comment_count": 2,
    "share_count": 0,
@@ -1130,7 +1140,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4677,
+   "view_count": 4679,
    "like_count": 408,
    "comment_count": 9,
    "share_count": 32,
@@ -1260,7 +1270,7 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 7194,
+   "view_count": 7195,
    "like_count": 548,
    "comment_count": 18,
    "share_count": 84,
@@ -1270,7 +1280,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14472,
+   "view_count": 14478,
    "like_count": 1603,
    "comment_count": 27,
    "share_count": 79,
@@ -1280,7 +1290,7 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 65603,
+   "view_count": 65616,
    "like_count": 2836,
    "comment_count": 84,
    "share_count": 280,
@@ -1300,7 +1310,7 @@
   },
   "KT_FORGER2/01_SAME-RECESSION-ONE-BANKRUPT-ONE-RICH_127s.mp4": {
    "id": "7707989412906306846",
-   "view_count": 5550,
+   "view_count": 5552,
    "like_count": 308,
    "comment_count": 6,
    "share_count": 167,
@@ -1679,14 +1689,14 @@
    "posted": "2026-11-03T22:53"
   },
   "KT_LANTERNR2/01_WHY-RICH-CARDS-CANT-CARRY-DEBT_68s.mp4": {
-   "id": "7703308537568513310",
-   "view_count": 306,
-   "like_count": 15,
-   "comment_count": 0,
-   "share_count": 1,
-   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7703308537568513310?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 70,
-   "posted": "2026-11-01T20:51"
+   "id": "7704047751100779806",
+   "view_count": 276330,
+   "like_count": 5126,
+   "comment_count": 288,
+   "share_count": 228,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7704047751100779806?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 67,
+   "posted": "2026-11-03T20:40"
   },
   "KT_LANTERNR2/02_THE-HEIRLOOM-KEEPING-YOU-POOR_35s.mp4": {
    "id": "7703716647122652430",
