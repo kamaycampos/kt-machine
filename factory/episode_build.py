@@ -455,7 +455,11 @@ for k_, (s0, e0, o, i0, i1) in enumerate(segs):
     # "punch": 0.86 = every other shot is a punch-in (the middle 86% of the picture, a little high, on his face)
     _pu = float(SP.get("punch") or 0)
     PUNCH = (f"crop=iw*{_pu}:ih*{_pu}:iw*{(1 - _pu) / 2:.3f}:ih*{(1 - _pu) / 4:.3f}," if _pu and k_ % 2 else "")
-    graph += (f"[{k_}:v]setpts=PTS-STARTPTS,{KCROP}{PUNCH}" + (f"scale=-2:{H}:flags=lanczos,crop={W}:{H}," if UPRIGHT else f"scale={W}:{H}:flags=lanczos,") + "setsar=1,fps=30,"
+    # "xpos": {"0": 0.72} = where the upright frame sits across a wide shot for that piece (0 left, 0.5
+    # middle, 1 right). For a shot where Kevin stands off-centre, so his face is never cut in half.
+    _xp = (SP.get("xpos") or {}).get(str(k_))
+    UCROP = f"crop={W}:{H}:(in_w-{W})*{float(_xp):.3f}:0," if _xp is not None else f"crop={W}:{H},"
+    graph += (f"[{k_}:v]setpts=PTS-STARTPTS,{KCROP}{PUNCH}" + (f"scale=-2:{H}:flags=lanczos,{UCROP}" if UPRIGHT else f"scale={W}:{H}:flags=lanczos,") + "setsar=1,fps=30,"
               f"trim=duration={e0 - s0:.3f}[v{k_}];"
               f"[{k_}:a]atrim=duration={e0 - s0:.3f},asetpts=PTS-STARTPTS,"
               f"afade=t=in:st=0:d=0.02,afade=t=out:st={max(0, e0 - s0 - (0.25 if k_ == len(segs) - 1 else 0.03)):.3f}"

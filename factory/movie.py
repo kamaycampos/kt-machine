@@ -68,7 +68,7 @@ MIN_SECS, MAX_SECS = 50.0, 110.0  # 22 Nov: the 40-65 s cap of 19 Nov cut Episod
 # (median 82 s, 62.8% swiped away at the start, 16 comments): 38-52 s, no title band, the same young man in
 # the hero scenes (one fixed face, factory/assets/recipe_hero.jpg), the caption gives before it asks.
 # It never enters the posting queue unless RECIPE_POST=on (Kamay looks at the first one himself).
-REC_MIN, REC_MAX = 34.0, 52.0
+REC_MIN, REC_MAX = 30.0, 52.0   # the clip bar: 30 to 59 s
 SCENE_MIN, SCENE_MAX = 2.2, 3.2        # a generated scene is 3.5 s long
 # The words Meta's rule and our bot both answer on KT, and the line each one may promise.
 # Only what Kamay has confirmed is here (14 Nov: WISH = all 14 audios + the ebook, free).
@@ -494,9 +494,12 @@ def spec(path):
             # scenes: every kept piece is its own shot, and every other shot is punched in, so his own
             # footage cuts like theirs (14 shots in 45 s) with the same five caption voices on top.
             out["punch"] = 0.86
+            if p.get("xpos"):
+                out["xpos"] = p["xpos"]
         out["post"] = {"title": f"The Recipe, Part {p.get('part')} ({p['title']})"}
     if p.get("payoff"):
-        hit = find(wn, p["payoff"], lo=keeps[-1][0], hi=keeps[-1][1] + 1, last=True)
+        _lo = keeps[-2][0] if recipe(p) and len(keeps) > 1 else keeps[-1][0]   # a recipe ends on two pieces
+        hit = find(wn, p["payoff"], lo=_lo, hi=keeps[-1][1] + 1, last=True)
         if hit:
             out["big_from"] = hit[0]
         else:
@@ -588,12 +591,13 @@ def queue(path):
         # the picture of the THING the story is about: the scene the plan names ("poster": 2),
         # else the first scene
         k_ = int(p.get("poster", 1)) - 1
-        want = scene_file(slug, p["scenes"][k_ if 0 <= k_ < len(p["scenes"]) else 0]) + ".src"
+        want = (scene_file(slug, p["scenes"][k_ if 0 <= k_ < len(p["scenes"]) else 0]) + ".src") if p.get("scenes") else ""
         still = want if os.path.exists(want) else next(
             (s for s in sorted(glob.glob(os.path.join(EPISODES, slug, "g_*.mp4.src")), key=os.path.getmtime)), None)
         if not still:
             still = stem + "_frame.jpg"
-            subprocess.run([FF, "-y", "-loglevel", "error", "-ss", "1.0", "-i", os.path.join(OUT, f"{slug}.mp4"),
+            # a real-Kevin clip has no scenes: his face from the middle of the film ("poster_at": seconds)
+            subprocess.run([FF, "-y", "-loglevel", "error", "-ss", str(p.get("poster_at", 1.0)), "-i", os.path.join(OUT, f"{slug}.mp4"),
                             "-frames:v", "1", still])
         if os.environ.get("EP_LOOK", "film") != "cosmos":
             c, t = poster.make(still, tag_line, p["title"], stem)

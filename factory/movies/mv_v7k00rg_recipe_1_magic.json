@@ -1,93 +1,93 @@
 {
- "series": "recipe",
- "part": 1,
- "movie": true,
- "source": "v7k00rg.mp4",
- "title": "What Is The Magic?",
- "in": 722.4,
- "out": 781.0,
- "why_movie": "Recipe Part 1: Kevin's own frame for the series - success is 40 points, a recipe; the flour is knowing exactly what you want. Desire topic (goals), from the upload behind our two best DM clips of December.",
- "keep": [
-  [
-   "What is the magic?",
-   "What is the magic?"
+  "series": "recipe",
+  "part": 1,
+  "movie": true,
+  "source": "v7k00rg.mp4",
+  "title": "What Is The Magic?",
+  "in": 722.4,
+  "out": 781.0,
+  "why_movie": "Recipe Part 1: Kevin's own frame for the series - success is 40 points, a recipe; the flour is knowing exactly what you want. Desire topic (goals), from the upload behind our two best DM clips of December.",
+  "keep": [
+    [
+      "What is the magic?",
+      "What is the magic?"
+    ],
+    [
+      "Well, there's 40 points",
+      "each point is critical"
+    ],
+    [
+      "If you're baking a cake,",
+      "a pretty critical ingredient"
+    ],
+    [
+      "because that's the majority",
+      "the majority of the ingredient"
+    ],
+    [
+      "like a little bit of cinnamon,",
+      "a little bit of that,"
+    ],
+    [
+      "but they're still important",
+      "they make it fantastic"
+    ],
+    [
+      "But if you look at the critical,",
+      "in the recipe of success"
+    ],
+    [
+      "is you have to know",
+      "exactly what you want."
+    ],
+    [
+      "Most of you",
+      "don't have that"
+    ]
   ],
-  [
-   "Well, there's 40 points",
-   "each point is critical"
+  "scenes": [],
+  "big": [
+    "exactly what you want",
+    "Most of you don't have that"
   ],
-  [
-   "If you're baking a cake,",
-   "a pretty critical ingredient"
+  "italic": [
+    "the magic"
   ],
-  [
-   "because that's the majority",
-   "the majority of the ingredient"
+  "names": [
+    {
+      "say": "40 points",
+      "color": "gold"
+    }
   ],
-  [
-   "like a little bit of cinnamon,",
-   "a little bit of that,"
+  "payoff": "you have to know exactly what you want",
+  "mood": [
+    "mysterious",
+    "warm"
   ],
-  [
-   "but they're still important",
-   "they make it fantastic"
+  "hook": [
+    "What is",
+    "the magic?"
   ],
-  [
-   "But if you look at the critical,",
-   "in the recipe of success"
+  "poster": 1,
+  "cta_keyword": "WISH",
+  "caption": "The Recipe, Part {part} (What Is The Magic?)\n\nKevin Trudeau says success has 40 points, and each one is critical. Like a recipe: some ingredients matter more than others.\n\nBake a cake and flour is most of it. A little cinnamon makes it fantastic, but with no flour there is no cake.\n\nThe flour of success, he says, is knowing exactly what you want. Definite. Specific. And most people don't have that.\n\nCan you say exactly what you want in one sentence?\n\nComment \"WISH\" and I'll send you Kevin's free Your Wish Is Your Command audios.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.",
+  "send": "Someone who works hard but drifts gets this from a friend: a gentle jolt to write down exactly what they want tonight.",
+  "script": [
+    "the magic",
+    "the recipe of success"
   ],
-  [
-   "is you have to know",
-   "don't have that"
-  ]
- ],
- "scenes": [],
- "big": [
-  "exactly what you want",
-  "Most of you don't have that"
- ],
- "italic": [
-  "the magic"
- ],
- "names": [
-  {
-   "say": "40 points",
-   "color": "gold"
+  "brush": [
+    "baking a cake",
+    "cinnamon",
+    "fantastic"
+  ],
+  "bold": [
+    "critical"
+  ],
+  "real": true,
+  "music": "movie_ambient_piano_thesilentthunder.mp3",
+  "xpos": {
+    "0": 0.72
   },
-  {
-   "say": "definite",
-   "color": "red"
-  },
-  {
-   "say": "specific",
-   "color": "blue"
-  }
- ],
- "payoff": "you have to know exactly what you want",
- "mood": [
-  "mysterious",
-  "warm"
- ],
- "hook": [
-  "What is",
-  "the magic?"
- ],
- "poster": 1,
- "cta_keyword": "WISH",
- "caption": "The Recipe, Part {part} (What Is The Magic?)\n\nKevin Trudeau says success has 40 points, and each one is critical. Like a recipe: some ingredients matter more than others.\n\nBake a cake and flour is most of it. A little cinnamon makes it fantastic, but with no flour there is no cake.\n\nThe flour of success, he says, is knowing exactly what you want. Definite. Specific. And most people don't have that.\n\nCan you say exactly what you want in one sentence?\n\nComment \"WISH\" and I'll send you Kevin's free Your Wish Is Your Command audios.\n\nNo message within a minute? Look in your message requests, or use the link in my bio.",
- "send": "Someone who works hard but drifts gets this from a friend: a gentle jolt to write down exactly what they want tonight.",
- "script": [
-  "the magic",
-  "the recipe of success"
- ],
- "brush": [
-  "baking a cake",
-  "cinnamon",
-  "fantastic"
- ],
- "bold": [
-  "critical"
- ],
- "real": true,
- "music": "movie_ambient_piano_thesilentthunder.mp3"
+  "poster_at": 17.5
 }
