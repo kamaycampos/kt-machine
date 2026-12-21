@@ -32,7 +32,7 @@ if os.environ.get("GHP_URL") and os.environ.get("GHP_KEY"):
 PROVIDERS.sort(key=lambda pv: pv["name"] != "gemini")
 BIG_CHUNK = int(os.environ.get("GHP_BIG_CHUNK", 60000))
 CHUNK = int(os.environ.get("GHP_CHUNK", 9000))     # chars of blocks per call: Groq free caps tokens PER MINUTE (~8K)
-MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 60))
+MAX_CALLS = int(os.environ.get("GHP_MAX_CALLS", 90))   # 21 Dec: each brand has its own free key now
 # WALL CLOCK (16 Dec 2026): busy (5xx) retries no longer count as calls, so the run also stops asking
 # after GHP_MINUTES and still commits what it planned before the job's 60-minute limit kills it.
 T0 = time.time(); MINUTES = float(os.environ.get("GHP_MINUTES", 42))
@@ -174,8 +174,8 @@ def ask(messages):
                 for model in pv["models"]:
                     if (pv["name"], model) in dead or calls >= MAX_CALLS or time.time() - T0 > MINUTES * 60:
                         continue
-                    if not weak_ok and WEAK.search(model):
-                        continue
+                    if not weak_ok and (WEAK.search(model) or pv["name"] != "gemini"):
+                        continue   # 21 Dec: Groq gave 0 passing clips in ~80 calls - it goes last too
                     if pv["name"] != "gemini" and sum(len(str(m.get("content", ""))) for m in messages) > len(RULES) + CHUNK * 2:
                         continue   # a whole-episode Gemini prompt would only hit Groq's per-minute token cap
                     r = call(pv, model, messages)
