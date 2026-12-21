@@ -24522,15 +24522,30 @@
    "caption": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau calls it one of the best-kept money secrets: wealthy people belong to a group, a club or an association where they sit with people more successful than them.\n\nIt's not only the information. Your friends want you to do well, he says, but not that well. Do better than them and they get jealous.\n\nIn the right group, everyone is pulling for you instead.\n\nWho in your life is really pulling for you?\n\n#kevintrudeau #mastermind #wealthhabits #success #association #mindset",
    "hook": "The secret to money is the club you join",
    "bytes": 12468438,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-21T00:57",
    "cta_keyword": "MONEY",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1037211318884646/",
+    "instagram": "https://www.instagram.com/reel/DhMzxmkg-MF/",
+    "youtube": "https://youtube.com/shorts/8MQlEUbvnMM"
+   },
+   "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau calls it one of the best-kept money secrets: wealthy people belong to a group, a club or an association where they sit with people more successful than them.\n\nIt's not only the information. Your friends want you to do well, he says, but not that well. Do better than them and they get jealous.\n\nIn the right group, everyone is pulling for you instead.\n\nWho in your life is really pulling for you?\n\n#kevintrudeau #mastermind #wealthhabits #success #association #mindset",
+   "posted_at": "2026-12-21T01:15",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_CREATION/01_NEVER-SHRINK-YOUR-DREAMS_64s.mp4",
