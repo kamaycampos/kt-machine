@@ -826,6 +826,15 @@ def main():
            if os.path.getmtime(f) >= start and not os.path.basename(f).lower().startswith("ar_")]
     if KT:   # money / mindset episodes first; health, politics, spiritual titles last (15 Dec 2026)
         eps.sort(key=lambda v: bool(OFF_LANE.search(titles.get(v, "")) or re.search(r"gaza|israel|free speech|poison|testosterone", titles.get(v, ""), re.I)))
+    # ROTATION (21 Dec 2026): every run read the same first episodes, which gave 0 clips, and spent the free
+    # daily model quota on them. An episode the models read with 0 clips goes to the back for 2 days.
+    tried_path = os.path.join(ROOT, "state", "gh_planner_tried.json")
+    try:
+        tried = json.load(open(tried_path))
+    except Exception:
+        tried = {}
+    tried0 = dict(tried)
+    eps.sort(key=lambda v: time.time() - float(tried.get(v, 0)) < 2 * 86400)
     total, done = 0, []
     for v in eps:
         if total >= TARGET or out_of_models():
@@ -833,10 +842,13 @@ def main():
         if not os.path.exists(os.path.join(WORK, f"{v}.srt")):
             continue
         print(f"{v} '{titles.get(v, '')[:50]}'")
+        c0 = calls
         n = plan_episode(v, titles.get(v, v))
         total += n
         if n:
-            done.append(v)
+            done.append(v); tried.pop(v, None)
+        elif calls > c0:
+            tried[v] = int(time.time())
     if total < 3:   # the models gave too little (quota, refusals): cut by rule, no AI
         for v in eps:
             if total >= TARGET:
@@ -850,15 +862,20 @@ def main():
     print(line)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(line + "\n")
-    if not total or DRY:
+    if DRY or (not total and tried == tried0):
         return
+    if tried != tried0:
+        os.makedirs(os.path.dirname(tried_path), exist_ok=True)
+        json.dump(tried, open(tried_path, "w"), indent=0, sort_keys=True)
+        sh("git", "add", tried_path, cwd=ROOT)
     sh("git", "add", "factory/plans", cwd=ROOT)
     sh("git", "add", "factory/reports/money_score.md", "factory/reports/money_score.json", cwd=ROOT)   # the day's score is kept
-    sh("git", "commit", "-m", f"gh planner: {total} clips ({', '.join(done)})", cwd=ROOT)
+    sh("git", "commit", "-m", f"gh planner: {total} clips ({', '.join(done) or 'rotation memory'})", cwd=ROOT)
     for _ in range(4):
         sh("git", "pull", "-q", "--rebase", "--autostash", cwd=ROOT)
         if sh("git", "push", "-q", "origin", "HEAD:main", cwd=ROOT).returncode == 0:
-            print("pushed;", (sh("gh", "workflow", "run", "factory.yml", cwd=ROOT).stderr or "factory dispatched").strip())
+            if total:
+                print("pushed;", (sh("gh", "workflow", "run", "factory.yml", cwd=ROOT).stderr or "factory dispatched").strip())
             return
         time.sleep(10)
     sys.exit("push failed")
