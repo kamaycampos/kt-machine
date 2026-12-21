@@ -24714,7 +24714,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24731,8 +24731,10 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says most people carry a hidden belief that money is not safe to have.\n\nIf I have money, I lose my friends. I can't trust anyone. I might be robbed. I'll end up alone.\n\nHe says that fear comes from a time before banks, when gold in the house brought bandits. It isn't true today, but the belief still pushes money away.\n\nWhich of those lines did you hear growing up?\n\n#kevintrudeau #moneymindset #counterintention #wealth #mindset #moneyblocks",
    "posted_at": "2026-12-21T08:16",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-21T15:16",
+   "tiktok_buffer_at": "2026-12-21T15:16",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_BABYLON/01_NO-WOOD-NO-HEAT-NO-MONEY_82s.mp4",
