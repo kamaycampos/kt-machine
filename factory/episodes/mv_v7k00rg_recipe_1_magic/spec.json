@@ -34,6 +34,10 @@
   ],
   [
    152,
+   160
+  ],
+  [
+   170,
    174
   ]
  ],
@@ -63,9 +67,7 @@
   "173": "X",
   "174": "X",
   "21": "N:gold",
-  "22": "N:gold",
-  "165": "N:red",
-  "166": "N:blue"
+  "22": "N:gold"
  },
  "join": [
   [
@@ -93,6 +95,9 @@
   "title": "The Recipe, Part 1 (What Is The Magic?)"
  },
  "punch": 0.86,
+ "xpos": {
+  "0": 0.72
+ },
  "big_from": 153,
  "music": "movie_ambient_piano_thesilentthunder.mp3"
 }
