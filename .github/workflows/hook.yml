@@ -36,6 +36,18 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           set +e
+          # a new Cloudflare account has no workers.dev address yet: claim one (once; a second try is refused harmlessly)
+          have=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | python3 -c "import json,sys; print((json.load(sys.stdin).get('result') or {}).get('subdomain') or '')")
+          if [ -z "$have" ]; then
+            for name in kt-student-hooks kt-student-dm ktstudent-hooks-2026; do
+              ok=$(curl -s -X PUT -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "content-type: application/json" \
+                --data "{\"subdomain\":\"$name\"}" \
+                "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain" | python3 -c "import json,sys; d=json.load(sys.stdin); print(d.get('success'), (d.get('errors') or [{}])[0].get('message',''))")
+              echo "workers.dev name $name: $ok"
+              case "$ok" in True*) break;; esac
+            done
+          fi
           npx --yes wrangler@4 deploy > /tmp/deploy.log 2>&1
           rc=$?
           cat /tmp/deploy.log
@@ -43,7 +55,7 @@ jobs:
           echo "deployment-url=$url" >> "$GITHUB_OUTPUT"
           # the error, without any key, goes to state/hook_error.txt so it can be read without the Actions log
           if [ $rc -ne 0 ]; then
-            tail -40 /tmp/deploy.log | sed -E 's/[A-Za-z0-9_-]{30,}/[hidden]/g' > ../../state/hook_error.txt
+            (echo "subdomain: $have $ok"; tail -40 /tmp/deploy.log) | sed -E 's/[A-Za-z0-9_-]{30,}/[hidden]/g' > ../../state/hook_error.txt
             cd ../..; git config user.name "kt-machine"; git config user.email "noreply@github.com"
             git add state/hook_error.txt; git commit -q -m "hook: deploy error"; git pull -q --rebase --autostash; git push -q
             exit 1
