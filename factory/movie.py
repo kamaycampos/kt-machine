@@ -68,7 +68,7 @@ MIN_SECS, MAX_SECS = 50.0, 110.0  # 22 Nov: the 40-65 s cap of 19 Nov cut Episod
 # (median 82 s, 62.8% swiped away at the start, 16 comments): 38-52 s, no title band, the same young man in
 # the hero scenes (one fixed face, factory/assets/recipe_hero.jpg), the caption gives before it asks.
 # It never enters the posting queue unless RECIPE_POST=on (Kamay looks at the first one himself).
-REC_MIN, REC_MAX = 38.0, 52.0
+REC_MIN, REC_MAX = 34.0, 52.0
 SCENE_MIN, SCENE_MAX = 2.2, 3.2        # a generated scene is 3.5 s long
 # The words Meta's rule and our bot both answer on KT, and the line each one may promise.
 # Only what Kamay has confirmed is here (14 Nov: WISH = all 14 audios + the ebook, free).

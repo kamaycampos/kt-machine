@@ -38,14 +38,6 @@
   ],
   [
    "is you have to know",
-   "exactly what you want"
-  ],
-  [
-   "It's got to be definite,",
-   "That's number one."
-  ],
-  [
-   "Most of you",
    "don't have that"
   ]
  ],
@@ -96,5 +88,6 @@
  "bold": [
   "critical"
  ],
- "real": true
+ "real": true,
+ "music": "movie_ambient_piano_thesilentthunder.mp3"
 }
