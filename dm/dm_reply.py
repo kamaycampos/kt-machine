@@ -534,7 +534,9 @@ def run(dry=False):
             _flow.save(flow_state)
             # taps are also answered on the ordinary pass (every ~2.5 min), so a running heartbeat
             # that started before flow_pass existed still answers them
-            if not FAST:
+            # FAST (every 5 s) looks only while someone got an offer in the last 10 minutes: a tap is
+            # answered in seconds, and no extra calls are made when nobody is waiting.
+            if not FAST or _flow.hot(flow_state):
                 try:
                     _flow.run()
                 except Exception as fe:

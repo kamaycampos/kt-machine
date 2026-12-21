@@ -66,10 +66,32 @@ def count(d, what):
 
 
 def offer(step):
-    """The text + one tap button that offers `step`."""
+    """The text with one tap button INSIDE the message bubble (Instagram's button template), like
+    the sample Kamay sent (21 Dec 2026: the side chip of quick replies was "less easy to see")."""
+    s = cfg()["steps"][step]
+    return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": s["offer"],
+            "buttons": [{"type": "postback", "title": s["button"], "payload": "KTFLOW_" + step.upper()}]}}}
+
+
+def offer_chip(step):
+    """Fallback if Instagram refuses the bubble button: the same words with a tap chip."""
     s = cfg()["steps"][step]
     return {"text": s["offer"], "quick_replies": [
         {"content_type": "text", "title": s["button"], "payload": "KTFLOW_" + step.upper()}]}
+
+
+def send_offer(page, tok, recipient, step, d):
+    try:
+        return send(page, tok, recipient, offer(step))
+    except Exception as e:
+        d["errors"].append({"at": datetime.now(timezone.utc).isoformat(), "offer": step, "error": _safe(e)})
+        return send(page, tok, recipient, offer_chip(step))
+
+
+def hot(d, minutes=10):
+    """Someone got an offer in the last few minutes: they may tap any second, so look now."""
+    cut = (datetime.now(timezone.utc) - timedelta(minutes=minutes)).isoformat()
+    return any(v.get("open") and v.get("at", "") >= cut for v in d.get("people", {}).values())
 
 
 def cards(step):
@@ -106,7 +128,7 @@ def send(page, tok, recipient, message):
 def first_dm(page, tok, comment_id, d):
     """DM 1 as a private reply with the button. Returns the message id, or raises (the caller then
     sends the plain DM_TEXT, so nobody is left without an answer)."""
-    j = send(page, tok, {"comment_id": comment_id}, offer(cfg()["order"][0]))
+    j = send_offer(page, tok, {"comment_id": comment_id}, cfg()["order"][0], d)
     rid = j.get("recipient_id")
     if rid:
         d["people"][rid] = {"open": cfg()["order"][0], "at": datetime.now(timezone.utc).isoformat()}
@@ -116,6 +138,8 @@ def first_dm(page, tok, comment_id, d):
 
 def deliver(page, tok, rid, step, d):
     """They tapped for `step`: the gift, then the offer of the next one (if any)."""
+    # The gift as a card with its button (21 Dec 2026, Kamay: the Your Wish card "is good, in the
+    # middle of the message"). If Instagram refuses the card, the same links go as words.
     try:
         send(page, tok, {"id": rid}, cards(step))
     except Exception as e:
@@ -125,7 +149,7 @@ def deliver(page, tok, rid, step, d):
         send(page, tok, {"id": rid}, {"text": cfg()["steps"][step]["after"]})
     nxt = next_step(step)
     if nxt:
-        send(page, tok, {"id": rid}, offer(nxt))
+        send_offer(page, tok, {"id": rid}, nxt, d)
     d["people"][rid] = {"open": nxt, "at": datetime.now(timezone.utc).isoformat(),
                         "got": d["people"].get(rid, {}).get("got", []) + [step]}
     count(d, f"tap {step}")
