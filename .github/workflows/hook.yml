@@ -30,12 +30,24 @@ jobs:
       - name: Deploy the Worker
         id: deploy
         if: steps.keys.outputs.ready == '1'
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          workingDirectory: dm/worker
-          command: deploy
+        working-directory: dm/worker
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          set +e
+          npx --yes wrangler@4 deploy > /tmp/deploy.log 2>&1
+          rc=$?
+          cat /tmp/deploy.log
+          url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' /tmp/deploy.log | head -1)
+          echo "deployment-url=$url" >> "$GITHUB_OUTPUT"
+          # the error, without any key, goes to state/hook_error.txt so it can be read without the Actions log
+          if [ $rc -ne 0 ]; then
+            tail -40 /tmp/deploy.log | sed -E 's/[A-Za-z0-9_-]{30,}/[hidden]/g' > ../../state/hook_error.txt
+            cd ../..; git config user.name "kt-machine"; git config user.email "noreply@github.com"
+            git add state/hook_error.txt; git commit -q -m "hook: deploy error"; git pull -q --rebase --autostash; git push -q
+            exit 1
+          fi
       - name: Give the Worker its keys (after the first deploy made it)
         if: steps.keys.outputs.ready == '1'
         working-directory: dm/worker
