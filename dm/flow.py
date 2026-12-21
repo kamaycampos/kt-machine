@@ -1,0 +1,201 @@
+#!/usr/bin/env python3
+"""THE BUTTON FLOW (21 Dec 2026, Kamay: "it needs to be fullyyyyy automatized ... like this format,
+super high quality"). KT Instagram only. A keyword comment gets DM 1 with a tap button; each tap
+sends the next free gift as a link card and offers the next one with a new button:
+
+  DM 1  "Want it?"                [Yes, send it]      -> Your Wish card (free audio + PDF)
+  then  "free training. Want it?" [Send the training] -> training card   (until free_training_until)
+  then  "free shows. Want them?"  [Yes, show me]      -> shows + Nuggets of Gold + partner call cards
+
+Every tap answers Instagram's 24-hour rule by itself (they just wrote). A person gets each step once;
+someone who stops tapping gets nothing more. Words and links live in state/dm_flow_config.json.
+Mode "test": only a comment saying the test keyword gets the buttons; everyone else keeps DM_TEXT.
+Mode "live": every keyword comment gets the buttons. Mode "off": nothing here runs.
+Never prints a key or a name."""
+import json
+import os
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+
+import requests
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIG = os.path.join(ROOT, "state", "dm_flow_config.json")
+STATE = os.path.join(ROOT, "state", "dm_flow.json")
+G = "https://graph.facebook.com/v21.0"
+T = 30
+DAY = timedelta(hours=23, minutes=30)          # inside Meta's 24 h window, with room to spare
+YES = re.compile(r"^\W*(yes+|yeah|yep|yup|ya|si+|sí|ok(ay)?|sure|send|please|pls|y|dale|claro|of course|i want|want)\b",
+                 re.I)
+
+
+def cfg():
+    try:
+        return json.load(open(CONFIG))
+    except (OSError, ValueError):
+        return {"mode": "off"}
+
+
+def load():
+    try:
+        d = json.load(open(STATE))
+    except (OSError, ValueError):
+        d = {}
+    d.setdefault("people", {})
+    d.setdefault("counts", {})
+    d.setdefault("errors", [])
+    return d
+
+
+def save(d):
+    d["errors"] = d["errors"][-30:]
+    cut = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
+    d["people"] = {k: v for k, v in d["people"].items() if v.get("at", "") >= cut}
+    json.dump(d, open(STATE, "w"), indent=1)
+
+
+def _safe(e):
+    return re.sub(r"(access_token=)[^&\s'\"\\]+", r"\1REDACTED", str(e))
+
+
+def count(d, what):
+    day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    c = d["counts"].setdefault(day, {})
+    c[what] = c.get(what, 0) + 1
+
+
+def offer(step):
+    """The text + one tap button that offers `step`."""
+    s = cfg()["steps"][step]
+    return {"text": s["offer"], "quick_replies": [
+        {"content_type": "text", "title": s["button"], "payload": "KTFLOW_" + step.upper()}]}
+
+
+def cards(step):
+    els = []
+    for c in cfg()["steps"][step]["cards"]:
+        e = {"title": c["title"][:80], "subtitle": c.get("subtitle", "")[:80],
+             "buttons": [{"type": "web_url", "url": c["url"], "title": c["button"][:20]}]}
+        if c.get("image"):
+            e["image_url"] = c["image"]
+        els.append(e)
+    return {"attachment": {"type": "template", "payload": {"template_type": "generic", "elements": els}}}
+
+
+def plain(step):
+    """The same gift as words with links, if Instagram refuses the card."""
+    return {"text": "\n\n".join(f"{c['title']}: {c['url']}" for c in cfg()["steps"][step]["cards"])}
+
+
+def next_step(step):
+    order = [s for s in cfg()["order"] if s != "training" or
+             datetime.now(timezone.utc).strftime("%Y-%m-%d") <= cfg().get("free_training_until", "0000")]
+    return order[order.index(step) + 1] if step in order and order.index(step) + 1 < len(order) else None
+
+
+def send(page, tok, recipient, message):
+    r = requests.post(f"{G}/{page}/messages", timeout=T, params={"access_token": tok},
+                      json={"recipient": recipient, "message": message})
+    j = r.json() if r.content else {}
+    if "error" in j:
+        raise RuntimeError(j["error"].get("message", "send failed")[:200])
+    return j
+
+
+def first_dm(page, tok, comment_id, d):
+    """DM 1 as a private reply with the button. Returns the message id, or raises (the caller then
+    sends the plain DM_TEXT, so nobody is left without an answer)."""
+    j = send(page, tok, {"comment_id": comment_id}, offer(cfg()["order"][0]))
+    rid = j.get("recipient_id")
+    if rid:
+        d["people"][rid] = {"open": cfg()["order"][0], "at": datetime.now(timezone.utc).isoformat()}
+    count(d, "dm1 with button")
+    return j.get("message_id", "sent")
+
+
+def deliver(page, tok, rid, step, d):
+    """They tapped for `step`: the gift, then the offer of the next one (if any)."""
+    try:
+        send(page, tok, {"id": rid}, cards(step))
+    except Exception as e:
+        d["errors"].append({"at": datetime.now(timezone.utc).isoformat(), "card": step, "error": _safe(e)})
+        send(page, tok, {"id": rid}, plain(step))
+    if cfg()["steps"][step].get("after"):
+        send(page, tok, {"id": rid}, {"text": cfg()["steps"][step]["after"]})
+    nxt = next_step(step)
+    if nxt:
+        send(page, tok, {"id": rid}, offer(nxt))
+    d["people"][rid] = {"open": nxt, "at": datetime.now(timezone.utc).isoformat(),
+                        "got": d["people"].get(rid, {}).get("got", []) + [step]}
+    count(d, f"tap {step}")
+
+
+def tapped(text, step):
+    t = (text or "").strip()
+    return bool(t) and (t.lower() == cfg()["steps"][step]["button"].lower() or bool(YES.match(t)))
+
+
+def run(dry=False):
+    c = cfg()
+    if c.get("mode") not in ("test", "live"):
+        print("button flow: off")
+        return 0
+    page, tok = os.environ.get("FB_PAGE_ID", ""), os.environ.get("FB_ACCESS_TOKEN", "")
+    if not (page and tok):
+        print("button flow: no Page key")
+        return 0
+    d, now = load(), datetime.now(timezone.utc)
+    waiting = {k: v for k, v in d["people"].items()
+               if v.get("open") and now - datetime.fromisoformat(v["at"]) < DAY}
+    legacy = c.get("legacy_offer_text", "")
+    try:
+        convs = requests.get(f"{G}/{page}/conversations", timeout=T, params={
+            "platform": "instagram", "limit": 25, "access_token": tok,
+            "fields": "participants,updated_time,messages.limit(4){id,message,from,created_time}"}).json()
+        if "error" in convs:
+            raise RuntimeError(convs["error"].get("message", "read failed")[:200])
+    except Exception as e:
+        d["errors"].append({"at": now.isoformat(), "read": "conversations", "error": _safe(e)})
+        print(f"button flow: could not read messages - {_safe(e)}")
+        if not dry:
+            save(d)
+        return 0
+    done = 0
+    for cv in convs.get("data", []):
+        if now - datetime.strptime(cv["updated_time"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc) > DAY:
+            continue
+        msgs = (cv.get("messages") or {}).get("data", [])     # newest first
+        if not msgs:
+            continue
+        last = msgs[0]
+        rid = (last.get("from") or {}).get("id", "")
+        if rid in (page, os.environ.get("IG_USER_ID", "")) or not rid:
+            continue                                         # our message is the newest: nothing to answer
+        if last["id"] in d.setdefault("answered", {}):
+            continue
+        step = (waiting.get(rid) or {}).get("open")
+        if not step and legacy and len(msgs) > 1 and legacy in (msgs[1].get("message") or ""):
+            step = "training" if next_step(c["order"][0]) == "training" else None   # "Reply YES" from the DM_TEXT days
+        if not step or not tapped(last.get("message"), step):
+            continue
+        d["answered"][last["id"]] = now.isoformat()
+        if dry:
+            print(f"would send step {step}")
+            continue
+        try:
+            deliver(page, tok, rid, step, d)
+            done += 1
+        except Exception as e:
+            d["errors"].append({"at": now.isoformat(), "step": step, "error": _safe(e)})
+            d["answered"].pop(last["id"], None)
+    cut = (now - timedelta(days=3)).isoformat()
+    d["answered"] = {k: v for k, v in d.get("answered", {}).items() if v >= cut}
+    if not dry:
+        save(d)
+    print(f"button flow ({c['mode']}): {done} gift(s) sent this pass, {len(waiting)} waiting for a tap")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(run(dry="--dry" in sys.argv))

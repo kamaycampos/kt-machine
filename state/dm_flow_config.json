@@ -1,0 +1,63 @@
+{
+ "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT.",
+ "mode": "test",
+ "test_keyword": "FLOWTEST",
+ "free_training_until": "2026-12-31",
+ "legacy_offer_text": "Want it? Reply YES.",
+ "order": [
+  "wish",
+  "training",
+  "more"
+ ],
+ "steps": {
+  "wish": {
+   "offer": "Hey! Kevin's Your Wish Is Your Command is free to listen 🎧 You also get the PDF of the book free. Want it?",
+   "button": "Yes, send it 🎧",
+   "cards": [
+    {
+     "title": "Your Wish Is Your Command",
+     "subtitle": "Free to listen, with the PDF of the book",
+     "button": "Listen free 🎧",
+     "url": "https://freeyourwish.kevintrudeau.com/?ref=a43c8j"
+    }
+   ]
+  },
+  "training": {
+   "offer": "Kevin also has a free training right now on why people fail, and how to neutralize what stops them. Want it?",
+   "button": "Send the training",
+   "cards": [
+    {
+     "title": "Kevin's free training",
+     "subtitle": "Why people fail, and how to neutralize what stops them",
+     "button": "Watch free",
+     "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j"
+    }
+   ]
+  },
+  "more": {
+   "offer": "Want more Kevin? His full shows are free to watch.",
+   "button": "Yes, show me",
+   "cards": [
+    {
+     "title": "Kevin's full shows",
+     "subtitle": "Free to watch",
+     "button": "Watch free",
+     "url": "https://tv.kevintrudeau.com/?ref=a43c8j"
+    },
+    {
+     "title": "Nuggets of Gold",
+     "subtitle": "Kevin's new hardcover, $24.95, with the ebook right away",
+     "button": "See the book",
+     "url": "https://book.nuggetsofgold.com/?ref=a43c8j"
+    },
+    {
+     "title": "Kevin's live monthly partner call",
+     "subtitle": "$25 a month, cancel anytime",
+     "button": "Learn more",
+     "url": "https://mentor.kevintrudeaufanclub.com/?ref=a43c8j"
+    }
+   ],
+   "after": "And if you ever want to learn from Kevin live every month, that last one is his partner call. Enjoy!"
+  }
+ }
+}

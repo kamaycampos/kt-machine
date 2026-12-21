@@ -341,6 +341,15 @@ def run(dry=False):
     # DM_TEXT is Kevin's (his links are written into it); a brand uses its own or the plain line
     text = (env("DM_TEXT") or (BRAND and "Hey! Thanks for commenting. Here it is: {link}")
             or DEFAULT_TEXT).format(link=link, disclosure="").strip()
+    # THE BUTTON FLOW (21 Dec 2026, dm/flow.py): DM 1 with a tap button, each tap sends the next gift.
+    # Kevin's Instagram only. If the button message is refused, the plain DM_TEXT goes instead.
+    try:
+        import flow as _flow
+        fc = _flow.cfg() if not BRAND else {"mode": "off"}
+    except Exception:
+        _flow, fc = None, {"mode": "off"}
+    flow_test = fc.get("test_keyword", "").upper() if fc.get("mode") == "test" else ""
+    flow_state = _flow.load() if fc.get("mode") in ("test", "live") else None
     ps = dated_ps()
     if ps and ps not in text and len(text) + len(ps) + 2 <= 950:   # Instagram caps a DM at 1,000
         text = f"{text}\n\n{ps}"
@@ -411,7 +420,7 @@ def run(dry=False):
             d["seen"][cid] = now.isoformat()
             if SINCE and when[:19] < SINCE:
                 continue
-            kw = matched(body, kws)
+            kw = matched(body, kws) or (flow_test and matched(body, [flow_test]))
             if not kw:
                 continue
             tally["keyword comments"] += 1
@@ -427,7 +436,16 @@ def run(dry=False):
                 print(f"would DM {platform} comment {cid} ({kw})")
                 continue
             try:
-                rec["message"] = private_reply(page, tok, cid, text)
+                if (flow_state is not None and platform == "instagram"
+                        and (fc.get("mode") == "live" or kw == flow_test)):
+                    try:
+                        rec["message"] = _flow.first_dm(page, tok, cid, flow_state)
+                        rec["flow"] = True
+                    except Exception as fe:
+                        rec["flow_error"] = _safe(fe)
+                        rec["message"] = private_reply(page, tok, cid, text)
+                else:
+                    rec["message"] = private_reply(page, tok, cid, text)
                 d["sent"][cid] = rec
                 sent += 1
                 # THE PUBLIC REPLY, like Meta's own rule did (14 Oct 2026, Kamay: "before it
@@ -512,6 +530,8 @@ def run(dry=False):
                 w.pop(mid, None)
     if not dry:
         save(d)
+        if flow_state is not None:
+            _flow.save(flow_state)
     print(f"comment -> DM{' (' + BRAND.strip('_') + ')' if BRAND else ''}: {sent} sent this run, {len(d['sent'])} total | "
           + ", ".join(f"{k} {v}" for k, v in tally.items()))
     return 0
