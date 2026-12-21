@@ -24647,15 +24647,30 @@
    "caption": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau reads Bruce Lee's written goal: $10 million, and to be the first highest paid oriental superstar in the United States, starting in 1970.\n\nThen the part most people skip. In return, Bruce Lee wrote, he would give the most exciting performances and the best of quality as an actor.\n\nHe worked tirelessly. He gave more so he could get.\n\nWhat are you willing to give for what you want?\n\n#kevintrudeau #brucelee #definitechiefaim #thinkandgrowrich #goals #success",
    "hook": "How to earn your goal like Bruce Lee's $10M",
    "bytes": 19032987,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-21T11:59",
    "cta_keyword": "MONEY",
    "cta_variant": 6,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1463195609316097/",
+    "instagram": "https://www.instagram.com/reel/DhN_Zcthfnq/",
+    "youtube": "https://youtube.com/shorts/N2LSf7liAfA"
+   },
+   "caption_at_post": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau reads Bruce Lee's written goal: $10 million, and to be the first highest paid oriental superstar in the United States, starting in 1970.\n\nThen the part most people skip. In return, Bruce Lee wrote, he would give the most exciting performances and the best of quality as an actor.\n\nHe worked tirelessly. He gave more so he could get.\n\nWhat are you willing to give for what you want?\n\n#kevintrudeau #brucelee #definitechiefaim #thinkandgrowrich #goals #success",
+   "posted_at": "2026-12-21T12:15",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_SEEDBED/01_COUNTER-INTENTION-SEED-IN-THE-WIND_92s.mp4",
