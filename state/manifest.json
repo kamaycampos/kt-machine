@@ -24709,15 +24709,30 @@
    "caption": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says most people carry a hidden belief that money is not safe to have.\n\nIf I have money, I lose my friends. I can't trust anyone. I might be robbed. I'll end up alone.\n\nHe says that fear comes from a time before banks, when gold in the house brought bandits. It isn't true today, but the belief still pushes money away.\n\nWhich of those lines did you hear growing up?\n\n#kevintrudeau #moneymindset #counterintention #wealth #mindset #moneyblocks",
    "hook": "This is why you're scared to have money",
    "bytes": 14755533,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-21T07:57",
    "cta_keyword": "BRAIN",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1647019173332696/",
+    "instagram": "https://www.instagram.com/reel/DhNj91hgc9b/",
+    "youtube": "https://youtube.com/shorts/WuEWFtr6Bmw"
+   },
+   "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says most people carry a hidden belief that money is not safe to have.\n\nIf I have money, I lose my friends. I can't trust anyone. I might be robbed. I'll end up alone.\n\nHe says that fear comes from a time before banks, when gold in the house brought bandits. It isn't true today, but the belief still pushes money away.\n\nWhich of those lines did you hear growing up?\n\n#kevintrudeau #moneymindset #counterintention #wealth #mindset #moneyblocks",
+   "posted_at": "2026-12-21T08:16",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_BABYLON/01_NO-WOOD-NO-HEAT-NO-MONEY_82s.mp4",
