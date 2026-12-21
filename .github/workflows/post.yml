@@ -106,6 +106,10 @@ jobs:
           KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
           AR_CTA_KEYWORDS: ${{ secrets.AR_CTA_KEYWORDS }}
           AR_OFFER_URL: ${{ secrets.AR_OFFER_URL }}
+          # KT's own offer link (21 Dec 2026, Kamay "Switch the link"): YouTube descriptions carried the
+          # fallback links.fans page because this step never had it; now they carry the free YWIYC link
+          # the DM bot sends (the same secret pulse.yml gives dm_reply.py).
+          OFFER_URL: ${{ secrets.OFFER_URL }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
