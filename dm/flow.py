@@ -157,6 +157,10 @@ def deliver(page, tok, rid, step, d):
 
 def tapped(text, step):
     t = (text or "").strip()
+    if cfg().get("taps_by") == "webhook":
+        # the Worker (dm/worker) answers button taps the second they happen; here only typed words
+        return bool(t) and bool(YES.match(t)) and t.lower() not in {
+            s["button"].lower() for s in cfg()["steps"].values()}
     return bool(t) and (t.lower() == cfg()["steps"][step]["button"].lower() or bool(YES.match(t)))
 
 

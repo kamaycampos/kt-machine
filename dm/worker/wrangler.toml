@@ -1,0 +1,7 @@
+name = "kt-hook"
+main = "index.js"
+compatibility_date = "2024-11-01"
+workers_dev = true
+
+[vars]
+VERIFY_TOKEN = "kt-hook-21dec"
