@@ -38,11 +38,16 @@ ok(sent[1].body.message.attachment.payload.buttons[0].payload === "KTFLOW_TRAINI
 // chip tap on training
 sent = [];
 await handle(post({ entry: [{ messaging: [{ sender: { id: "U1" }, message: { mid: "x", text: "Send the training", quick_reply: { payload: "KTFLOW_TRAINING" } } }] }] }), env, f);
-ok(JSON.stringify(sent[0]).includes("freecallwithkevin") && sent[1].body.message.attachment.payload.buttons[0].payload === "KTFLOW_MORE", "training");
-// more -> 3 cards + after text, no offer
+ok(JSON.stringify(sent[0]).includes("freecallwithkevin") &&
+   sent[1].body.message.attachment.payload.buttons.map((b) => b.payload).join() === "KTFLOW_PARTNER,KTFLOW_MORE", "training -> mentoring offer");
+// yes, mentor me -> partner card + other options, no more offers
+sent = [];
+await handle(post({ entry: [{ messaging: [{ sender: { id: "U1" }, postback: { payload: "KTFLOW_PARTNER" } }] }] }), env, f);
+ok(JSON.stringify(sent[0]).includes("mentor.kevintrudeaufanclub") && JSON.stringify(sent[1]).includes("nuggetsofgold") && sent.length === 2, "partner");
+// see other options -> shows + Nuggets only
 sent = [];
 await handle(post({ entry: [{ messaging: [{ sender: { id: "U1" }, postback: { payload: "KTFLOW_MORE" } }] }] }), env, f);
-ok(sent[0].body.message.attachment.payload.elements.length === 3 && sent[1].body.message.text && sent.length === 2, "more");
+ok(sent.length === 1 && JSON.stringify(sent[0]).includes("tv.kevintrudeau"), "more");
 // echo and typed words ignored
 sent = [];
 await handle(post({ entry: [{ messaging: [{ sender: { id: "IG" }, message: { is_echo: true, text: "x" } }, { sender: { id: "U1" }, message: { text: "yes" } }] }] }), env, f);

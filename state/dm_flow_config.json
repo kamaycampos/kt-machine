@@ -1,5 +1,5 @@
 {
- "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT.",
+ "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT. 21 Dec: after the training, the offer is Kevin's $25 monthly mentoring call (Kamay), with a second button for the other options.",
  "mode": "test",
  "test_keyword": "FLOWTEST",
  "free_training_until": "2026-12-31",
@@ -7,7 +7,7 @@
  "order": [
   "wish",
   "training",
-  "more"
+  "partner"
  ],
  "steps": {
   "wish": {
@@ -35,8 +35,6 @@
    ]
   },
   "more": {
-   "offer": "Want more Kevin? His full shows are free to watch.",
-   "button": "Yes, show me",
    "cards": [
     {
      "title": "Kevin's full shows",
@@ -49,15 +47,30 @@
      "subtitle": "Kevin's new hardcover, $24.95, with the ebook right away",
      "button": "See the book",
      "url": "https://book.nuggetsofgold.com/?ref=a43c8j"
+    }
+   ]
+  },
+  "partner": {
+   "offer": "Want Kevin to mentor you? Join his live monthly Zoom call, where he answers members' questions, for $25 a month. Cancel anytime, and every past call is included.",
+   "buttons": [
+    {
+     "title": "Yes, mentor me",
+     "goto": "partner"
     },
     {
-     "title": "Kevin's live monthly partner call",
-     "subtitle": "$25 a month, cancel anytime",
-     "button": "Learn more",
+     "title": "See other options",
+     "goto": "more"
+    }
+   ],
+   "cards": [
+    {
+     "title": "Kevin's live monthly mentoring call",
+     "subtitle": "$25 a month, cancel anytime. Every past call included.",
+     "button": "Join now",
      "url": "https://mentor.kevintrudeaufanclub.com/?ref=a43c8j"
     }
    ],
-   "after": "And if you ever want to learn from Kevin live every month, that last one is his partner call. Enjoy!"
+   "also": "more"
   }
  }
 }

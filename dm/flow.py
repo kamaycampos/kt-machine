@@ -65,19 +65,23 @@ def count(d, what):
     c[what] = c.get(what, 0) + 1
 
 
-def offer(step):
-    """The text with one tap button INSIDE the message bubble (Instagram's button template), like
-    the sample Kamay sent (21 Dec 2026: the side chip of quick replies was "less easy to see")."""
+def buttons(step):
     s = cfg()["steps"][step]
-    return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": s["offer"],
-            "buttons": [{"type": "postback", "title": s["button"], "payload": "KTFLOW_" + step.upper()}]}}}
+    return s.get("buttons") or [{"title": s["button"], "goto": step}]
+
+
+def offer(step):
+    """The text with its tap buttons INSIDE the message bubble (Instagram's button template), like
+    the sample Kamay sent (21 Dec 2026: the side chip of quick replies was "less easy to see")."""
+    return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": cfg()["steps"][step]["offer"],
+            "buttons": [{"type": "postback", "title": b["title"], "payload": "KTFLOW_" + b["goto"].upper()}
+                        for b in buttons(step)]}}}
 
 
 def offer_chip(step):
-    """Fallback if Instagram refuses the bubble button: the same words with a tap chip."""
-    s = cfg()["steps"][step]
-    return {"text": s["offer"], "quick_replies": [
-        {"content_type": "text", "title": s["button"], "payload": "KTFLOW_" + step.upper()}]}
+    """Fallback if Instagram refuses the bubble buttons: the same words with tap chips."""
+    return {"text": cfg()["steps"][step]["offer"], "quick_replies": [
+        {"content_type": "text", "title": b["title"], "payload": "KTFLOW_" + b["goto"].upper()} for b in buttons(step)]}
 
 
 def send_offer(page, tok, recipient, step, d):
@@ -140,11 +144,12 @@ def deliver(page, tok, rid, step, d):
     """They tapped for `step`: the gift, then the offer of the next one (if any)."""
     # The gift as a card with its button (21 Dec 2026, Kamay: the Your Wish card "is good, in the
     # middle of the message"). If Instagram refuses the card, the same links go as words.
-    try:
-        send(page, tok, {"id": rid}, cards(step))
-    except Exception as e:
-        d["errors"].append({"at": datetime.now(timezone.utc).isoformat(), "card": step, "error": _safe(e)})
-        send(page, tok, {"id": rid}, plain(step))
+    for st in [step] + ([cfg()["steps"][step]["also"]] if cfg()["steps"][step].get("also") else []):
+        try:
+            send(page, tok, {"id": rid}, cards(st))
+        except Exception as e:
+            d["errors"].append({"at": datetime.now(timezone.utc).isoformat(), "card": st, "error": _safe(e)})
+            send(page, tok, {"id": rid}, plain(st))
     if cfg()["steps"][step].get("after"):
         send(page, tok, {"id": rid}, {"text": cfg()["steps"][step]["after"]})
     nxt = next_step(step)
@@ -156,12 +161,18 @@ def deliver(page, tok, rid, step, d):
 
 
 def tapped(text, step):
+    """Which gift their message asks for, after the offer of `step`: a button's own words, or a typed
+    yes (= the first button). None if it is neither."""
     t = (text or "").strip()
+    if not t:
+        return None
+    bs = buttons(step)
+    titles = {b["title"].lower(): b["goto"] for b in bs}
     if cfg().get("taps_by") == "webhook":
         # the Worker (dm/worker) answers button taps the second they happen; here only typed words
-        return bool(t) and bool(YES.match(t)) and t.lower() not in {
-            s["button"].lower() for s in cfg()["steps"].values()}
-    return bool(t) and (t.lower() == cfg()["steps"][step]["button"].lower() or bool(YES.match(t)))
+        every = {b["title"].lower() for s in cfg()["steps"] for b in (buttons(s) if cfg()["steps"][s].get("offer") else [])}
+        return bs[0]["goto"] if YES.match(t) and t.lower() not in every else None
+    return titles.get(t.lower()) or (bs[0]["goto"] if YES.match(t) else None)
 
 
 def run(dry=False):
@@ -205,14 +216,15 @@ def run(dry=False):
         step = (waiting.get(rid) or {}).get("open")
         if not step and legacy and len(msgs) > 1 and legacy in (msgs[1].get("message") or ""):
             step = "training" if next_step(c["order"][0]) == "training" else None   # "Reply YES" from the DM_TEXT days
-        if not step or not tapped(last.get("message"), step):
+        goto = tapped(last.get("message"), step) if step else None
+        if not goto:
             continue
         d["answered"][last["id"]] = now.isoformat()
         if dry:
-            print(f"would send step {step}")
+            print(f"would send step {goto}")
             continue
         try:
-            deliver(page, tok, rid, step, d)
+            deliver(page, tok, rid, goto, d)
             done += 1
         except Exception as e:
             d["errors"].append({"at": now.isoformat(), "step": step, "error": _safe(e)})

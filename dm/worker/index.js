@@ -44,14 +44,17 @@ async function signed(secret, body, header) {
   return diff === 0;
 }
 
-export function offer(c, step) {
+export function buttons(c, step) {
   const s = c.steps[step];
-  return { attachment: { type: "template", payload: { template_type: "button", text: s.offer,
-    buttons: [{ type: "postback", title: s.button, payload: "KTFLOW_" + step.toUpperCase() }] } } };
+  return s.buttons || [{ title: s.button, goto: step }];
+}
+export function offer(c, step) {
+  return { attachment: { type: "template", payload: { template_type: "button", text: c.steps[step].offer,
+    buttons: buttons(c, step).map((b) => ({ type: "postback", title: b.title, payload: "KTFLOW_" + b.goto.toUpperCase() })) } } };
 }
 export function chip(c, step) {
-  const s = c.steps[step];
-  return { text: s.offer, quick_replies: [{ content_type: "text", title: s.button, payload: "KTFLOW_" + step.toUpperCase() }] };
+  return { text: c.steps[step].offer, quick_replies: buttons(c, step).map((b) =>
+    ({ content_type: "text", title: b.title, payload: "KTFLOW_" + b.goto.toUpperCase() })) };
 }
 export function cards(c, step) {
   return { attachment: { type: "template", payload: { template_type: "generic", elements: c.steps[step].cards.map((k) => {
@@ -104,7 +107,9 @@ export async function onTap(env, f, c, ev, today) {
   const step = payload.slice(7).toLowerCase();
   if (!c.steps[step]) return "skip";
   const to = { id: ev.sender.id };
-  try { await send(env, f, to, cards(c, step)); } catch (_) { await send(env, f, to, plain(c, step)); }
+  for (const st of [step].concat(c.steps[step].also ? [c.steps[step].also] : [])) {
+    try { await send(env, f, to, cards(c, st)); } catch (_) { await send(env, f, to, plain(c, st)); }
+  }
   if (c.steps[step].after) await send(env, f, to, { text: c.steps[step].after });
   const nxt = nextStep(c, step, today);
   if (nxt) await sendOffer(env, f, c, to, nxt);
