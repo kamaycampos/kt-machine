@@ -24666,7 +24666,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24683,8 +24683,10 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says most people think the successful had a smooth road. He says it's the opposite.\n\nLook at anyone worth $10 million or more. Every one had more problems than the average person: bankruptcy, lawsuits, plants burning down, rules changing overnight.\n\nSuccessful people are not people without problems.\n\nWhat problem are you using as your reason to wait?\n\n#kevintrudeau #adversity #success #mindset #entrepreneur #wealth",
    "posted_at": "2026-12-20T20:34",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-21T03:56",
+   "tiktok_buffer_at": "2026-12-21T03:56",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_UNSAFE/01_WHY-MONEY-FEELS-UNSAFE-TO-HAVE_58s.mp4",
