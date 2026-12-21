@@ -34,14 +34,6 @@
   ],
   [
    152,
-   160
-  ],
-  [
-   161,
-   169
-  ],
-  [
-   170,
    174
   ]
  ],
@@ -95,10 +87,12 @@
  "end_card": "end_kamay.png",
  "end_secs": 4.0,
  "music_db": -27,
- "fx": false,
+ "fx": true,
  "fx_db": -31,
  "post": {
   "title": "The Recipe, Part 1 (What Is The Magic?)"
  },
- "punch": 0.86
+ "punch": 0.86,
+ "big_from": 153,
+ "music": "movie_ambient_piano_thesilentthunder.mp3"
 }
