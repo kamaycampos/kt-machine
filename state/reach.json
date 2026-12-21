@@ -2,100 +2,100 @@
  "KT (Kamay)": {
   "windows": [
    {
-    "from": "2026-09-22",
-    "to": "2026-10-06",
-    "reach": 32112,
-    "followers": 1396,
-    "non_followers": 31269
+    "from": "2026-09-28",
+    "to": "2026-10-12",
+    "reach": 23447,
+    "followers": 1026,
+    "non_followers": 22599
    },
    {
-    "from": "2026-10-06",
-    "to": "2026-10-20",
-    "reach": 15091,
-    "followers": 794,
-    "non_followers": 14441
+    "from": "2026-10-12",
+    "to": "2026-10-26",
+    "reach": 22151,
+    "followers": 895,
+    "non_followers": 21278
    },
    {
-    "from": "2026-10-20",
-    "to": "2026-11-03",
-    "reach": 19456,
-    "followers": 857,
-    "non_followers": 18651
+    "from": "2026-10-26",
+    "to": "2026-11-09",
+    "reach": 9923,
+    "followers": 731,
+    "non_followers": 9176
    },
    {
-    "from": "2026-11-03",
-    "to": "2026-11-17",
-    "reach": 5373,
-    "followers": 589,
-    "non_followers": 4957
+    "from": "2026-11-09",
+    "to": "2026-11-23",
+    "reach": 7859,
+    "followers": 609,
+    "non_followers": 7406
    },
    {
-    "from": "2026-11-17",
-    "to": "2026-12-01",
-    "reach": 14269,
-    "followers": 692,
-    "non_followers": 13803
+    "from": "2026-11-23",
+    "to": "2026-12-07",
+    "reach": 20829,
+    "followers": 828,
+    "non_followers": 20307
    },
    {
-    "from": "2026-12-01",
-    "to": "2026-12-15",
-    "reach": 52759,
-    "followers": 1262,
-    "non_followers": 51488
+    "from": "2026-12-07",
+    "to": "2026-12-21",
+    "reach": 100401,
+    "followers": 1977,
+    "non_followers": 98956
    }
   ],
   "username": "kevin_trudeau_student",
-  "followers": 5128,
-  "posts": 553
+  "followers": 6094,
+  "posts": 586
  },
  "AR (Yaren)": {
   "windows": [
    {
-    "from": "2026-09-22",
-    "to": "2026-10-06",
-    "reach": 4275,
-    "followers": 59,
-    "non_followers": 4235
+    "from": "2026-09-28",
+    "to": "2026-10-12",
+    "reach": 5547,
+    "followers": 83,
+    "non_followers": 5507
    },
    {
-    "from": "2026-10-06",
-    "to": "2026-10-20",
-    "reach": 6765,
-    "followers": 95,
-    "non_followers": 6722
+    "from": "2026-10-12",
+    "to": "2026-10-26",
+    "reach": 6883,
+    "followers": 107,
+    "non_followers": 6813
    },
    {
-    "from": "2026-10-20",
-    "to": "2026-11-03",
-    "reach": 8426,
-    "followers": 104,
-    "non_followers": 8338
+    "from": "2026-10-26",
+    "to": "2026-11-09",
+    "reach": 10292,
+    "followers": 99,
+    "non_followers": 10222
    },
    {
-    "from": "2026-11-03",
-    "to": "2026-11-17",
-    "reach": 19937,
-    "followers": 209,
-    "non_followers": 19830
+    "from": "2026-11-09",
+    "to": "2026-11-23",
+    "reach": 19223,
+    "followers": 240,
+    "non_followers": 19078
    },
    {
-    "from": "2026-11-17",
-    "to": "2026-12-01",
-    "reach": 14198,
-    "followers": 242,
-    "non_followers": 13998
+    "from": "2026-11-23",
+    "to": "2026-12-07",
+    "reach": 14469,
+    "followers": 244,
+    "non_followers": 14319
    },
    {
-    "from": "2026-12-01",
-    "to": "2026-12-15",
-    "reach": 9291,
-    "followers": 233,
-    "non_followers": 9049
+    "from": "2026-12-07",
+    "to": "2026-12-21",
+    "reach": 5908,
+    "followers": 204,
+    "non_followers": 5726
    }
   ],
   "username": "theawakenedrise",
-  "followers": 570,
-  "posts": 441
+  "followers": 577,
+  "posts": 474
  },
- "measured": "2026-12-15T10:52"
+ "measured": "2026-12-21T21:42"
 }
