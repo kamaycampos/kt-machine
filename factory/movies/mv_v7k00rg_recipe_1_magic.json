@@ -13,7 +13,7 @@
       "What is the magic?"
     ],
     [
-      "Well, there's 40 points",
+      "there's 40 points",
       "each point is critical"
     ],
     [
@@ -39,16 +39,11 @@
     [
       "is you have to know",
       "exactly what you want."
-    ],
-    [
-      "Most of you",
-      "don't have that"
     ]
   ],
   "scenes": [],
   "big": [
-    "exactly what you want",
-    "Most of you don't have that"
+    "exactly what you want"
   ],
   "italic": [
     "the magic"
