@@ -160,23 +160,35 @@ def call(pv, model, messages):
     return None
 
 
+# STRONG MODELS FIRST, ACROSS PROVIDERS (21 Dec 2026): flash-lite / gemma answered most calls and almost none of
+# their clips passed (Dec 20-21: 0 of ~150 offers), so Groq's big models were never reached. Small models go last.
+WEAK = re.compile(r"lite|gemma|(?<![0-9])(?:8b|20b)|instant|tts|image", re.I)
+answers = [0]
+
+
 def ask(messages):
     """First live provider/model in the chain answers; JSON object back, or None when all are out."""
-    for pv in PROVIDERS:
-        while True:
-            for model in pv["models"]:
-                if (pv["name"], model) in dead or calls >= MAX_CALLS or time.time() - T0 > MINUTES * 60:
-                    continue
-                r = call(pv, model, messages)
-                if r is not None:
-                    if model not in USED:
-                        USED.append(model)
-                    return r
-                dead.add((pv["name"], model))
-            if pv.get("listed"):
-                break
-            pv["listed"] = True
-            pv["models"] += [m for m in live_models(pv) if m not in pv["models"]]
+    for weak_ok in (False, True):
+        for pv in PROVIDERS:
+            while True:
+                for model in pv["models"]:
+                    if (pv["name"], model) in dead or calls >= MAX_CALLS or time.time() - T0 > MINUTES * 60:
+                        continue
+                    if not weak_ok and WEAK.search(model):
+                        continue
+                    if pv["name"] != "gemini" and sum(len(str(m.get("content", ""))) for m in messages) > len(RULES) + CHUNK * 2:
+                        continue   # a whole-episode Gemini prompt would only hit Groq's per-minute token cap
+                    r = call(pv, model, messages)
+                    if r is not None:
+                        if model not in USED:
+                            USED.append(model)
+                        answers[0] += 1
+                        return r
+                    dead.add((pv["name"], model))
+                if pv.get("listed"):
+                    break
+                pv["listed"] = True
+                pv["models"] += [m for m in live_models(pv) if m not in pv["models"]]
     return None
 
 
@@ -551,7 +563,7 @@ def plan_episode(v, title):
     words = load_srt(v)
     used = used_ranges(v, blocks)
     chunks, cur = [], []
-    gem = any(pv["name"] == "gemini" and not (pv.get("listed") and all(("gemini", m) in dead for m in pv["models"]))
+    gem = any(pv["name"] == "gemini" and not (pv.get("listed") and all(("gemini", m) in dead for m in pv["models"] if not WEAK.search(m)))
               for pv in PROVIDERS)
     size = BIG_CHUNK if gem else CHUNK
     for l in blocks:
@@ -842,12 +854,12 @@ def main():
         if not os.path.exists(os.path.join(WORK, f"{v}.srt")):
             continue
         print(f"{v} '{titles.get(v, '')[:50]}'")
-        c0 = calls
+        c0 = answers[0]
         n = plan_episode(v, titles.get(v, v))
         total += n
         if n:
             done.append(v); tried.pop(v, None)
-        elif calls > c0:
+        elif answers[0] > c0:
             tried[v] = int(time.time())
     if total < 3:   # the models gave too little (quota, refusals): cut by rule, no AI
         for v in eps:
