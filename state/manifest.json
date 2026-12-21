@@ -24788,15 +24788,30 @@
    "caption": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says the advice to live within your means is a lie.\n\nIf you want to become successful, he says, you live below your means. Step one: cut your expenses, all of them.\n\nGo through every subscription, every streaming service, everything that bills you each month, and cut it. Stop paying a fortune in delivery fees and service fees.\n\nWhat you stop wasting is what you get to keep.\n\nWhich subscription would you cut first?\n\n#kevintrudeau #budgeting #livebelowyourmeans #savemoney #wealthhabits #money",
    "hook": "Rich people never live within their means",
    "bytes": 10017466,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-21T16:59",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1202834105494385/",
+    "instagram": "https://www.instagram.com/reel/DhOh2EdzuNZ/",
+    "youtube": "https://youtube.com/shorts/25S8XfvNuxc"
+   },
+   "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says the advice to live within your means is a lie.\n\nIf you want to become successful, he says, you live below your means. Step one: cut your expenses, all of them.\n\nGo through every subscription, every streaming service, everything that bills you each month, and cut it. Stop paying a fortune in delivery fees and service fees.\n\nWhat you stop wasting is what you get to keep.\n\nWhich subscription would you cut first?\n\n#kevintrudeau #budgeting #livebelowyourmeans #savemoney #wealthhabits #money",
+   "posted_at": "2026-12-21T17:17",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_ONEPHRASE/02_SUCCESS-IS-ONE-DECISION-AWAY_82s.mp4",
