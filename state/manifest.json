@@ -24891,7 +24891,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24908,8 +24908,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says people think forest fires are bad. But a fire clears out years of underbrush, and some seeds can only grow in that heat.\n\nIn every adversity is the seed of a greater benefit.\n\nSuccessful people don't see a setback, a failure or a disaster as something negative. They see it as an opportunity. The universe doesn't do things to us, he says, it does things for us.\n\nWhat setback turned out to be a gift for you?\n\n#kevintrudeau #adversity #setback #successmindset #growth #mindset",
    "posted_at": "2026-12-22T07:57",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-22T15:38",
+   "tiktok_buffer_at": "2026-12-22T15:38",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MIND/01_THE-SECRET-TO-STOPPING-SELF-SABOTAGE_43s.mp4",
