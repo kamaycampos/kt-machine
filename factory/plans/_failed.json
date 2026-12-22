@@ -18221,6 +18221,42 @@
     "The rich broadcast",
     "on the theta wave"
    ]
+  },
+  "ep_v6v9urd_p6/SHORT-TERM-VS-LONG-TERM-MEMORY": {
+   "plan": "ep_v6v9urd_p6",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_HOW2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_SHORT-TERM-VS-LONG-TERM-MEMORY_48s.mp4: ends off the planned words: plan ends 'more valuable than ever.', clip ends 'still memorable after all these years'"
+   ],
+   "slug": "SHORT-TERM-VS-LONG-TERM-MEMORY",
+   "in": 2564.72,
+   "out": 2616.48,
+   "start_words": "\"How to Remember Everything From",
+   "end_words": "more valuable than ever.",
+   "hook": [
+    "How to remember",
+    "everything from your past"
+   ]
+  },
+  "ep_vy11645459_p7/THE-HOUND-DOG-ON-A-NAIL": {
+   "plan": "ep_vy11645459_p7",
+   "source": "vy11645459.mp4",
+   "brand": "KT_TEN",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-HOUND-DOG-ON-A-NAIL_56s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-HOUND-DOG-ON-A-NAIL",
+   "in": 889.6,
+   "out": 948.8,
+   "start_words": "It's like, okay, it hurts",
+   "end_words": "driven by wanting something.",
+   "hook": [
+    "You need to have hurt",
+    "to make you move"
+   ]
   }
  },
  "attempts": {
@@ -18378,7 +18414,9 @@
   "ep_vy11645459_p6": 2,
   "ep_v5o7ea5_p4": 2,
   "ep_v6z25lm_p2": 2,
-  "ep_v6v9urd_p6": 1,
-  "ep_vy11645459_p7": 1
+  "ep_v6v9urd_p6": 2,
+  "ep_vy11645459_p7": 2,
+  "ep_v5hsmvp_p10": 1,
+  "ep_v5vyhjt": 1
  }
 }
