@@ -24839,15 +24839,30 @@
    "caption": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says success is a decision away. Nothing is going to stop me. No obstacle I can't overcome. No setback that stops my progress.\n\nMost people get stuck on the facts. How is this going to work? They can't figure it out, so they never start.\n\nHe says the right attitude says: it doesn't look possible, and we are doing it anyway. That attitude comes first, before money and before success.\n\nWhat decision have you been putting off?\n\n#kevintrudeau #decision #successmindset #perseverance #mindset #yourwishisyourcommand",
    "hook": "This is why success is one decision away",
    "bytes": 17925991,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-22T12:03",
    "cta_keyword": "WISH",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1645251406861183/",
+    "instagram": "https://www.instagram.com/reel/DhQkWVnSqIc/",
+    "youtube": "https://youtube.com/shorts/y-1V1akt2vw"
+   },
+   "caption_at_post": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says success is a decision away. Nothing is going to stop me. No obstacle I can't overcome. No setback that stops my progress.\n\nMost people get stuck on the facts. How is this going to work? They can't figure it out, so they never start.\n\nHe says the right attitude says: it doesn't look possible, and we are doing it anyway. That attitude comes first, before money and before success.\n\nWhat decision have you been putting off?\n\n#kevintrudeau #decision #successmindset #perseverance #mindset #yourwishisyourcommand",
+   "posted_at": "2026-12-22T12:17",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_WILDFIRE/01_YOUR-WORST-DAY-STARTS-YOUR-SUCCESS_44s.mp4",
