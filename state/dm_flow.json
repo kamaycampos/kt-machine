@@ -1,6 +1,12 @@
 {
  "people": {},
  "counts": {},
- "errors": [],
+ "errors": [
+  {
+   "at": "2026-12-22T17:05:08.608924+00:00",
+   "read": "conversations",
+   "error": "Please reduce the amount of data you're asking for, then retry your request"
+  }
+ ],
  "answered": {}
 }
