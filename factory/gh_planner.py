@@ -621,6 +621,15 @@ def plan_episode(v, title):
         for c in list(clips):
             if c["slug"] not in probs:
                 continue
+            # 22 Dec 2026: "too wide for the phone" alone is fixed here with the same words on two lines
+            # (Dec 22 WB run: 5 of 12 drops were one-line hooks like "Never buy anything all natural").
+            if all("px wide" in x or "safe zone" in x for x in probs[c["slug"]]) and not c.get("_split"):
+                w = " ".join(str(x) for x in (c.get("hook") or [])).split()
+                ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in WEAK_END]
+                if ks:
+                    k = min(ks, key=lambda k: max(len(" ".join(w[:k])), len(" ".join(w[k:]))))
+                    c["hook"] = [" ".join(w[:k]), " ".join(w[k:])]; c["_split"] = True
+                    print(f"  split {c['slug']} hook onto two lines: {c['hook']}"); continue
             if c.get("in") and trim(c, words, probs[c["slug"]]) and not off_lane(c):
                 print(f"  trimmed {c['slug']} off used minutes -> {c['in']}-{c['out']}"); continue
             if any("re-uses" in x for x in probs[c["slug"]]):
