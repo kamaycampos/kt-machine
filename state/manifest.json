@@ -24793,7 +24793,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24810,8 +24810,10 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says the advice to live within your means is a lie.\n\nIf you want to become successful, he says, you live below your means. Step one: cut your expenses, all of them.\n\nGo through every subscription, every streaming service, everything that bills you each month, and cut it. Stop paying a fortune in delivery fees and service fees.\n\nWhat you stop wasting is what you get to keep.\n\nWhich subscription would you cut first?\n\n#kevintrudeau #budgeting #livebelowyourmeans #savemoney #wealthhabits #money",
    "posted_at": "2026-12-21T17:17",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-22T01:17",
+   "tiktok_buffer_at": "2026-12-22T01:17",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_ONEPHRASE/02_SUCCESS-IS-ONE-DECISION-AWAY_82s.mp4",
@@ -24833,15 +24835,30 @@
    "caption": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says most people think they can't succeed because they have too many problems. He calls it the biggest myth on the planet.\n\nThe day everything falls apart, the day you hit your lowest, is not the end. He says that is the day your success begins.\n\nAnd successful people don't overcome adversity. They understand there is no such thing.\n\nWhat problem is your reason to wait?\n\n#kevintrudeau #adversity #failure #successmindset #comeback #mindset",
    "hook": "Never believe your problems can stop your success",
    "bytes": 12223696,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-21T20:12",
    "cta_keyword": "BRAIN",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/4650314895215820/",
+    "instagram": "https://www.instagram.com/reel/DhO2uYggMEW/",
+    "youtube": "https://youtube.com/shorts/pFKzq-35Ngk"
+   },
+   "caption_at_post": "Comment \"WISH\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says most people think they can't succeed because they have too many problems. He calls it the biggest myth on the planet.\n\nThe day everything falls apart, the day you hit your lowest, is not the end. He says that is the day your success begins.\n\nAnd successful people don't overcome adversity. They understand there is no such thing.\n\nWhat problem is your reason to wait?\n\n#kevintrudeau #adversity #failure #successmindset #comeback #mindset",
+   "posted_at": "2026-12-21T20:19",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_WILDFIRE/02_NEVER-FEAR-THE-FIRE-IN-YOUR-LIFE_88s.mp4",
