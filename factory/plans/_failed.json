@@ -18257,6 +18257,76 @@
     "You need to have hurt",
     "to make you move"
    ]
+  },
+  "ep_v5hsmvp_p10/HOW-TO-MANIFEST-YOUR-DESIRES": {
+   "plan": "ep_v5hsmvp_p10",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_ABUNDANCE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-MANIFEST-YOUR-DESIRES_57s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-MANIFEST-YOUR-DESIRES",
+   "in": 301.92,
+   "out": 359.88,
+   "start_words": "It's kind of reveals so",
+   "end_words": "with incredibly rare exception.",
+   "hook": [
+    "How to manifest your desires"
+   ]
+  },
+  "ep_v5hsmvp_p10/PIVOTING-TO-A-HIGHER-PURPOSE": {
+   "plan": "ep_v5hsmvp_p10",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_ABUNDANCE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_PIVOTING-TO-A-HIGHER-PURPOSE_73s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "PIVOTING-TO-A-HIGHER-PURPOSE",
+   "in": 2206.8,
+   "out": 2280.28,
+   "start_words": "I was selling coral calcium",
+   "end_words": "I should write a book.",
+   "hook": [
+    "Never sell a product",
+    "on television again"
+   ]
+  },
+  "ep_v5hsmvp_p10/HOW-TO-DEVELOP-A-SUPERPOWER-MEMORY": {
+   "plan": "ep_v5hsmvp_p10",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_ABUNDANCE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-DEVELOP-A-SUPERPOWER-MEMORY_49s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-DEVELOP-A-SUPERPOWER-MEMORY",
+   "in": 1612.12,
+   "out": 1662.0,
+   "start_words": "I was showing small businesses",
+   "end_words": "superpower instant recall memory.",
+   "hook": [
+    "How to market the business"
+   ]
+  },
+  "ep_v5vyhjt/PLANTING-SEEDS-FOR-HARVEST": {
+   "plan": "ep_v5vyhjt",
+   "source": "v5vyhjt.mp4",
+   "brand": "KT_SUCCESS2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_PLANTING-SEEDS-FOR-HARVEST_62s.mp4: [FAIL] 01_PLANTING-SEEDS-FOR-HARVEST_62s.mp4                  22 captions vs the sound  median +0.00s  worst-10% 0.51s  | words captioned 100%"
+   ],
+   "slug": "PLANTING-SEEDS-FOR-HARVEST",
+   "in": 2040.0,
+   "out": 2103.0,
+   "start_words": "If you want to harvest",
+   "end_words": "whatever you produced.",
+   "hook": [
+    "If you want",
+    "to plant seeds"
+   ]
   }
  },
  "attempts": {
@@ -18416,7 +18486,7 @@
   "ep_v6z25lm_p2": 2,
   "ep_v6v9urd_p6": 2,
   "ep_vy11645459_p7": 2,
-  "ep_v5hsmvp_p10": 1,
-  "ep_v5vyhjt": 1
+  "ep_v5hsmvp_p10": 2,
+  "ep_v5vyhjt": 2
  }
 }
