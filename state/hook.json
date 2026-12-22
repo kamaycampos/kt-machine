@@ -1,0 +1,13 @@
+{
+ "at": "2026-12-22T00:00:33Z",
+ "worker_url": "https://kt-hook.kt-student-hooks.workers.dev",
+ "verify_token": "kt-hook-21dec",
+ "page_subscription": {
+  "error": {
+   "message": "(#200) To subscribe to the feed field, one of these permissions is needed: pages_manage_metadata",
+   "type": "OAuthException",
+   "code": 200,
+   "fbtrace_id": "AwbSkMZBwbDSGfAuk7CY0Hp"
+  }
+ }
+}
