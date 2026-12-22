@@ -1,4 +1,4 @@
-// deploy: 21 Dec 2026, keys set by Kamay (token renewed)
+// deploy: 22 Dec 2026
 // THE INSTANT ANSWER, FOR REAL (21 Dec 2026). Kamay: "soooo many creators ... is in the exact second
 // instant. do that yes or yes." A bot that has to LOOK is never instant. Here Meta PUSHES each comment
 // and each button tap to this Cloudflare Worker (free plan) the moment it happens, and it answers at once:

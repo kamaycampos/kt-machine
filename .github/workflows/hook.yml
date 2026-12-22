@@ -83,7 +83,7 @@ jobs:
           TOK: ${{ secrets.FB_ACCESS_TOKEN }}
         run: |
           sub=$(curl -s -X POST "https://graph.facebook.com/v21.0/$PAGE_ID/subscribed_apps" \
-            --data-urlencode "subscribed_fields=feed,messages,messaging_postbacks" \
+            --data-urlencode "subscribed_fields=messages,messaging_postbacks" \
             --data-urlencode "access_token=$TOK" | sed -E 's/access_token=[^&"]+/access_token=REDACTED/g')
           python3 - "$URL" "$sub" <<'PY'
           import json, sys, datetime
