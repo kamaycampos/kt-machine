@@ -24779,7 +24779,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -24796,8 +24796,10 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says a wood burning stove gives no heat until you put wood in. A bank pays no interest until you put money in.\n\nPeople want financial freedom tomorrow. When he says it takes three, five or ten years, they ask: do you know how old I'll be in five years?\n\nHis answer: if you don't do it, how old will you be in five years? The same.\n\nThat is the price, and the clock runs either way.\n\nWhat would you start today?\n\n#kevintrudeau #financialfreedom #saving #investing #discipline #money",
    "posted_at": "2026-12-22T01:16",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-22T08:18",
+   "tiktok_buffer_at": "2026-12-22T08:18",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_BABYLON/02_LIVING-WITHIN-YOUR-MEANS-IS-A-LIE_45s.mp4",
