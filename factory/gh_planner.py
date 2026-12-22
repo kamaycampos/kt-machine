@@ -152,8 +152,8 @@ def call(pv, model, messages):
             # calls and the run planned nothing. A 5xx no longer uses up the run's calls, and after 3 in
             # a row this model rests for the run so the next free model answers instead.
             calls -= 1; busy += 1
-            if busy >= 3:
-                print(f"  {model}: busy 3 times - next model"); return None
+            if busy >= 3:   # 22 Dec 2026: busy is not "out for today" - it rests 4 min, then answers again
+                print(f"  {model}: busy 3 times - resting 4 min"); REST[(pv["name"], model)] = time.time() + 240; return None
             wait = 20
         except (KeyError, IndexError, OSError) as e:
             print(f"  {model}: {e}"); wait = 20
@@ -164,31 +164,51 @@ def call(pv, model, messages):
 # their clips passed (Dec 20-21: 0 of ~150 offers), so Groq's big models were never reached. Small models go last.
 WEAK = re.compile(r"lite|gemma|(?<![0-9])(?:8b|20b)|instant|tts|image", re.I)
 answers = [0]
+REST = {}   # (provider, model) -> when a busy model may answer again (22 Dec 2026)
+
+
+def strong_resting():
+    now = time.time()
+    return any(t > now for (pn, m), t in REST.items() if (pn, m) not in dead and pn == "gemini" and not WEAK.search(m))
 
 
 def ask(messages):
-    """First live provider/model in the chain answers; JSON object back, or None when all are out."""
-    for weak_ok in (False, True):
-        for pv in PROVIDERS:
-            while True:
-                for model in pv["models"]:
-                    if (pv["name"], model) in dead or calls >= MAX_CALLS or time.time() - T0 > MINUTES * 60:
-                        continue
-                    if not weak_ok and (WEAK.search(model) or pv["name"] != "gemini"):
-                        continue   # 21 Dec: Groq gave 0 passing clips in ~80 calls - it goes last too
-                    if pv["name"] != "gemini" and sum(len(str(m.get("content", ""))) for m in messages) > len(RULES) + CHUNK * 2:
-                        continue   # a whole-episode Gemini prompt would only hit Groq's per-minute token cap
-                    r = call(pv, model, messages)
-                    if r is not None:
-                        if model not in USED:
-                            USED.append(model)
-                        answers[0] += 1
-                        return r
-                    dead.add((pv["name"], model))
-                if pv.get("listed"):
-                    break
-                pv["listed"] = True
-                pv["models"] += [m for m in live_models(pv) if m not in pv["models"]]
+    """First live provider/model in the chain answers; JSON object back, or None when all are out.
+    22 Dec 2026: a strong model that is only busy (503) rests 4 min and is waited for, instead of handing
+    the call to a small model whose clips almost never pass - its daily free calls are the clips."""
+    for attempt in range(3):
+        for weak_ok in (False, True):
+            if weak_ok and attempt < 2 and strong_resting():
+                break
+            for pv in PROVIDERS:
+                while True:
+                    for model in pv["models"]:
+                        key = (pv["name"], model)
+                        if key in dead or calls >= MAX_CALLS or time.time() - T0 > MINUTES * 60:
+                            continue
+                        if REST.get(key, 0) > time.time():
+                            continue
+                        if not weak_ok and (WEAK.search(model) or pv["name"] != "gemini"):
+                            continue   # 21 Dec: Groq gave 0 passing clips in ~80 calls - it goes last too
+                        if pv["name"] != "gemini" and sum(len(str(m.get("content", ""))) for m in messages) > len(RULES) + CHUNK * 2:
+                            continue   # a whole-episode Gemini prompt would only hit Groq's per-minute token cap
+                        r = call(pv, model, messages)
+                        if r is not None:
+                            if model not in USED:
+                                USED.append(model)
+                            answers[0] += 1
+                            return r
+                        if REST.get(key, 0) <= time.time():
+                            dead.add(key)
+                    if pv.get("listed"):
+                        break
+                    pv["listed"] = True
+                    pv["models"] += [m for m in live_models(pv) if m not in pv["models"]]
+        soon = [t for k, t in REST.items() if t > time.time() and k not in dead]
+        if not soon or time.time() - T0 + (min(soon) - time.time()) > MINUTES * 60:
+            break
+        print(f"  strong models busy - waiting {min(soon) - time.time():.0f}s for them")
+        time.sleep(min(soon) - time.time() + 1)
     return None
 
 
