@@ -78,6 +78,11 @@ def post(url, params=None, json=None, timeout=None):
 
 m.requests.get, m.requests.post = get, post
 m.STATE = os.path.join(tempfile.mkdtemp(), "dms.json")
+# the real flow config and state stay untouched: test with the flow off, in a temp folder
+_tmp = tempfile.mkdtemp()
+import flow as _fl
+_fl.CONFIG, _fl.STATE = os.path.join(_tmp, "cfg.json"), os.path.join(_tmp, "flow.json")
+json.dump({"mode": "off"}, open(_fl.CONFIG, "w"))
 os.environ.update(DM_AUTO="on", OFFER_URL="https://example.com/me", KT_CTA_KEYWORDS="BRAIN,MONEY",
                   IG_USER_ID="IG", IG_ACCESS_TOKEN="it", FB_PAGE_ID="PG", FB_ACCESS_TOKEN="ft")
 m.run()
