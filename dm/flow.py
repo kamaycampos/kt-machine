@@ -188,6 +188,8 @@ def any_button(text):
     """A button's own words, from any step: the step it asks for (22 Dec 2026: Kamay tapped
     "Yes, mentor me" after "See other options" and got nothing)."""
     t = (text or "").strip().lower()
+    if t in (cfg().get("button_aliases") or {}):        # an old button name (23 Dec 2026 rename)
+        return cfg()["button_aliases"][t]
     for s in cfg()["steps"].values():
         for b in (s.get("buttons") or ([{"title": s["button"], "goto": None}] if s.get("button") else [])):
             if b["title"].lower() == t:
@@ -207,7 +209,7 @@ def tapped(text, step):
         # the Worker (dm/worker) answers button taps the second they happen; here only typed words
         every = {b["title"].lower() for s in cfg()["steps"] for b in (buttons(s) if cfg()["steps"][s].get("offer") else [])}
         return bs[0]["goto"] if YES.match(t) and t.lower() not in every else None
-    return titles.get(t.lower()) or (bs[0]["goto"] if YES.match(t) else None)
+    return titles.get(t.lower()) or (cfg().get("button_aliases") or {}).get(t.lower()) or (bs[0]["goto"] if YES.match(t) else None)
 
 
 def first_name(tok, rid):

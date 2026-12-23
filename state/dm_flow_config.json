@@ -59,7 +59,7 @@
      "goto": "partner"
     },
     {
-     "title": "See other options",
+     "title": "More opportunities",
      "goto": "more"
     }
    ],
@@ -111,8 +111,8 @@
   "It's in your inbox @{user} 🎧 Tap the button inside to start",
   "Done @{user} ✅ Check your DMs and tap the button, your free gift is there 🎁"
  ],
- "_why_followups": "23 Dec 2026, Kamay (3 Keys plan): up to 3 follow-ups after a tap, each with something new (Kevin: ask again), the last one lets them go gently. followups_mode: test = only testers (his 2 test accounts) get the 3 steps, everyone else keeps 'followup'; live = everyone (his yes first); off = old one-step for all. All inside Instagram's 24 h window from their last tap.",
- "followups_mode": "test",
+ "_why_followups": "23 Dec 2026, Kamay (3 Keys plan): up to 3 follow-ups after a tap, each with something new (Kevin: ask again), the last one lets them go gently. followups_mode: test = only testers (his 2 test accounts) get the 3 steps, everyone else keeps 'followup'; live = everyone (his yes first); off = old one-step for all. All inside Instagram's 24 h window from their last tap. 23 Dec 3:40 PM ET, Kamay: yes, live for everyone; button 'See other options' renamed 'More opportunities' (his 'Show me more opportunities' is over Instagram's 20-letter limit); old taps still work.",
+ "followups_mode": "live",
  "testers": [
   "2125710708017196",
   "1603836298117625"
@@ -139,5 +139,8 @@
    "text": "{hey}last message from me 🙏\n\nIf you ever want Kevin to guide you live: every month he mentors his Partners on Zoom. $25 a month, cancel anytime, plus all 39 past calls. Tap \"Yes, mentor me\" above.\n\nYou know your situation better than I do. Whatever you choose is 100% okay with me 💛",
    "text_if_partner": "{hey}last message from me 🙏\n\nThank you for being here. You know your situation better than I do. Whatever you choose is 100% okay with me 💛"
   }
- ]
+ ],
+ "button_aliases": {
+  "see other options": "more"
+ }
 }
