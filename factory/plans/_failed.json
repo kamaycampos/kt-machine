@@ -18380,6 +18380,60 @@
     "How to write",
     "your action steps"
    ]
+  },
+  "ep_v56da5e_p4/HOW-TO-MANIFEST-A-DEAL": {
+   "plan": "ep_v56da5e_p4",
+   "source": "v56da5e.mp4",
+   "brand": "KT_WEALTH9",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-MANIFEST-A-DEAL_54s.mp4: ends off the planned words: plan ends 'later via Federal Express.', clip ends 'do think it going to work'"
+   ],
+   "slug": "HOW-TO-MANIFEST-A-DEAL",
+   "in": 3319.96,
+   "out": 3376.28,
+   "start_words": "Would you listen into this?",
+   "end_words": "later via Federal Express.",
+   "hook": [
+    "This is why you should",
+    "listen into this"
+   ]
+  },
+  "ep_v5hsmvp_p12/HOW-TO-LEARN-ANYTHING": {
+   "plan": "ep_v5hsmvp_p12",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_MASTERY2",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-LEARN-ANYTHING_56s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-LEARN-ANYTHING",
+   "in": 1267.54,
+   "out": 1324.24,
+   "start_words": "They are willing to learn.",
+   "end_words": "things in your life.",
+   "hook": [
+    "Never gonna learn",
+    "anything in life"
+   ]
+  },
+  "ep_v5hsmvp_p12/HOW-TO-USE-YOUR-MIND": {
+   "plan": "ep_v5hsmvp_p12",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_MASTERY2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-USE-YOUR-MIND_55s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-USE-YOUR-MIND",
+   "in": 426.16,
+   "out": 481.0,
+   "start_words": "Starting with zero, I learned",
+   "end_words": "taught on how to manifest.",
+   "hook": [
+    "How to use my mind",
+    "to manifest"
+   ]
   }
  },
  "attempts": {
@@ -18544,7 +18598,7 @@
   "ep_v4y99ab_p4": 2,
   "ep_v5hsmvp_p11": 2,
   "ep_vy11645459_p8": 2,
-  "ep_v56da5e_p4": 1,
-  "ep_v5hsmvp_p12": 1
+  "ep_v56da5e_p4": 2,
+  "ep_v5hsmvp_p12": 2
  }
 }
