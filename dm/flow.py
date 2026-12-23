@@ -108,8 +108,10 @@ def send_offer(page, tok, recipient, step, d):
 
 def hot(d, minutes=10):
     """Someone got an offer in the last few minutes: they may tap any second, so look now."""
+    # 22 Dec 2026: anyone who tapped in the last minutes, even with no offer open (after "Yes, mentor
+    # me" they may still tap "See other options"; that answer took minutes before this).
     cut = (datetime.now(timezone.utc) - timedelta(minutes=minutes)).isoformat()
-    return any(v.get("open") and v.get("at", "") >= cut for v in d.get("people", {}).values())
+    return any(v.get("at", "") >= cut for v in d.get("people", {}).values())
 
 
 def cards(step):

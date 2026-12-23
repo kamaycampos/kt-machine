@@ -1,5 +1,5 @@
 {
- "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT. 21 Dec: after the training, the offer is Kevin's $25 monthly mentoring call (Kamay), with a second button for the other options. 22 Dec 2026, Kamay: more professional (picture cards, KT's own words from his pages), training feels exclusive and time-limited, mentoring feels like a lifetime opportunity, other options simple, one follow-up nudge. 22 Dec 2026 9:15 PM, Kamay: the free call with Kevin is the most important now (it leads to GIN before January); it comes first, then the $25 mentoring calls. 22 Dec 9:20 PM: no deadline in the words (Dec 31 is only our promo window, not a KT page fact). 22 Dec 9:28 PM, Kamay (GIN member): the free call shows the club's value before GIN's initiation fee goes up in January and comes down after Jan 1, so the Dec 31 deadline is true; no dollar amount (only from Dustin). After Dec 31 the flow drops the call by itself.",
+ "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT. 21 Dec: after the training, the offer is Kevin's $25 monthly mentoring call (Kamay), with a second button for the other options. 22 Dec 2026, Kamay: more professional (picture cards, KT's own words from his pages), training feels exclusive and time-limited, mentoring feels like a lifetime opportunity, other options simple, one follow-up nudge. 22 Dec 2026 9:15 PM, Kamay: the free call with Kevin is the most important now (it leads to GIN before January); it comes first, then the $25 mentoring calls. 22 Dec 9:20 PM: no deadline in the words (Dec 31 is only our promo window, not a KT page fact). 22 Dec 9:28 PM, Kamay (GIN member): the free call shows the club's value before GIN's initiation fee goes up in January and comes down after Jan 1, so the Dec 31 deadline is true; no dollar amount (only from Dustin). After Dec 31 the flow drops the call by itself. 22 Dec 9:45 PM, Kamay: three different pictures, square so Instagram doesn't cut them; 'other options' message more specific.",
  "mode": "test",
  "test_keyword": "FLOWTEST",
  "legacy_offer_text": "Want it? Reply YES.",
@@ -17,7 +17,7 @@
      "subtitle": "Why people fail, and how to neutralize what stops them. Free until Dec 31",
      "button": "Watch it now",
      "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j",
-     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/training_card.jpg",
+     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/call_sq.jpg",
      "until": "2026-12-31"
     },
     {
@@ -25,7 +25,7 @@
      "subtitle": "The full audio + the 500-page ebook. Free, instant access",
      "button": "Get FREE access",
      "url": "https://freeyourwish.kevintrudeau.com/?ref=a43c8j",
-     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/wish_card.jpg"
+     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/wish_sq.jpg"
     }
    ],
    "until": "2026-12-31",
@@ -35,17 +35,17 @@
    }
   },
   "more": {
-   "intro": "Here are two more ways to go deeper with Kevin:",
+   "intro": "Two more ways to go deeper with Kevin 👇\n\n📖 His book, in the deluxe hardcover edition\n📺 His full shows, free. Most people only ever see the clips.",
    "cards": [
     {
      "title": "Your Wish Is Your Command, deluxe hardcover",
-     "subtitle": "Kevin's book in the deluxe hardcover edition",
+     "subtitle": "The deluxe hardcover edition of Kevin's book",
      "button": "Get the book",
      "url": "https://getyourwishbook.com/?ref=a43c8j"
     },
     {
      "title": "Kevin's full shows",
-     "subtitle": "Free to watch",
+     "subtitle": "Free. Most people only ever see the clips",
      "button": "Watch free",
      "url": "https://tv.kevintrudeau.com/?ref=a43c8j"
     }
@@ -69,7 +69,7 @@
      "subtitle": "Live monthly Zoom call + the vault of 39 past calls. $25/mo, cancel anytime",
      "button": "Join for $25",
      "url": "https://mentor.kevintrudeaufanclub.com/?ref=a43c8j",
-     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/mentor_card.jpg"
+     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/mentor_sq.jpg"
     }
    ],
    "nudge": "{hey}have you watched Kevin's free call yet? 🎥 It's free only until December 31. Tap the card above while it's still open 👆",
@@ -85,7 +85,7 @@
      "subtitle": "Why people fail, and how to neutralize what stops them. Free until Dec 31",
      "button": "Watch it now",
      "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j",
-     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/training_card.jpg",
+     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/call_sq.jpg",
      "until": "2026-12-31"
     }
    ],
