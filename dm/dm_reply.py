@@ -439,7 +439,7 @@ def run(dry=False):
                 if (flow_state is not None and platform == "instagram"
                         and (fc.get("mode") == "live" or kw == flow_test)):
                     try:
-                        rec["message"] = _flow.first_dm(page, tok, cid, flow_state)
+                        rec["message"] = _flow.first_dm(page, tok, cid, flow_state, test=(kw == fc.get("test_keyword", "").upper()))
                         rec["flow"] = True
                     except Exception as fe:
                         rec["flow_error"] = _safe(fe)

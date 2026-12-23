@@ -110,5 +110,34 @@
   "@{user} Sent! 📩 Open your messages (check Requests too) and tap the button ✨",
   "It's in your inbox @{user} 🎧 Tap the button inside to start",
   "Done @{user} ✅ Check your DMs and tap the button, your free gift is there 🎁"
+ ],
+ "_why_followups": "23 Dec 2026, Kamay (3 Keys plan): up to 3 follow-ups after a tap, each with something new (Kevin: ask again), the last one lets them go gently. followups_mode: test = only testers (his 2 test accounts) get the 3 steps, everyone else keeps 'followup'; live = everyone (his yes first); off = old one-step for all. All inside Instagram's 24 h window from their last tap.",
+ "followups_mode": "test",
+ "testers": [
+  "2125710708017196",
+  "1603836298117625"
+ ],
+ "followups": [
+  {
+   "after_hours": 2,
+   "until": "2026-12-31",
+   "text": "{hey}did you get a chance to watch Kevin's free call? 🎥 It comes down after December 31, so watch it while it's still up. Just tap the card above 👆",
+   "late": {
+    "text": "{hey}have you listened to Kevin's Your Wish Is Your Command yet? 🎧 Tap the card above and start today 👆"
+   }
+  },
+  {
+   "after_hours": 8,
+   "until": "2026-12-31",
+   "text": "{hey}one thing most people miss 👇\n\nIn the free call, Kevin shows why people fail, and how to neutralize what stops them.\n\nIt's free until December 31. The card is right above 👆",
+   "late": {
+    "text": "{hey}one thing most people miss 👇\n\nYour Wish Is Your Command is the full audio plus the 500-page ebook. Free.\n\nStart with the first part today. The card is right above 👆"
+   }
+  },
+  {
+   "after_hours": 20,
+   "text": "{hey}last message from me 🙏\n\nIf you ever want Kevin to guide you live: every month he mentors his Partners on Zoom. $25 a month, cancel anytime, plus all 39 past calls. Tap \"Yes, mentor me\" above.\n\nYou know your situation better than I do. Whatever you choose is 100% okay with me 💛",
+   "text_if_partner": "{hey}last message from me 🙏\n\nThank you for being here. You know your situation better than I do. Whatever you choose is 100% okay with me 💛"
+  }
  ]
 }

@@ -147,13 +147,14 @@ def send(page, tok, recipient, message):
     return j
 
 
-def first_dm(page, tok, comment_id, d):
+def first_dm(page, tok, comment_id, d, test=False):
     """DM 1 as a private reply with the button. Returns the message id, or raises (the caller then
     sends the plain DM_TEXT, so nobody is left without an answer)."""
     j = send_offer(page, tok, {"comment_id": comment_id}, cfg()["order"][0], d)
     rid = j.get("recipient_id")
     if rid:
-        d["people"][rid] = {"open": cfg()["order"][0], "at": datetime.now(timezone.utc).isoformat()}
+        d["people"][rid] = {"open": cfg()["order"][0], "at": datetime.now(timezone.utc).isoformat(),
+                            **({"test": True} if test else {})}
     count(d, "dm1 with button")
     return j.get("message_id", "sent")
 
@@ -178,7 +179,8 @@ def deliver(page, tok, rid, step, d):
     prev = d["people"].get(rid, {})
     keep = prev.get("open") if (not nxt and step not in cfg()["order"]) else nxt   # "more": the mentor offer stays open
     d["people"][rid] = {"open": keep, "at": datetime.now(timezone.utc).isoformat(),
-                        "got": prev.get("got", []) + [step], **({"followed": prev["followed"]} if prev.get("followed") else {})}
+                        "got": prev.get("got", []) + [step], **({"followed": prev["followed"]} if prev.get("followed") else {}),
+                        **({k: prev[k] for k in ("test", "fu") if k in prev})}
     count(d, f"tap {step}")
 
 
@@ -216,34 +218,69 @@ def first_name(tok, rid):
         return ""
 
 
+def tester(rid, v):
+    return bool(v.get("test")) or rid in (cfg().get("testers") or [])
+
+
 def nudge(page, tok, d, now):
-    """ONE follow-up per person, like the sample Kamay liked (22 Dec 2026: "can we include a follow up
-    like she did"): about N hours after their last tap, to everyone who got the free gifts, whatever
-    they tapped since. Only inside Instagram's 24 h window (they wrote to us), never twice."""
-    fu = cfg().get("followup") or {}
-    if fu.get("until") and today() > fu["until"]:
-        fu = dict(fu, **(fu.get("late") or {}))
-    text = fu.get("text")
-    if not text:
-        return 0
-    after = timedelta(hours=float(fu.get("after_hours", 2)))
+    """Follow-ups inside Instagram's 24 h window (they wrote to us), never twice.
+    Old way (22 Dec 2026): ONE follow-up about N hours after the last tap.
+    New way (23 Dec 2026, Kamay: 3 Keys plan, Kevin's "ask again"): up to 3 follow-ups, each with
+    something new, the last one lets them go gently. "followups_mode": test = only testers get the
+    3 steps (everyone else keeps the old one), live = everyone, off = old way for everyone."""
+    mode = cfg().get("followups_mode", "off")
     sent = 0
     for rid, v in d["people"].items():
-        if v.get("followed") or not set(v.get("got", [])) & {"wish", "call"}:
+        if not set(v.get("got", [])) & {"wish", "call"}:
             continue
         age = now - datetime.fromisoformat(v["at"])
-        if not (after <= age < DAY):
+        if age >= DAY:
             continue
-        name = first_name(tok, rid)
-        msg = text.replace("{hey}", f"Hey {name}, " if name else "Hey, ")
-        try:
-            send(page, tok, {"id": rid}, {"text": msg})
-            count(d, "follow-up")
-            sent += 1
-        except Exception as e:
-            d["errors"].append({"at": now.isoformat(), "followup": rid[-4:], "error": _safe(e)})
-        v["followed"] = now.isoformat()                 # once, even if Instagram refused it
+        if mode == "live" or (mode == "test" and tester(rid, v)):
+            sent += three_step(page, tok, rid, v, age, now, d)
+        else:
+            sent += one_step(page, tok, rid, v, age, now, d)
     return sent
+
+
+def _late(x):
+    return dict(x, **(x.get("late") or {})) if x.get("until") and today() > x["until"] else x
+
+
+def _say(page, tok, rid, text, now, d, what):
+    name = first_name(tok, rid)
+    msg = text.replace("{hey}", f"Hey {name}, " if name else "Hey, ")
+    try:
+        send(page, tok, {"id": rid}, {"text": msg})
+        count(d, what)
+        return 1
+    except Exception as e:
+        d["errors"].append({"at": now.isoformat(), "followup": rid[-4:], "error": _safe(e)})
+        return 0
+
+
+def one_step(page, tok, rid, v, age, now, d):
+    fu = _late(cfg().get("followup") or {})
+    if v.get("followed") or not fu.get("text"):
+        return 0
+    if age < timedelta(hours=float(fu.get("after_hours", 2))):
+        return 0
+    v["followed"] = now.isoformat()                 # once, even if Instagram refused it
+    return _say(page, tok, rid, fu["text"], now, d, "follow-up")
+
+
+def three_step(page, tok, rid, v, age, now, d):
+    steps = cfg().get("followups") or []
+    done = v.get("fu", 1 if v.get("followed") else 0)   # the old one-step counts as follow-up 1
+    if done >= len(steps):
+        return 0
+    st = _late(steps[done])
+    if age < timedelta(hours=float(st.get("after_hours", 2))):
+        return 0
+    text = st.get("text_if_partner") if ("partner" in v.get("got", []) and st.get("text_if_partner")) else st.get("text")
+    v["fu"] = done + 1                              # once each, even if Instagram refused it
+    v["followed"] = now.isoformat()
+    return _say(page, tok, rid, text, now, d, f"follow-up {done + 1}") if text else 0
 
 
 def public_reply(cid, user):
