@@ -25278,7 +25278,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-24T21:04",
+   "cta_keyword": "DREAM",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SUCCESS4/01_THE-20-MILLION-LEGAL-BILL_62s.mp4",
@@ -25289,7 +25293,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-25T00:44",
+   "cta_keyword": "GOLD",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
