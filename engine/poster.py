@@ -725,19 +725,19 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
             # and since then the profile is not recommended to non-followers (reach 165K -> 34K that fortnight).
             # The ask line names the gift, never Kevin: a second strike of that kind would extend the limit.
             _lead = (
-                f"Comment {kw} and I\u2019ll send you the 14 Your Wish Is Your Command audios. Free.",
-                f"Want the how behind this? Comment {kw} and 14 free audios land in your messages.",
-                f"The full method is in 14 free audios. Comment {kw} and I\u2019ll send them to you.",
-                f"This is one piece of it. Comment {kw} for the 14 Your Wish Is Your Command audios, free.",
+                f"Comment {kw} and I\u2019ll send you the Your Wish Is Your Command audio + ebook. Free.",
+                f"Want the how behind this? Comment {kw} and the free audio + ebook land in your messages.",
+                f"The full method is in a free audio training. Comment {kw} and I\u2019ll send it to you.",
+                f"This is one piece of it. Comment {kw} for the Your Wish Is Your Command audio + ebook, free.",
             )[_v % 4]
             if _is_kt(brand) and free_call_link():
                 # FREE CALL FIRST UNTIL DEC 31 (22 Dec 2026, Kamay). The DM now opens on the free call
                 # + the audios, so the ask names both, with the deadline. Still never names Kevin.
                 _lead = (
-                    f"Comment {kw} and I\u2019ll send you the free call + the 14 Your Wish Is Your Command audios. The call comes down after Dec 31.",
-                    f"Want the how behind this? Comment {kw} for the free call before it comes down Dec 31, plus 14 free audios.",
+                    f"Comment {kw} and I\u2019ll send you the free call + the Your Wish Is Your Command audio + ebook. The call comes down after Dec 31.",
+                    f"Want the how behind this? Comment {kw} for the free call before it comes down Dec 31, plus the free audio + ebook.",
                     f"The full method starts in a free call that comes down after Dec 31. Comment {kw} and I\u2019ll send it to you.",
-                    f"This is one piece of it. Comment {kw} for the free call, up only until Dec 31, plus the 14 audios.",
+                    f"This is one piece of it. Comment {kw} for the free call, up only until Dec 31, plus the free audio + ebook.",
                 )[_v % 4]
             out = [_lead, ""] + out
     if tags:
