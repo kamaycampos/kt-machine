@@ -25060,15 +25060,30 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says if you want to become successful and have goals and dreams in life, you need to watch the TV series called The Offer.\n\nHe says you will see how to overcome adversity in real life like you have never seen before. It is riveting, and if you open up your eyes and pay attention, it teaches you the secrets and keys to success.\n\nWhat obstacles are you letting stop you right now?\n\n#kevintrudeau #successhabits #mindset #goals #theoffer #wish",
    "hook": "If you want to become successful",
    "bytes": 5834094,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-23T07:39",
    "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2651665262015497/",
+    "instagram": "https://www.instagram.com/reel/DhSrlJYhi0U/",
+    "youtube": "https://youtube.com/shorts/qJ1pwt24xGM"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says if you want to become successful and have goals and dreams in life, you need to watch the TV series called The Offer.\n\nHe says you will see how to overcome adversity in real life like you have never seen before. It is riveting, and if you open up your eyes and pay attention, it teaches you the secrets and keys to success.\n\nWhat obstacles are you letting stop you right now?\n\n#kevintrudeau #successhabits #mindset #goals #theoffer #wish",
+   "posted_at": "2026-12-23T07:58",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_CRYPTO3/01_ALTERNATIVE-COINS-WHERE-THE-MONEY-IS_64s.mp4",
