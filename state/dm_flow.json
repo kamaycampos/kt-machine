@@ -13,7 +13,8 @@
     "more"
    ],
    "nudged": [],
-   "followed": "2026-12-23T04:37:47.535705+00:00"
+   "followed": "2026-12-23T15:30:07.427899+00:00",
+   "fu": 2
   },
   "1603836298117625": {
    "open": null,
@@ -24,7 +25,8 @@
     "more"
    ],
    "nudged": [],
-   "followed": "2026-12-23T04:51:33.772003+00:00"
+   "followed": "2026-12-23T15:30:07.427899+00:00",
+   "fu": 2
   },
   "2093103394981908": {
    "open": "partner",
@@ -42,7 +44,8 @@
    "tap partner": 4,
    "dm1 with button": 5,
    "tap wish": 4,
-   "follow-up": 3
+   "follow-up": 3,
+   "follow-up 2": 2
   }
  },
  "errors": [
