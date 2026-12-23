@@ -110,7 +110,7 @@ def driving(dest):
     for n in ("ktseva_a_listen.mp4", "ktseva_a_wow.mp4"):
         sh("curl", "-sL", "-o", f"{OUT}/drv_{n}", PREV + n)
         parts.append(f"{OUT}/drv_{n}")
-    seq = [parts[0], parts[1], parts[0]]
+    seq = [parts[0], parts[0]] if os.environ.get("DRV", "listen") == "listen" else [parts[0], parts[1], parts[0]]
     lst = f"{OUT}/drv.txt"
     open(lst, "w").write("".join(f"file '{p}'\n" for p in seq))
     sh("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-vf", "fps=25,scale=512:512",
@@ -166,7 +166,7 @@ def route_wan(img, dest):
     got = []
     for i, move in enumerate(WAN_MOVES):
         try:
-            c = client("wan")
+            c = Client("https://saravutw-wan2-2-i2v-lightning-4-8step-custom.hf.space", verbose=False)
             o = c.predict(handle_file(img), None, move, 4, WAN_NEG, 4.0, 1, 1, 42, True, 5, "UniPCMultistep",
                           3.0, 16, False, True, api_name="/generate_video")
             r = find_path(o, (".mp4",))
@@ -210,9 +210,9 @@ def go(args):
     ROUTES = [(n, f) for n, f in (("lp", route_lp), ("wan", route_wan), ("longcat", route_longcat)) if n in want]
     done = {}
     for name, fn in ROUTES:
-        raw = f"{OUT}/ktseva_ht_{name}_raw.mp4"
+        raw = f"{OUT}/ktseva_ht_{name}{os.environ.get('TAG', '')}_raw.mp4"
         if fn(img, raw):
-            compose(kev, raw, f"{OUT}/ktseva_ht_sample_{name}.mp4", secs)
+            compose(kev, raw, f"{OUT}/ktseva_ht_sample_{name}{os.environ.get('TAG', '')}.mp4", secs)
             done[name] = True
         else:
             done[name] = False

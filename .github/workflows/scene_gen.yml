@@ -26,7 +26,7 @@ jobs:
         env:
           MODE: ${{ inputs.name }}
           ARG: ${{ inputs.picture }}
-        run: python3 ktseva/hosts.py "$MODE" "$ARG"; ls -la /tmp/ks || true
+        run: TAG=_v2 python3 ktseva/hosts.py "$MODE" "$ARG"; ls -la /tmp/ks || true
       - name: Publish to the previews release
         if: always()
         run: |
