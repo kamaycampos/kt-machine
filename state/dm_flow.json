@@ -39,7 +39,8 @@
    "got": [
     "wish"
    ],
-   "followed": "2026-12-23T14:30:17.243619+00:00"
+   "followed": "2026-12-23T20:30:11.496405+00:00",
+   "fu": 2
   },
   "4551940271684655": {
    "open": "partner",
@@ -59,7 +60,7 @@
    "dm1 with button": 8,
    "tap wish": 7,
    "follow-up": 3,
-   "follow-up 2": 2,
+   "follow-up 2": 3,
    "follow-up 1": 3
   }
  },
