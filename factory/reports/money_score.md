@@ -1,16 +1,16 @@
-# Money score (kt-machine) - 2026-12-23T16:29Z
+# Money score (kt-machine) - 2026-12-23T19:39Z
 
-Last 30 days: 154 clips, 100 link DMs (0.65 a clip), 29 clips brought any DM. Views by platform: instagram 292,943, youtube 48,698, facebook 0, tiktok 24,033. Keywords: WISH 51, MONEY 37, BRAIN 24, FLOWTEST 6, KT 1
+Last 30 days: 153 clips, 97 link DMs (0.63 a clip), 26 clips brought any DM. Views by platform: instagram 295,861, youtube 49,161, facebook 0, tiktok 23,864. Keywords: WISH 52, MONEY 38, BRAIN 24, KT 1, GOLD 1
 
 ## Winners (link DMs first)
-- 21 DMs, 24,932 IG views, skip 48.2%, 142 s, goals, asking, wishes: "The secret to getting what you ask for"
-- 12 DMs, 27,898 IG views, skip 40.9%, 79 s, goals, asking, wishes: "How to write a goal like Bruce Lee's $10M"
-- 9 DMs, 1,797 IG views, skip 36.1%, 53 s, other: "Your F can become a 100 in one night"
-- 8 DMs, 8,661 IG views, skip 43.8%, 52 s, secrets: "The secret to money fits in one small book"
-- 7 DMs, 49,802 IG views, skip 35.2%, 55 s, rich people habits: "The rich get in before you"
-- 7 DMs, 12,273 IG views, skip 41.6%, 115 s, words and thoughts: "Never curse the person who hurt you"
-- 4 DMs, 2,883 IG views, skip 45.6%, 59 s, money system (banks, credit, taxes): "You need a side hustle to pay off debt"
-- 3 DMs, 4,780 IG views, skip 51%, 99 s, goals, asking, wishes: "Be careful how you word your goals"
+- 21 DMs (0.8 per 1,000 IG views), 25,075 IG views, skip 48.2%, 142 s, goals, asking, wishes: "The secret to getting what you ask for"
+- 12 DMs (0.4 per 1,000 IG views), 28,009 IG views, skip 41%, 79 s, goals, asking, wishes: "How to write a goal like Bruce Lee's $10M"
+- 9 DMs (5.0 per 1,000 IG views), 1,797 IG views, skip 36.1%, 53 s, other: "Your F can become a 100 in one night"
+- 8 DMs (0.9 per 1,000 IG views), 8,674 IG views, skip 43.8%, 52 s, secrets: "The secret to money fits in one small book"
+- 7 DMs (0.1 per 1,000 IG views), 49,966 IG views, skip 35.2%, 55 s, rich people habits: "The rich get in before you"
+- 7 DMs (0.6 per 1,000 IG views), 12,373 IG views, skip 41.5%, 115 s, words and thoughts: "Never curse the person who hurt you"
+- 4 DMs (1.4 per 1,000 IG views), 2,889 IG views, skip 45.7%, 59 s, money system (banks, credit, taxes): "You need a side hustle to pay off debt"
+- 3 DMs (0.6 per 1,000 IG views), 4,798 IG views, skip 51%, 99 s, goals, asking, wishes: "Be careful how you word your goals"
 
 ## Losers (0 DMs, fewest views)
 - 61 IG views, skip 72.5%, 81 s, other: "$200 million, then he started teaching"
@@ -21,47 +21,46 @@ Last 30 days: 154 clips, 100 link DMs (0.65 a clip), 29 clips brought any DM. Vi
 - 113 IG views, skip 61%, 64 s, rich people habits: "How rich people lose millions and feel nothing"
 
 ## Topic
-| group | clips | DMs | DMs a clip | median IG views |
-|---|---|---|---|---|
-| goals, asking, wishes | 33 | 42 | 1.27 | 385 |
-| secrets | 11 | 11 | 1.0 | 1,623 |
-| words and thoughts | 28 | 16 | 0.57 | 957 |
-| rich people habits | 16 | 9 | 0.56 | 247 |
-| money system (banks, credit, taxes) | 10 | 5 | 0.5 | 455 |
-| other | 45 | 16 | 0.36 | 269 |
-| famous person story | 11 | 1 | 0.09 | 319 |
+| group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
+|---|---|---|---|---|---|
+| goals, asking, wishes | 33 | 42 | 1.27 | 0.5 | 385 |
+| secrets | 11 | 11 | 1.0 | 0.43 | 1,623 |
+| money system (banks, credit, taxes) | 9 | 5 | 0.56 | 0.59 | 601 |
+| rich people habits | 16 | 9 | 0.56 | 0.1 | 248 |
+| words and thoughts | 28 | 14 | 0.5 | 0.34 | 957 |
+| other | 45 | 15 | 0.33 | 0.46 | 275 |
+| famous person story | 11 | 1 | 0.09 | 0.08 | 441 |
 
 ## Hook opener
-| group | clips | DMs | DMs a clip | median IG views |
-|---|---|---|---|---|
-| your | 3 | 10 | 3.33 | 210 |
-| the secret to | 15 | 33 | 2.2 | 1,547 |
-| the rich | 6 | 9 | 1.5 | 1,167 |
-| how to | 12 | 16 | 1.33 | 1,855 |
-| be careful | 4 | 3 | 0.75 | 339 |
-| this is why | 13 | 7 | 0.54 | 323 |
-| never | 22 | 10 | 0.45 | 446 |
-| other | 49 | 9 | 0.18 | 267 |
-| rich people | 6 | 1 | 0.17 | 1,946 |
-| why | 14 | 2 | 0.14 | 556 |
-| what | 2 | 0 | 0.0 | 1,147 |
-| stop | 8 | 0 | 0.0 | 557 |
+| group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
+|---|---|---|---|---|---|
+| your | 3 | 10 | 3.33 | 4.52 | 210 |
+| the secret to | 15 | 32 | 2.13 | 0.6 | 1,548 |
+| how to | 12 | 17 | 1.42 | 0.36 | 1,862 |
+| the rich | 6 | 8 | 1.33 | 0.14 | 1,167 |
+| be careful | 4 | 3 | 0.75 | 0.54 | 341 |
+| never | 22 | 9 | 0.41 | 0.28 | 455 |
+| this is why | 13 | 5 | 0.38 | 0.46 | 325 |
+| other | 48 | 10 | 0.21 | 0.32 | 259 |
+| rich people | 6 | 1 | 0.17 | 0.03 | 1,948 |
+| why | 14 | 2 | 0.14 | 0.18 | 556 |
+| what | 2 | 0 | 0.0 | 0.0 | 1,147 |
+| stop | 8 | 0 | 0.0 | 0.0 | 560 |
 
 ## Length
-| group | clips | DMs | DMs a clip | median IG views |
-|---|---|---|---|---|
-| 90 s and up | 45 | 41 | 0.91 | 598 |
-| 45-59 s | 45 | 36 | 0.8 | 647 |
-| under 45 s | 16 | 6 | 0.38 | 334 |
-| 60-89 s | 48 | 17 | 0.35 | 278 |
+| group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
+|---|---|---|---|---|---|
+| 90 s and up | 45 | 41 | 0.91 | 0.45 | 601 |
+| 45-59 s | 44 | 36 | 0.82 | 0.27 | 690 |
+| 60-89 s | 48 | 17 | 0.35 | 0.28 | 280 |
+| under 45 s | 16 | 3 | 0.19 | 0.24 | 338 |
 
 ## Skip at start
-| group | clips | DMs | DMs a clip | median IG views |
-|---|---|---|---|---|
-| skip under 40% | 18 | 20 | 1.11 | 2,096 |
-| skip 40-60% | 112 | 78 | 0.7 | 376 |
-| skip over 60% | 22 | 2 | 0.09 | 221 |
-| unknown | 2 | 0 | 0.0 | 0 |
+| group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
+|---|---|---|---|---|---|
+| skip under 40% | 19 | 21 | 1.11 | 0.18 | 2,088 |
+| skip 40-60% | 111 | 73 | 0.66 | 0.44 | 385 |
+| skip over 60% | 23 | 3 | 0.13 | 0.28 | 212 |
 
-DO MORE: topics ['goals, asking, wishes', 'secrets']; openers ['the secret to', 'the rich', 'how to']; length -.
+DO MORE: topics ['goals, asking, wishes', 'secrets']; openers ['the secret to', 'how to']; length -.
 DO LESS: topics ['famous person story']; openers ['rich people', 'why', 'stop'].
