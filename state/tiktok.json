@@ -1,17 +1,17 @@
 {
- "at": "2026-12-23T04:56",
+ "at": "2026-12-23T06:30",
  "account": "what_do_you_wan7t",
  "profile": {
-  "video_count": 239,
-  "follower_count": 670,
+  "follower_count": 674,
   "following_count": 2,
-  "likes_count": 15134
+  "likes_count": 15172,
+  "video_count": 239
  },
  "videos": {
   "KT_WEALTH6H/01_WHAT-EVERY-MILLIONAIRE-DID-FIRST_73s.mp4": {
    "id": "7722353941127777549",
-   "view_count": 61,
-   "like_count": 9,
+   "view_count": 289,
+   "like_count": 31,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7722353941127777549?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,17 +20,17 @@
   },
   "KT_HOWH/01_HOW-THE-RICH-SET-TARGETS_56s.mp4": {
    "id": "7722307509804961037",
-   "view_count": 191,
-   "like_count": 14,
+   "view_count": 211,
+   "like_count": 19,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7722307509804961037?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 56,
    "posted": "2026-12-23T01:37"
   },
   "KT_ONEPHRASE/02_SUCCESS-IS-ONE-DECISION-AWAY_82s.mp4": {
    "id": "7722039265500122381",
-   "view_count": 191,
+   "view_count": 194,
    "like_count": 11,
    "comment_count": 2,
    "share_count": 1,
@@ -40,7 +40,7 @@
   },
   "KT_WILDFIRE/02_NEVER-FEAR-THE-FIRE-IN-YOUR-LIFE_88s.mp4": {
    "id": "7722152593463479565",
-   "view_count": 104,
+   "view_count": 108,
    "like_count": 5,
    "comment_count": 0,
    "share_count": 0,
@@ -60,8 +60,8 @@
   },
   "KT_BABYLON/01_NO-WOOD-NO-HEAT-NO-MONEY_82s.mp4": {
    "id": "7721832930728807694",
-   "view_count": 297,
-   "like_count": 42,
+   "view_count": 307,
+   "like_count": 43,
    "comment_count": 0,
    "share_count": 3,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7721832930728807694?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -80,7 +80,7 @@
   },
   "KT_CREATION/01_ALL-WEALTHY-PEOPLE-JOIN-A-CLUB_71s.mp4": {
    "id": "7721662368358403341",
-   "view_count": 266,
+   "view_count": 267,
    "like_count": 34,
    "comment_count": 2,
    "share_count": 0,
@@ -100,7 +100,7 @@
   },
   "KT_CREATION/01_NEVER-SHRINK-YOUR-DREAMS_64s.mp4": {
    "id": "7721554143269211405",
-   "view_count": 326,
+   "view_count": 328,
    "like_count": 37,
    "comment_count": 0,
    "share_count": 6,
@@ -120,7 +120,7 @@
   },
   "KT_MONEYGOOD/01_SAY-MONEY-IS-GOOD-EVERY-DAY_84s.mp4": {
    "id": "7721285754571296013",
-   "view_count": 446,
+   "view_count": 449,
    "like_count": 51,
    "comment_count": 2,
    "share_count": 0,
@@ -130,7 +130,7 @@
   },
   "KT_COLDWALLET/01_HOW-TO-KEEP-BITCOIN-IN-YOUR-SAFE_74s.mp4": {
    "id": "7721224091021085965",
-   "view_count": 366,
+   "view_count": 367,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
@@ -220,7 +220,7 @@
   },
   "KT_CHIEFAIM/01_STOP-ASKING-FOR-MORE-MONEY_48s.mp4": {
    "id": "7720155554567572750",
-   "view_count": 337,
+   "view_count": 338,
    "like_count": 42,
    "comment_count": 2,
    "share_count": 1,
@@ -250,7 +250,7 @@
   },
   "KT_WEALTH2/01_GOLDEN-DOOR-30-PEOPLE-RETREAT_83s.mp4": {
    "id": "7719779476619529486",
-   "view_count": 305,
+   "view_count": 306,
    "like_count": 30,
    "comment_count": 4,
    "share_count": 1,
@@ -340,7 +340,7 @@
   },
   "KT_SIXTIMES/02_THE-STOCK-HE-SOLD-TOO-EARLY_152s.mp4": {
    "id": "7719000052563332365",
-   "view_count": 1044,
+   "view_count": 1045,
    "like_count": 55,
    "comment_count": 0,
    "share_count": 1,
@@ -350,7 +350,7 @@
   },
   "KT_WALLETLOAD/01_30-CENTS-TO-THOUSANDS-OF-DOLLARS_54s.mp4": {
    "id": "7718845109302791454",
-   "view_count": 897,
+   "view_count": 898,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 0,
@@ -390,7 +390,7 @@
   },
   "KT_ROBETOOR2/01_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_101s.mp4": {
    "id": "7718623380424936718",
-   "view_count": 866,
+   "view_count": 868,
    "like_count": 72,
    "comment_count": 0,
    "share_count": 2,
@@ -1360,7 +1360,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14505,
+   "view_count": 14511,
    "like_count": 1609,
    "comment_count": 27,
    "share_count": 79,
@@ -1370,8 +1370,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 65690,
-   "like_count": 2843,
+   "view_count": 65697,
+   "like_count": 2844,
    "comment_count": 85,
    "share_count": 283,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
