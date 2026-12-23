@@ -25156,7 +25156,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-23T19:55",
+   "cta_keyword": "WISH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_TWOWORDS/01_TWO-WORDS-KEEP-PEOPLE-BROKE_40s.mp4",
@@ -25167,7 +25171,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-24T00:28",
+   "cta_keyword": "MONEY",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
