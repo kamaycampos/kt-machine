@@ -285,6 +285,18 @@ def three_step(page, tok, rid, v, age, now, d):
     return _say(page, tok, rid, text, now, d, f"follow-up {done + 1}") if text else 0
 
 
+def keyword_dm(text):
+    """A short DM (up to 3 words) with one of Kamay's comment words (state/kt_keywords.json "ask",
+    plus the old MONEY/WISH)."""
+    try:
+        kw = json.load(open(os.path.join(ROOT, "state", "kt_keywords.json")))
+    except (OSError, ValueError):
+        return False
+    words = re.findall(r"[a-z]+", (text or "").lower())
+    allowed = {k.upper() for k in kw.get("ask", [])} | {"MONEY", "WISH"}
+    return 0 < len(words) <= 3 and any(w.upper() in allowed or w.upper().rstrip("S") in allowed for w in words)
+
+
 def public_reply(cid, user):
     """The public answer under a keyword comment, a little different each time so it reads like a
     person (22 Dec 2026, Kamay: emojis, a call to action, urgency, "every comment slightly different")."""
@@ -344,6 +356,18 @@ def run(dry=False):
         goto = "call" if step == "_legacy" else (tapped(last.get("message"), step) if step else None)
         if not goto and rid in d["people"]:
             goto = any_button(last.get("message"))
+        if not goto and rid not in d["people"] and keyword_dm(last.get("message")):
+            # 23 Dec 2026: someone DMs the keyword (we asked them to when Instagram blocked our DM)
+            d.setdefault("answered", {})[last["id"]] = now.isoformat()
+            if not dry:
+                try:
+                    send_offer(page, tok, {"id": rid}, c["order"][0], d)
+                    d["people"][rid] = {"open": c["order"][0], "at": now.isoformat()}
+                    count(d, "dm keyword")
+                    done += 1
+                except Exception as e:
+                    d["errors"].append({"at": now.isoformat(), "dm_keyword": rid[-4:], "error": _safe(e)})
+            continue
         if not goto:
             continue
         d["answered"][last["id"]] = now.isoformat()

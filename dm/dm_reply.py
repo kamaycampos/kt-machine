@@ -128,7 +128,7 @@ def keywords():
     return out
 
 
-def matched(text, kws):
+def matched(text, kws, strict=False):
     """The keyword the comment says, as a whole word, any case - and the ways people really type
     it (12 Nov 2026, Kamay: "a wide range of words like MONEY Money money"): stretched letters
     ("moneyyy"), a plural or possessive ("brains", "wishes"), letters spaced or dotted out
@@ -138,7 +138,14 @@ def matched(text, kws):
     for k in kws:
         gap = r"[\W_]{0,2}" if len(k) >= 4 else ""
         body = gap.join(re.escape(ch) + "+" for ch in k)
-        if re.search(r"(?<![A-Z0-9])" + body + r"(?:'?S|ES)?(?![A-Z0-9])", up):
+        m = re.search(r"(?<![A-Z0-9])" + body + r"(?:'?S|ES)?(?![A-Z0-9])", up)
+        if m and strict:
+            # 23 Dec 2026 (Kamay, Muse's audit): only the keyword, repeated, or the keyword plus at most
+            # two other words. "money" inside a sentence is a conversation, not a request.
+            rest = re.sub(r"(?<![A-Z0-9])" + body + r"(?:'?S|ES)?(?![A-Z0-9])", " ", up)
+            if len(re.findall(r"[A-Z0-9]+", rest)) > 2:
+                continue
+        if m:
             return k
     return None
 
@@ -429,7 +436,7 @@ def run(dry=False):
             d["seen"][cid] = now.isoformat()
             if SINCE and when[:19] < SINCE:
                 continue
-            kw = matched(body, kws) or (flow_test and matched(body, [flow_test]))
+            kw = matched(body, kws, strict=not BRAND) or (flow_test and matched(body, [flow_test]))
             if not kw:
                 continue
             tally["keyword comments"] += 1
@@ -440,12 +447,19 @@ def run(dry=False):
                 d["seen"].pop(cid, None)          # next run picks it up
                 continue
             rec = {"platform": platform, "post": post, "keyword": kw,
-                   "comment_at": when, "sent_at": now.isoformat()}
+                   "comment_at": when, "sent_at": now.isoformat(), **({"user": author} if author else {})}
+            # ONE PERSON, ONE DM FLOW (23 Dec 2026, Muse's audit): someone who already got it in the last
+            # 7 days gets a public "it's already in your DMs", not a second DM.
+            dup = (not BRAND and author and any(
+                r.get("user") == author and r.get("platform") == platform and not str(r.get("message", "")).startswith("skipped")
+                and r.get("sent_at", "") >= (now - timedelta(days=7)).isoformat() for r in d["sent"].values()))
             if dry:
                 print(f"would DM {platform} comment {cid} ({kw})")
                 continue
             try:
-                if (flow_state is not None and platform == "instagram"
+                if dup:
+                    rec["message"] = "skipped: already sent to this person"
+                elif (flow_state is not None and platform == "instagram"
                         and (fc.get("mode") == "live" or kw == flow_test)):
                     try:
                         rec["message"] = _flow.first_dm(page, tok, cid, flow_state, test=(kw == fc.get("test_keyword", "").upper()))
@@ -469,7 +483,8 @@ def run(dry=False):
                     try:
                         r = requests.post(f"{G}/{cid}/{'comments' if fb else 'replies'}", timeout=T, params={
                             "message": (os.environ.get("DM_PUBLIC_TEXT_FB") or "Just sent it to you - check your Messenger (Message requests) \U0001F4E9")
-                            if fb else ((rec.get("flow") and _flow.public_reply(cid, author)) or os.environ.get("DM_PUBLIC_TEXT")
+                            if fb else ((f"@{author} It's already in your DMs 📩 Tap the button inside" if dup and author else None)
+                                        or (rec.get("flow") and _flow.public_reply(cid, author)) or os.environ.get("DM_PUBLIC_TEXT")
                                         or "Just sent it to you - check your messages \U0001F4E9"),
                             "access_token": tok})
                         rec["public_reply"] = "ok" if r.ok and "id" in (r.json() or {}) else (r.json() or {}).get("error", {}).get("message", "")[:120]
@@ -529,6 +544,15 @@ def run(dry=False):
                 tries[cid] = tries.get(cid, 0) + 1
                 if tries[cid] < 3:
                     d["seen"].pop(cid, None)
+                elif not BRAND and platform == "instagram" and author:
+                    # BLOCKED DM (23 Dec 2026, Muse's audit): Instagram would not let us message them.
+                    # Never count it as sent; ask them in public to DM the word (dm/flow.py answers it).
+                    try:
+                        requests.post(f"{G}/{cid}/replies", timeout=T, params={"access_token": tok, "message":
+                            f"@{author} Instagram won't let me message you yet 🙏 Send me a DM with the word {kw} and I'll send it right away"})
+                        d.setdefault("blocked_asked", {})[cid] = now.isoformat()
+                    except Exception:
+                        pass
     if WITHHELD:
         w = d.setdefault("withheld", {})
         for mid, v in WITHHELD.items():
