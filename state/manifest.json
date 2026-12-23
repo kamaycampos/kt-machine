@@ -25186,7 +25186,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-24T07:25",
+   "cta_keyword": "DREAM",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WEALTH10/01_HOW-TO-MAKE-THE-BIG-MONEY_54s.mp4",
@@ -25197,7 +25201,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-24T11:50",
+   "cta_keyword": "GOLD",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
