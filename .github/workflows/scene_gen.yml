@@ -1,5 +1,5 @@
 # KTSEVA LAB - ON THE ktseva-lab BRANCH ONLY. main keeps the real scene-gen workflow.
-# Dispatched as scene_gen.yml with ref=ktseva-lab: runs factory/ktseva_hosts.py MODE ARG and puts
+# Dispatched as scene_gen.yml with ref=ktseva-lab: runs ktseva/hosts.py MODE ARG and puts
 # /tmp/ks/ktseva_* in the 'previews' release. Nothing is posted.
 name: scene-gen
 on:
@@ -26,7 +26,7 @@ jobs:
         env:
           MODE: ${{ inputs.name }}
           ARG: ${{ inputs.picture }}
-        run: python3 factory/ktseva_hosts.py "$MODE" "$ARG"; ls -la /tmp/ks || true
+        run: python3 ktseva/hosts.py "$MODE" "$ARG"; ls -la /tmp/ks || true
       - name: Publish to the previews release
         if: always()
         run: |
