@@ -25097,7 +25097,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25114,8 +25114,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says no one is going to get rich buying Bitcoin or Ethereum. Even if you buy Bitcoin at sixty-seven thousand and it goes up to two or three hundred thousand, you only make two or three times on your money.\n\nHe says the way wealthy insiders get rich is by buying alternative coins for ten dollars that go up to three hundred dollars.\n\nAre you looking at the right coins or just following the crowd?\n\n#kevintrudeau #crypto #bitcoin #wealthmindset #investing #wish",
    "posted_at": "2026-12-23T11:01",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-23T19:40",
+   "tiktok_buffer_at": "2026-12-23T19:40",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_WEALTH8/01_THE-PRICE-OF-EVERYTHING-VALUE-OF-NOTHING_42s.mp4",
