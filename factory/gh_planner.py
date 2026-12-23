@@ -346,6 +346,10 @@ def raw(words, i, n):
 def place(clip, words):
     """Snap start_words / end_words to the transcript's exact words + cue times. Returns a problem string or None."""
     near = float(clip.get("approx_start") or clip.get("in") or 0)
+    if not str(clip.get("start_words") or "").strip() or str(clip.get("start_words")).strip() == "None":
+        # 23 Dec 2026: no start words from the model - the clip starts where he says the hook (his own words)
+        hk = clip.get("hook") or []
+        clip["start_words"] = " ".join((" ".join(hk) if isinstance(hk, list) else str(hk)).split()[:5])
     s = find(words, clip.get("start_words", ""), near=near)
     hit = s[0] if s else fuzzy(words, clip.get("start_words", ""), near - 60, near + 60)
     if not hit:
@@ -545,7 +549,12 @@ def check(path, plan):
             probs.setdefault(m.group(1), []).append(m.group(2).strip())
         elif re.match(r"\s+- ", line):
             general.append(line.strip()[2:])
+    if SOFT_STAKES[0]:   # after one rewrite, "no stakes" alone (a wording judgement) no longer drops a clip
+        probs = {k: v for k, v in ((k, [x for x in v if not x.startswith("hook - no stakes")]) for k, v in probs.items()) if v}
     return probs, general
+
+
+SOFT_STAKES = [False]   # 22 Dec 2026: the merge job only warns on "no stakes"; the planner now gives it ONE rewrite
 
 
 def context(blocks, t0, t1):
@@ -620,7 +629,9 @@ def plan_episode(v, title):
         return 0
     plan = {"source": f"{v}.mp4", "brand": brand_name(brand_word or title.split()[0]), "test": False,
             "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner ({', '.join(USED) or 'no AI'}).", "clips": []}
+    SOFT_STAKES[0] = False
     for rnd in range(TRIES):
+        SOFT_STAKES[0] = rnd >= 1
         placed = [c for c in clips if not c.get("_why")]
         plan["clips"] = [clean(c) for c in placed]
         probs, general = check(path, plan) if placed else ({}, [])
