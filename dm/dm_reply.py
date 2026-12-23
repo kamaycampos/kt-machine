@@ -116,7 +116,16 @@ def keywords():
         raw = env("CTA_KEYWORDS")
     else:
         raw = os.environ.get("KT_CTA_KEYWORDS", "") or "WISH,KT,FREE,YES"
-    return [k.strip().upper() for k in raw.split(",") if k.strip()]
+        try:   # 23 Dec 2026: the new caption words + the old ones, so every reel keeps working
+            kw = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "kt_keywords.json")))
+            raw = ",".join([raw] + kw.get("ask", []) + kw.get("also_answer", []))
+        except (OSError, ValueError):
+            pass
+    out = []
+    for k in (k.strip().upper() for k in raw.split(",") if k.strip()):
+        if k not in out:
+            out.append(k)
+    return out
 
 
 def matched(text, kws):

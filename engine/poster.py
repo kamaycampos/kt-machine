@@ -227,6 +227,8 @@ def keywords_for(brand=""):
     Set AR_CTA_KEYWORDS to give her her own.
     """
     prefix = cred_prefix(brand)
+    if (not prefix or prefix in FALLBACK_BRANDS) and kt_ask_words():
+        return kt_ask_words()                   # 23 Dec 2026: Kamay's account asks the safe words
     raw = (os.environ.get(prefix + "_CTA_KEYWORDS", "") if prefix else "")
     if not raw:
         # FAIL CLOSED, 9 Sept 2026. This used to fall back to KT_CTA_KEYWORDS
@@ -242,7 +244,17 @@ def keywords_for(brand=""):
     return [k.strip().upper() for k in raw.split(",") if k.strip()]
 
 
-KEYWORDS = [k.strip().upper() for k in (os.environ.get(
+def kt_ask_words():
+    """23 Dec 2026, Kamay: the words KT captions ask for live in state/kt_keywords.json ("ask"),
+    normal words Instagram won't restrict (MONEY out). The bot still answers the old ones."""
+    try:
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "kt_keywords.json")) as f:
+            return [k.strip().upper() for k in json.load(f).get("ask", []) if k.strip()]
+    except (OSError, ValueError):
+        return []
+
+
+KEYWORDS = kt_ask_words() or [k.strip().upper() for k in (os.environ.get(
     "KT_CTA_KEYWORDS") or "WISH,KT,FREE,YES").split(",") if k.strip()]
 
 
@@ -350,6 +362,8 @@ def ar_ask(body_text, kw, url, platform, variant=None):
 KEYWORD_THEMES = {
     "MONEY": r"money|income|rich|wealth|million|billion|\$|invest|broke|business|salary|debt|price|profit",
     "WISH": r"wish|manifest|goal|universe|dream|desire|attract|write (it|them) down|70 ?x ?7|order",
+    "GOLD": r"money|income|rich|wealth|million|billion|\$|invest|broke|business|salary|debt|price|profit|gold",
+    "DREAM": r"wish|manifest|goal|universe|dream|desire|attract|write (it|them) down|70 ?x ?7|order",
     "BRAIN": r"brain|mind|subconscious|frequency|wave|thought|belief|habit|program|imprint",
 }
 

@@ -132,7 +132,7 @@ jobs:
             fi
             cat /tmp/enc.log
             n=0
-            while [ $((SECONDS - start)) -lt 1050 ]; do
+            while [ $((SECONDS - start)) -lt 1190 ]; do   # 23 Dec 2026, Kamay "INSTANTLY": no blind 2.5 min at the end of each 20 min slot
               sleep 5
               n=$((n + 1))
               # 12 Nov 2026, Kamay: "it needs to be instantly ... even 15 seconds is delayed". A fast
