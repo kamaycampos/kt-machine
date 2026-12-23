@@ -178,7 +178,7 @@ def deliver(page, tok, rid, step, d):
     prev = d["people"].get(rid, {})
     keep = prev.get("open") if (not nxt and step not in cfg()["order"]) else nxt   # "more": the mentor offer stays open
     d["people"][rid] = {"open": keep, "at": datetime.now(timezone.utc).isoformat(),
-                        "got": prev.get("got", []) + [step], "nudged": prev.get("nudged", []) if keep == prev.get("open") else []}
+                        "got": prev.get("got", []) + [step], **({"followed": prev["followed"]} if prev.get("followed") else {})}
     count(d, f"tap {step}")
 
 
@@ -217,15 +217,19 @@ def first_name(tok, rid):
 
 
 def nudge(page, tok, d, now):
-    """One short reminder for an offer they have not tapped yet (like the sample Kamay showed, 22 Dec
-    2026). Only people who already wrote to us (so Instagram's 24 h window is open), only once per
-    offer, never after 23.5 h."""
-    after = timedelta(hours=float(cfg().get("nudge_after_hours", 3)))
+    """ONE follow-up per person, like the sample Kamay liked (22 Dec 2026: "can we include a follow up
+    like she did"): about N hours after their last tap, to everyone who got the free gifts, whatever
+    they tapped since. Only inside Instagram's 24 h window (they wrote to us), never twice."""
+    fu = cfg().get("followup") or {}
+    if fu.get("until") and today() > fu["until"]:
+        fu = dict(fu, **(fu.get("late") or {}))
+    text = fu.get("text")
+    if not text:
+        return 0
+    after = timedelta(hours=float(fu.get("after_hours", 2)))
     sent = 0
     for rid, v in d["people"].items():
-        step = v.get("open")
-        text = S(step).get("nudge") if step in cfg()["steps"] else None
-        if not text or not v.get("got") or step in v.get("nudged", []):
+        if v.get("followed") or not set(v.get("got", [])) & {"wish", "call"}:
             continue
         age = now - datetime.fromisoformat(v["at"])
         if not (after <= age < DAY):
@@ -234,12 +238,26 @@ def nudge(page, tok, d, now):
         msg = text.replace("{hey}", f"Hey {name}, " if name else "Hey, ")
         try:
             send(page, tok, {"id": rid}, {"text": msg})
-            count(d, f"nudge {step}")
+            count(d, "follow-up")
             sent += 1
         except Exception as e:
-            d["errors"].append({"at": now.isoformat(), "nudge": step, "error": _safe(e)})
-        v.setdefault("nudged", []).append(step)          # once, even if Instagram refused it
+            d["errors"].append({"at": now.isoformat(), "followup": rid[-4:], "error": _safe(e)})
+        v["followed"] = now.isoformat()                 # once, even if Instagram refused it
     return sent
+
+
+def public_reply(cid, user):
+    """The public answer under a keyword comment, a little different each time so it reads like a
+    person (22 Dec 2026, Kamay: emojis, a call to action, urgency, "every comment slightly different")."""
+    c = cfg()
+    lines = c.get("public_replies") or []
+    if c.get("public_replies_until") and today() > c["public_replies_until"]:
+        lines = c.get("public_replies_late") or lines
+    if not lines:
+        return None
+    import hashlib
+    line = lines[int(hashlib.sha1(cid.encode()).hexdigest(), 16) % len(lines)]
+    return line.replace("@{user}", f"@{user}" if user else "").replace("  ", " ").strip()
 
 
 def run(dry=False):

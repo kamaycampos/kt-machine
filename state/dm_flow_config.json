@@ -1,5 +1,5 @@
 {
- "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT. 21 Dec: after the training, the offer is Kevin's $25 monthly mentoring call (Kamay), with a second button for the other options. 22 Dec 2026, Kamay: more professional (picture cards, KT's own words from his pages), training feels exclusive and time-limited, mentoring feels like a lifetime opportunity, other options simple, one follow-up nudge. 22 Dec 2026 9:15 PM, Kamay: the free call with Kevin is the most important now (it leads to GIN before January); it comes first, then the $25 mentoring calls. 22 Dec 9:20 PM: no deadline in the words (Dec 31 is only our promo window, not a KT page fact). 22 Dec 9:28 PM, Kamay (GIN member): the free call shows the club's value before GIN's initiation fee goes up in January and comes down after Jan 1, so the Dec 31 deadline is true; no dollar amount (only from Dustin). After Dec 31 the flow drops the call by itself. 22 Dec 9:45 PM, Kamay: three different pictures, square so Instagram doesn't cut them; 'other options' message more specific.",
+ "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT. 21 Dec: after the training, the offer is Kevin's $25 monthly mentoring call (Kamay), with a second button for the other options. 22 Dec 2026, Kamay: more professional (picture cards, KT's own words from his pages), training feels exclusive and time-limited, mentoring feels like a lifetime opportunity, other options simple, one follow-up nudge. 22 Dec 2026 9:15 PM, Kamay: the free call with Kevin is the most important now (it leads to GIN before January); it comes first, then the $25 mentoring calls. 22 Dec 9:20 PM: no deadline in the words (Dec 31 is only our promo window, not a KT page fact). 22 Dec 9:28 PM, Kamay (GIN member): the free call shows the club's value before GIN's initiation fee goes up in January and comes down after Jan 1, so the Dec 31 deadline is true; no dollar amount (only from Dustin). After Dec 31 the flow drops the call by itself. 22 Dec 9:45 PM, Kamay: three different pictures, square so Instagram doesn't cut them; 'other options' message more specific. 22 Dec 10:00 PM, Kamay: 'perfect'; add one follow-up like hers, gentle pressure (call comes down after Dec 31), public replies with emojis + call to action + urgency, slightly different each time.",
  "mode": "test",
  "test_keyword": "FLOWTEST",
  "legacy_offer_text": "Want it? Reply YES.",
@@ -9,7 +9,7 @@
  ],
  "steps": {
   "wish": {
-   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd before it's gone: Kevin's exclusive free call, where he shows why people fail, and how to neutralize what stops them. It's free only until December 31, before the GIN initiation fee goes up in January.\n\nWant both?",
+   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd before it's gone: Kevin's exclusive free call, where he shows why people fail, and how to neutralize what stops them. It comes down after December 31, before the GIN initiation fee goes up in January ⏳\n\nGrab it while it's up. Want both?",
    "button": "Yes, send me both",
    "cards": [
     {
@@ -71,12 +71,7 @@
      "url": "https://mentor.kevintrudeaufanclub.com/?ref=a43c8j",
      "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/mentor_sq.jpg"
     }
-   ],
-   "nudge": "{hey}have you watched Kevin's free call yet? 🎥 It's free only until December 31. Tap the card above while it's still open 👆",
-   "until": "2026-12-31",
-   "late": {
-    "nudge": "{hey}did you see this? 👆 For $25 a month Kevin mentors you live every month, and all 39 past calls are yours right away. Tap the button above if you want in."
-   }
+   ]
   },
   "call": {
    "cards": [
@@ -92,5 +87,28 @@
    "next": "partner"
   }
  },
- "nudge_after_hours": 3
+ "followup": {
+  "after_hours": 2,
+  "until": "2026-12-31",
+  "text": "{hey}did you get a chance to watch Kevin's free call? 🎥 It comes down after December 31, so watch it while it's still up. Just tap the card above 👆",
+  "late": {
+   "text": "{hey}have you listened to Kevin's Your Wish Is Your Command yet? 🎧 Tap the card above and start today 👆"
+  }
+ },
+ "public_replies_until": "2026-12-31",
+ "public_replies": [
+  "@{user} Just sent it to your DMs 📩 Kevin's free call comes down after Dec 31, grab it while it's up ⭐",
+  "Check your DMs @{user} 🎧 Your Wish + Kevin's free call are waiting. The call won't be up for long ⏳",
+  "@{user} Sent! 📩 Open your messages (check Requests too) before Kevin's free call comes down ✨",
+  "Just DM'd you @{user} ⭐ Tap the button inside, the free call is only up until Dec 31",
+  "@{user} It's in your inbox 📬 Watch Kevin's free call today, it's gone after Dec 31 🔥",
+  "Done @{user} ✅ Check your DMs. Kevin's free call won't stay up past Dec 31 ⏳"
+ ],
+ "public_replies_late": [
+  "@{user} Just sent it to your DMs 📩 Enjoy Kevin's Your Wish Is Your Command 🎧",
+  "Check your DMs @{user} ⭐ Your free audio + ebook are waiting",
+  "@{user} Sent! 📩 Open your messages (check Requests too) ✨",
+  "It's in your inbox @{user} 🎧 Tap the button inside to start",
+  "Done @{user} ✅ Check your DMs, your free gift is there 🎁"
+ ]
 }
