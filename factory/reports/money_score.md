@@ -1,6 +1,6 @@
-# Money score (kt-machine) - 2026-12-23T14:52Z
+# Money score (kt-machine) - 2026-12-23T16:29Z
 
-Last 30 days: 153 clips, 100 link DMs (0.65 a clip), 29 clips brought any DM. Views by platform: instagram 292,943, youtube 48,698, facebook 0, tiktok 23,946. Keywords: WISH 51, MONEY 37, BRAIN 24, FLOWTEST 6, KT 1
+Last 30 days: 154 clips, 100 link DMs (0.65 a clip), 29 clips brought any DM. Views by platform: instagram 292,943, youtube 48,698, facebook 0, tiktok 24,033. Keywords: WISH 51, MONEY 37, BRAIN 24, FLOWTEST 6, KT 1
 
 ## Winners (link DMs first)
 - 21 DMs, 24,932 IG views, skip 48.2%, 142 s, goals, asking, wishes: "The secret to getting what you ask for"
@@ -25,8 +25,8 @@ Last 30 days: 153 clips, 100 link DMs (0.65 a clip), 29 clips brought any DM. Vi
 |---|---|---|---|---|
 | goals, asking, wishes | 33 | 42 | 1.27 | 385 |
 | secrets | 11 | 11 | 1.0 | 1,623 |
-| rich people habits | 15 | 9 | 0.6 | 256 |
 | words and thoughts | 28 | 16 | 0.57 | 957 |
+| rich people habits | 16 | 9 | 0.56 | 247 |
 | money system (banks, credit, taxes) | 10 | 5 | 0.5 | 455 |
 | other | 45 | 16 | 0.36 | 269 |
 | famous person story | 11 | 1 | 0.09 | 319 |
@@ -37,7 +37,7 @@ Last 30 days: 153 clips, 100 link DMs (0.65 a clip), 29 clips brought any DM. Vi
 | your | 3 | 10 | 3.33 | 210 |
 | the secret to | 15 | 33 | 2.2 | 1,547 |
 | the rich | 6 | 9 | 1.5 | 1,167 |
-| how to | 11 | 16 | 1.45 | 2,041 |
+| how to | 12 | 16 | 1.33 | 1,855 |
 | be careful | 4 | 3 | 0.75 | 339 |
 | this is why | 13 | 7 | 0.54 | 323 |
 | never | 22 | 10 | 0.45 | 446 |
@@ -53,7 +53,7 @@ Last 30 days: 153 clips, 100 link DMs (0.65 a clip), 29 clips brought any DM. Vi
 | 90 s and up | 45 | 41 | 0.91 | 598 |
 | 45-59 s | 45 | 36 | 0.8 | 647 |
 | under 45 s | 16 | 6 | 0.38 | 334 |
-| 60-89 s | 47 | 17 | 0.36 | 280 |
+| 60-89 s | 48 | 17 | 0.35 | 278 |
 
 ## Skip at start
 | group | clips | DMs | DMs a clip | median IG views |
@@ -61,7 +61,7 @@ Last 30 days: 153 clips, 100 link DMs (0.65 a clip), 29 clips brought any DM. Vi
 | skip under 40% | 18 | 20 | 1.11 | 2,096 |
 | skip 40-60% | 112 | 78 | 0.7 | 376 |
 | skip over 60% | 22 | 2 | 0.09 | 221 |
-| unknown | 1 | 0 | 0.0 | 0 |
+| unknown | 2 | 0 | 0.0 | 0 |
 
 DO MORE: topics ['goals, asking, wishes', 'secrets']; openers ['the secret to', 'the rich', 'how to']; length -.
 DO LESS: topics ['famous person story']; openers ['rich people', 'why', 'stop'].

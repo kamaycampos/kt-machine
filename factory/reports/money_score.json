@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-23T14:52Z",
+ "made_at": "2026-12-23T16:29Z",
  "days": 30,
- "clips": 153,
+ "clips": 154,
  "dms": 100,
  "dms_per_clip": 0.65,
  "clips_with_dms": 29,
@@ -49,20 +49,20 @@
     "median_ig_views": 1623
    },
    {
-    "group": "rich people habits",
-    "clips": 15,
-    "dms": 9,
-    "dms_per_clip": 0.6,
-    "clips_with_dms": 3,
-    "median_ig_views": 256
-   },
-   {
     "group": "words and thoughts",
     "clips": 28,
     "dms": 16,
     "dms_per_clip": 0.57,
     "clips_with_dms": 7,
     "median_ig_views": 957
+   },
+   {
+    "group": "rich people habits",
+    "clips": 16,
+    "dms": 9,
+    "dms_per_clip": 0.56,
+    "clips_with_dms": 3,
+    "median_ig_views": 247
    },
    {
     "group": "money system (banks, credit, taxes)",
@@ -116,11 +116,11 @@
    },
    {
     "group": "how to",
-    "clips": 11,
+    "clips": 12,
     "dms": 16,
-    "dms_per_clip": 1.45,
+    "dms_per_clip": 1.33,
     "clips_with_dms": 3,
-    "median_ig_views": 2041
+    "median_ig_views": 1855
    },
    {
     "group": "be careful",
@@ -214,11 +214,11 @@
    },
    {
     "group": "60-89 s",
-    "clips": 47,
+    "clips": 48,
     "dms": 17,
-    "dms_per_clip": 0.36,
+    "dms_per_clip": 0.35,
     "clips_with_dms": 4,
-    "median_ig_views": 280
+    "median_ig_views": 278
    }
   ],
   "skip_b": [
@@ -248,7 +248,7 @@
    },
    {
     "group": "unknown",
-    "clips": 1,
+    "clips": 2,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -260,7 +260,7 @@
   "instagram": 292943,
   "youtube": 48698,
   "facebook": 0,
-  "tiktok": 23946
+  "tiktok": 24033
  },
  "last_7_days": {
   "clips": 40,
