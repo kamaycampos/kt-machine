@@ -18327,6 +18327,59 @@
     "If you want",
     "to plant seeds"
    ]
+  },
+  "ep_v4y99ab_p4/THE-PROBLEM-WITH-GOALS": {
+   "plan": "ep_v4y99ab_p4",
+   "source": "v4y99ab.mp4",
+   "brand": "KT_IMPROVING",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-PROBLEM-WITH-GOALS_62s.mp4: [FAIL] 01_THE-PROBLEM-WITH-GOALS_62s.mp4                      9 captions vs the sound  median -0.00s  worst-10% 0.39s  | words captioned 101%  UNCAPTIONED SPEECH [(29.0, 31.4)]"
+   ],
+   "slug": "THE-PROBLEM-WITH-GOALS",
+   "in": 3389.44,
+   "out": 3462.9,
+   "start_words": "If you can tell me",
+   "end_words": "great close dear friend.",
+   "hook": [
+    "How to get",
+    "what you want"
+   ]
+  },
+  "ep_v5hsmvp_p11/THE-SECRET-OF-LIVING-IS-GIVING": {
+   "plan": "ep_v5hsmvp_p11",
+   "source": "v5hsmvp.mp4",
+   "brand": "KT_MINDSET4",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-OF-LIVING-IS-GIVING_90s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-SECRET-OF-LIVING-IS-GIVING",
+   "in": 2931.32,
+   "out": 3021.16,
+   "start_words": "the secret of living is",
+   "end_words": "critical aspect to success.",
+   "hook": [
+    "The secret to living is giving"
+   ]
+  },
+  "ep_vy11645459_p8/THE-RICH-NEVER-DO-THIS": {
+   "plan": "ep_vy11645459_p8",
+   "source": "vy11645459.mp4",
+   "brand": "KT_TEN2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-RICH-NEVER-DO-THIS_50s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-RICH-NEVER-DO-THIS",
+   "in": 2675.44,
+   "out": 2731.12,
+   "start_words": "Write them down. When you",
+   "end_words": "confuse activity with accomplishment.",
+   "hook": [
+    "How to write",
+    "your action steps"
+   ]
   }
  },
  "attempts": {
@@ -18488,8 +18541,10 @@
   "ep_vy11645459_p7": 2,
   "ep_v5hsmvp_p10": 2,
   "ep_v5vyhjt": 2,
-  "ep_v4y99ab_p4": 1,
-  "ep_v5hsmvp_p11": 1,
-  "ep_vy11645459_p8": 1
+  "ep_v4y99ab_p4": 2,
+  "ep_v5hsmvp_p11": 2,
+  "ep_vy11645459_p8": 2,
+  "ep_v56da5e_p4": 1,
+  "ep_v5hsmvp_p12": 1
  }
 }
