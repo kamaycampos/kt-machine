@@ -18470,6 +18470,25 @@
     "Rich people don't",
     "use credit cards"
    ]
+  },
+  "ep_v5ratln_p3/EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING": {
+   "plan": "ep_v5ratln_p3",
+   "source": "v5ratln.mp4",
+   "brand": "KT_WEALTH11",
+   "tries": 1,
+   "why": [
+    "drop KT_WEALTH11/EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING: end words 'some form of \"selling.\"' dropped - ending moved off them",
+    "NOT QUEUED** `01_EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING_51s.mp4` - opens mid-sentence on \"have to be\""
+   ],
+   "slug": "EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING",
+   "in": 2262.0,
+   "out": 2313.0,
+   "start_words": "You have to be able",
+   "end_words": "some form of \"selling.\"",
+   "hook": [
+    "You have to be able",
+    "to communicate with other"
+   ]
   }
  },
  "attempts": {
@@ -18635,6 +18654,8 @@
   "ep_v5hsmvp_p11": 2,
   "ep_vy11645459_p8": 2,
   "ep_v56da5e_p4": 2,
-  "ep_v5hsmvp_p12": 2
+  "ep_v5hsmvp_p12": 2,
+  "ep_v6epqd7_p3": 1,
+  "ep_v6vm6pp_p2": 1
  }
 }
