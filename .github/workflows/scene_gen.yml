@@ -1,15 +1,15 @@
-# KTSEVA LAB (16 Dec 2026) - ON THE ktseva-lab BRANCH ONLY. main keeps the real scene-gen workflow.
-# Dispatched as scene_gen.yml with ref=ktseva-lab, it makes sample KtSeva reaction clips
-# (factory/ktseva_lab.py) and puts them in the 'previews' release as ktseva_*. Nothing is posted.
+# KTSEVA LAB - ON THE ktseva-lab BRANCH ONLY. main keeps the real scene-gen workflow.
+# Dispatched as scene_gen.yml with ref=ktseva-lab: runs factory/ktseva_hosts.py MODE ARG and puts
+# /tmp/ks/ktseva_* in the 'previews' release. Nothing is posted.
 name: scene-gen
 on:
   workflow_dispatch:
     inputs:
-      name: {required: true, description: "label for this run"}
-      picture: {required: true, description: "KT clip URL to react to"}
+      name: {required: true, description: "mode"}
+      picture: {required: true, description: "argument"}
       move: {required: false, default: "", description: "unused"}
       image: {required: false, default: "", description: "unused"}
-      seconds: {required: false, default: "30", description: "sample length"}
+      seconds: {required: false, default: "", description: "unused"}
 permissions:
   contents: write
 env:
@@ -18,17 +18,16 @@ env:
 jobs:
   make:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
-      - name: Make samples
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null; pip install -q gradio_client
+      - name: Run
         env:
-          KT: ${{ inputs.picture }}
-          SECS: ${{ inputs.seconds }}
-        run: python3 factory/ktseva_lab.py /tmp/ks "$KT" "$SECS"; ls -la /tmp/ks
+          MODE: ${{ inputs.name }}
+          ARG: ${{ inputs.picture }}
+        run: python3 factory/ktseva_hosts.py "$MODE" "$ARG"; ls -la /tmp/ks || true
       - name: Publish to the previews release
         if: always()
         run: |
-          gh release view previews >/dev/null 2>&1 || gh release create previews --title "Style previews" --notes "Not posted."
           find /tmp/ks -maxdepth 1 -type f -name "ktseva_*" | xargs -r gh release upload previews --clobber
