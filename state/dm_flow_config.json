@@ -1,5 +1,5 @@
 {
- "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT. 21 Dec: after the training, the offer is Kevin's $25 monthly mentoring call (Kamay), with a second button for the other options. 22 Dec 2026, Kamay: more professional (picture cards, KT's own words from his pages), training feels exclusive and time-limited, mentoring feels like a lifetime opportunity, other options simple, one follow-up nudge. 22 Dec 2026 9:15 PM, Kamay: the free call with Kevin is the most important now (it leads to GIN before January); it comes first, then the $25 mentoring calls.",
+ "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT. 21 Dec: after the training, the offer is Kevin's $25 monthly mentoring call (Kamay), with a second button for the other options. 22 Dec 2026, Kamay: more professional (picture cards, KT's own words from his pages), training feels exclusive and time-limited, mentoring feels like a lifetime opportunity, other options simple, one follow-up nudge. 22 Dec 2026 9:15 PM, Kamay: the free call with Kevin is the most important now (it leads to GIN before January); it comes first, then the $25 mentoring calls. 22 Dec 9:20 PM: no deadline in the words (Dec 31 is only our promo window, not a KT page fact).",
  "mode": "test",
  "test_keyword": "FLOWTEST",
  "legacy_offer_text": "Want it? Reply YES.",
@@ -9,12 +9,12 @@
  ],
  "steps": {
   "wish": {
-   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd before it's gone: Kevin's exclusive free call, where he shows why people fail, and how to neutralize what stops them. It's free only until December 31.\n\nWant both?",
+   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd there's more: Kevin's exclusive free call, where he shows why people fail, and how to neutralize what stops them.\n\nWant both?",
    "button": "Yes, send me both",
    "cards": [
     {
      "title": "Kevin's exclusive free call",
-     "subtitle": "Why people fail, and how to neutralize what stops them. Free until Dec 31",
+     "subtitle": "Why people fail, and how to neutralize what stops them. Watch it free",
      "button": "Watch it now",
      "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j",
      "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/training_card.jpg",
@@ -72,7 +72,7 @@
      "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/mentor_card.jpg"
     }
    ],
-   "nudge": "{hey}have you watched Kevin's free call yet? 🎥 It's free only until December 31. Tap the card above while it's still open 👆",
+   "nudge": "{hey}have you watched Kevin's free call yet? 🎥 Tap the card above and watch it today 👆",
    "until": "2026-12-31",
    "late": {
     "nudge": "{hey}did you see this? 👆 For $25 a month Kevin mentors you live every month, and all 39 past calls are yours right away. Tap the button above if you want in."
@@ -82,7 +82,7 @@
    "cards": [
     {
      "title": "Kevin's exclusive free call",
-     "subtitle": "Why people fail, and how to neutralize what stops them. Free until Dec 31",
+     "subtitle": "Why people fail, and how to neutralize what stops them. Watch it free",
      "button": "Watch it now",
      "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j",
      "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/training_card.jpg",
