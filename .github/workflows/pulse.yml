@@ -72,6 +72,9 @@ jobs:
           dm_pass() {   # $1 = how many recent posts to read
             git pull -q --rebase --autostash || git rebase --abort 2>/dev/null || true
             DM_RECENT_POSTS=$1 timeout 240 python dm/dm_reply.py || echo "DM pass failed - next in 150 s"
+            # 23 Dec 2026: comments Instagram counts but never hands over -> email Kamay (dm/hidden_alarm.py)
+            timeout 60 python dm/hidden_alarm.py || echo "hidden alarm failed"
+            git add state/hidden_alarm.json 2>/dev/null || true
             git add state/dms.json 2>/dev/null || true
             git add state/dms_ar.json 2>/dev/null || true
             git add state/dm_flow.json 2>/dev/null || true
