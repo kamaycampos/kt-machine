@@ -93,6 +93,15 @@ def main():
             if errs:
                 log(f"  drop {p['brand']}/{c.get('slug')}: hook - {'; '.join(errs)}")
                 continue
+            if c.get("start_words"):
+                try:
+                    new_in = kt_payoff.snap_start(src, float(c["in"]), c["start_words"])
+                except Exception as x:                  # never let the snap stop a build
+                    new_in, _ = None, log(f"  note {c.get('slug')}: start snap skipped ({type(x).__name__})")
+                if new_in is not None and new_in < float(c["in"]) - 0.02:   # only ever earlier: never cut a word off
+                    log(f"  note {p['brand']}/{c.get('slug')}: start snapped {float(c['in']):.2f} -> {new_in:.2f}s "
+                        f"(before '{c['start_words']}')")
+                    c["in"] = new_in
             if c.get("end_words"):
                 try:
                     new_out = kt_payoff.snap_end(src, float(c["out"]), c["end_words"])

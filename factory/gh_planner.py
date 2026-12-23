@@ -354,7 +354,15 @@ def place(clip, words):
     hit = s[0] if s else fuzzy(words, clip.get("start_words", ""), near - 60, near + 60)
     if not hit:
         return f"start_words '{clip.get('start_words')}' not found in the transcript - copy 3-5 consecutive words exactly"
-    i, n = hit; t0 = words[i][1]; clip["start_words"] = raw(words, i, max(n, 3))
+    i, n = hit
+    # NEVER START ON A FRAGMENT (23 Dec 2026): the model named "artificial sweeteners. The two main" - the tail of
+    # one sentence and the head of the next - and the build refused the clip for opening mid-sentence. When the
+    # named words cross a full stop, the clip starts on the word after it.
+    for k in range(i, min(i + n - 1, len(words) - 1)):
+        if re.search(r"[.!?][\"')]*$", words[k][3]):
+            n, i = max(3, n - (k + 1 - i)), k + 1
+            break
+    t0 = words[i][1]; clip["start_words"] = raw(words, i, max(n, 3))
     e = [h for h in find(words, clip.get("end_words", ""), after=t0) if 20 <= words[h[0] + h[1] - 1][2] - t0 <= 180]
     hit = e[0] if e else fuzzy(words, clip.get("end_words", ""), t0 + 15, t0 + 180)
     if not hit or not 20 <= words[hit[0] + hit[1] - 1][2] - t0 <= 180:

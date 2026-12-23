@@ -564,6 +564,30 @@ def _clear_fade(cut, end, nxt):
     return max(cut, want)
 
 
+def snap_start(src, t_in, start_words, reach=2.5):
+    """Move a clip's IN to just before the planner's named first word (23 Dec 2026).
+
+    The start came from the drifting 3-minute word pass minus 0.10 s, so a clip could open a syllable late:
+    STOP-DRINKING-THE-WATER was refused twice for opening on "drinking" - the "stop" was cut off. Like
+    snap_end, a short listen finds the first two named words and the cut lands 0.15 s before the first,
+    never into the word before it. None = not found within reach, the old start stands."""
+    want = [word_key(w) for w in (start_words or "").split() if word_key(w)][:2]
+    if not want:
+        return None
+    ws = [(a, b, word_key(w)) for a, b, w in heard_words(src, t_in - 4.0, t_in + 6.0) if word_key(w)]
+    best = None
+    for i in range(len(ws) - len(want) + 1):
+        if [x[2] for x in ws[i:i + len(want)]] != want or abs(ws[i][0] - t_in) > reach:
+            continue
+        if best is None or abs(ws[i][0] - t_in) < abs(ws[best][0] - t_in):
+            best = i
+    if best is None:
+        return None
+    first = ws[best][0]
+    prev_end = ws[best - 1][1] if best > 0 else first - 1.0
+    return round(max(first - 0.15, prev_end + 0.02, 0.0), 2)
+
+
 def payoff_end(src, t_in, t_out, look=LOOK):
     """The nearest honest ending, or None when the current one is already fine.
 
