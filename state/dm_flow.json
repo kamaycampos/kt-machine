@@ -23,7 +23,8 @@
     "partner",
     "more"
    ],
-   "nudged": []
+   "nudged": [],
+   "followed": "2026-12-23T04:51:33.772003+00:00"
   }
  },
  "counts": {
@@ -33,7 +34,7 @@
    "tap partner": 4,
    "dm1 with button": 4,
    "tap wish": 3,
-   "follow-up": 1
+   "follow-up": 2
   }
  },
  "errors": [
