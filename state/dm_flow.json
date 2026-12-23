@@ -31,7 +31,8 @@
    "at": "2026-12-23T12:29:57.609374+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "followed": "2026-12-23T14:30:17.243619+00:00"
   }
  },
  "counts": {
@@ -41,7 +42,7 @@
    "tap partner": 4,
    "dm1 with button": 5,
    "tap wish": 4,
-   "follow-up": 2
+   "follow-up": 3
   }
  },
  "errors": [
