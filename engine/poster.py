@@ -432,6 +432,30 @@ def extra_link_lines(platform, seed="", lead=False):
     return out
 
 
+def free_call_link():
+    """Kevin's free call link while its dated window is open, else "" (22 Dec 2026, Kamay:
+    "Start 1 now" - every KT place points at the free call until Dec 31; it comes down after
+    January 1, so everything goes back to normal by itself). Window = state/extra_links.json
+    dated "free_call_success" (from/until, New York date)."""
+    import datetime
+    try:
+        d = json.load(open(_EXTRA))
+        from zoneinfo import ZoneInfo
+        today = datetime.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    except Exception:
+        return ""
+    for item in d.get("dated") or []:
+        if (item.get("name") == "free_call_success" and item.get("until")
+                and (item.get("from") or "") <= today <= item["until"]):
+            return (d.get("links") or {}).get("freecall_success", "")
+    return ""
+
+
+def _is_kt(brand):
+    """Kevin's own account (not WB, not Yaren's AR)."""
+    return cred_prefix(brand) in FALLBACK_BRANDS or not brand
+
+
 def _fb_off(brand):
     """True when this brand's Facebook is switched off (<ACCOUNT>_PLATFORMS_OFF holds 'facebook')."""
     acct = cred_prefix(brand)
@@ -706,6 +730,15 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
                 f"The full method is in 14 free audios. Comment {kw} and I\u2019ll send them to you.",
                 f"This is one piece of it. Comment {kw} for the 14 Your Wish Is Your Command audios, free.",
             )[_v % 4]
+            if _is_kt(brand) and free_call_link():
+                # FREE CALL FIRST UNTIL DEC 31 (22 Dec 2026, Kamay). The DM now opens on the free call
+                # + the audios, so the ask names both, with the deadline. Still never names Kevin.
+                _lead = (
+                    f"Comment {kw} and I\u2019ll send you the free call + the 14 Your Wish Is Your Command audios. The call comes down after Dec 31.",
+                    f"Want the how behind this? Comment {kw} for the free call before it comes down Dec 31, plus 14 free audios.",
+                    f"The full method starts in a free call that comes down after Dec 31. Comment {kw} and I\u2019ll send it to you.",
+                    f"This is one piece of it. Comment {kw} for the free call, up only until Dec 31, plus the 14 audios.",
+                )[_v % 4]
             out = [_lead, ""] + out
     if tags:
         out += [""] + tags
@@ -762,6 +795,11 @@ def short_youtube_description(clip):
     (url,), missing = _cfg("OFFER_URL", brand=brand)
     if missing:
         url = DEFAULT_OFFER if cred_prefix(brand) in FALLBACK_BRANDS or not brand else ""
+    if _is_kt(brand) and free_call_link():
+        # until Dec 31 the one link is Kevin's free call (22 Dec 2026, Kamay); Jan 1 back to OFFER_URL
+        return_line = "Watch the free call before it comes down after Dec 31: " + free_call_link()
+    else:
+        return_line = ""
     skip = ("http", "comment", "message", "bio", "dm ", "follow")
     text = ""
     for para in str((clip or {}).get("caption", "")).split("\n\n"):
@@ -777,6 +815,8 @@ def short_youtube_description(clip):
     if len(text) > 200:                       # keep whole sentences, at most ~2 lines
         cut = [m.end() for m in re.finditer(r"[.!?](?=\s)", text) if m.end() <= 200]
         text = text[:cut[-1]] if cut else text[:197].rsplit(" ", 1)[0] + "..."
+    if return_line:
+        return f"{text}\n{return_line}".strip()
     return f"{text}\n{url}".strip() if url else text
 
 
