@@ -25065,7 +25065,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25082,23 +25082,40 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says if you want to become successful and have goals and dreams in life, you need to watch the TV series called The Offer.\n\nHe says you will see how to overcome adversity in real life like you have never seen before. It is riveting, and if you open up your eyes and pay attention, it teaches you the secrets and keys to success.\n\nWhat obstacles are you letting stop you right now?\n\n#kevintrudeau #successhabits #mindset #goals #theoffer #wish",
    "posted_at": "2026-12-23T07:58",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-23T16:00",
+   "tiktok_buffer_at": "2026-12-23T16:00",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_CRYPTO3/01_ALTERNATIVE-COINS-WHERE-THE-MONEY-IS_64s.mp4",
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says no one is going to get rich buying Bitcoin or Ethereum. Even if you buy Bitcoin at sixty-seven thousand and it goes up to two or three hundred thousand, you only make two or three times on your money.\n\nHe says the way wealthy insiders get rich is by buying alternative coins for ten dollars that go up to three hundred dollars.\n\nAre you looking at the right coins or just following the crowd?\n\n#kevintrudeau #crypto #bitcoin #wealthmindset #investing #wish",
    "hook": "How to make money with alternative coins",
    "bytes": 15780307,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-23T11:00",
    "cta_keyword": "MONEY",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1487403676182682/",
+    "instagram": "https://www.instagram.com/reel/DhTAfebhN9U/",
+    "youtube": "https://youtube.com/shorts/nFLeU5CcOn0"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says no one is going to get rich buying Bitcoin or Ethereum. Even if you buy Bitcoin at sixty-seven thousand and it goes up to two or three hundred thousand, you only make two or three times on your money.\n\nHe says the way wealthy insiders get rich is by buying alternative coins for ten dollars that go up to three hundred dollars.\n\nAre you looking at the right coins or just following the crowd?\n\n#kevintrudeau #crypto #bitcoin #wealthmindset #investing #wish",
+   "posted_at": "2026-12-23T11:01",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_WEALTH8/01_THE-PRICE-OF-EVERYTHING-VALUE-OF-NOTHING_42s.mp4",
