@@ -12,7 +12,8 @@
     "partner",
     "more"
    ],
-   "nudged": []
+   "nudged": [],
+   "followed": "2026-12-23T04:37:47.535705+00:00"
   },
   "1603836298117625": {
    "open": null,
@@ -31,7 +32,8 @@
    "tap more": 4,
    "tap partner": 4,
    "dm1 with button": 4,
-   "tap wish": 3
+   "tap wish": 3,
+   "follow-up": 1
   }
  },
  "errors": [
