@@ -97,7 +97,7 @@
   "date": "2026-07-01",
   "height": 1080,
   "short": false,
-  "page": 1,
+  "page": 2,
   "hls": "https://rumble.com/hls-vod/mNbouitqa-0/playlist.m3u8"
  },
  "https://rumble.com/v7bqmls-the-1-wealth-attractor-in-every-billionaires-home-youre-missing-this.html": {
@@ -313,7 +313,7 @@
   "date": "2026-01-07",
   "height": 2160,
   "short": false,
-  "page": 2,
+  "page": 3,
   "hls": "https://rumble.com/hls-vod/PODt_mcM6LA/playlist.m3u8"
  },
  "https://rumble.com/v73obcq-why-youre-not-lifting-new-year-wake-up.html": {
@@ -529,7 +529,7 @@
   "date": "2025-08-20",
   "height": 2160,
   "short": false,
-  "page": 3,
+  "page": 4,
   "hls": "https://rumble.com/hls-vod/vennMdxoUdE/playlist.m3u8"
  },
  "https://rumble.com/v6xhs7q-classified-secret-society-file-2-the-truth-about-the-brotherhoods-hidden-ag.html": {
@@ -745,7 +745,7 @@
   "date": "2025-04-07",
   "height": 1080,
   "short": false,
-  "page": 4,
+  "page": 5,
   "hls": "https://rumble.com/hls-vod/hn08S6c_mcU/playlist.m3u8"
  },
  "https://rumble.com/v6rjcpv-neuro-wealth-the-forbidden-science-behind-manifestation-and-success.html": {
@@ -961,7 +961,7 @@
   "date": "2025-01-29",
   "height": 1080,
   "short": false,
-  "page": 5,
+  "page": 6,
   "hls": "https://hugh.cdn.rumble.cloud/video/fwe1/5c/s8/2/7/E/p/g/7Epgx.haa.mp4"
  },
  "https://rumble.com/v67ions-why-bad-things-happen-to-good-people-ep.-81.html": {
@@ -1177,7 +1177,7 @@
   "date": "2024-10-18",
   "height": 1080,
   "short": false,
-  "page": 6,
+  "page": 7,
   "hls": "https://hugh.cdn.rumble.cloud/video/s8/2/Q/O/f/8/QOf8t.haa.mp4"
  },
  "https://rumble.com/v5j1oyl-the-dark-side-of-vitamins-and-supplements-tkts-clips.html": {
@@ -1393,7 +1393,7 @@
   "date": "2024-03-20",
   "height": 360,
   "short": false,
-  "page": 7,
+  "page": 8,
   "hls": "https://hugh.cdn.rumble.cloud/video/s8/2/D/n/5/C/Dn5Cq.caa.mp4"
  },
  "https://rumble.com/v4kbt4f-kevin-trudeau-discusses-secret-societies.html": {
@@ -1609,7 +1609,7 @@
   "date": "2024-03-20",
   "height": 240,
   "short": false,
-  "page": 8,
+  "page": 9,
   "hls": "https://hugh.cdn.rumble.cloud/video/s8/2/1/i/1/C/1i1Cq.caa.mp4"
  },
  "https://rumble.com/v4kb9xf-kevin-trudeau-phone-calls-proline-glycol-joe-sugarman.html": {
@@ -6547,5 +6547,14 @@
   "page": 1,
   "embed": "v7htnty",
   "hls": "https://rumble.com/hls-vod/zlnxwqe4Pqs/playlist.m3u8"
+ },
+ "https://rumble.com/v7kek28-you-say-you-want-to-be-rich.-prove-it..html": {
+  "title": "You Say You Want to be Rich. Prove It.",
+  "dur": 597,
+  "date": "2026-12-23",
+  "height": 2160,
+  "short": false,
+  "page": 1,
+  "hls": "https://rumble.com/hls-vod/wO3QmsHO6EM/playlist.m3u8"
  }
 }
