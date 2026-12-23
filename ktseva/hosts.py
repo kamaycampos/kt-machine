@@ -23,16 +23,21 @@ SPACES = {
     "zimage": "Tongyi-MAI/Z-Image-Turbo",
     "krea": "black-forest-labs/FLUX.1-Krea-dev",
     "lp": "KwaiVGI/LivePortrait",
+    "lp2": "innoai/LivePortrait",
     "longcat": "victor/LongCat-Video-Avatar-1.6",
 }
 
 
+# The Hugging Face key goes only to Spaces run by the model makers themselves. Community copies are
+# called anonymously, so no one else's Space ever receives the key.
+OFFICIAL = ("Tongyi-MAI/", "black-forest-labs/", "KwaiVGI/")
+
+
 def client(key):
-    try:
-        return Client(SPACES[key], hf_token=TOK, verbose=False)
-    except Exception as e:
-        print(f"[{key}] with token failed: {e!r:.200}; trying anonymous", flush=True)
-        return Client(SPACES[key], verbose=False)
+    s = SPACES[key]
+    if TOK and s.startswith(OFFICIAL):
+        return Client(s, token=TOK, verbose=False)
+    return Client(s, verbose=False)
 
 
 def probe(_):
@@ -40,11 +45,7 @@ def probe(_):
         print(f"\n===== {k}: {s}", flush=True)
         try:
             c = client(k)
-            info = c.view_api(return_format="dict", print_info=False)
-            for name, ep in (info.get("named_endpoints") or {}).items():
-                ps = [(p.get("parameter_name") or p.get("label"), p.get("python_type", {}).get("type"),
-                       p.get("parameter_default")) for p in ep.get("parameters", [])]
-                print(" ", name, json.dumps(ps)[:900], flush=True)
+            print(str(c.view_api(print_info=False, return_format="str"))[:2500], flush=True)
         except Exception as e:
             print("  ERROR", repr(e)[:300], flush=True)
 
