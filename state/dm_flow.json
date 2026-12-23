@@ -19,6 +19,10 @@
     "more"
    ],
    "nudged": []
+  },
+  "1603836298117625": {
+   "open": "wish",
+   "at": "2026-12-23T02:49:17.887651+00:00"
   }
  },
  "counts": {
@@ -26,7 +30,7 @@
    "tap training": 1,
    "tap more": 3,
    "tap partner": 3,
-   "dm1 with button": 2,
+   "dm1 with button": 3,
    "tap wish": 2
   }
  },
