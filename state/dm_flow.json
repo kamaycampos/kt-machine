@@ -1,14 +1,8 @@
 {
  "people": {
   "1039068795749858": {
-   "open": null,
-   "at": "2026-12-23T02:39:36.299339+00:00",
-   "got": [
-    "wish",
-    "partner",
-    "more"
-   ],
-   "nudged": []
+   "open": "wish",
+   "at": "2026-12-23T03:08:05.074973+00:00"
   },
   "2125710708017196": {
    "open": null,
@@ -36,7 +30,7 @@
    "tap training": 1,
    "tap more": 4,
    "tap partner": 4,
-   "dm1 with button": 3,
+   "dm1 with button": 4,
    "tap wish": 3
   }
  },
