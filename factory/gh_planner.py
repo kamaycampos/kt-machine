@@ -558,7 +558,8 @@ def check(path, plan):
         elif re.match(r"\s+- ", line):
             general.append(line.strip()[2:])
     if SOFT_STAKES[0]:   # after one rewrite, "no stakes" alone (a wording judgement) no longer drops a clip
-        probs = {k: v for k, v in ((k, [x for x in v if not x.startswith("hook - no stakes")]) for k, v in probs.items()) if v}
+        probs = {k: v for k, v in ((k, [x for x in v if not x.startswith(("hook - no stakes", "hook - does not open like the winners"))])
+                                   for k, v in probs.items()) if v}
     return probs, general
 
 
@@ -592,6 +593,71 @@ def brand_name(word):
     while b in used:
         b, n = f"KT_{w}{n}", n + 1
     return b
+
+
+# HIS WORDS, CUT BY CODE (23 Dec 2026). The free models find real moments but write their own hooks ("What causes
+# your insomnia", "How table salt is made"): the gates refuse words he never says, and 1 of ~30 offered clips survived
+# a run. When a hook is refused for its words, the hook is now rebuilt by code from the sentence Kevin himself opens
+# with: the first sentence near the model's start that begins like a direct promise (the build's own opener rule) and
+# names a lane word. The clip then starts on that sentence, so the hook is his first words, as FIRST_3_SECONDS asks.
+DIRECT_OPEN = re.compile(r"^(how|why|what|when|where|which|the|a |an |one|two|three|four|five|six|seven|eight|nine|ten|"
+                         r"this is why|be careful|do these|do this|do not|don't|never|stop|smart people|rich people|"
+                         r"successful people|healthy people|if you|you |your |eat|drink|read|check|\d)\b", re.I)
+LEADIN = re.compile(r"^(?:(?:so|and|but|now|okay|ok|well|then|because|yeah|look|listen|remember|number \w+|"
+                    r"first|second|next)[, ]+)+", re.I)
+REVIEW = re.compile(r"cleanse|detox|testosterone|burn\w* fat|vitamin|supplement|\bheal|\bcure|cancer|disease|"
+                    r"weight loss|lose weight|belly fat|enema|colonic|erectile|diabet", re.I)
+DANGLE = {"they", "he", "she", "we", "i", "it's", "its", "because", "which", "who", "when", "where", "what", "then",
+          "than", "not", "just", "really", "very", "like", "about", "there", "here", "this", "those", "these",
+          "be", "being", "been", "put", "get", "got", "going", "treat", "within", "virtually", "say", "says", "said",
+          "goes", "well", "then", "immediately", "start", "working", "one", "some", "any"}
+STRONG_OPEN = re.compile(r"^(the secret (to|of)|this is why|why you|you should|you need|you have to|you must|you can|"
+                         r"your |if you (want|eat|drink|feel|wake|do|don't)|(rich|successful|healthy|smart) people|"
+                         r"do (these|this)|don'?t|never|stop|be careful|how (to|you)|what (is|are) the best|"
+                         r"what types? of|the (only|#1|number one|best|worst|real|truth about|one thing|biggest|first|"
+                         r"secret)|(two|three|four|five|six|seven|ten|\d+) (things|books|habits|ways|words|rules|foods|"
+                         r"signs|steps|secrets|mistakes|drinks|questions|minutes))\b", re.I)
+try:
+    _lw = json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("topic_words") or []
+    HOOK_LANE = re.compile(r"\b(" + "|".join(re.escape(w) for w in _lw) + r")\b", re.I) if _lw else None
+except (OSError, ValueError):
+    HOOK_LANE = None
+
+
+def _lines(w):
+    if len(w) <= 4:
+        return [" ".join(w)]
+    ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in STOP_END]
+    k = min(ks or [len(w) // 2], key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))))
+    return [" ".join(w[:k]).rstrip(","), " ".join(w[k:]).rstrip(",")]
+
+
+def code_hook(c, v, words):
+    """Rebuild a refused hook from Kevin's own opening sentence near the clip's start. True if changed."""
+    if c.get("_codehook") or c.get("in") is None:
+        return False
+    c["_codehook"] = True
+    t_in, t_out = float(c["in"]), float(c["out"])
+    for sen, a, b in sentences(v):
+        if a < t_in - 2 or a > t_in + 20 or t_out - a < 40:
+            continue
+        txt = sen.strip().strip('"')
+        for part in [txt] + re.split(r"(?<=[,;:])\s+", txt)[1:2]:
+            q = LEADIN.sub("", part.strip())
+            if not q or not (DIRECT_OPEN.match(q) and STRONG_OPEN.match(q)) or REVIEW.search(txt) or CRUDE.search(txt) \
+                    or WIND_UP.match(q) or re.search(r'"|\b(goes|says|said)\b', q):
+                continue
+            w = re.split(r"[.?!;]|\s(?:because|which|but|and then|so that)\s", q)[0].split()[:9]
+            while w and re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE:
+                w.pop()
+            if len(w) < 4 or (HOOK_LANE and not HOOK_LANE.search(" ".join(w))) or (KT and OFF_LANE.search(" ".join(w))):
+                continue
+            new = dict(c, start_words=" ".join(q.split()[:5]), approx_start=a, approx_end=t_out,
+                       hook=_lines([x.strip('",') for x in w]))
+            if place(new, words) is None and float(new["out"]) - float(new["in"]) >= 40:
+                c.update(new); c.setdefault("_fixed", []).append("hook rebuilt from his own first sentence")
+                return True
+    return False
 
 
 def plan_episode(v, title):
@@ -671,6 +737,9 @@ def plan_episode(v, title):
                     print(f"  split {c['slug']} hook onto two lines: {c['hook']}"); continue
             if c.get("in") and trim(c, words, probs[c["slug"]]) and not off_lane(c):
                 print(f"  trimmed {c['slug']} off used minutes -> {c['in']}-{c['out']}"); continue
+            if any(re.search(r"hook|never says|not what he says|first words", x) for x in probs[c["slug"]]) \
+                    and code_hook(c, v, words):
+                print(f"  {c['slug']}: hook rebuilt from his own words: {c['hook']}"); continue
             if any("re-uses" in x for x in probs[c["slug"]]):
                 probs[c["slug"]].append("Pick a DIFFERENT moment outside these used seconds: " + ", ".join(f"{a}-{b}" for a, b in used))
             t0 = float(c.get("in") or c.get("approx_start") or 0); t1 = float(c.get("out") or t0 + 90)
