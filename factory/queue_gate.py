@@ -16,9 +16,15 @@ man = json.load(open(os.path.join(ROOT, "state", "manifest.json")))["clips"]
 queue = [c for c in man if not c.get("done") and not c.get("posted_at") and not AR(c["file"])]
 plans = os.path.join(HERE, "plans")
 done = set(json.load(open(os.path.join(plans, "_done.json")))) if os.path.exists(os.path.join(plans, "_done.json")) else set()
+# 23 Dec 2026: a plan whose build already failed once (factory/plans/_failed.json attempts) is no clip on the shelf.
+# It sat here as "waiting" until the next factory run, kept the planner from starting, and the queue ran dry.
+try:
+    tried = json.load(open(os.path.join(plans, "_failed.json"))).get("attempts", {})
+except (OSError, ValueError, AttributeError):
+    tried = {}
 waiting = 0
 for f in os.listdir(plans) if os.path.isdir(plans) else []:
-    if f.endswith(".json") and not f.startswith("_") and not AR(f) and f[:-5] not in done:
+    if f.endswith(".json") and not f.startswith("_") and not AR(f) and f[:-5] not in done and not tried.get(f[:-5]):
         try:
             waiting += len(json.load(open(os.path.join(plans, f))).get("clips", []))
         except (OSError, ValueError, AttributeError):

@@ -872,6 +872,21 @@ def main():
            if os.path.getmtime(f) >= start and not os.path.basename(f).lower().startswith("ar_")]
     if KT:   # money / mindset episodes first; health, politics, spiritual titles last (15 Dec 2026)
         eps.sort(key=lambda v: bool(OFF_LANE.search(titles.get(v, "")) or re.search(r"gaza|israel|free speech|poison|testosterone", titles.get(v, ""), re.I)))
+    # NOT KEVIN ON CAMERA (23 Dec 2026): v5hsmvp (split screen, host's face large) was planned again and again and
+    # every clip failed the build's face check - each plan ate the free calls and sat on the shelf as "waiting".
+    try:
+        fc = json.load(open(os.path.join(PLANS, "_failed.json"))).get("clips", {})
+        nk = {}
+        for x in fc.values():
+            if isinstance(x, dict) and "not Kevin" in " ".join(map(str, x.get("why") or [])):
+                src = str(x.get("source", "")).replace(".mp4", "")
+                nk[src] = nk.get(src, 0) + 1
+        bad = {v for v, n in nk.items() if n >= 8}
+        if bad & set(eps):
+            print(f"skipping {len(bad & set(eps))} episode(s) whose clips keep failing the Kevin-on-camera check: {', '.join(sorted(bad & set(eps)))}")
+        eps = [v for v in eps if v not in bad]
+    except (OSError, ValueError, AttributeError):
+        pass
     # ROTATION (21 Dec 2026): every run read the same first episodes, which gave 0 clips, and spent the free
     # daily model quota on them. An episode the models read with 0 clips goes to the back for 2 days.
     tried_path = os.path.join(ROOT, "state", "gh_planner_tried.json")
