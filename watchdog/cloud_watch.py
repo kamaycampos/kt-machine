@@ -75,8 +75,8 @@ for brand, repo in REPOS.items():
         if last else f"{brand} queue: EMPTY ({waiting} built, not posted)"
     if hours < 24:
         red.append((f"queue-{brand}", line + " - under 1 day"))
-    elif hours < 72:
-        amber.append((f"queue-{brand}", line + " - under 3 days"))
+    elif hours < 168:   # 23 Dec 2026, Kamay: warn while a brand's bank is under 7 days, long before it is empty
+        amber.append((f"queue-{brand}", line + " - under 7 days"))
     else:
         green.append(line)
     # 1b. PLANNER: the cloud planner runs on the weekly Claude limit. When it is used up the runs are

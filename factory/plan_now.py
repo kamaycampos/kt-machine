@@ -9,7 +9,7 @@ hours, so a planner that found nothing does not loop on the free tier's daily re
 import datetime as dt, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LOW = 12          # 23 Dec 2026: keep ~2 days (6 posts a day) on the shelf - plan whenever under it (was 6: ran dry)
+LOW = 42          # 23 Dec 2026, Kamay: keep a bank of ~7 days (6 a day) - top up whenever free calls allow
 COOLDOWN_H = 3    # gh_planner also runs every 6 h by itself; this adds at most one start in between
 
 

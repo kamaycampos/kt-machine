@@ -876,7 +876,13 @@ def main():
     if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE") and not DRY:   # a dry test always plans
         return
     start = time.time() - 5
-    prep = sh(sys.executable, os.path.join(HERE, "routine_prep.py"), "--max", "5", cwd=ROOT).stdout
+    try:   # 23 Dec 2026: episodes read with 0 clips in the last 2 days go to the back of prep's lists too
+        _t = json.load(open(os.path.join(ROOT, "state", "gh_planner_tried.json")))
+        skip = ",".join(v for v, ts in _t.items() if time.time() - float(ts) < 2 * 86400)
+    except Exception:
+        skip = ""
+    prep = sh(sys.executable, os.path.join(HERE, "routine_prep.py"), "--max", "12", cwd=ROOT,
+              env=dict(os.environ, PREP_SKIP=skip)).stdout
     print("\n".join(l for l in prep.splitlines() if l.startswith(("QUEUE", "READY", "  v"))))
     titles = dict(re.findall(r"^\s+(\w+): '(.*?)' \d+ min -> work/", prep, re.M))
     eps = [os.path.basename(f)[:-11] for f in sorted(glob.glob(os.path.join(WORK, "*_blocks.txt")), key=os.path.getmtime)
