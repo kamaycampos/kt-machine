@@ -40,6 +40,10 @@
     "wish"
    ],
    "followed": "2026-12-23T14:30:17.243619+00:00"
+  },
+  "4551940271684655": {
+   "open": "wish",
+   "at": "2026-12-23T16:41:49.206014+00:00"
   }
  },
  "counts": {
@@ -47,7 +51,7 @@
    "tap training": 1,
    "tap more": 5,
    "tap partner": 5,
-   "dm1 with button": 6,
+   "dm1 with button": 7,
    "tap wish": 5,
    "follow-up": 3,
    "follow-up 2": 2
