@@ -474,7 +474,7 @@ def _snap(words, t_out, end_words, reach=3.0):
     if not best:
         return None
     _start, end, nxt = best
-    return round(min(end + 0.35, max(end + 0.05, nxt - 0.08)), 2)
+    return _clear_fade(round(min(end + 0.35, max(end + 0.05, nxt - 0.08)), 2), end, nxt)
 
 
 def _match(ws, want, t_out, reach):
@@ -545,8 +545,23 @@ def snap_end(src, t_out, end_words, reach=3.0):
     start, end, nxt = hit
     gap = first_pause(src, start + 0.10, max(end, nxt) + 0.60)
     if gap is not None:
-        return round(gap + 0.15, 2)
-    return round(min(end + 0.35, max(end + 0.05, nxt - 0.08)), 2)
+        return _clear_fade(round(gap + 0.15, 2), end, nxt)
+    return _clear_fade(round(min(end + 0.35, max(end + 0.05, nxt - 0.08)), 2), end, nxt)
+
+
+# THE LAST WORD SITS OUTSIDE THE FADE (23 Dec 2026). Every clip fades out, picture and sound,
+# over its last FADE_OUT = 0.9 s (kt_render.py). The cut used to land 0.15-0.35 s after the last
+# word, so that word was inside the fade: the viewer hears it fading away and the finished-file
+# check (closes_wrong) hears nothing - 3 clean WB clips were refused 3 builds running ("plan ends
+# 'not going to absorb them', clip ends 'you goi'"). The cut now lands a full fade after the last
+# word; when the next word follows closer than that, at most its first 0.35 s sits in the fading
+# tail, at low volume.
+TAIL = 0.9
+
+
+def _clear_fade(cut, end, nxt):
+    want = round(min(end + TAIL, max(cut, nxt + 0.35)), 2)
+    return max(cut, want)
 
 
 def payoff_end(src, t_in, t_out, look=LOOK):
