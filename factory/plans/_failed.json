@@ -18434,6 +18434,42 @@
     "How to use my mind",
     "to manifest"
    ]
+  },
+  "ep_v5gwj11_p4/NEVER-EVEN-HEARD-OF-THE-BOOK": {
+   "plan": "ep_v5gwj11_p4",
+   "source": "v5gwj11.mp4",
+   "brand": "KT_TIPS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_NEVER-EVEN-HEARD-OF-THE-BOOK_43s.mp4: [FAIL] 01_NEVER-EVEN-HEARD-OF-THE-BOOK_43s.mp4                11 captions vs the sound  median +0.00s  worst-10% 0.53s  | words captioned 107%"
+   ],
+   "slug": "NEVER-EVEN-HEARD-OF-THE-BOOK",
+   "in": 1693.2,
+   "out": 1738.2,
+   "start_words": "Never even heard of the",
+   "end_words": "I can find that out.",
+   "hook": [
+    "Never even heard",
+    "of the book"
+   ]
+  },
+  "ep_v5gwj11_p4/RICH-PEOPLE-DONT-USE-CREDIT-CARDS": {
+   "plan": "ep_v5gwj11_p4",
+   "source": "v5gwj11.mp4",
+   "brand": "KT_TIPS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_RICH-PEOPLE-DONT-USE-CREDIT-CARDS_45s.mp4` - opens mid-sentence on \"people don't use\""
+   ],
+   "slug": "RICH-PEOPLE-DONT-USE-CREDIT-CARDS",
+   "in": 2708.2,
+   "out": 2755.2,
+   "start_words": "rich people don't use credit",
+   "end_words": "balance on my credit card.",
+   "hook": [
+    "Rich people don't",
+    "use credit cards"
+   ]
   }
  },
  "attempts": {
