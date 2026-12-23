@@ -585,7 +585,10 @@ def snap_start(src, t_in, start_words, reach=2.5):
         return None
     first = ws[best][0]
     prev_end = ws[best - 1][1] if best > 0 else first - 1.0
-    return round(max(first - 0.15, prev_end + 0.02, 0.0), 2)
+    # 23 Dec: a cut 0.02 s after the word before still caught it ("is drink" for "drink minimum") - whisper's
+    # word ends wander. Keep a clear 0.12 s after the word before; with no room, start just before the first word.
+    cut = max(first - 0.15, prev_end + 0.12)
+    return round(max(min(cut, first - 0.02), 0.0), 2)
 
 
 def payoff_end(src, t_in, t_out, look=LOOK):
