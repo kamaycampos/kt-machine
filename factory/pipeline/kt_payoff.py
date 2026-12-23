@@ -554,13 +554,13 @@ def snap_end(src, t_out, end_words, reach=3.0):
 # word, so that word was inside the fade: the viewer hears it fading away and the finished-file
 # check (closes_wrong) hears nothing - 3 clean WB clips were refused 3 builds running ("plan ends
 # 'not going to absorb them', clip ends 'you goi'"). The cut now lands a full fade after the last
-# word; when the next word follows closer than that, at most its first 0.35 s sits in the fading
-# tail, at low volume.
+# word, but never into the next word: a tail that reached into "And that's why" was refused as
+# ending mid-thought (23 Dec, DONT-SWALLOW-YOUR-FOOD). A fast speaker keeps the old, shorter cut.
 TAIL = 0.9
 
 
 def _clear_fade(cut, end, nxt):
-    want = round(min(end + TAIL, max(cut, nxt + 0.35)), 2)
+    want = round(min(end + TAIL, nxt - 0.05), 2)
     return max(cut, want)
 
 
