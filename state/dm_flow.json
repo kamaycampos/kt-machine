@@ -7,7 +7,9 @@
     "wish",
     "partner",
     "more"
-   ]
+   ],
+   "fu": 1,
+   "followed": "2026-12-23T17:39:51.238714+00:00"
   },
   "2125710708017196": {
    "open": null,
@@ -57,7 +59,8 @@
    "dm1 with button": 7,
    "tap wish": 6,
    "follow-up": 3,
-   "follow-up 2": 2
+   "follow-up 2": 2,
+   "follow-up 1": 1
   }
  },
  "errors": [
