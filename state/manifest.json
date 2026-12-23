@@ -24684,7 +24684,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "instagram_story": "winner story: story posted"
    },
    "media_tag": "media4",
@@ -24702,7 +24702,6 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says he sits with people in their 20s, 30s and early 40s who have hundreds of millions of dollars in cash. Were they born under a lucky star?\n\nHe says no. They used the techniques, and nothing was pushing against them. He calls that counter intention.\n\nPlant a seed with no rain, 120 degrees and a strong wind, and it never grows. Money works the same way, he says.\n\nWhat feels like it is blowing against you right now?\n\n#kevintrudeau #counterintention #moneymindset #success #mindset #wealth",
    "posted_at": "2026-12-21T15:17",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
@@ -25002,7 +25001,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25019,8 +25018,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau passes on a line he was given: five years from now, the person you will become is based mostly on the people you associate with and the books you read. Think about that.\n\nThen he turns to the movies he has recommended on his show. He says these movies contain secrets of success: they are entertaining, and they teach skills and techniques of what it takes to become successful in life.\n\nWho are you spending your time with, and what are you reading?\n\n#kevintrudeau #successhabits #mindset #personaldevelopment #books #wish",
    "posted_at": "2026-12-23T00:18",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-23T08:38",
+   "tiktok_buffer_at": "2026-12-23T08:38",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_WEALTH6H/01_WHAT-EVERY-MILLIONAIRE-DID-FIRST_73s.mp4",
