@@ -25017,7 +25017,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25034,8 +25034,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says there's one thing every millionaire, including himself, did before they started making lots of money. It's not in any of the books, and it's not taught by any of the success gurus.\n\nHis answer: change the room you're in. You become what you think about most of the time, so the question is how you get your thoughts right most of the time.\n\nBack in the 20s and 30s, he says, the phrase was: your income is the average of your five best friends.\n\nWho is in your room right now?\n\n#kevintrudeau #mindset #wealthmindset #successhabits #manifestation #wish",
    "posted_at": "2026-12-22T20:42",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-23T04:39",
+   "tiktok_buffer_at": "2026-12-23T04:39",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MOVIES/01_THE-OFFER-TO-OVERCOME-ADVERSITY_53s.mp4",
