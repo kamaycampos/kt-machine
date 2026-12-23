@@ -9,13 +9,18 @@
     "partner"
    ],
    "nudged": []
+  },
+  "2125710708017196": {
+   "open": "wish",
+   "at": "2026-12-23T02:32:16.711577+00:00"
   }
  },
  "counts": {
   "2026-12-23": {
    "tap training": 1,
    "tap more": 1,
-   "tap partner": 1
+   "tap partner": 1,
+   "dm1 with button": 1
   }
  },
  "errors": [
