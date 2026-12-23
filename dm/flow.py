@@ -3,9 +3,10 @@
 super high quality"). KT Instagram only. A keyword comment gets DM 1 with a tap button; each tap
 sends the next free gift as a link card and offers the next one with a new button:
 
-  DM 1  "Want it?"                [Yes, send it]      -> Your Wish card (free audio + PDF)
-  then  "free training. Want it?" [Send the training] -> training card   (until free_training_until)
-  then  "free shows. Want them?"  [Yes, show me]      -> shows + Nuggets of Gold + partner call cards
+  DM 1  free call + Your Wish   [Yes, send me both]  -> free call card (until Dec 31) + Your Wish card
+  then  $25 mentoring offer      [Yes, mentor me]     -> mentoring card
+                                 [See other options]  -> deluxe hardcover + free shows (mentor offer stays open)
+  one reminder ~3 h later if the open offer is not tapped (22 Dec 2026, Kamay).
 
 Every tap answers Instagram's 24-hour rule by itself (they just wrote). A person gets each step once;
 someone who stops tapping gets nothing more. Words and links live in state/dm_flow_config.json.
@@ -65,22 +66,35 @@ def count(d, what):
     c[what] = c.get(what, 0) + 1
 
 
+def today():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+def S(step):
+    """A step's settings. After its "until" date, its "late" settings replace the matching parts
+    (22 Dec 2026: the free call is the first gift until it closes on Dec 31)."""
+    s = dict(cfg()["steps"][step])
+    if s.get("until") and today() > s["until"]:
+        s.update(s.get("late") or {})
+    return s
+
+
 def buttons(step):
-    s = cfg()["steps"][step]
+    s = S(step)
     return s.get("buttons") or [{"title": s["button"], "goto": step}]
 
 
 def offer(step):
     """The text with its tap buttons INSIDE the message bubble (Instagram's button template), like
     the sample Kamay sent (21 Dec 2026: the side chip of quick replies was "less easy to see")."""
-    return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": cfg()["steps"][step]["offer"],
+    return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": S(step)["offer"],
             "buttons": [{"type": "postback", "title": b["title"], "payload": "KTFLOW_" + b["goto"].upper()}
                         for b in buttons(step)]}}}
 
 
 def offer_chip(step):
     """Fallback if Instagram refuses the bubble buttons: the same words with tap chips."""
-    return {"text": cfg()["steps"][step]["offer"], "quick_replies": [
+    return {"text": S(step)["offer"], "quick_replies": [
         {"content_type": "text", "title": b["title"], "payload": "KTFLOW_" + b["goto"].upper()} for b in buttons(step)]}
 
 
@@ -100,7 +114,7 @@ def hot(d, minutes=10):
 
 def cards(step):
     els = []
-    for c in cfg()["steps"][step]["cards"]:
+    for c in [c for c in S(step)["cards"] if not c.get("until") or today() <= c["until"]]:
         e = {"title": c["title"][:80], "subtitle": c.get("subtitle", "")[:80],
              "buttons": [{"type": "web_url", "url": c["url"], "title": c["button"][:20]}]}
         if c.get("image"):
@@ -111,10 +125,12 @@ def cards(step):
 
 def plain(step):
     """The same gift as words with links, if Instagram refuses the card."""
-    return {"text": "\n\n".join(f"{c['title']}: {c['url']}" for c in cfg()["steps"][step]["cards"])}
+    return {"text": "\n\n".join(f"{c['title']}: {c['url']}" for c in S(step)["cards"] if not c.get("until") or today() <= c["until"])}
 
 
 def next_step(step):
+    if step in cfg()["steps"] and S(step).get("next"):
+        return S(step)["next"]
     order = [s for s in cfg()["order"] if s != "training" or
              datetime.now(timezone.utc).strftime("%Y-%m-%d") <= cfg().get("free_training_until", "0000")]
     return order[order.index(step) + 1] if step in order and order.index(step) + 1 < len(order) else None
@@ -142,22 +158,37 @@ def first_dm(page, tok, comment_id, d):
 
 def deliver(page, tok, rid, step, d):
     """They tapped for `step`: the gift, then the offer of the next one (if any)."""
+    if S(step).get("intro"):
+        send(page, tok, {"id": rid}, {"text": S(step)["intro"]})
     # The gift as a card with its button (21 Dec 2026, Kamay: the Your Wish card "is good, in the
     # middle of the message"). If Instagram refuses the card, the same links go as words.
-    for st in [step] + ([cfg()["steps"][step]["also"]] if cfg()["steps"][step].get("also") else []):
+    for st in [step] + ([S(step)["also"]] if S(step).get("also") else []):
         try:
             send(page, tok, {"id": rid}, cards(st))
         except Exception as e:
             d["errors"].append({"at": datetime.now(timezone.utc).isoformat(), "card": st, "error": _safe(e)})
             send(page, tok, {"id": rid}, plain(st))
-    if cfg()["steps"][step].get("after"):
-        send(page, tok, {"id": rid}, {"text": cfg()["steps"][step]["after"]})
+    if S(step).get("after"):
+        send(page, tok, {"id": rid}, {"text": S(step)["after"]})
     nxt = next_step(step)
     if nxt:
         send_offer(page, tok, {"id": rid}, nxt, d)
-    d["people"][rid] = {"open": nxt, "at": datetime.now(timezone.utc).isoformat(),
-                        "got": d["people"].get(rid, {}).get("got", []) + [step]}
+    prev = d["people"].get(rid, {})
+    keep = prev.get("open") if (not nxt and step not in cfg()["order"]) else nxt   # "more": the mentor offer stays open
+    d["people"][rid] = {"open": keep, "at": datetime.now(timezone.utc).isoformat(),
+                        "got": prev.get("got", []) + [step], "nudged": prev.get("nudged", []) if keep == prev.get("open") else []}
     count(d, f"tap {step}")
+
+
+def any_button(text):
+    """A button's own words, from any step: the step it asks for (22 Dec 2026: Kamay tapped
+    "Yes, mentor me" after "See other options" and got nothing)."""
+    t = (text or "").strip().lower()
+    for s in cfg()["steps"].values():
+        for b in (s.get("buttons") or ([{"title": s["button"], "goto": None}] if s.get("button") else [])):
+            if b["title"].lower() == t:
+                return b.get("goto") or next((k for k, v in cfg()["steps"].items() if v is s), None)
+    return None
 
 
 def tapped(text, step):
@@ -173,6 +204,40 @@ def tapped(text, step):
         every = {b["title"].lower() for s in cfg()["steps"] for b in (buttons(s) if cfg()["steps"][s].get("offer") else [])}
         return bs[0]["goto"] if YES.match(t) and t.lower() not in every else None
     return titles.get(t.lower()) or (bs[0]["goto"] if YES.match(t) else None)
+
+
+def first_name(tok, rid):
+    try:
+        n = requests.get(f"{G}/{rid}", timeout=T, params={"fields": "name", "access_token": tok}).json().get("name", "")
+        return n.split()[0] if n else ""
+    except Exception:
+        return ""
+
+
+def nudge(page, tok, d, now):
+    """One short reminder for an offer they have not tapped yet (like the sample Kamay showed, 22 Dec
+    2026). Only people who already wrote to us (so Instagram's 24 h window is open), only once per
+    offer, never after 23.5 h."""
+    after = timedelta(hours=float(cfg().get("nudge_after_hours", 3)))
+    sent = 0
+    for rid, v in d["people"].items():
+        step = v.get("open")
+        text = S(step).get("nudge") if step in cfg()["steps"] else None
+        if not text or not v.get("got") or step in v.get("nudged", []):
+            continue
+        age = now - datetime.fromisoformat(v["at"])
+        if not (after <= age < DAY):
+            continue
+        name = first_name(tok, rid)
+        msg = text.replace("{hey}", f"Hey {name}, " if name else "Hey, ")
+        try:
+            send(page, tok, {"id": rid}, {"text": msg})
+            count(d, f"nudge {step}")
+            sent += 1
+        except Exception as e:
+            d["errors"].append({"at": now.isoformat(), "nudge": step, "error": _safe(e)})
+        v.setdefault("nudged", []).append(step)          # once, even if Instagram refused it
+    return sent
 
 
 def run(dry=False):
@@ -215,8 +280,11 @@ def run(dry=False):
             continue
         step = (waiting.get(rid) or {}).get("open")
         if not step and legacy and len(msgs) > 1 and legacy in (msgs[1].get("message") or ""):
-            step = "training" if next_step(c["order"][0]) == "training" else None   # "Reply YES" from the DM_TEXT days
-        goto = tapped(last.get("message"), step) if step else None
+            if YES.match((last.get("message") or "").strip()) and "call" in c["steps"]:
+                step = "_legacy"                                  # "Reply YES" to the plain DM text
+        goto = "call" if step == "_legacy" else (tapped(last.get("message"), step) if step else None)
+        if not goto and rid in d["people"]:
+            goto = any_button(last.get("message"))
         if not goto:
             continue
         d["answered"][last["id"]] = now.isoformat()
@@ -229,6 +297,8 @@ def run(dry=False):
         except Exception as e:
             d["errors"].append({"at": now.isoformat(), "step": step, "error": _safe(e)})
             d["answered"].pop(last["id"], None)
+    if not dry:
+        done += nudge(page, tok, d, now)
     cut = (now - timedelta(days=3)).isoformat()
     d["answered"] = {k: v for k, v in d.get("answered", {}).items() if v >= cut}
     if not dry:

@@ -1,40 +1,41 @@
 {
- "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT. 21 Dec: after the training, the offer is Kevin's $25 monthly mentoring call (Kamay), with a second button for the other options.",
+ "_why": "21 Dec 2026, Kamay: the KT DM as tap buttons, fully automatic (dm/flow.py). mode: off | test | live. In test only a comment with test_keyword gets the buttons; everyone else keeps DM_TEXT. 21 Dec: after the training, the offer is Kevin's $25 monthly mentoring call (Kamay), with a second button for the other options. 22 Dec 2026, Kamay: more professional (picture cards, KT's own words from his pages), training feels exclusive and time-limited, mentoring feels like a lifetime opportunity, other options simple, one follow-up nudge. 22 Dec 2026 9:15 PM, Kamay: the free call with Kevin is the most important now (it leads to GIN before January); it comes first, then the $25 mentoring calls.",
  "mode": "test",
  "test_keyword": "FLOWTEST",
- "free_training_until": "2026-12-31",
  "legacy_offer_text": "Want it? Reply YES.",
  "order": [
   "wish",
-  "training",
   "partner"
  ],
  "steps": {
   "wish": {
-   "offer": "Hey! Kevin's Your Wish Is Your Command is free to listen 🎧 You also get the PDF of the book free. Want it?",
-   "button": "Yes, send it 🎧",
+   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd before it's gone: Kevin's exclusive free call, where he shows why people fail, and how to neutralize what stops them. It's free only until December 31.\n\nWant both?",
+   "button": "Yes, send me both",
    "cards": [
+    {
+     "title": "Kevin's exclusive free call",
+     "subtitle": "Why people fail, and how to neutralize what stops them. Free until Dec 31",
+     "button": "Watch it now",
+     "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j",
+     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/training_card.jpg",
+     "until": "2026-12-31"
+    },
     {
      "title": "Your Wish Is Your Command",
-     "subtitle": "Free to listen, with the PDF of the book",
-     "button": "Listen free 🎧",
-     "url": "https://freeyourwish.kevintrudeau.com/?ref=a43c8j"
+     "subtitle": "The full audio + the 500-page ebook. Free, instant access",
+     "button": "Get FREE access",
+     "url": "https://freeyourwish.kevintrudeau.com/?ref=a43c8j",
+     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/wish_card.jpg"
     }
-   ]
-  },
-  "training": {
-   "offer": "Kevin also has a free training right now on why people fail, and how to neutralize what stops them. Want it?",
-   "button": "Send the training",
-   "cards": [
-    {
-     "title": "Kevin's free training",
-     "subtitle": "Why people fail, and how to neutralize what stops them",
-     "button": "Watch free",
-     "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j"
-    }
-   ]
+   ],
+   "until": "2026-12-31",
+   "late": {
+    "offer": "Hey! 👋 Over 111,231 people paid over $1,000 to get the missing key to the Law of Attraction in Kevin's Your Wish Is Your Command.\n\nYou can get instant access right now, free: the full audio plus the 500-page ebook 🎧",
+    "button": "Send me the link"
+   }
   },
   "more": {
+   "intro": "Here are two more ways to go deeper with Kevin:",
    "cards": [
     {
      "title": "Your Wish Is Your Command, deluxe hardcover",
@@ -47,17 +48,11 @@
      "subtitle": "Free to watch",
      "button": "Watch free",
      "url": "https://tv.kevintrudeau.com/?ref=a43c8j"
-    },
-    {
-     "title": "Nuggets of Gold",
-     "subtitle": "Kevin's new hardcover, $24.95, with the ebook right away",
-     "button": "See the book",
-     "url": "https://book.nuggetsofgold.com/?ref=a43c8j"
     }
    ]
   },
   "partner": {
-   "offer": "Want Kevin to mentor you? Join his live monthly Zoom call, where he answers members' questions, for $25 a month. Cancel anytime, and every past call is included.",
+   "offer": "One more thing, and it's big.\n\nKevin generated billions of dollars in real business before he ever taught about success. He could be retired playing golf every day. Instead, every month he mentors his Partners live on Zoom and answers their questions.\n\nIt sounds too good to be true, but it is true: $25 a month. The price of a burrito. Cancel anytime.\n\nJoin today and you also get instant access to the vault of all 39 past calls.",
    "buttons": [
     {
      "title": "Yes, mentor me",
@@ -70,13 +65,32 @@
    ],
    "cards": [
     {
-     "title": "Kevin's live monthly mentoring call",
-     "subtitle": "$25 a month, cancel anytime. Every past call included.",
-     "button": "Join now",
-     "url": "https://mentor.kevintrudeaufanclub.com/?ref=a43c8j"
+     "title": "Get mentored by Kevin Trudeau",
+     "subtitle": "Live monthly Zoom call + the vault of 39 past calls. $25/mo, cancel anytime",
+     "button": "Join for $25",
+     "url": "https://mentor.kevintrudeaufanclub.com/?ref=a43c8j",
+     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/mentor_card.jpg"
     }
    ],
-   "also": "more"
+   "nudge": "{hey}have you watched Kevin's free call yet? 🎥 It's free only until December 31. Tap the card above while it's still open 👆",
+   "until": "2026-12-31",
+   "late": {
+    "nudge": "{hey}did you see this? 👆 For $25 a month Kevin mentors you live every month, and all 39 past calls are yours right away. Tap the button above if you want in."
+   }
+  },
+  "call": {
+   "cards": [
+    {
+     "title": "Kevin's exclusive free call",
+     "subtitle": "Why people fail, and how to neutralize what stops them. Free until Dec 31",
+     "button": "Watch it now",
+     "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j",
+     "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/training_card.jpg",
+     "until": "2026-12-31"
+    }
+   ],
+   "next": "partner"
   }
- }
+ },
+ "nudge_after_hours": 3
 }
