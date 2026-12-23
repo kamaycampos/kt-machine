@@ -104,6 +104,8 @@ def build():
     sent = dict(load(dmfile, {}).get("sent") or {})
     sent.update(load(dmfile.replace(".json", "_withheld.json"), {}).get("sent") or {})   # answered by id (dm/answer_ids.py)
     for d in sent.values():
+        if "TEST" in str(d.get("keyword") or "").upper():
+            continue                                  # our own DM-flow tests (FLOWTEST) are not viewers
         f = ig_id.get(str(d.get("post"))) or fb_id.get(str(d.get("post")))
         if f and mine(f):
             dms[f] += 1; kw[d.get("keyword") or "?"] += 1
@@ -136,6 +138,7 @@ def groups(rows, key):
     for k, xs in g.items():
         out.append({"group": k, "clips": len(xs), "dms": sum(x["dms"] for x in xs),
                     "dms_per_clip": round(sum(x["dms"] for x in xs) / len(xs), 2), "clips_with_dms": sum(1 for x in xs if x["dms"]),
+                    "dms_per_1k_views": round(1000 * sum(x["dms"] for x in xs) / max(1, sum(x["ig_views"] for x in xs)), 2),
                     "median_ig_views": int(st.median([x["ig_views"] for x in xs])) if xs else 0})
     return sorted(out, key=lambda o: (-o["dms_per_clip"], -o["median_ig_views"]))
 
@@ -172,12 +175,12 @@ def main():
          f"Last {rep['days']} days: {rep['clips']} clips, {rep['dms']} link DMs ({rep['dms_per_clip']} a clip), "
          f"{rep['clips_with_dms']} clips brought any DM. Views by platform: " + ", ".join(f"{k} {v:,}" for k, v in rep["platform_views"].items()) + ". Keywords: " + ", ".join(f"{k} {v}" for k, v in rep["keywords"].items()), "",
          "## Winners (link DMs first)"]
-    L += [f"- {x['dms']} DMs, {x['ig_views']:,} IG views, skip {x['skip']}%, {x['len']} s, {x['topic']}: \"{x['hook']}\"" for x in winners] or ["- none yet"]
+    L += [f"- {x['dms']} DMs ({round(1000 * x['dms'] / max(1, x['ig_views']), 1)} per 1,000 IG views), {x['ig_views']:,} IG views, skip {x['skip']}%, {x['len']} s, {x['topic']}: \"{x['hook']}\"" for x in winners] or ["- none yet"]
     L += ["", "## Losers (0 DMs, fewest views)"]
     L += [f"- {x['ig_views']:,} IG views, skip {x['skip']}%, {x['len']} s, {x['topic']}: \"{x['hook']}\"" for x in losers]
     for k, name in (("topic", "Topic"), ("opener", "Hook opener"), ("len_b", "Length"), ("skip_b", "Skip at start")):
-        L += ["", f"## {name}", "| group | clips | DMs | DMs a clip | median IG views |", "|---|---|---|---|---|"]
-        L += [f"| {o['group']} | {o['clips']} | {o['dms']} | {o['dms_per_clip']} | {o['median_ig_views']:,} |" for o in by[k]]
+        L += ["", f"## {name}", "| group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |", "|---|---|---|---|---|---|"]
+        L += [f"| {o['group']} | {o['clips']} | {o['dms']} | {o['dms_per_clip']} | {o['dms_per_1k_views']} | {o['median_ig_views']:,} |" for o in by[k]]
     L += ["", f"DO MORE: topics {rep['winning_topics'] or '-'}; openers {rep['winning_openers'] or '-'}; length {rep['best_length'] or '-'}.",
           f"DO LESS: topics {rep['losing_topics'] or '-'}; openers {rep['losing_openers'] or '-'}."]
     open(OUT_MD, "w").write("\n".join(L) + "\n")
