@@ -18777,6 +18777,42 @@
     "How to buy real",
     "estate with nobody now"
    ]
+  },
+  "ep_v5ky1ig_p2/HOW-TO-MAKE-MONEY-ONLINE": {
+   "plan": "ep_v5ky1ig_p2",
+   "source": "v5ky1ig.mp4",
+   "brand": "KT_HOW4",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-MAKE-MONEY-ONLINE_48s.mp4: ends off the planned words: plan ends 'quality of your life.', clip ends 'easier than ever before'"
+   ],
+   "slug": "HOW-TO-MAKE-MONEY-ONLINE",
+   "in": 1552.08,
+   "out": 1604.24,
+   "start_words": "You can make money on",
+   "end_words": "quality of your life.",
+   "hook": [
+    "You can make",
+    "money on Etsy"
+   ]
+  },
+  "ep_v6v9urd_p8/THE-ROOM-FULL-OF-NAMES-DEMO": {
+   "plan": "ep_v6v9urd_p8",
+   "source": "v6v9urd.mp4",
+   "brand": "KT_MEMORY3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-ROOM-FULL-OF-NAMES-DEMO_131s.mp4: not Kevin - his face in only 1 of 8 frames with a face"
+   ],
+   "slug": "THE-ROOM-FULL-OF-NAMES-DEMO",
+   "in": 823.68,
+   "out": 964.72,
+   "start_words": "Instead of saying, \"Um, I",
+   "end_words": "consciousness. Thirteen was hambone.",
+   "hook": [
+    "This is why you",
+    "can remember fifteen words"
+   ]
   }
  },
  "attempts": {
@@ -18951,6 +18987,7 @@
   "ep_vy699677e3_p2": 2,
   "ep_vybaaf69a6_p2": 2,
   "ep_v6sg6dz_p2": 2,
-  "ep_v7fk1y0_p3": 2
+  "ep_v7fk1y0_p3": 2,
+  "ep_v6y4es4_p4": 1
  }
 }
