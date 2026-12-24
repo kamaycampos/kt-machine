@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-24T19:40Z",
+ "made_at": "2026-12-24T22:40Z",
  "days": 30,
  "clips": 153,
  "dms": 100,
@@ -32,12 +32,12 @@
   "topic": [
    {
     "group": "goals, asking, wishes",
-    "clips": 34,
+    "clips": 33,
     "dms": 44,
-    "dms_per_clip": 1.29,
+    "dms_per_clip": 1.33,
     "clips_with_dms": 8,
     "dms_per_1k_views": 0.52,
-    "median_ig_views": 389
+    "median_ig_views": 394
    },
    {
     "group": "secrets",
@@ -77,12 +77,12 @@
    },
    {
     "group": "other",
-    "clips": 46,
+    "clips": 47,
     "dms": 15,
-    "dms_per_clip": 0.33,
+    "dms_per_clip": 0.32,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.45,
-    "median_ig_views": 283
+    "median_ig_views": 276
    },
    {
     "group": "famous person story",
@@ -114,15 +114,6 @@
     "median_ig_views": 1549
    },
    {
-    "group": "how to",
-    "clips": 13,
-    "dms": 18,
-    "dms_per_clip": 1.38,
-    "clips_with_dms": 4,
-    "dms_per_1k_views": 0.35,
-    "median_ig_views": 2032
-   },
-   {
     "group": "the rich",
     "clips": 6,
     "dms": 8,
@@ -130,6 +121,15 @@
     "clips_with_dms": 2,
     "dms_per_1k_views": 0.14,
     "median_ig_views": 1167
+   },
+   {
+    "group": "how to",
+    "clips": 14,
+    "dms": 18,
+    "dms_per_clip": 1.29,
+    "clips_with_dms": 4,
+    "dms_per_1k_views": 0.35,
+    "median_ig_views": 1857
    },
    {
     "group": "be careful",
@@ -160,9 +160,9 @@
    },
    {
     "group": "other",
-    "clips": 47,
+    "clips": 46,
     "dms": 10,
-    "dms_per_clip": 0.21,
+    "dms_per_clip": 0.22,
     "clips_with_dms": 6,
     "dms_per_1k_views": 0.34,
     "median_ig_views": 267
@@ -216,21 +216,21 @@
    },
    {
     "group": "45-59 s",
-    "clips": 45,
+    "clips": 46,
     "dms": 36,
-    "dms_per_clip": 0.8,
+    "dms_per_clip": 0.78,
     "clips_with_dms": 10,
     "dms_per_1k_views": 0.26,
-    "median_ig_views": 668
+    "median_ig_views": 648
    },
    {
     "group": "60-89 s",
-    "clips": 46,
+    "clips": 45,
     "dms": 18,
-    "dms_per_clip": 0.39,
+    "dms_per_clip": 0.4,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.29,
-    "median_ig_views": 301
+    "median_ig_views": 304
    },
    {
     "group": "under 45 s",
@@ -254,7 +254,7 @@
    },
    {
     "group": "skip 40-60%",
-    "clips": 114,
+    "clips": 113,
     "dms": 77,
     "dms_per_clip": 0.68,
     "clips_with_dms": 18,
@@ -269,14 +269,23 @@
     "clips_with_dms": 3,
     "dms_per_1k_views": 0.28,
     "median_ig_views": 230
+   },
+   {
+    "group": "unknown",
+    "clips": 1,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 0
    }
   ]
  },
  "platform_views": {
-  "instagram": 302221,
-  "youtube": 49445,
+  "instagram": 302044,
+  "youtube": 49257,
   "facebook": 0,
-  "tiktok": 24816
+  "tiktok": 24826
  },
  "last_7_days": {
   "clips": 39,
