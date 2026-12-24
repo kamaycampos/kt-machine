@@ -1,5 +1,5 @@
 {
- "made_at": "2026-12-24T16:22Z",
+ "made_at": "2026-12-24T19:40Z",
  "days": 30,
  "clips": 153,
  "dms": 100,
@@ -45,8 +45,8 @@
     "dms": 11,
     "dms_per_clip": 0.92,
     "clips_with_dms": 3,
-    "dms_per_1k_views": 0.41,
-    "median_ig_views": 1529
+    "dms_per_1k_views": 0.4,
+    "median_ig_views": 1583
    },
    {
     "group": "money system (banks, credit, taxes)",
@@ -55,7 +55,7 @@
     "dms_per_clip": 0.71,
     "clips_with_dms": 2,
     "dms_per_1k_views": 0.78,
-    "median_ig_views": 603
+    "median_ig_views": 604
    },
    {
     "group": "rich people habits",
@@ -82,7 +82,7 @@
     "dms_per_clip": 0.33,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.45,
-    "median_ig_views": 275
+    "median_ig_views": 283
    },
    {
     "group": "famous person story",
@@ -91,7 +91,7 @@
     "dms_per_clip": 0.09,
     "clips_with_dms": 1,
     "dms_per_1k_views": 0.07,
-    "median_ig_views": 575
+    "median_ig_views": 616
    }
   ],
   "opener": [
@@ -120,7 +120,7 @@
     "dms_per_clip": 1.38,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.35,
-    "median_ig_views": 1835
+    "median_ig_views": 2032
    },
    {
     "group": "the rich",
@@ -147,7 +147,7 @@
     "dms_per_clip": 0.41,
     "clips_with_dms": 2,
     "dms_per_1k_views": 0.27,
-    "median_ig_views": 462
+    "median_ig_views": 465
    },
    {
     "group": "this is why",
@@ -160,12 +160,12 @@
    },
    {
     "group": "other",
-    "clips": 46,
+    "clips": 47,
     "dms": 10,
-    "dms_per_clip": 0.22,
+    "dms_per_clip": 0.21,
     "clips_with_dms": 6,
-    "dms_per_1k_views": 0.35,
-    "median_ig_views": 259
+    "dms_per_1k_views": 0.34,
+    "median_ig_views": 267
    },
    {
     "group": "rich people",
@@ -187,12 +187,12 @@
    },
    {
     "group": "what",
-    "clips": 2,
+    "clips": 1,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 1147
+    "median_ig_views": 2068
    },
    {
     "group": "stop",
@@ -201,7 +201,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 563
+    "median_ig_views": 564
    }
   ],
   "len_b": [
@@ -212,7 +212,7 @@
     "dms_per_clip": 1.0,
     "clips_with_dms": 9,
     "dms_per_1k_views": 0.48,
-    "median_ig_views": 603
+    "median_ig_views": 604
    },
    {
     "group": "45-59 s",
@@ -230,7 +230,7 @@
     "dms_per_clip": 0.39,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.29,
-    "median_ig_views": 300
+    "median_ig_views": 301
    },
    {
     "group": "under 45 s",
@@ -239,27 +239,27 @@
     "dms_per_clip": 0.16,
     "clips_with_dms": 3,
     "dms_per_1k_views": 0.23,
-    "median_ig_views": 323
+    "median_ig_views": 325
    }
   ],
   "skip_b": [
    {
     "group": "skip under 40%",
-    "clips": 17,
+    "clips": 16,
     "dms": 20,
-    "dms_per_clip": 1.18,
+    "dms_per_clip": 1.25,
     "clips_with_dms": 5,
     "dms_per_1k_views": 0.17,
-    "median_ig_views": 2109
+    "median_ig_views": 2121
    },
    {
     "group": "skip 40-60%",
-    "clips": 112,
+    "clips": 114,
     "dms": 77,
-    "dms_per_clip": 0.69,
+    "dms_per_clip": 0.68,
     "clips_with_dms": 18,
     "dms_per_1k_views": 0.45,
-    "median_ig_views": 398
+    "median_ig_views": 394
    },
    {
     "group": "skip over 60%",
@@ -269,34 +269,25 @@
     "clips_with_dms": 3,
     "dms_per_1k_views": 0.28,
     "median_ig_views": 230
-   },
-   {
-    "group": "unknown",
-    "clips": 1,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 0
    }
   ]
  },
  "platform_views": {
-  "instagram": 300557,
-  "youtube": 48862,
+  "instagram": 302221,
+  "youtube": 49445,
   "facebook": 0,
-  "tiktok": 24752
+  "tiktok": 24816
  },
  "last_7_days": {
-  "clips": 40,
-  "dms": 52
+  "clips": 39,
+  "dms": 40
  },
  "winners": [
   {
    "file": "KT_CHIEFAIM/01_THE-CRIMINAL-EXCHANGE-WITH-THE-UNIVERSE_142s.mp4",
    "hook": "The secret to getting what you ask for",
    "dms": 23,
-   "ig_views": 25486,
+   "ig_views": 25589,
    "skip": 48.1,
    "len": 142,
    "topic": "goals, asking, wishes"
@@ -305,8 +296,8 @@
    "file": "KT_CHIEFAIM/02_BRUCE-LEES-10-MILLION-DOLLAR-PROMISE_79s.mp4",
    "hook": "How to write a goal like Bruce Lee's $10M",
    "dms": 12,
-   "ig_views": 28282,
-   "skip": 40.9,
+   "ig_views": 28330,
+   "skip": 41,
    "len": 79,
    "topic": "goals, asking, wishes"
   },
@@ -323,7 +314,7 @@
    "file": "KT_QUICKREAD/01_THE-LITTLE-RED-BOOK-THAT-WORKS_52s.mp4",
    "hook": "The secret to money fits in one small book",
    "dms": 8,
-   "ig_views": 8732,
+   "ig_views": 8741,
    "skip": 43.9,
    "len": 52,
    "topic": "secrets"
@@ -332,7 +323,7 @@
    "file": "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4",
    "hook": "The rich get in before you",
    "dms": 7,
-   "ig_views": 50630,
+   "ig_views": 50737,
    "skip": 35.2,
    "len": 55,
    "topic": "rich people habits"
@@ -341,7 +332,7 @@
    "file": "KT_BLESSWORDS/01_CURSING-THEM-HURTS-YOU-100-TIMES-MORE_115s.mp4",
    "hook": "Never curse the person who hurt you",
    "dms": 7,
-   "ig_views": 12519,
+   "ig_views": 12581,
    "skip": 41.5,
    "len": 115,
    "topic": "words and thoughts"
@@ -359,8 +350,8 @@
    "file": "KT_AUTHORITY/01_BE-CAREFUL-HOW-YOU-ASK-THE-UNIVERSE_99s.mp4",
    "hook": "Be careful how you word your goals",
    "dms": 3,
-   "ig_views": 4813,
-   "skip": 51,
+   "ig_views": 4821,
+   "skip": 51.1,
    "len": 99,
    "topic": "goals, asking, wishes"
   }
@@ -383,27 +374,11 @@
    "topic": "other"
   },
   {
-   "file": "KT_TWOWORDS/01_TWO-WORDS-KEEP-PEOPLE-BROKE_40s.mp4",
-   "hook": "Rich people never say the two words",
-   "ig_views": 81,
-   "skip": 37.3,
-   "len": 40,
-   "topic": "words and thoughts"
-  },
-  {
    "file": "KT_JOYWELL/01_HAPPINESS-FADES-JOY-DOESNT_54s.mp4",
    "hook": "This is why happiness fades but your joy won't",
    "ig_views": 97,
    "skip": 65.3,
    "len": 54,
-   "topic": "other"
-  },
-  {
-   "file": "KT_MOUNTAIN/01_CAN-YOU-CHANGE-IT-OR-NOT_40s.mp4",
-   "hook": "If you can't change it don't resist it",
-   "ig_views": 105,
-   "skip": 45.7,
-   "len": 40,
    "topic": "other"
   },
   {
@@ -413,6 +388,22 @@
    "skip": 64.7,
    "len": 43,
    "topic": "other"
+  },
+  {
+   "file": "KT_ALGORITHM/02_HE-ARGUED-THEN-DROVE-A-GREMLIN_53s.mp4",
+   "hook": "Stop arguing with people already rich",
+   "ig_views": 108,
+   "skip": 53.8,
+   "len": 53,
+   "topic": "rich people habits"
+  },
+  {
+   "file": "KT_FOUNTAINH/01_THE-GOVERNMENT-TOOK-EVERYTHING-HE-OWNED_64s.mp4",
+   "hook": "How rich people lose millions and feel nothing",
+   "ig_views": 113,
+   "skip": 61,
+   "len": 64,
+   "topic": "rich people habits"
   }
  ]
 }
