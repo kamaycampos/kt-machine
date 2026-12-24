@@ -25389,7 +25389,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-25T17:38",
+   "cta_keyword": "DREAM",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_HOW3/01_THE-BRAIN-IS-A-MUSCLE_55s.mp4",
@@ -25400,7 +25404,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-26T12:04",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_NEURO2/02_THE-POVERTY-WAVE-TRAP_64s.mp4",
@@ -25411,7 +25419,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-25T20:27",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_READING/01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s.mp4",
@@ -25422,7 +25434,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-26T07:38",
+   "cta_keyword": "DREAM",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WEALTH14/01_HOW-TO-RAISE-10000-CASH_46s.mp4",
@@ -25433,7 +25449,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-26T00:08",
+   "cta_keyword": "GOLD",
+   "cta_variant": 2,
+   "cta_kind": "question"
   }
  ]
 }
