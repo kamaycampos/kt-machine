@@ -25223,7 +25223,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25240,8 +25240,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says there are two words you never hear rich, successful, wealthy people say: when, then.\n\n\"When I make a lot of money, then I'll be really happy. When I pay off all my debt, then I'll be stress-free.\" He says that's what broke and struggling people say. Rich people don't say that.\n\nHis point: the money doesn't give you the attitude.\n\nHow often do you catch yourself saying when, then?\n\n#kevintrudeau #mindset #wealthmindset #success #money",
    "posted_at": "2026-12-24T00:39",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-24T09:00",
+   "tiktok_buffer_at": "2026-12-24T09:00",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_BOOKS2/01_HOW-TO-WIN-FRIENDS-AND-INFLUENCE-PEOPLE_57s.mp4",
