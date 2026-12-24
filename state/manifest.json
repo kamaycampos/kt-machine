@@ -25219,15 +25219,30 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says there are two words you never hear rich, successful, wealthy people say: when, then.\n\n\"When I make a lot of money, then I'll be really happy. When I pay off all my debt, then I'll be stress-free.\" He says that's what broke and struggling people say. Rich people don't say that.\n\nHis point: the money doesn't give you the attitude.\n\nHow often do you catch yourself saying when, then?\n\n#kevintrudeau #mindset #wealthmindset #success #money",
    "hook": "Rich people never say the two words",
    "bytes": 9489153,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-24T00:28",
    "cta_keyword": "MONEY",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1150306838004280/",
+    "instagram": "https://www.instagram.com/reel/DhUeIngBMn1/",
+    "youtube": "https://youtube.com/shorts/1M7JZ4Rpktc"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says there are two words you never hear rich, successful, wealthy people say: when, then.\n\n\"When I make a lot of money, then I'll be really happy. When I pay off all my debt, then I'll be stress-free.\" He says that's what broke and struggling people say. Rich people don't say that.\n\nHis point: the money doesn't give you the attitude.\n\nHow often do you catch yourself saying when, then?\n\n#kevintrudeau #mindset #wealthmindset #success #money",
+   "posted_at": "2026-12-24T00:39",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_BOOKS2/01_HOW-TO-WIN-FRIENDS-AND-INFLUENCE-PEOPLE_57s.mp4",
