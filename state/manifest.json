@@ -25584,7 +25584,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-27T21:06",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MINDSET6/01_HOW-TO-THINK-BIG-LIKE-A-BILLIONAIRE_57s.mp4",
@@ -25595,7 +25599,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-27T18:04",
+   "cta_keyword": "DREAM",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MINDSET6/01_STOP-WAITING-FOR-PERMISSION-TO-ACT_69s.mp4",
@@ -25606,7 +25614,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-28T00:17",
+   "cta_keyword": "DREAM",
+   "cta_variant": 2,
+   "cta_kind": "question"
   }
  ]
 }
