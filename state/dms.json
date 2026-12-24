@@ -1134,6 +1134,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDM1OTc5OTE0Mjg0ODAxNDozMzE2ODg4MDA1NzIyOTAzMjc5ODA5NTA4NjA1NjM3NDI3MgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18127662863284214": {
+   "platform": "instagram",
+   "post": "18404328469167293",
+   "keyword": "MONEY",
+   "comment_at": "2026-12-24T06:32:02+0000",
+   "sent_at": "2026-12-24T06:32:01.429074+00:00",
+   "user": "sategamanagement",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDAwOTg5MDkzODIxOTcxODozMzE2ODk3ODUyMzU4MzczMDUyMTUyNjg2ODM5NDM3NzIxNgZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -1412,7 +1423,8 @@
   "18109606580455830": "2026-12-23T16:41:42.601734+00:00",
   "18027419321951507": "2026-12-23T16:52:43.792996+00:00",
   "17917531269483909": "2026-12-23T17:52:54.075753+00:00",
-  "17958715650302753": "2026-12-24T05:03:06.730981+00:00"
+  "17958715650302753": "2026-12-24T05:03:06.730981+00:00",
+  "18127662863284214": "2026-12-24T06:32:01.429074+00:00"
  },
  "errors": [
   {
@@ -1815,7 +1827,7 @@
   },
   "18404328469167293": {
    "hidden": 15,
-   "counts": 15,
+   "counts": 16,
    "link": "https://www.instagram.com/reel/DhTAfebhN9U/",
    "posted": "2026-12-23T16:01",
    "noticed": "2026-12-23T16:07"
