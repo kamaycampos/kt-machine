@@ -102,6 +102,19 @@ SLOTS = [t.strip() for t in (os.environ.get("KT_SLOTS") or
          "08:00,11:30,14:30,17:30,20:30").split(",") if t.strip()]
 
 
+# KT PUSH WEEK (24 Dec 2026, Kamay: "Yes do it"). GIN's joining fee goes up Jan 1 and the free call comes
+# down after Dec 31, so through Dec 31 KT gets 2 more posts a day (6 -> 8), in the two widest gaps of its
+# grid. 8 a day is the most KT has posted before (3 Dec). Trial reels stay off. Ends by itself Jan 1.
+PUSH_FROM, PUSH_UNTIL, PUSH_TIMES = "2026-12-25", "2026-12-31", ["13:15", "22:30"]
+
+
+def day_slots(prefix, day, slots):
+    """The grid for one brand on one day: KT's grid plus the push-week slots inside PUSH_FROM..PUSH_UNTIL."""
+    if prefix != "AR" and PUSH_FROM <= day.isoformat() <= PUSH_UNTIL:
+        return list(slots) + [t for t in PUSH_TIMES if t not in slots]
+    return list(slots)
+
+
 def brand_slots(prefix):
     """The daily slot grid for ONE brand. `AR_SLOTS` overrides `KT_SLOTS`.
 
@@ -502,7 +515,7 @@ def plan(man):
                           >= BACK_AFTER_H * 3600))
         day = now.date()
         for _ in range(HORIZON_DAYS):
-            for hhmm in ((["NOW"] if _back and day == now.date() else []) + list(slots)):
+            for hhmm in ((["NOW"] if _back and day == now.date() else []) + day_slots(prefix, day, slots)):
                 if not queue:
                     break
                 if hhmm == "NOW":
@@ -540,7 +553,7 @@ def plan(man):
                 # the day gets it anyway - a gap serves nobody - but that is now
                 # the exception it should always have been.
                 dkey = when.strftime("%Y-%m-%d")
-                if per_day.get(dkey, 0) >= len(slots):
+                if per_day.get(dkey, 0) >= len(day_slots(prefix, when.date(), slots)):
                     continue
                 spent = used.setdefault(dkey, {})
 
