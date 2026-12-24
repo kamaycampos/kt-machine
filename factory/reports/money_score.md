@@ -1,4 +1,4 @@
-# Money score (kt-machine) - 2026-12-24T01:21Z
+# Money score (kt-machine) - 2026-12-24T04:39Z
 
 Last 30 days: 155 clips, 97 link DMs (0.63 a clip), 26 clips brought any DM. Views by platform: instagram 299,578, youtube 49,599, facebook 0, tiktok 24,061. Keywords: WISH 52, MONEY 38, BRAIN 24, KT 1, GOLD 1
 
