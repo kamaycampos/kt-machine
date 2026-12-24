@@ -1,41 +1,41 @@
-## ep_v4sow6o_p8: 1 of 1 clip(s) passed every gate
+## ep_v5o7ea5_p5: 1 of 2 clip(s) passed every gate
 
 
-## 2026-12-23 23:28
-  note KT_SUCCESS3/THE-OFFER-TO-SUCCESS: end snapped 459.91 -> 459.44s (after 'as I walked by.')
-  note KT_SUCCESS3/THE-OFFER-TO-SUCCESS: ending kept on the planner's words 'as I walked by.' (ends on 'by')
-ep_v4sow6o_p8__s0 (KT_SUCCESS3): 1 of 1 passed pre-render gates
+## 2026-12-24 02:27
+  note KT_KEVIN/THE-MILLION-DOLLAR-GOVERNMENT-SETTLEMENT: end snapped 612.79 -> 613.00s (after 'potentially could be over.')
+  note KT_KEVIN/THE-MILLION-DOLLAR-GOVERNMENT-SETTLEMENT: ending kept on the planner's words 'potentially could be over.' (ends inside a quote)
+  note KT_KEVIN/THE-WEEK-WITH-ME-OFFER: ending kept on the planner's words 'the dates and locations.' (cuts mid-sentence)
+ep_v5o7ea5_p5__s0 (KT_KEVIN): 2 of 2 passed pre-render gates
 
-RENDER ep_v4sow6o_p8__s0
-  WARP 01_THE-OFFER-TO-SUCCESS_51s.mp4: -SUCCESS_51s.mp4                        18 captions vs the sound  median +0.10s  worst-10% 0.83s  | words captioned 100% - re-timing each caption once
-  PASS 01_THE-OFFER-TO-SUCCESS_51s.mp4  01_THE-OFFER-TO-SUCCESS_51s.mp4                        18 captions vs the sound  median -0
-       FIRST 5s : If you want to become successful, if you have goals and dreams in life, and you think, | LAST  8s : I was walking in my house, Dave and I share a home, and he had it the first episode on the television as I walked by.
-TEST MODE - passing clips NOT uploaded or queued: KT_SUCCESS3
-  test clip kept in previews: TEST_KT_SUCCESS3--01_THE-OFFER-TO-SUCCESS_51s.mp4
-
-
-## ep_v5ratln_p3: 1 of 1 clip(s) passed every gate
-
-
-## 2026-12-23 23:25
-ep_v5ratln_p3__s0 (KT_WEALTH11): 1 of 1 passed pre-render gates
-
-RENDER ep_v5ratln_p3__s0
-  WARP 01_EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING_51s.mp4: ICATION-IS-SOME-FORM-OF-SELLING_51s.m   20 captions vs the sound  median +0.05s  worst-10% 0.59s  | words captioned 100% - re-timing each caption once
-  PASS 01_EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING_51s.mp4  01_EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING_51s.m   20 captions vs the sound  median -0
-       FIRST 5s : You have to be able to communicate with other people and develop affinity. | LAST  8s : It is important for somebody to do something you want done. Every communication is some form of "selling."
-TEST MODE - passing clips NOT uploaded or queued: KT_WEALTH11
-  test clip kept in previews: TEST_KT_WEALTH11--01_EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING_51s.mp4
-
-  drop KT_WEALTH11/EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING: end words 'some form of "selling."' dropped - ending moved off them
+RENDER ep_v5o7ea5_p5__s0
+  FAIL 01_THE-MILLION-DOLLAR-GOVERNMENT-SETTLEMENT_72s.mp4: ends off the planned words: plan ends 'potentially could be over.', clip ends 'asking for this potentially could b'
+  WARP 02_THE-WEEK-WITH-ME-OFFER_61s.mp4: TH-ME-OFFER_61s.mp4                      17 captions vs the sound  median +0.06s  worst-10% 0.73s  | words captioned 98% - re-timing each caption once
+  PASS 02_THE-WEEK-WITH-ME-OFFER_61s.mp4  02_THE-WEEK-WITH-ME-OFFER_61s.mp4                      17 captions vs the sound  median +0
+       FIRST 5s : If you make a contribution of $15,000, you get one week with me, a whole week with | LAST  8s : We want information on relationship processes. We will give you the dates and locations.
+TEST MODE - passing clips NOT uploaded or queued: KT_KEVIN
+  test clip kept in previews: TEST_KT_KEVIN--02_THE-WEEK-WITH-ME-OFFER_61s.mp4
 
 
-- **NOT QUEUED** `01_EVERY-COMMUNICATION-IS-SOME-FORM-OF-SELLING_51s.mp4` - opens mid-sentence on "have to be"
+## ep_v62tz85_p4: 1 of 1 clip(s) passed every gate
+
+
+## 2026-12-24 02:04
+  note KT_COMMUNICATIO/ALL-COMMUNICATIONS-IS-SELLING: end snapped 2349.82 -> 2349.69s (after 'same thing, communication.')
+ep_v62tz85_p4__s0 (KT_COMMUNICATIO): 1 of 1 passed pre-render gates
+
+RENDER ep_v62tz85_p4__s0
+  PASS 01_ALL-COMMUNICATIONS-IS-SELLING_69s.mp4  01_ALL-COMMUNICATIONS-IS-SELLING_69s.mp4               26 captions vs the sound  median +0
+       FIRST 5s : Energy works for people. | LAST  8s : Getting people into agreement, you could call it negotiation. It is all really forms of the same thing, communication.
+TEST MODE - passing clips NOT uploaded or queued: KT_COMMUNICATIO
+  test clip kept in previews: TEST_KT_COMMUNICATIO--01_ALL-COMMUNICATIONS-IS-SELLING_69s.mp4
+
+
+- **NOT QUEUED** `01_ALL-COMMUNICATIONS-IS-SELLING_69s.mp4` - opens mid-sentence on "people."
 
 ## ep_v6epqd7_p3: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-23 23:49
+## 2026-12-24 02:30
   note KT_WEALTH12/MONEY-IS-NOT-THE-ROOT-OF-EVIL: end snapped 2106.99 -> 2106.61s (after 'Jesus was not poor.')
 ep_v6epqd7_p3__s0 (KT_WEALTH12): 1 of 1 passed pre-render gates
 
@@ -44,10 +44,12 @@ RENDER ep_v6epqd7_p3__s0
   FAIL 01_MONEY-IS-NOT-THE-ROOT-OF-EVIL_146s.mp4: [FAIL] 01_MONEY-IS-NOT-THE-ROOT-OF-EVIL_146s.mp4              51 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 99%
 
 
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
 ## ep_v6vm6pp_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-23 23:32
+## 2026-12-24 02:07
   note KT_BUSINESS/THE-TAX-FREE-ROTH-ATM: end snapped 1963.48 -> 1963.10s (after 'buddy's startup business. Does anybody')
   note KT_BUSINESS/THE-TAX-FREE-ROTH-ATM: ending kept on the planner's words 'buddy's startup business. Does anybody' (cuts mid-sentence)
 ep_v6vm6pp_p2__s0 (KT_BUSINESS): 1 of 1 passed pre-render gates
@@ -56,35 +58,77 @@ RENDER ep_v6vm6pp_p2__s0
   FAIL 01_THE-TAX-FREE-ROTH-ATM_92s.mp4: not Kevin - his face in only 2 of 8 frames with a face
 
 
-## ep_vyd5bcd6ba: 1 of 1 clip(s) passed every gate
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+
+## ep_vy060c934e_p2: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-23 23:32
-  note KT_SUCCESS4/THE-20-MILLION-LEGAL-BILL: end snapped 1196.03 -> 1195.84s (after 'cure and prevent disease.')
-  note KT_SUCCESS4/THE-20-MILLION-LEGAL-BILL: ending kept on the planner's words 'cure and prevent disease.' (ends inside a quote)
-ep_vyd5bcd6ba__s0 (KT_SUCCESS4): 1 of 1 passed pre-render gates
+## 2026-12-24 02:03
+  note KT_MEDITATION/SIT-ON-YOUR-SIT-BONES: ending kept on the planner's words 'get in a comfortable position.' (next line completes it)
+ep_vy060c934e_p2__s0 (KT_MEDITATION): 1 of 1 passed pre-render gates
 
-RENDER ep_vyd5bcd6ba__s0
-  PASS 01_THE-20-MILLION-LEGAL-BILL_62s.mp4  01_THE-20-MILLION-LEGAL-BILL_62s.mp4                   23 captions vs the sound  median +0
-       FIRST 5s : That will cost 20 million in legal bills. So we are looking at it not that hard, but we are looking at it. | LAST  8s : All this information about choral calcium and natural ways to cure and prevent disease.
-TEST MODE - passing clips NOT uploaded or queued: KT_SUCCESS4
-  test clip kept in previews: TEST_KT_SUCCESS4--01_THE-20-MILLION-LEGAL-BILL_62s.mp4
+RENDER ep_vy060c934e_p2__s0
+  PASS 01_SIT-ON-YOUR-SIT-BONES_67s.mp4  01_SIT-ON-YOUR-SIT-BONES_67s.mp4                       11 captions vs the sound  median +0
+       FIRST 5s : If you want to sit on the floor on a pillow, that's fine. | LAST  8s : Yeah, because that sets you up to sit properly. Okay. But most importantly, get in a comfortable position.
+TEST MODE - passing clips NOT uploaded or queued: KT_MEDITATION
+  test clip kept in previews: TEST_KT_MEDITATION--01_SIT-ON-YOUR-SIT-BONES_67s.mp4
 
+
+## ep_vy31b1421e_p4: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-24 02:00
+ep_vy31b1421e_p4__s0 (KT_MANIFESTATIO3): 1 of 1 passed pre-render gates
+
+RENDER ep_vy31b1421e_p4__s0
+  FAIL 01_ACT-ENTHUSIASTIC-TO-FEEL-IT_55s.mp4: ends off the planned words: plan ends 'focus, concentration, and organization.', clip ends 'it important'
+
+
+## ep_vy9181eaad_p2: 0 of 1 clip(s) passed every gate
+
+
+## 2026-12-24 03:14
+  note KT_MOTIVATION/HOW-TO-ACHIEVE-YOUR-LIFE-GOALS: end snapped 1656.02 -> 1656.45s (after 'statement with our lives.')
+  note KT_MOTIVATION/HOW-TO-ACHIEVE-YOUR-LIFE-GOALS: ending kept on the planner's words 'statement with our lives.' (cuts mid-sentence)
+ep_vy9181eaad_p2__s0 (KT_MOTIVATION): 1 of 1 passed pre-render gates
+
+RENDER ep_vy9181eaad_p2__s0
+  FAIL 01_HOW-TO-ACHIEVE-YOUR-LIFE-GOALS_56s.mp4: not Kevin - his face in only 0 of 8 frames with a face
+
+
+## ep_vyc09118b5_p6: 1 of 1 clip(s) passed every gate
+
+
+## 2026-12-24 01:59
+  note KT_THE8/USE-YOUR-TWO-EARS-AND-ONE-MOUTH: end snapped 56.31 -> 56.10s (after 'website on the screen.')
+ep_vyc09118b5_p6__s0 (KT_THE8): 1 of 1 passed pre-render gates
+
+RENDER ep_vyc09118b5_p6__s0
+  WARP 01_USE-YOUR-TWO-EARS-AND-ONE-MOUTH_54s.mp4: -EARS-AND-ONE-MOUTH_54s.mp4             17 captions vs the sound  median +0.10s  worst-10% 0.65s  | words captioned 100% - re-timing each caption once
+  PASS 01_USE-YOUR-TWO-EARS-AND-ONE-MOUTH_54s.mp4  01_USE-YOUR-TWO-EARS-AND-ONE-MOUTH_54s.mp4             17 captions vs the sound  median -0
+       FIRST 5s : Your people skills can be improved dramatically. | LAST  8s : Go to the Kevin Trudeau Fan Club website. Maybe you can pop that email or website on the screen.
+TEST MODE - passing clips NOT uploaded or queued: KT_THE8
+  test clip kept in previews: TEST_KT_THE8--01_USE-YOUR-TWO-EARS-AND-ONE-MOUTH_54s.mp4
+
+
+- **NOT QUEUED** `01_USE-YOUR-TWO-EARS-AND-ONE-MOUTH_54s.mp4` - opens mid-sentence on "your people skills"
 
 ## UPLOAD
 2 clip(s) to add:
-   KT_SUCCESS3/01_THE-OFFER-TO-SUCCESS_51s.mp4  (7 MB)
-   KT_SUCCESS4/01_THE-20-MILLION-LEGAL-BILL_62s.mp4  (17 MB)
-      + 01_THE-OFFER-TO-SUCCESS_51s__ytfull.mp4
-      + 01_THE-OFFER-TO-SUCCESS_51s__cover.jpg
-      + 01_THE-OFFER-TO-SUCCESS_51s__thumb.jpg
-   added KT_SUCCESS3/01_THE-OFFER-TO-SUCCESS_51s.mp4  (release media4)
-      + 01_THE-20-MILLION-LEGAL-BILL_62s__story.mp4
-      + 01_THE-20-MILLION-LEGAL-BILL_62s__yt59.mp4
-      + 01_THE-20-MILLION-LEGAL-BILL_62s__ytfull.mp4
-      + 01_THE-20-MILLION-LEGAL-BILL_62s__cover.jpg
-      + 01_THE-20-MILLION-LEGAL-BILL_62s__thumb.jpg
-   added KT_SUCCESS4/01_THE-20-MILLION-LEGAL-BILL_62s.mp4  (release media4)
+   KT_KEVIN/02_THE-WEEK-WITH-ME-OFFER_61s.mp4  (13 MB)
+   KT_MEDITATION/01_SIT-ON-YOUR-SIT-BONES_67s.mp4  (15 MB)
+      + 02_THE-WEEK-WITH-ME-OFFER_61s__story.mp4
+      + 02_THE-WEEK-WITH-ME-OFFER_61s__yt59.mp4
+      + 02_THE-WEEK-WITH-ME-OFFER_61s__ytfull.mp4
+      + 02_THE-WEEK-WITH-ME-OFFER_61s__cover.jpg
+      + 02_THE-WEEK-WITH-ME-OFFER_61s__thumb.jpg
+   added KT_KEVIN/02_THE-WEEK-WITH-ME-OFFER_61s.mp4  (release media4)
+      + 01_SIT-ON-YOUR-SIT-BONES_67s__story.mp4
+      + 01_SIT-ON-YOUR-SIT-BONES_67s__yt59.mp4
+      + 01_SIT-ON-YOUR-SIT-BONES_67s__ytfull.mp4
+      + 01_SIT-ON-YOUR-SIT-BONES_67s__cover.jpg
+      + 01_SIT-ON-YOUR-SIT-BONES_67s__thumb.jpg
+   added KT_MEDITATION/01_SIT-ON-YOUR-SIT-BONES_67s.mp4  (release media4)
 
-manifest now holds 946 clips
+manifest now holds 948 clips
 commit and push state/manifest.json to let the machine see them

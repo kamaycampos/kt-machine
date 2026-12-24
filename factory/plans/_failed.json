@@ -18489,6 +18489,96 @@
     "You have to be able",
     "to communicate with other"
    ]
+  },
+  "ep_v5o7ea5_p5/THE-MILLION-DOLLAR-GOVERNMENT-SETTLEMENT": {
+   "plan": "ep_v5o7ea5_p5",
+   "source": "v5o7ea5.mp4",
+   "brand": "KT_KEVIN",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-MILLION-DOLLAR-GOVERNMENT-SETTLEMENT_72s.mp4: ends off the planned words: plan ends 'potentially could be over.', clip ends 'asking for this potentially could b'"
+   ],
+   "slug": "THE-MILLION-DOLLAR-GOVERNMENT-SETTLEMENT",
+   "in": 540.62,
+   "out": 616.0,
+   "start_words": "The government initially asked for",
+   "end_words": "potentially could be over.",
+   "hook": [
+    "The government initially",
+    "asked for a million dollars"
+   ]
+  },
+  "ep_v62tz85_p4/ALL-COMMUNICATIONS-IS-SELLING": {
+   "plan": "ep_v62tz85_p4",
+   "source": "v62tz85.mp4",
+   "brand": "KT_COMMUNICATIO",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_ALL-COMMUNICATIONS-IS-SELLING_69s.mp4` - opens mid-sentence on \"people.\""
+   ],
+   "slug": "ALL-COMMUNICATIONS-IS-SELLING",
+   "in": 2275.66,
+   "out": 2348.46,
+   "start_words": "Energy works through people. You",
+   "end_words": "same thing, communication.",
+   "hook": [
+    "How to communicate",
+    "with other people"
+   ]
+  },
+  "ep_v6epqd7_p3/MONEY-IS-NOT-THE-ROOT-OF-EVIL": {
+   "plan": "ep_v6epqd7_p3",
+   "source": "v6epqd7.mp4",
+   "brand": "KT_WEALTH12",
+   "tries": 1,
+   "why": [
+    "FAIL 01_MONEY-IS-NOT-THE-ROOT-OF-EVIL_146s.mp4: [FAIL] 01_MONEY-IS-NOT-THE-ROOT-OF-EVIL_146s.mp4              51 captions vs the sound  median +0.00s  worst-10% 0.52s  | words captioned 99%"
+   ],
+   "slug": "MONEY-IS-NOT-THE-ROOT-OF-EVIL",
+   "in": 1961.0,
+   "out": 2108.0,
+   "start_words": "You said that money is",
+   "end_words": "Jesus was not poor.",
+   "hook": [
+    "The rich know",
+    "money is not bad"
+   ]
+  },
+  "ep_v6vm6pp_p2/THE-TAX-FREE-ROTH-ATM": {
+   "plan": "ep_v6vm6pp_p2",
+   "source": "v6vm6pp.mp4",
+   "brand": "KT_BUSINESS",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-TAX-FREE-ROTH-ATM_92s.mp4: not Kevin - his face in only 2 of 8 frames with a face"
+   ],
+   "slug": "THE-TAX-FREE-ROTH-ATM",
+   "in": 1864.72,
+   "out": 1964.32,
+   "start_words": "You don't pay tax, you",
+   "end_words": "buddy's startup business. Does anybody",
+   "hook": [
+    "You don't pay tax",
+    "it's a tax-free ATM"
+   ]
+  },
+  "ep_vyc09118b5_p6/USE-YOUR-TWO-EARS-AND-ONE-MOUTH": {
+   "plan": "ep_vyc09118b5_p6",
+   "source": "vyc09118b5.mp4",
+   "brand": "KT_THE8",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_USE-YOUR-TWO-EARS-AND-ONE-MOUTH_54s.mp4` - opens mid-sentence on \"your people skills\""
+   ],
+   "slug": "USE-YOUR-TWO-EARS-AND-ONE-MOUTH",
+   "in": 0.0,
+   "out": 59.76,
+   "start_words": "your people skills can be",
+   "end_words": "website on the screen.",
+   "hook": [
+    "your people skills",
+    "can be improved dramatically"
+   ]
   }
  },
  "attempts": {
@@ -18655,7 +18745,9 @@
   "ep_vy11645459_p8": 2,
   "ep_v56da5e_p4": 2,
   "ep_v5hsmvp_p12": 2,
-  "ep_v6epqd7_p3": 1,
-  "ep_v6vm6pp_p2": 1
+  "ep_v6epqd7_p3": 2,
+  "ep_v6vm6pp_p2": 2,
+  "ep_vy31b1421e_p4": 1,
+  "ep_vy9181eaad_p2": 1
  }
 }
