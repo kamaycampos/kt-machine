@@ -18579,6 +18579,42 @@
     "your people skills",
     "can be improved dramatically"
    ]
+  },
+  "ep_vy31b1421e_p4/ACT-ENTHUSIASTIC-TO-FEEL-IT": {
+   "plan": "ep_vy31b1421e_p4",
+   "source": "vy31b1421e.mp4",
+   "brand": "KT_MANIFESTATIO3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_ACT-ENTHUSIASTIC-TO-FEEL-IT_55s.mp4: ends off the planned words: plan ends 'focus, concentration, and organization.', clip ends 'it important'"
+   ],
+   "slug": "ACT-ENTHUSIASTIC-TO-FEEL-IT",
+   "in": 2777.52,
+   "out": 2838.16,
+   "start_words": "if you want to feel enthusiastic",
+   "end_words": "focus, concentration, and organization.",
+   "hook": [
+    "If you want",
+    "to feel enthusiastic"
+   ]
+  },
+  "ep_vy9181eaad_p2/HOW-TO-ACHIEVE-YOUR-LIFE-GOALS": {
+   "plan": "ep_vy9181eaad_p2",
+   "source": "vy9181eaad.mp4",
+   "brand": "KT_MOTIVATION",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-ACHIEVE-YOUR-LIFE-GOALS_56s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-ACHIEVE-YOUR-LIFE-GOALS",
+   "in": 1600.0,
+   "out": 1655.0,
+   "start_words": "I'd like to ask whether",
+   "end_words": "statement with our lives.",
+   "hook": [
+    "How to achieve",
+    "your life goals"
+   ]
   }
  },
  "attempts": {
@@ -18747,7 +18783,9 @@
   "ep_v5hsmvp_p12": 2,
   "ep_v6epqd7_p3": 2,
   "ep_v6vm6pp_p2": 2,
-  "ep_vy31b1421e_p4": 1,
-  "ep_vy9181eaad_p2": 1
+  "ep_vy31b1421e_p4": 2,
+  "ep_vy9181eaad_p2": 2,
+  "ep_v6xt8s2_p3": 1,
+  "ep_vy699677e3_p2": 1
  }
 }
