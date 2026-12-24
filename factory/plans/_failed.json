@@ -18741,6 +18741,24 @@
     "If you don't",
     "if you can't tell me"
    ]
+  },
+  "ep_v7fk1y0_p3/THE-UNIVERSE-PROVES-YOUR-STATEMENTS": {
+   "plan": "ep_v7fk1y0_p3",
+   "source": "v7fk1y0.mp4",
+   "brand": "KT_MINDSET7",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-UNIVERSE-PROVES-YOUR-STATEMENTS_88s.mp4: ends off the planned words: plan ends 'We're talking about physics.', clip ends 'we talking about science we ta'"
+   ],
+   "slug": "THE-UNIVERSE-PROVES-YOUR-STATEMENTS",
+   "in": 398.4,
+   "out": 498.16,
+   "start_words": "When you say, \"I can't",
+   "end_words": "We're talking about physics.",
+   "hook": [
+    "When you say I",
+    "can't afford it"
+   ]
   }
  },
  "attempts": {
@@ -18915,6 +18933,6 @@
   "ep_vy699677e3_p2": 2,
   "ep_vybaaf69a6_p2": 2,
   "ep_v6sg6dz_p2": 2,
-  "ep_v7fk1y0_p3": 1
+  "ep_v7fk1y0_p3": 2
  }
 }
