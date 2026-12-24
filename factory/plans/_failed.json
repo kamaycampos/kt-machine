@@ -18759,6 +18759,24 @@
     "When you say I",
     "can't afford it"
    ]
+  },
+  "ep_vyfd7ed5ba_p2/HOW-TO-BUY-REAL-ESTATE-WITH-NOBODY": {
+   "plan": "ep_vyfd7ed5ba_p2",
+   "source": "vyfd7ed5ba.mp4",
+   "brand": "KT_THE9",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-TO-BUY-REAL-ESTATE-WITH-NOBODY_47s.mp4` - opens mid-sentence on \"or how to\""
+   ],
+   "slug": "HOW-TO-BUY-REAL-ESTATE-WITH-NOBODY",
+   "in": 1103.0,
+   "out": 1153.0,
+   "start_words": "How to buy real estate",
+   "end_words": "Ed, Hawaiian style, sandals, shorts.",
+   "hook": [
+    "How to buy real",
+    "estate with nobody now"
+   ]
   }
  },
  "attempts": {
