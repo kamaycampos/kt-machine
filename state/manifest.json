@@ -25696,7 +25696,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-28T14:20",
+   "cta_keyword": "GOLD",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MEMORY3/02_THE-5000-PERCENT-MEMORY-BOOST_63s.mp4",
@@ -25707,7 +25711,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-28T19:59",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_TEACHABILITY4/01_HOW-TO-BE-TEACHABLE-AND-SUCCEED_103s.mp4",
@@ -25718,7 +25726,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-28T17:13",
+   "cta_keyword": "DREAM",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
