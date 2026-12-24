@@ -25648,7 +25648,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-28T07:31",
+   "cta_keyword": "DREAM",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_TEACHABILITY3/01_SUCCESSFUL-PEOPLE-ARE-WILLING-TO-DO_46s.mp4",
@@ -25659,7 +25663,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-28T11:04",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
