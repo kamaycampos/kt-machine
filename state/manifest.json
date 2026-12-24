@@ -25290,7 +25290,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25307,23 +25307,40 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau breaks down the real key to building massive wealth. Most people chase whatever trend is hot, but jumping on bandwagons only yields small results. To make big money, you have to create the wave yourself.\n\nHe reveals how he took proven success patterns, tweaked just one key element, and tested it until he out-performed every competitor in the mail order market.\n\nAre you chasing trends or building your own wave?\n\n#kevintrudeau #wealthmindset #businessstrategy #successhabits #mindset #wish",
    "posted_at": "2026-12-24T11:59",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-24T20:02",
+   "tiktok_buffer_at": "2026-12-24T20:02",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_TEACHABILITY/01_FOLLOW-A-PROVEN-PATTERN-FOR-SUCCESS_48s.mp4",
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau reveals how he built his first mail order company by studying ads in publications like The National Enquirer. He dug up five years of old issues from his aunt's house to identify ads that ran continuously.\n\nKevin Trudeau explains that if an offer runs for five straight years, it is proven to produce cash. He bought the products and modeled their sales letters.\n\nWhy try guessing when you can model what already works?\n\n#kevintrudeau #entrepreneurship #businessgrowth #marketingtips #wealthmindset #wish",
    "hook": "How to follow a proven pattern for success",
    "bytes": 13615427,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-24T14:43",
    "cta_keyword": "DREAM",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1478846833830258/",
+    "instagram": "https://www.instagram.com/reel/DhWA95MhFcF/",
+    "youtube": "https://youtube.com/shorts/L5cjjFROSXE"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau reveals how he built his first mail order company by studying ads in publications like The National Enquirer. He dug up five years of old issues from his aunt's house to identify ads that ran continuously.\n\nKevin Trudeau explains that if an offer runs for five straight years, it is proven to produce cash. He bought the products and modeled their sales letters.\n\nWhy try guessing when you can model what already works?\n\n#kevintrudeau #entrepreneurship #businessgrowth #marketingtips #wealthmindset #wish",
+   "posted_at": "2026-12-24T15:03",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_THE7/01_NEVER-EVEN-HEARD-OF-THE-BOOK_46s.mp4",
