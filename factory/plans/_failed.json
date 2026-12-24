@@ -18615,6 +18615,59 @@
     "How to achieve",
     "your life goals"
    ]
+  },
+  "ep_v6rjcpv_p2/THE-BILLIONAIRE-BRAINWAVE-SECRET": {
+   "plan": "ep_v6rjcpv_p2",
+   "source": "v6rjcpv.mp4",
+   "brand": "KT_NEURO2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-BILLIONAIRE-BRAINWAVE-SECRET_62s.mp4: ends off the planned words: plan ends 'the top, karmic management.', clip ends 'big see you at the top'"
+   ],
+   "slug": "THE-BILLIONAIRE-BRAINWAVE-SECRET",
+   "in": 9.58,
+   "out": 71.68,
+   "start_words": "They broadcast on the brainwave",
+   "end_words": "the top, karmic management.",
+   "hook": [
+    "The secret to the billionaire brainwave"
+   ]
+  },
+  "ep_v6xt8s2_p3/THE-FIVE-BEST-FRIENDS-RULE": {
+   "plan": "ep_v6xt8s2_p3",
+   "source": "v6xt8s2.mp4",
+   "brand": "KT_WEALTH13",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-FIVE-BEST-FRIENDS-RULE_42s.mp4: ends off the planned words: plan ends 'Who were they before?', clip ends 'lives discernibly change after joining jin'"
+   ],
+   "slug": "THE-FIVE-BEST-FRIENDS-RULE",
+   "in": 2212.26,
+   "out": 2260.5,
+   "start_words": "Your income, as I mentioned",
+   "end_words": "Who were they before?",
+   "hook": [
+    "Your income as I",
+    "mentioned is the average"
+   ]
+  },
+  "ep_vy699677e3_p2/THE-SECRET-TO-ATTRACTING-MONEY": {
+   "plan": "ep_vy699677e3_p2",
+   "source": "vy699677e3.mp4",
+   "brand": "KT_ASSOCIATION",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-TO-ATTRACTING-MONEY_42s.mp4: [FAIL] 01_THE-SECRET-TO-ATTRACTING-MONEY_42s.mp4              8 captions vs the sound  median +0.00s  worst-10% 0.68s  | words captioned 102%"
+   ],
+   "slug": "THE-SECRET-TO-ATTRACTING-MONEY",
+   "in": 476.0,
+   "out": 517.0,
+   "start_words": "This is why when somebody",
+   "end_words": "the Global Information Network",
+   "hook": [
+    "This is why when",
+    "somebody is trying to use"
+   ]
   }
  },
  "attempts": {
@@ -18785,7 +18838,8 @@
   "ep_v6vm6pp_p2": 2,
   "ep_vy31b1421e_p4": 2,
   "ep_vy9181eaad_p2": 2,
-  "ep_v6xt8s2_p3": 1,
-  "ep_vy699677e3_p2": 1
+  "ep_v6xt8s2_p3": 2,
+  "ep_vy699677e3_p2": 2,
+  "ep_vybaaf69a6_p2": 1
  }
 }
