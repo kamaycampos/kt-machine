@@ -1,7 +1,7 @@
 {
- "made_at": "2026-12-23T22:59Z",
+ "made_at": "2026-12-24T01:21Z",
  "days": 30,
- "clips": 154,
+ "clips": 155,
  "dms": 97,
  "dms_per_clip": 0.63,
  "clips_with_dms": 26,
@@ -77,12 +77,12 @@
    },
    {
     "group": "other",
-    "clips": 46,
+    "clips": 47,
     "dms": 15,
-    "dms_per_clip": 0.33,
+    "dms_per_clip": 0.32,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.45,
-    "median_ig_views": 271
+    "median_ig_views": 267
    },
    {
     "group": "famous person story",
@@ -160,12 +160,12 @@
    },
    {
     "group": "other",
-    "clips": 48,
+    "clips": 49,
     "dms": 10,
-    "dms_per_clip": 0.21,
+    "dms_per_clip": 0.2,
     "clips_with_dms": 6,
     "dms_per_1k_views": 0.31,
-    "median_ig_views": 259
+    "median_ig_views": 252
    },
    {
     "group": "rich people",
@@ -234,12 +234,12 @@
    },
    {
     "group": "under 45 s",
-    "clips": 17,
+    "clips": 18,
     "dms": 3,
-    "dms_per_clip": 0.18,
+    "dms_per_clip": 0.17,
     "clips_with_dms": 3,
     "dms_per_1k_views": 0.24,
-    "median_ig_views": 327
+    "median_ig_views": 322
    }
   ],
   "skip_b": [
@@ -269,6 +269,15 @@
     "clips_with_dms": 3,
     "dms_per_1k_views": 0.28,
     "median_ig_views": 227
+   },
+   {
+    "group": "unknown",
+    "clips": 1,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 0
    }
   ]
  },
@@ -276,7 +285,7 @@
   "instagram": 299578,
   "youtube": 49599,
   "facebook": 0,
-  "tiktok": 24007
+  "tiktok": 24061
  },
  "last_7_days": {
   "clips": 40,

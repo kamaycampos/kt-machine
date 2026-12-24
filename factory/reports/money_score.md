@@ -1,6 +1,6 @@
-# Money score (kt-machine) - 2026-12-23T22:59Z
+# Money score (kt-machine) - 2026-12-24T01:21Z
 
-Last 30 days: 154 clips, 97 link DMs (0.63 a clip), 26 clips brought any DM. Views by platform: instagram 299,578, youtube 49,599, facebook 0, tiktok 24,007. Keywords: WISH 52, MONEY 38, BRAIN 24, KT 1, GOLD 1
+Last 30 days: 155 clips, 97 link DMs (0.63 a clip), 26 clips brought any DM. Views by platform: instagram 299,578, youtube 49,599, facebook 0, tiktok 24,061. Keywords: WISH 52, MONEY 38, BRAIN 24, KT 1, GOLD 1
 
 ## Winners (link DMs first)
 - 21 DMs (0.8 per 1,000 IG views), 25,237 IG views, skip 48.2%, 142 s, goals, asking, wishes: "The secret to getting what you ask for"
@@ -28,7 +28,7 @@ Last 30 days: 154 clips, 97 link DMs (0.63 a clip), 26 clips brought any DM. Vie
 | money system (banks, credit, taxes) | 8 | 5 | 0.62 | 0.6 | 603 |
 | rich people habits | 16 | 9 | 0.56 | 0.1 | 316 |
 | words and thoughts | 28 | 14 | 0.5 | 0.34 | 957 |
-| other | 46 | 15 | 0.33 | 0.45 | 271 |
+| other | 47 | 15 | 0.32 | 0.45 | 267 |
 | famous person story | 11 | 1 | 0.09 | 0.07 | 510 |
 
 ## Hook opener
@@ -41,7 +41,7 @@ Last 30 days: 154 clips, 97 link DMs (0.63 a clip), 26 clips brought any DM. Vie
 | be careful | 4 | 3 | 0.75 | 0.54 | 343 |
 | never | 22 | 9 | 0.41 | 0.28 | 459 |
 | this is why | 13 | 5 | 0.38 | 0.45 | 325 |
-| other | 48 | 10 | 0.21 | 0.31 | 259 |
+| other | 49 | 10 | 0.2 | 0.31 | 252 |
 | rich people | 6 | 1 | 0.17 | 0.03 | 1,949 |
 | why | 14 | 2 | 0.14 | 0.18 | 556 |
 | what | 2 | 0 | 0.0 | 0.0 | 1,147 |
@@ -53,7 +53,7 @@ Last 30 days: 154 clips, 97 link DMs (0.63 a clip), 26 clips brought any DM. Vie
 | 90 s and up | 46 | 41 | 0.89 | 0.45 | 562 |
 | 45-59 s | 44 | 36 | 0.82 | 0.27 | 694 |
 | 60-89 s | 47 | 17 | 0.36 | 0.28 | 292 |
-| under 45 s | 17 | 3 | 0.18 | 0.24 | 327 |
+| under 45 s | 18 | 3 | 0.17 | 0.24 | 322 |
 
 ## Skip at start
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
@@ -61,6 +61,7 @@ Last 30 days: 154 clips, 97 link DMs (0.63 a clip), 26 clips brought any DM. Vie
 | skip under 40% | 19 | 20 | 1.05 | 0.17 | 2,091 |
 | skip 40-60% | 112 | 74 | 0.66 | 0.44 | 393 |
 | skip over 60% | 23 | 3 | 0.13 | 0.28 | 227 |
+| unknown | 1 | 0 | 0.0 | 0.0 | 0 |
 
 DO MORE: topics ['goals, asking, wishes']; openers ['the secret to', 'how to']; length -.
 DO LESS: topics ['famous person story']; openers ['rich people', 'why', 'stop'].
