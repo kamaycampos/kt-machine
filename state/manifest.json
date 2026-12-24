@@ -25001,7 +25001,8 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "posted"
+    "tiktok": "posted",
+    "instagram_story": "winner story: story posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25159,7 +25160,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25176,8 +25177,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains that Hollywood celebrities and business moguls achieved massive success by reading The Magic of Believing. The core secret is learning how to get the feeling of already possessing what you desire.\n\nHe points out that classical success literature from the 1950s revealed the real mechanics of the Law of Attraction long before modern trends.\n\nHave you applied this technique to your goals?\n\n#kevintrudeau #manifestation #successhabits #lawofattraction #wealthmindset #wish",
    "posted_at": "2026-12-23T17:19",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-24T05:00",
+   "tiktok_buffer_at": "2026-12-24T05:00",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MOUNTAIN/01_CAN-YOU-CHANGE-IT-OR-NOT_40s.mp4",
