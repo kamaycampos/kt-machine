@@ -93,6 +93,11 @@
    "at": "2026-12-23T18:01:11.426064+00:00",
    "read": "conversations",
    "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
+  },
+  {
+   "at": "2026-12-24T05:12:22.133295+00:00",
+   "read": "conversations",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
   }
  ],
  "answered": {
