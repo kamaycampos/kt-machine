@@ -18706,6 +18706,41 @@
     "How to manifest",
     "what you want"
    ]
+  },
+  "ep_v6c74p7_p4/THIS-IS-WHY-YOU-SHOULD-DO-IT-NOW": {
+   "plan": "ep_v6c74p7_p4",
+   "source": "v6c74p7.mp4",
+   "brand": "KT_MINDSET6",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_THIS-IS-WHY-YOU-SHOULD-DO-IT-NOW_56s.mp4` - sentence starts with no stop: \"now When\""
+   ],
+   "slug": "THIS-IS-WHY-YOU-SHOULD-DO-IT-NOW",
+   "in": 2641.0,
+   "out": 2697.0,
+   "start_words": "The do it now attitude.",
+   "end_words": "It will make you unbeatable.",
+   "hook": [
+    "The do it now attitude"
+   ]
+  },
+  "ep_v6sg6dz_p2/THE-PRICE-OF-ANY-DESIRE": {
+   "plan": "ep_v6sg6dz_p2",
+   "source": "v6sg6dz.mp4",
+   "brand": "KT_PURPOSE",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-PRICE-OF-ANY-DESIRE_37s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-PRICE-OF-ANY-DESIRE",
+   "in": 829.92,
+   "out": 872.8,
+   "start_words": "If you don't, if you",
+   "end_words": "combination of two things.",
+   "hook": [
+    "If you don't",
+    "if you can't tell me"
+   ]
   }
  },
  "attempts": {
@@ -18879,6 +18914,7 @@
   "ep_v6xt8s2_p3": 2,
   "ep_vy699677e3_p2": 2,
   "ep_vybaaf69a6_p2": 2,
-  "ep_v6sg6dz_p2": 1
+  "ep_v6sg6dz_p2": 2,
+  "ep_v7fk1y0_p3": 1
  }
 }
