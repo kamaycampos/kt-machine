@@ -25756,7 +25756,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-29T00:50",
+   "cta_keyword": "DREAM",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   }
  ]
 }
