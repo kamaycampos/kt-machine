@@ -1,32 +1,32 @@
 {
- "at": "2026-12-24T06:41",
+ "at": "2026-12-24T09:18",
  "account": "what_do_you_wan7t",
  "profile": {
-  "follower_count": 684,
   "following_count": 2,
-  "likes_count": 15365,
-  "video_count": 244
+  "likes_count": 15380,
+  "video_count": 245,
+  "follower_count": 685
  },
  "videos": {
+  "KT_TWOWORDS/01_TWO-WORDS-KEEP-PEOPLE-BROKE_40s.mp4": {
+   "id": "7722684026284182798",
+   "view_count": 200,
+   "like_count": 21,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7722684026284182798?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 39,
+   "posted": "2026-12-24T01:58"
+  },
   "KT_BOOKS/01_THE-MAGIC-OF-BELIEVING-HOLLYWOOD-SECRET_110s.mp4": {
    "id": "7722730709042941198",
-   "view_count": 186,
+   "view_count": 201,
    "like_count": 11,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7722730709042941198?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 110,
    "posted": "2026-12-24T04:59"
-  },
-  "KT_TWOWORDS/01_TWO-WORDS-KEEP-PEOPLE-BROKE_40s.mp4": {
-   "id": "7722684026284182798",
-   "view_count": 192,
-   "like_count": 19,
-   "comment_count": 0,
-   "share_count": 0,
-   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7722684026284182798?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 39,
-   "posted": "2026-12-24T01:58"
   },
   "KT_CRYPTO3/01_ALTERNATIVE-COINS-WHERE-THE-MONEY-IS_64s.mp4": {
    "id": "7722586152699546894",
@@ -40,7 +40,7 @@
   },
   "KT_WEALTH8/01_THE-PRICE-OF-EVERYTHING-VALUE-OF-NOTHING_42s.mp4": {
    "id": "7722529178356141325",
-   "view_count": 100,
+   "view_count": 101,
    "like_count": 7,
    "comment_count": 0,
    "share_count": 0,
@@ -60,7 +60,7 @@
   },
   "KT_WEALTH6H/01_WHAT-EVERY-MILLIONAIRE-DID-FIRST_73s.mp4": {
    "id": "7722353941127777549",
-   "view_count": 902,
+   "view_count": 905,
    "like_count": 51,
    "comment_count": 0,
    "share_count": 2,
@@ -70,7 +70,7 @@
   },
   "KT_HOWH/01_HOW-THE-RICH-SET-TARGETS_56s.mp4": {
    "id": "7722307509804961037",
-   "view_count": 258,
+   "view_count": 260,
    "like_count": 24,
    "comment_count": 0,
    "share_count": 1,
@@ -90,8 +90,8 @@
   },
   "KT_WILDFIRE/02_NEVER-FEAR-THE-FIRE-IN-YOUR-LIFE_88s.mp4": {
    "id": "7722152593463479565",
-   "view_count": 152,
-   "like_count": 12,
+   "view_count": 154,
+   "like_count": 13,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7722152593463479565?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -130,7 +130,7 @@
   },
   "KT_CREATION/01_ALL-WEALTHY-PEOPLE-JOIN-A-CLUB_71s.mp4": {
    "id": "7721662368358403341",
-   "view_count": 276,
+   "view_count": 278,
    "like_count": 36,
    "comment_count": 2,
    "share_count": 0,
@@ -210,7 +210,7 @@
   },
   "KT_LISTENMORE/02_THE-SECRET-TO-PEOPLE-LIKING-YOU_154s.mp4": {
    "id": "7721022864098397454",
-   "view_count": 178,
+   "view_count": 179,
    "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
@@ -390,7 +390,7 @@
   },
   "KT_SIXTIMES/02_THE-STOCK-HE-SOLD-TOO-EARLY_152s.mp4": {
    "id": "7719000052563332365",
-   "view_count": 1063,
+   "view_count": 1065,
    "like_count": 55,
    "comment_count": 0,
    "share_count": 1,
@@ -440,7 +440,7 @@
   },
   "KT_ROBETOOR2/01_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_101s.mp4": {
    "id": "7718623380424936718",
-   "view_count": 902,
+   "view_count": 903,
    "like_count": 77,
    "comment_count": 0,
    "share_count": 2,
@@ -890,7 +890,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 570,
+   "view_count": 571,
    "like_count": 25,
    "comment_count": 5,
    "share_count": 0,
@@ -930,7 +930,7 @@
   },
   "KT_EPISODE/14_THE-1-3-BILLION-PIZZA_67s.mp4": {
    "id": "7713431463080873246",
-   "view_count": 99,
+   "view_count": 100,
    "like_count": 4,
    "comment_count": 0,
    "share_count": 1,
@@ -1270,7 +1270,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4753,
+   "view_count": 4755,
    "like_count": 418,
    "comment_count": 11,
    "share_count": 33,
@@ -1400,7 +1400,7 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 7250,
+   "view_count": 7254,
    "like_count": 553,
    "comment_count": 18,
    "share_count": 84,
@@ -1410,8 +1410,8 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14555,
-   "like_count": 1618,
+   "view_count": 14560,
+   "like_count": 1619,
    "comment_count": 27,
    "share_count": 80,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708198574059736351?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1420,8 +1420,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 65853,
-   "like_count": 2857,
+   "view_count": 65885,
+   "like_count": 2860,
    "comment_count": 85,
    "share_count": 283,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1630,7 +1630,7 @@
   },
   "KT_UNDERTOWR2/01_FIVE-FRIENDS-YOUR-INCOME_165s.mp4": {
    "id": "7706143189014416670",
-   "view_count": 692,
+   "view_count": 693,
    "like_count": 63,
    "comment_count": 5,
    "share_count": 19,
@@ -1727,16 +1727,6 @@
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7705136024539696415?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 75,
    "posted": "2026-11-06T19:03"
-  },
-  "KT_BOOKSHELF/01_ELONS-LOCKED-DOOR-RITUAL_53s.mp4": {
-   "id": "7704874655219223839",
-   "view_count": 9211,
-   "like_count": 65,
-   "comment_count": 13,
-   "share_count": 3,
-   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7704874655219223839?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 52,
-   "posted": "2026-11-06T02:09"
   }
  }
 }
