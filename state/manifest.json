@@ -25184,15 +25184,30 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nYou're faced with a mountain. Kevin Trudeau asks one question: is it something you can change, or can't change?\n\nIf you can't change it, don't resist it. Have the patience to accept it. If you can change it, have the courage to change it, and the wisdom to know the difference.\n\nHe quotes Albert Einstein: \"It's not that I'm so smart. It's just that I stay with problems longer.\"\n\nWhat mountain are you facing right now?\n\n#kevintrudeau #mindset #success #adversity #motivation",
    "hook": "If you can't change it don't resist it",
    "bytes": 9254449,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-23T19:55",
    "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1527386259524491/",
+    "instagram": "https://www.instagram.com/reel/DhT-DafBHox/",
+    "youtube": "https://youtube.com/shorts/p40_7S4LDoU"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nYou're faced with a mountain. Kevin Trudeau asks one question: is it something you can change, or can't change?\n\nIf you can't change it, don't resist it. Have the patience to accept it. If you can change it, have the courage to change it, and the wisdom to know the difference.\n\nHe quotes Albert Einstein: \"It's not that I'm so smart. It's just that I stay with problems longer.\"\n\nWhat mountain are you facing right now?\n\n#kevintrudeau #mindset #success #adversity #motivation",
+   "posted_at": "2026-12-23T19:59",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_TWOWORDS/01_TWO-WORDS-KEEP-PEOPLE-BROKE_40s.mp4",
