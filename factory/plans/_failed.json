@@ -18813,6 +18813,77 @@
     "This is why you",
     "can remember fifteen words"
    ]
+  },
+  "ep_v6bge5y_p6/HOW-TO-MAKE-MONEY-IN-REAL-ESTATE": {
+   "plan": "ep_v6bge5y_p6",
+   "source": "v6bge5y.mp4",
+   "brand": "KT_THE10",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-TO-MAKE-MONEY-IN-REAL-ESTATE_46s.mp4` - opens mid-sentence on \"down,\"; ends mid-thought on \"I'd buy a\""
+   ],
+   "slug": "HOW-TO-MAKE-MONEY-IN-REAL-ESTATE",
+   "in": 149.0,
+   "out": 198.0,
+   "start_words": "how to make money in",
+   "end_words": "I buy a different house.",
+   "hook": [
+    "How to make money",
+    "in real estate"
+   ]
+  },
+  "ep_v6bge5y_p6/HOW-TO-GET-RICH-WITH-ALL-THE": {
+   "plan": "ep_v6bge5y_p6",
+   "source": "v6bge5y.mp4",
+   "brand": "KT_THE10",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_HOW-TO-GET-RICH-WITH-ALL-THE_47s.mp4` - opens mid-sentence on \"on how to\""
+   ],
+   "slug": "HOW-TO-GET-RICH-WITH-ALL-THE",
+   "in": 487.0,
+   "out": 536.0,
+   "start_words": "how to get rich with",
+   "end_words": "landing page on the website.",
+   "hook": [
+    "How to get rich",
+    "with all the promises"
+   ]
+  },
+  "ep_v6y4es4_p4/HOW-TO-STAY-MENTALLY-BROKE": {
+   "plan": "ep_v6y4es4_p4",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_WEALTH15",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-STAY-MENTALLY-BROKE_53s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-STAY-MENTALLY-BROKE",
+   "in": 909.52,
+   "out": 965.52,
+   "start_words": "You can do it in",
+   "end_words": "a minute or two.",
+   "hook": [
+    "You can do it in a million",
+    "different ways"
+   ]
+  },
+  "ep_v6y4es4_p4/HOW-TO-DREAM-BIG-AND-TRUST": {
+   "plan": "ep_v6y4es4_p4",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_WEALTH15",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-DREAM-BIG-AND-TRUST_49s.mp4: not Kevin - his face in only 1 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-DREAM-BIG-AND-TRUST",
+   "in": 3100.4,
+   "out": 3150.88,
+   "start_words": "Stop, cancel, cancel, cancel, cancel.",
+   "end_words": "become an open vessel.",
+   "hook": [
+    "Stop, cancel, cancel, cancel, cancel"
+   ]
   }
  },
  "attempts": {
@@ -18988,6 +19059,8 @@
   "ep_vybaaf69a6_p2": 2,
   "ep_v6sg6dz_p2": 2,
   "ep_v7fk1y0_p3": 2,
-  "ep_v6y4es4_p4": 1
+  "ep_v6y4es4_p4": 2,
+  "ep_vycc1864da_p2": 1,
+  "ep_vycc1864da_p3": 1
  }
 }
