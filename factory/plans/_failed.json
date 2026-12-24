@@ -18668,6 +18668,44 @@
     "This is why when",
     "somebody is trying to use"
    ]
+  },
+  "ep_v4y99ab_p5/INCOME-DOES-NOT-EXCEED-DEVELOPMENT": {
+   "plan": "ep_v4y99ab_p5",
+   "source": "v4y99ab.mp4",
+   "brand": "KT_MINDSET5",
+   "tries": 1,
+   "why": [
+    "FAIL 01_INCOME-DOES-NOT-EXCEED-DEVELOPMENT_55s.mp4: not Kevin - his face in only 1 of 8 frames with a face"
+   ],
+   "slug": "INCOME-DOES-NOT-EXCEED-DEVELOPMENT",
+   "in": 3227.88,
+   "out": 3290.12,
+   "start_words": "You can have more than",
+   "end_words": "in the same pockets.\"",
+   "hook": [
+    "You can have",
+    "more than you've"
+   ]
+  },
+  "ep_vybaaf69a6_p2/THE-ONE-REASON-MANIFESTING-FAILS": {
+   "plan": "ep_vybaaf69a6_p2",
+   "source": "vybaaf69a6.mp4",
+   "brand": "KT_MANIFESTING2",
+   "tries": 1,
+   "why": [
+    "note KT_MANIFESTING2/THE-ONE-REASON-MANIFESTING-FAILS: start snapped 1166.36 -> 1165.74s (before 'the one reason that manifesting')",
+    "note KT_MANIFESTING2/THE-ONE-REASON-MANIFESTING-FAILS: end snapped 1246.29 -> 1245.50s (after 'nothing is going to change')",
+    "note KT_MANIFESTING2/THE-ONE-REASON-MANIFESTING-FAILS: ending kept on the planner's words 'nothing is going to change' (cuts mid-sentence)"
+   ],
+   "slug": "THE-ONE-REASON-MANIFESTING-FAILS",
+   "in": 1161.04,
+   "out": 1249.32,
+   "start_words": "the one reason that manifesting",
+   "end_words": "nothing is going to change",
+   "hook": [
+    "How to manifest",
+    "what you want"
+   ]
   }
  },
  "attempts": {
@@ -18840,6 +18878,7 @@
   "ep_vy9181eaad_p2": 2,
   "ep_v6xt8s2_p3": 2,
   "ep_vy699677e3_p2": 2,
-  "ep_vybaaf69a6_p2": 1
+  "ep_vybaaf69a6_p2": 2,
+  "ep_v6sg6dz_p2": 1
  }
 }

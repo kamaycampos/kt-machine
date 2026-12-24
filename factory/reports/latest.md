@@ -1,118 +1,106 @@
-## ep_v6rjcpv_p2: 1 of 2 clip(s) passed every gate
+## ep_v4y99ab_p5: 1 of 2 clip(s) passed every gate
 
 
-## 2026-12-24 09:13
-  note KT_NEURO2/THE-BILLIONAIRE-BRAINWAVE-SECRET: end snapped 71.93 -> 71.02s (after 'the top, karmic management.')
-  note KT_NEURO2/THE-BILLIONAIRE-BRAINWAVE-SECRET: ending kept on the planner's words 'the top, karmic management.' (cuts mid-sentence)
-  note KT_NEURO2/THE-POVERTY-WAVE-TRAP: end snapped 1323.31 -> 1322.86s (after 'something called the hippocampus.')
-  note KT_NEURO2/THE-POVERTY-WAVE-TRAP: ending kept on the planner's words 'something called the hippocampus.' (cuts mid-sentence)
-ep_v6rjcpv_p2__s0 (KT_NEURO2): 2 of 2 passed pre-render gates
+## 2026-12-24 11:44
+  note KT_MINDSET5/INCOME-DOES-NOT-EXCEED-DEVELOPMENT: end snapped 3286.67 -> 3288.74s (after 'in the same pockets."')
+  note KT_MINDSET5/INCOME-DOES-NOT-EXCEED-DEVELOPMENT: ending kept on the planner's words 'in the same pockets."' (ends inside a quote)
+  note KT_MINDSET5/LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY: end snapped 4198.11 -> 4199.62s (after 'to become movie critic.')
+  note KT_MINDSET5/LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY: ending kept on the planner's words 'to become movie critic.' (cuts mid-sentence)
+ep_v4y99ab_p5__s0 (KT_MINDSET5): 2 of 2 passed pre-render gates
 
-RENDER ep_v6rjcpv_p2__s0
-  FAIL 01_THE-BILLIONAIRE-BRAINWAVE-SECRET_62s.mp4: ends off the planned words: plan ends 'the top, karmic management.', clip ends 'big see you at the top'
-  RETIME 02_THE-POVERTY-WAVE-TRAP_64s.mp4: captions +0.57s off throughout - re-rendering once
-  WARP 02_THE-POVERTY-WAVE-TRAP_64s.mp4: -WAVE-TRAP_64s.mp4                       24 captions vs the sound  median +0.02s  worst-10% 0.52s  | words captioned 99% - re-timing each caption once
-  PASS 02_THE-POVERTY-WAVE-TRAP_64s.mp4  02_THE-POVERTY-WAVE-TRAP_64s.mp4                       24 captions vs the sound  median +0
-       FIRST 5s : You can call that the slave or poverty wage. | LAST  8s : They have something different in their brain than you. In the brain, there is something called the hippocampus.
-TEST MODE - passing clips NOT uploaded or queued: KT_NEURO2
-  test clip kept in previews: TEST_KT_NEURO2--02_THE-POVERTY-WAVE-TRAP_64s.mp4
+RENDER ep_v4y99ab_p5__s0
+  FAIL 01_INCOME-DOES-NOT-EXCEED-DEVELOPMENT_55s.mp4: not Kevin - his face in only 1 of 8 frames with a face
+  PASS 02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_58s.mp4  02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_   16 captions vs the sound  median +0
+       FIRST 5s : The point is, every day, you should be listening to positive | LAST  8s : Now, I am going to become movie critic.
+TEST MODE - passing clips NOT uploaded or queued: KT_MINDSET5
+  test clip kept in previews: TEST_KT_MINDSET5--02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_58s.mp4
 
 
-## ep_v6v9urd_p7: 1 of 1 clip(s) passed every gate
+## ep_v561cfx_p4: 2 of 2 clip(s) passed every gate
 
 
-## 2026-12-24 09:05
-  note KT_HOW3/THE-BRAIN-IS-A-MUSCLE: start snapped 1676.30 -> 1675.84s (before 'The brain is effectively a')
-  note KT_HOW3/THE-BRAIN-IS-A-MUSCLE: end snapped 1730.49 -> 1730.64s (after 'your friends and family."')
-  note KT_HOW3/THE-BRAIN-IS-A-MUSCLE: ending kept on the planner's words 'your friends and family."' (cuts mid-sentence)
-ep_v6v9urd_p7__s0 (KT_HOW3): 1 of 1 passed pre-render gates
+## 2026-12-24 11:47
+  note KT_MARKETING/ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS: end snapped 235.87 -> 235.29s (after 'training in the Brotherhood.')
+  note KT_MARKETING/ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS: ending kept on the planner's words 'training in the Brotherhood.' (cuts mid-sentence)
+  note KT_MARKETING/CLEARING-ANSTRAL-FINANCIAL-BLOCKS: end snapped 2651.80 -> 2651.75s (after 'that money is good.')
+  note KT_MARKETING/CLEARING-ANSTRAL-FINANCIAL-BLOCKS: ending kept on the planner's words 'that money is good.' (cuts mid-sentence)
+ep_v561cfx_p4__s0 (KT_MARKETING): 2 of 2 passed pre-render gates
 
-RENDER ep_v6v9urd_p7__s0
-  WARP 01_THE-BRAIN-IS-A-MUSCLE_55s.mp4: S-A-MUSCLE_55s.mp4                       7 captions vs the sound  median +0.22s  worst-10% 0.55s  | words captioned 100% - re-timing each caption once
-  PASS 01_THE-BRAIN-IS-A-MUSCLE_55s.mp4  01_THE-BRAIN-IS-A-MUSCLE_55s.mp4                       7 captions vs the sound  median +0.
-       FIRST 5s : The brain is effectively a muscle in that respect, so that is why mega memory is so important. | LAST  8s : Yes, you can remember playing cards, but don't use this as an unfair advantage to make money off your friends and family.
-TEST MODE - passing clips NOT uploaded or queued: KT_HOW3
-  test clip kept in previews: TEST_KT_HOW3--01_THE-BRAIN-IS-A-MUSCLE_55s.mp4
-
-
-## ep_v6xt8s2_p3: 0 of 1 clip(s) passed every gate
-
-
-## 2026-12-24 08:48
-  note KT_WEALTH13/THE-FIVE-BEST-FRIENDS-RULE: start snapped 2215.19 -> 2215.15s (before 'Your income, as I mentioned')
-  note KT_WEALTH13/THE-FIVE-BEST-FRIENDS-RULE: end snapped 2257.98 -> 2257.43s (after 'Who were they before?')
-ep_v6xt8s2_p3__s0 (KT_WEALTH13): 1 of 1 passed pre-render gates
-
-RENDER ep_v6xt8s2_p3__s0
-  FAIL 01_THE-FIVE-BEST-FRIENDS-RULE_42s.mp4: ends off the planned words: plan ends 'Who were they before?', clip ends 'lives discernibly change after joining jin'
+RENDER ep_v561cfx_p4__s0
+  PASS 01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s.mp4  01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s.mp4      22 captions vs the sound  median +0
+       FIRST 5s : What type of attitude does a rich person have? | LAST  8s : Do you want to make a decision or say yes to an offer and succeed in business? From my training in the Brotherhood.
+  PASS 02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s.mp4  02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s.mp4           24 captions vs the sound  median +0
+       FIRST 5s : They know that money is good. They know that money is good. It's not evil. | LAST  8s : You may not agree with some of the other things they've done, but they still gave money because they believe that money is good.
+TEST MODE - passing clips NOT uploaded or queued: KT_MARKETING
+  test clip kept in previews: TEST_KT_MARKETING--01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s.mp4
+  test clip kept in previews: TEST_KT_MARKETING--02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s.mp4
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
-
-## ep_v7htumc_p2: 1 of 1 clip(s) passed every gate
+## ep_v57ytlx_p4: 1 of 1 clip(s) passed every gate
 
 
-## 2026-12-24 08:50
-  note KT_READING/RICH-PEOPLE-SPEND-TIME-INVESTING: end snapped 302.27 -> 301.73s (after '15 minutes, three days a week?')
-ep_v7htumc_p2__s0 (KT_READING): 1 of 1 passed pre-render gates
+## 2026-12-24 11:26
+  note KT_CRYPTO4/SAVE-UP-FOR-A-NICE-RESTAURANT: end snapped 3344.15 -> 3345.42s (after 'determined to become successful.')
+ep_v57ytlx_p4__s0 (KT_CRYPTO4): 1 of 1 passed pre-render gates
 
-RENDER ep_v7htumc_p2__s0
-  PASS 01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s.mp4  01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s.mp4            29 captions vs the sound  median +0
-       FIRST 5s : You have to invest time reading. There is magic | LAST  8s : To learn something new, to study. Can't you find a half an hour or even 15 minutes three days a week?
-TEST MODE - passing clips NOT uploaded or queued: KT_READING
-  test clip kept in previews: TEST_KT_READING--01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s.mp4
-
-
-## ep_v7kek28_p3: 1 of 1 clip(s) passed every gate
+RENDER ep_v57ytlx_p4__s0
+  PASS 01_SAVE-UP-FOR-A-NICE-RESTAURANT_43s.mp4  01_SAVE-UP-FOR-A-NICE-RESTAURANT_43s.mp4               16 captions vs the sound  median +0
+       FIRST 5s : You can go to a nice restaurant, so you can just be in a room with wealthy people. Their energy. | LAST  8s : Success is off and we're committed 100% and determined to become successful.
+TEST MODE - passing clips NOT uploaded or queued: KT_CRYPTO4
+  test clip kept in previews: TEST_KT_CRYPTO4--01_SAVE-UP-FOR-A-NICE-RESTAURANT_43s.mp4
 
 
-## 2026-12-24 08:42
-  note KT_WEALTH14/HOW-TO-RAISE-10000-CASH: end snapped 535.01 -> 534.86s (after 'before I was 18 years old.')
-  note KT_WEALTH14/HOW-TO-RAISE-10000-CASH: ending kept on the planner's words 'before I was 18 years old.' (ends inside a quote)
-ep_v7kek28_p3__s0 (KT_WEALTH14): 1 of 1 passed pre-render gates
-
-RENDER ep_v7kek28_p3__s0
-  PASS 01_HOW-TO-RAISE-10000-CASH_46s.mp4  01_HOW-TO-RAISE-10000-CASH_46s.mp4                     16 captions vs the sound  median +0
-       FIRST 5s : The special report is going to teach you how to raise $10,000 cash in 24 hours. | LAST  8s : Cash and money orders, and I'm thinking I'm rich. I made over a million dollars in that profit before I was 18 years old.
-TEST MODE - passing clips NOT uploaded or queued: KT_WEALTH14
-  test clip kept in previews: TEST_KT_WEALTH14--01_HOW-TO-RAISE-10000-CASH_46s.mp4
+## ep_v6sg6dz_p2: 0 of 1 clip(s) passed every gate
 
 
-## ep_vy31b1421e_p5: 1 of 1 clip(s) passed every gate
+## 2026-12-24 11:29
+ep_v6sg6dz_p2__s0 (KT_PURPOSE): 1 of 1 passed pre-render gates
+
+RENDER ep_v6sg6dz_p2__s0
+  FAIL 01_THE-PRICE-OF-ANY-DESIRE_37s.mp4: not Kevin - his face in only 0 of 8 frames with a face
 
 
-## 2026-12-24 08:47
-  note KT_ALGORITHM2/STOP-TELLING-YOUR-VICTIM-STORY: start snapped 3020.78 -> 3019.05s (before 'Stop telling your story.')
-  note KT_ALGORITHM2/STOP-TELLING-YOUR-VICTIM-STORY: end snapped 3079.15 -> 3079.36s (after 'spouse and my kids.')
-  note KT_ALGORITHM2/STOP-TELLING-YOUR-VICTIM-STORY: ending kept on the planner's words 'spouse and my kids.' (cuts mid-sentence)
-ep_vy31b1421e_p5__s0 (KT_ALGORITHM2): 1 of 1 passed pre-render gates
-
-RENDER ep_vy31b1421e_p5__s0
-  PASS 01_STOP-TELLING-YOUR-VICTIM-STORY_60s.mp4  01_STOP-TELLING-YOUR-VICTIM-STORY_60s.mp4              20 captions vs the sound  median +0
-       FIRST 5s : 6. Stop telling your story. | LAST  8s : Bless my governor, or bless my family, each one, and bless my friends, and bless my spouse and my kids.
-TEST MODE - passing clips NOT uploaded or queued: KT_ALGORITHM2
-  test clip kept in previews: TEST_KT_ALGORITHM2--01_STOP-TELLING-YOUR-VICTIM-STORY_60s.mp4
+## ep_v700gbc_p3: 2 of 2 clip(s) passed every gate
 
 
-## ep_vy699677e3_p2: 0 of 1 clip(s) passed every gate
+## 2026-12-24 11:55
+  note KT_WHY/THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW: start snapped 2468.14 -> 2468.00s (before 'Unless they take massive and immediate')
+  note KT_WHY/THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW: end snapped 2552.21 -> 2551.77s (after 'as long as it's somebody else's')
+  note KT_WHY/THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW: ending kept on the planner's words 'as long as it's somebody else's' (cuts mid-sentence)
+  note KT_WHY/THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS: end snapped 486.43 -> 486.26s (after 'a break in communication.')
+  note KT_WHY/THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS: ending kept on the planner's words 'a break in communication.' (cuts mid-sentence)
+ep_v700gbc_p3__s0 (KT_WHY): 2 of 2 passed pre-render gates
+
+RENDER ep_v700gbc_p3__s0
+  RETIME 01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s.mp4: captions +0.39s off throughout - re-rendering once
+  PASS 01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s.mp4  01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s.mp4        11 captions vs the sound  median +0
+       FIRST 5s : That's true. So you must know how to communicate because all | LAST  8s : But the other person then gets what you're saying, and the affinity between you and that other person goes up dramatically because you don't have a break in com
+  PASS 02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s.mp4  02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s.mp4      24 captions vs the sound  median +0
+       FIRST 5s : Unless they take massive immediate action, they are never going to achieve their dreams. | LAST  8s : You ever hear of that? OK. Well, it's not true. Oh, it's not. Experience is the best teacher as long as it's somebody else's experience.
+TEST MODE - passing clips NOT uploaded or queued: KT_WHY
+  test clip kept in previews: TEST_KT_WHY--01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s.mp4
+  test clip kept in previews: TEST_KT_WHY--02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s.mp4
 
 
-## 2026-12-24 08:47
-  note KT_ASSOCIATION/THE-SECRET-TO-ATTRACTING-MONEY: end snapped 516.95 -> 517.29s (after 'the Global Information Network')
-  note KT_ASSOCIATION/THE-SECRET-TO-ATTRACTING-MONEY: ending kept on the planner's words 'the Global Information Network' (cuts mid-sentence)
-ep_vy699677e3_p2__s0 (KT_ASSOCIATION): 1 of 1 passed pre-render gates
-
-RENDER ep_vy699677e3_p2__s0
-  WARP 01_THE-SECRET-TO-ATTRACTING-MONEY_42s.mp4: TO-ATTRACTING-MONEY_42s.mp4              8 captions vs the sound  median +0.31s  worst-10% 1.04s  | words captioned 102% - re-timing each caption once
-  FAIL 01_THE-SECRET-TO-ATTRACTING-MONEY_42s.mp4: [FAIL] 01_THE-SECRET-TO-ATTRACTING-MONEY_42s.mp4              8 captions vs the sound  median +0.00s  worst-10% 0.68s  | words captioned 102%
+## ep_v7kek28_p4: 1 of 1 clip(s) passed every gate
 
 
-- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
+## 2026-12-24 11:44
+  note KT_TEACHABILITY2/HOW-TO-TEACH-YOURSELF-SUCCESS: ending kept on the planner's words 'was a pack rat.' (cuts mid-sentence)
+ep_v7kek28_p4__s0 (KT_TEACHABILITY2): 1 of 1 passed pre-render gates
+
+RENDER ep_v7kek28_p4__s0
+  WARP 01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s.mp4: -YOURSELF-SUCCESS_61s.mp4               22 captions vs the sound  median +0.06s  worst-10% 0.59s  | words captioned 100% - re-timing each caption once
+  PASS 01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s.mp4  01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s.mp4               22 captions vs the sound  median -0
+       FIRST 5s : If you say that you want more money, you want to get out of debt, you want a better relationship, you want a better brother, | LAST  8s : What I did was I looked at ads that were running in the National Enquirer, and my aunt was a pack rat.
+TEST MODE - passing clips NOT uploaded or queued: KT_TEACHABILITY2
+  test clip kept in previews: TEST_KT_TEACHABILITY2--01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s.mp4
+
 
 ## ep_vybaaf69a6_p2: 0 of 1 clip(s) passed every gate
 
 
-## 2026-12-24 08:58
+## 2026-12-24 11:42
   note KT_MANIFESTING2/THE-ONE-REASON-MANIFESTING-FAILS: start snapped 1166.36 -> 1165.74s (before 'the one reason that manifesting')
   note KT_MANIFESTING2/THE-ONE-REASON-MANIFESTING-FAILS: end snapped 1246.29 -> 1245.50s (after 'nothing is going to change')
   note KT_MANIFESTING2/THE-ONE-REASON-MANIFESTING-FAILS: ending kept on the planner's words 'nothing is going to change' (cuts mid-sentence)
@@ -123,37 +111,45 @@ RENDER ep_vybaaf69a6_p2__s0
   FAIL 01_THE-ONE-REASON-MANIFESTING-FAILS_80s.mp4: [FAIL] 01_THE-ONE-REASON-MANIFESTING-FAILS_80s.mp4            31 captions vs the sound  median +0.01s  worst-10% 0.52s  | words captioned 100%
 
 
-## UPLOAD
-5 clip(s) to add:
-   KT_ALGORITHM2/01_STOP-TELLING-YOUR-VICTIM-STORY_60s.mp4  (10 MB)
-   KT_HOW3/01_THE-BRAIN-IS-A-MUSCLE_55s.mp4  (16 MB)
-   KT_NEURO2/02_THE-POVERTY-WAVE-TRAP_64s.mp4  (20 MB)
-   KT_READING/01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s.mp4  (19 MB)
-   KT_WEALTH14/01_HOW-TO-RAISE-10000-CASH_46s.mp4  (13 MB)
-      + 01_STOP-TELLING-YOUR-VICTIM-STORY_60s__story.mp4
-      + 01_STOP-TELLING-YOUR-VICTIM-STORY_60s__yt59.mp4
-      + 01_STOP-TELLING-YOUR-VICTIM-STORY_60s__cover.jpg
-      + 01_STOP-TELLING-YOUR-VICTIM-STORY_60s__thumb.jpg
-   added KT_ALGORITHM2/01_STOP-TELLING-YOUR-VICTIM-STORY_60s.mp4  (release media4)
-      + 01_THE-BRAIN-IS-A-MUSCLE_55s__ytfull.mp4
-      + 01_THE-BRAIN-IS-A-MUSCLE_55s__cover.jpg
-      + 01_THE-BRAIN-IS-A-MUSCLE_55s__thumb.jpg
-   added KT_HOW3/01_THE-BRAIN-IS-A-MUSCLE_55s.mp4  (release media4)
-      + 02_THE-POVERTY-WAVE-TRAP_64s__story.mp4
-      + 02_THE-POVERTY-WAVE-TRAP_64s__yt59.mp4
-      + 02_THE-POVERTY-WAVE-TRAP_64s__cover.jpg
-      + 02_THE-POVERTY-WAVE-TRAP_64s__thumb.jpg
-   added KT_NEURO2/02_THE-POVERTY-WAVE-TRAP_64s.mp4  (release media4)
-      + 01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s__story.mp4
-      + 01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s__yt59.mp4
-      + 01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s__ytfull.mp4
-      + 01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s__cover.jpg
-      + 01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s__thumb.jpg
-   added KT_READING/01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s.mp4  (release media4)
-      + 01_HOW-TO-RAISE-10000-CASH_46s__ytfull.mp4
-      + 01_HOW-TO-RAISE-10000-CASH_46s__cover.jpg
-      + 01_HOW-TO-RAISE-10000-CASH_46s__thumb.jpg
-   added KT_WEALTH14/01_HOW-TO-RAISE-10000-CASH_46s.mp4  (release media4)
+- **RETIRED** after 2 runs with nothing passing; its clips go back to the planner (factory/plans/_failed.json)
 
-manifest now holds 954 clips
+## UPLOAD
+01_SAVE-UP-FOR-A-NICE-RESTAURANT_43s__ytfull.mp4
+      + 01_SAVE-UP-FOR-A-NICE-RESTAURANT_43s__cover.jpg
+      + 01_SAVE-UP-FOR-A-NICE-RESTAURANT_43s__thumb.jpg
+   added KT_CRYPTO4/01_SAVE-UP-FOR-A-NICE-RESTAURANT_43s.mp4  (release media4)
+      + 01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s__story.mp4
+      + 01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s__yt59.mp4
+      + 01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s__ytfull.mp4
+      + 01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s__cover.jpg
+      + 01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s__thumb.jpg
+   added KT_MARKETING/01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s.mp4  (release media4)
+      + 02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s__story.mp4
+      + 02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s__yt59.mp4
+      + 02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s__ytfull.mp4
+      + 02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s__cover.jpg
+      + 02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s__thumb.jpg
+   added KT_MARKETING/02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s.mp4  (release media4)
+      + 02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_58s__ytfull.mp4
+      + 02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_58s__cover.jpg
+      + 02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_58s__thumb.jpg
+   added KT_MINDSET5/02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_58s.mp4  (release media4)
+      + 01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s__story.mp4
+      + 01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s__yt59.mp4
+      + 01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s__ytfull.mp4
+      + 01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s__cover.jpg
+      + 01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s__thumb.jpg
+   added KT_TEACHABILITY2/01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s.mp4  (release media4)
+      + 01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s__story.mp4
+      + 01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s__yt59.mp4
+      + 01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s__cover.jpg
+      + 01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s__thumb.jpg
+   added KT_WHY/01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s.mp4  (release media4)
+      + 02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s__story.mp4
+      + 02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s__yt59.mp4
+      + 02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s__cover.jpg
+      + 02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s__thumb.jpg
+   added KT_WHY/02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s.mp4  (release media4)
+
+manifest now holds 961 clips
 commit and push state/manifest.json to let the machine see them
