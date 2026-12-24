@@ -25250,15 +25250,30 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says if you want to become light, you have to show genuine concern and interest in others. Instead of talking about yourself, ask questions and listen. He says most people don't remember this, and he calls them out for having \"diarrhea of the mouth.\" He recommends reading How to Win Friends and Influence People and Karmic Management to actually learn how to succeed.\n\nAre you listening to others, or just waiting for your turn to talk?\n\n#kevintrudeau #success #books #mindset #influence #wish",
    "hook": "If you want to become light",
    "bytes": 9746694,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-24T07:25",
    "cta_keyword": "DREAM",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2198788357404470/",
+    "instagram": "https://www.instagram.com/reel/DhVOPPrBtgx/",
+    "youtube": "https://youtube.com/shorts/Sgbg1EA1f8A"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says if you want to become light, you have to show genuine concern and interest in others. Instead of talking about yourself, ask questions and listen. He says most people don't remember this, and he calls them out for having \"diarrhea of the mouth.\" He recommends reading How to Win Friends and Influence People and Karmic Management to actually learn how to succeed.\n\nAre you listening to others, or just waiting for your turn to talk?\n\n#kevintrudeau #success #books #mindset #influence #wish",
+   "posted_at": "2026-12-24T07:40",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_WEALTH10/01_HOW-TO-MAKE-THE-BIG-MONEY_54s.mp4",
@@ -25464,7 +25479,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-27T14:27",
+   "cta_keyword": "GOLD",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MARKETING/01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s.mp4",
@@ -25475,7 +25494,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-26T15:06",
+   "cta_keyword": "DREAM",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MARKETING/02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s.mp4",
@@ -25486,7 +25509,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-27T07:59",
+   "cta_keyword": "GOLD",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MINDSET5/02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_58s.mp4",
@@ -25497,7 +25524,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-26T19:57",
+   "cta_keyword": "BRAIN",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_TEACHABILITY2/01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s.mp4",
@@ -25508,7 +25539,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-27T11:41",
+   "cta_keyword": "DREAM",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_WHY/01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s.mp4",
@@ -25519,7 +25554,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-26T17:07",
+   "cta_keyword": "GOLD",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WHY/02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s.mp4",
@@ -25530,7 +25569,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-27T01:03",
+   "cta_keyword": "DREAM",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
