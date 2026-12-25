@@ -25414,7 +25414,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25431,8 +25431,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains how the Federal Trade Commission sued him over coral calcium claims.\n\nHe notes that the Supreme Court recently said that setup is unconstitutional. His lawyers looked into unwinding the whole case, but it would cost 20 million dollars in legal bills.\n\nWhat would you do if faced with a massive legal battle like that?\n\n#kevintrudeau #business #legal #successmindset #wealthmindset #wish",
    "posted_at": "2026-12-25T01:01",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-25T09:22",
+   "tiktok_buffer_at": "2026-12-25T09:22",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_KEVIN/02_THE-WEEK-WITH-ME-OFFER_61s.mp4",
