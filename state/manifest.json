@@ -25383,7 +25383,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -25400,8 +25400,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says if you want to become successful and you have goals and dreams in life, you need to watch a TV series called The Offer on Paramount Plus. It tells the true story of the making of The Godfather.\n\nHe explains that it is incredibly accurate and teaches you how to overcome adversity in real life like you have never seen before.\n\nWhat is the biggest obstacle standing in the way of your goals right now?\n\n#kevintrudeau #mindset #successhabits #manifestation #thegodfather #wish",
    "posted_at": "2026-12-24T21:22",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-25T05:20",
+   "tiktok_buffer_at": "2026-12-25T05:20",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_SUCCESS4/01_THE-20-MILLION-LEGAL-BILL_62s.mp4",
