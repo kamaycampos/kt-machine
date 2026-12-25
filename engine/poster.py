@@ -249,7 +249,19 @@ def kt_ask_words():
     normal words Instagram won't restrict (MONEY out). The bot still answers the old ones."""
     try:
         with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "kt_keywords.json")) as f:
-            return [k.strip().upper() for k in json.load(f).get("ask", []) if k.strip()]
+            d = json.load(f)
+        # MONEY ONLY TO DEC 31 (25 Dec 2026, Kamay): "ask" runs to "ask_until" (New York date), then "ask_after"
+        words = d.get("ask", [])
+        if d.get("ask_until") and d.get("ask_after"):
+            import datetime
+            try:
+                from zoneinfo import ZoneInfo
+                today = datetime.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+            except Exception:
+                today = datetime.date.today().isoformat()
+            if today > d["ask_until"]:
+                words = d["ask_after"]
+        return [k.strip().upper() for k in words if k.strip()]
     except (OSError, ValueError):
         return []
 
@@ -565,6 +577,18 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     # it falls back to one that is, so a stale value can cost a caption's
     # wording but never a lead.
     allowed = keywords_for(brand)
+    # FACEBOOK KEEPS ITS OWN WORDS (25 Dec 2026): Instagram asks MONEY, but Meta's Facebook rule answers
+    # GOLD and DREAM only, so a KT Facebook caption asks one of those ("facebook_ask").
+    if platform == "facebook" and _is_kt(brand):
+        try:
+            _fa = [k.upper() for k in json.load(open(os.path.join(os.path.dirname(os.path.dirname(
+                os.path.abspath(__file__))), "state", "kt_keywords.json"))).get("facebook_ask", [])]
+        except (OSError, ValueError):
+            _fa = []
+        if _fa:
+            allowed = _fa
+            if (keyword or "").upper() not in _fa:
+                keyword = _fa[(variant if isinstance(variant, int) else 0) % len(_fa)]
     kw = (keyword or "").upper()
     if not allowed:
         kw = ""          # fenced brand, no keywords configured -> no ask
@@ -747,12 +771,10 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
             if _is_kt(brand) and free_call_link():
                 # FREE CALL FIRST UNTIL DEC 31 (22 Dec 2026, Kamay). The DM now opens on the free call
                 # + the audios, so the ask names both, with the deadline. Still never names Kevin.
-                _lead = (
-                    f"Comment {kw} and I\u2019ll send you the free call + the Your Wish Is Your Command audio + ebook. The call comes down after Dec 31.",
-                    f"Want the how behind this? Comment {kw} for the free call before it comes down Dec 31, plus the free audio + ebook.",
-                    f"The full method starts in a free call that comes down after Dec 31. Comment {kw} and I\u2019ll send it to you.",
-                    f"This is one piece of it. Comment {kw} for the free call, up only until Dec 31, plus the free audio + ebook.",
-                )[_v % 4]
+                # 25 Dec 2026, Kamay ("work with this ... yes to all"): one lead line, his wording, without
+                # Kevin's name in it (the Nov 23 public-figure rule above still stands).
+                _lead = (f"Comment {kw} and I\u2019ll send you the free call plus the Your Wish Is Your Command "
+                         f"audio and PDF. The call comes down after Dec 31.")
             out = [_lead, ""] + out
     if tags:
         out += [""] + tags

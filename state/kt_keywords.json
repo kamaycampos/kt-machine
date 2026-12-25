@@ -1,5 +1,27 @@
 {
  "_why": "23 Dec 2026, Kamay: MONEY (and WISH a little) can get comments restricted on Instagram; use normal, safe words. Captions ask only the 'ask' words; the bot still answers the old words so older reels keep working. BRAIN kept (his word: ok).",
- "ask": ["GOLD", "DREAM", "BRAIN"],
- "also_answer": ["MONEY", "WISH", "KT", "FREE", "YES"]
+ "ask": [
+  "MONEY"
+ ],
+ "also_answer": [
+  "BRAIN",
+  "DREAM",
+  "FREE",
+  "GOLD",
+  "KT",
+  "MONEY",
+  "WISH",
+  "YES"
+ ],
+ "_why_25dec": "25 Dec 2026, Kamay ('work with this and go ahead all in yes to all', on Muse's numbers: MONEY reel ~2,085 plays / 21 comments vs DREAM ~1,602 / 2): Instagram captions ask MONEY only through Dec 31 ('ask'); from Jan 1 they go back to 'ask_after'. Facebook keeps 'facebook_ask' (its Meta rule listens GOLD + DREAM). The bot answers every word in ask, ask_after and also_answer.",
+ "ask_until": "2026-12-31",
+ "ask_after": [
+  "GOLD",
+  "DREAM",
+  "BRAIN"
+ ],
+ "facebook_ask": [
+  "GOLD",
+  "DREAM"
+ ]
 }
