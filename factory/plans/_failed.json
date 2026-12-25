@@ -18884,6 +18884,42 @@
    "hook": [
     "Stop, cancel, cancel, cancel, cancel"
    ]
+  },
+  "ep_vycc1864da_p2/HOW-TO-MANIFEST-GOALS-DREAMS-AND-DESIRES": {
+   "plan": "ep_vycc1864da_p2",
+   "source": "vycc1864da.mp4",
+   "brand": "KT_HOW5",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-MANIFEST-GOALS-DREAMS-AND-DESIRES_122s.mp4: [FAIL] 01_HOW-TO-MANIFEST-GOALS-DREAMS-AND-DESIRES_122s.mp4   43 captions vs the sound  median +0.00s  worst-10% 0.53s  | words captioned 99%"
+   ],
+   "slug": "HOW-TO-MANIFEST-GOALS-DREAMS-AND-DESIRES",
+   "in": 329.92,
+   "out": 452.96,
+   "start_words": "One thing you have to",
+   "end_words": "coming out of your brain.",
+   "hook": [
+    "How to manifest",
+    "goals dreams and desires"
+   ]
+  },
+  "ep_vycc1864da_p3/HOW-TO-BUY-REAL-ESTATE-WITH-NOBODY": {
+   "plan": "ep_vycc1864da_p3",
+   "source": "vycc1864da.mp4",
+   "brand": "KT_HOW6",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-BUY-REAL-ESTATE-WITH-NOBODY_49s.mp4: [FAIL] 01_HOW-TO-BUY-REAL-ESTATE-WITH-NOBODY_49s.mp4          18 captions vs the sound  median +0.00s  worst-10% 0.51s  | words captioned 101%"
+   ],
+   "slug": "HOW-TO-BUY-REAL-ESTATE-WITH-NOBODY",
+   "in": 1000.32,
+   "out": 1054.16,
+   "start_words": "How to buy real estate",
+   "end_words": "this guy named Bobby Singer.",
+   "hook": [
+    "How to buy real estate",
+    "with nobody down"
+   ]
   }
  },
  "attempts": {
@@ -19060,7 +19096,8 @@
   "ep_v6sg6dz_p2": 2,
   "ep_v7fk1y0_p3": 2,
   "ep_v6y4es4_p4": 2,
-  "ep_vycc1864da_p2": 1,
-  "ep_vycc1864da_p3": 1
+  "ep_vycc1864da_p2": 2,
+  "ep_vycc1864da_p3": 2,
+  "ep_v6tccff_p2": 1
  }
 }
