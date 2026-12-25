@@ -910,7 +910,7 @@ def _windows(v, used):
             continue
         txt = sen.strip().strip('"')
         q = LEADIN.sub("", txt)
-        if not q or not (DIRECT_OPEN.match(q) and STRONG_OPEN.match(q)) or WIND_UP.match(q) \
+        if not q or not DIRECT_OPEN.match(q) or WIND_UP.match(q) \
                 or re.search(r'"|\b(goes|says|said)\b', q) or not clean_s(txt):
             continue
         w = re.split(r"[.?!;]|\s(?:because|which|but|and then|so that)\s", q)[0].split()[:9]
@@ -929,6 +929,41 @@ def _windows(v, used):
         used = used + [(a, a + 45)]   # windows of one episode do not start on top of each other
     out.sort(key=lambda x: not x["strong"])
     return out
+
+
+NOT_KEVIN = set()
+
+
+def all_episodes():
+    """THE WHOLE LIBRARY (25 Dec 2026). routine_prep hands the models 12-16 episodes a run - the slice that kept
+    WB at 0-2 clips. The code windows need only a transcript, so every stocked HD episode is decrypted (srt only)
+    and offered; the episodes read least recently go first. {id: title}"""
+    import urllib.request
+    base = f"https://github.com/{os.environ.get('GITHUB_REPOSITORY', '')}/releases/download/sources/"
+    try:
+        idx = json.loads(urllib.request.urlopen(base + "sources_index.json", timeout=60).read())
+    except Exception as x:
+        print(f"library: index unreadable ({type(x).__name__})"); return {}
+    out = {}
+    for v, e in idx.items():
+        if not isinstance(e, dict) or e.get("status") != "stocked" or not e.get("transcript") \
+                or v.lower().startswith("ar_") or (e.get("height") or 0) < 720 or GUEST.search(e.get("title", "")):
+            continue
+        srt = os.path.join(WORK, f"{v}.srt")
+        if not os.path.exists(srt) and os.environ.get("TRANSCRIPT_KEY"):
+            try:
+                open(f"/tmp/{v}.srt.enc", "wb").write(urllib.request.urlopen(base + e["transcript"], timeout=60).read())
+                subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-pbkdf2", "-pass", "env:TRANSCRIPT_KEY",
+                                "-in", f"/tmp/{v}.srt.enc", "-out", srt], capture_output=True)
+            except Exception:
+                continue
+        if os.path.exists(srt) and os.path.getsize(srt) > 1000:
+            out[v] = e.get("title", "")
+    print(f"library: {len(out)} stocked HD episodes with a transcript")
+    return out
+
+
+GUEST = re.compile(r"expert|dr\.|doctor|pompa|master|guest|interview| with [A-Z][a-z]+ [A-Z]", re.I)
 
 
 def judge_episode(v, title, need):
@@ -1098,6 +1133,7 @@ def main():
                 src = str(x.get("source", "")).replace(".mp4", "")
                 nk[src] = nk.get(src, 0) + 1
         bad = {v for v, n in nk.items() if n >= 8}
+        NOT_KEVIN.update(bad)
         if bad & set(eps):
             print(f"skipping {len(bad & set(eps))} episode(s) whose clips keep failing the Kevin-on-camera check: {', '.join(sorted(bad & set(eps)))}")
         eps = [v for v in eps if v not in bad]
@@ -1115,14 +1151,21 @@ def main():
     total, done = 0, []
     # CODE WINDOWS FIRST (25 Dec 2026): small judged prompts turn free calls into clips; the whole-episode
     # reading below gets the calls that are left.
-    for v in eps:
+    lib = all_episodes()
+    titles = {**lib, **titles}
+    pool = eps + sorted((v for v in lib if v not in eps), key=lambda v: float(tried.get(v, 0)))
+    pool = [v for v in pool if v not in NOT_KEVIN]
+    for v in pool:
         if total >= TARGET or out_of_models() or calls >= MAX_CALLS * 0.7:
             break
         if os.path.exists(os.path.join(WORK, f"{v}.srt")):
+            c0 = calls
             try:
                 n = judge_episode(v, titles.get(v, v), min(4, TARGET - total))
             except Exception as x:   # never let the new path stop the old one
                 print(f"  {v} judge skipped ({type(x).__name__}: {x})"); n = 0
+            if not n and calls > c0:
+                tried[v] = int(time.time())     # judged and nothing passed: to the back of the line for 2 days
             total += n
             if n and v not in done:
                 done.append(v)
