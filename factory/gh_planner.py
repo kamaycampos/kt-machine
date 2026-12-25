@@ -611,6 +611,11 @@ DANGLE = {"they", "he", "she", "we", "i", "it's", "its", "because", "which", "wh
           "than", "not", "just", "really", "very", "like", "about", "there", "here", "this", "those", "these",
           "be", "being", "been", "put", "get", "got", "going", "treat", "within", "virtually", "say", "says", "said",
           "goes", "well", "then", "immediately", "start", "working", "one", "some", "any"}
+try:
+    _av = json.load(open(os.path.join(ROOT, "state", "tiktok_avoid.json"))).get("topics", {})
+    AVOID_WORDS = re.compile("|".join(re.escape(w) for ws in _av.values() for w in (ws if isinstance(ws, list) else [])) or "zzzz", re.I)
+except (OSError, ValueError, AttributeError):
+    AVOID_WORDS = re.compile("zzzz")
 STRONG_OPEN = re.compile(r"^(the secret (to|of)|this is why|why you|you should|you need|you have to|you must|you can|"
                          r"your |if you (want|eat|drink|feel|wake|do|don't)|(rich|successful|healthy|smart) people|"
                          r"do (these|this)|don'?t|never|stop|be careful|how (to|you)|what (is|are) the best|"
@@ -880,6 +885,123 @@ def fallback_clips(v, used):
     return clips
 
 
+# CODE FINDS, THE MODEL ONLY JUDGES (25 Dec 2026, Kamay: "nothing ever gets dry ... the factory has it all").
+# A free key gives each strong model ~20 calls a day, then the planner fell back to flash-lite on whole episodes:
+# 84 calls, 0 clips. Now code does the part a small model gets wrong - it finds every window that STARTS on a
+# sentence Kevin opens like a direct promise (the hook = his words), naming a lane word, clean of review/harsh
+# words, ending on a sentence 40-100 s on - and the model only answers "is this a complete, valuable moment, and
+# which sentence ends it?" for 6 windows a call. Small prompts: any free model, Groq included, can do it.
+JUDGE = ("You choose short-video clips of Kevin Trudeau speaking. For each numbered window decide if it is ONE complete, "
+         "valuable, self-contained teaching moment that pays off what its first sentence promises (no story that needs "
+         "earlier context, no advert, no guest speaking, no medical cure or income claim). If yes, pick the sentence number "
+         "that ends it best (a finished thought, clip at least 40 s). Reply JSON only: "
+         '{"keep": [{"id": <window id>, "end": <sentence number>}]}. Keep only windows you are sure about. ' +
+         ("This is a MONEY and SUCCESS page: keep only moments about money, business, wealth habits and the success "
+          "mindset; drop health, food, politics and spirituality." if KT else
+          "This is a HEALTH page: keep only moments that teach food, water, the body, sleep, toxins or a daily health "
+          "habit; drop money, manifesting, politics and spirituality."))
+
+
+def _windows(v, used):
+    ss, out = sentences(v), []
+    clean_s = lambda t: not (CRUDE.search(t) or ADS.search(t) or (not KT and REVIEW.search(t)))
+    for i, (sen, a, b) in enumerate(ss):
+        if any(x - 5 <= a <= y + 5 for x, y in used):
+            continue
+        txt = sen.strip().strip('"')
+        q = LEADIN.sub("", txt)
+        if not q or not (DIRECT_OPEN.match(q) and STRONG_OPEN.match(q)) or WIND_UP.match(q) \
+                or re.search(r'"|\b(goes|says|said)\b', q) or not clean_s(txt):
+            continue
+        w = re.split(r"[.?!;]|\s(?:because|which|but|and then|so that)\s", q)[0].split()[:9]
+        while w and re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE:
+            w.pop()
+        hook_txt = " ".join(w)
+        if len(w) < 4 or (HOOK_LANE and not HOOK_LANE.search(hook_txt)) or (KT and (OFF_LANE.search(hook_txt) or not LANE.search(txt))):
+            continue
+        j, body = i, [(q, a, b)]
+        while j + 1 < len(ss) and ss[j + 1][2] - a <= 100 and clean_s(ss[j + 1][0]):
+            j += 1; body.append(ss[j])
+        if body[-1][2] - a < 40 or any(a < y and body[-1][2] > x for x, y in used):
+            continue
+        out.append({"hook": _lines([x.strip('",') for x in w]), "start": a, "body": body,
+                    "strong": bool(STRONG_OPEN.match(q))})
+        used = used + [(a, a + 45)]   # windows of one episode do not start on top of each other
+    out.sort(key=lambda x: not x["strong"])
+    return out
+
+
+def judge_episode(v, title, need):
+    blocks = [l for l in open(os.path.join(WORK, f"{v}_blocks.txt"), errors="ignore").read().splitlines() if l.strip()] \
+        if os.path.exists(os.path.join(WORK, f"{v}_blocks.txt")) else []
+    used = used_ranges(v, blocks)
+    words = load_srt(v)
+    seen = set()
+    for f in glob.glob(os.path.join(PLANS, "*.json")):
+        try:
+            seen |= {c.get("slug") for c in json.load(open(f)).get("clips", []) if isinstance(c, dict)}
+        except (OSError, ValueError, AttributeError):
+            pass
+    wins = [w for w in _windows(v, used) if "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"])).upper().split()[:7]) not in seen]
+    print(f"  {v} judge: {len(wins)} code windows")
+    cand = []
+    for k in range(0, min(len(wins), 18), 6):
+        if out_of_models() or len(cand) >= need * 3:
+            break
+        batch = wins[k:k + 6]
+        text = "\n\n".join(f"WINDOW {k + n}:\n" + "\n".join(f"  [{m}] {s[0]}" for m, s in enumerate(w["body"]))
+                            for n, w in enumerate(batch))
+        r = ask([{"role": "system", "content": JUDGE}, {"role": "user", "content": f"Episode '{title}'.\n\n{text}"}])
+        for x in ((r or {}).get("keep") or []):
+            try:
+                w = wins[int(x["id"])]; e = int(x["end"])
+            except (KeyError, ValueError, TypeError, IndexError):
+                continue
+            if w not in batch or not 0 < e < len(w["body"]) or w["body"][e][2] - w["start"] < 40:
+                continue
+            body = w["body"][:e + 1]
+            quote = ""
+            for s_ in [y[0] for y in body]:
+                if AVOID_WORDS.search(s_) or CRUDE.search(s_):
+                    continue
+                if len(quote) + len(s_) > 380:
+                    break
+                quote += (" " if quote else "") + s_
+            head = 'Comment "WISH" and I\'ll send you Kevin Trudeau\'s free manifesting training.\n\n' if KT else ""
+            c = {"slug": "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"])).upper().split()[:7]),
+                 "approx_start": w["start"], "approx_end": body[-1][2],
+                 "start_words": " ".join(body[0][0].split()[:5]), "end_words": " ".join(body[-1][0].split()[-5:]),
+                 "hook": w["hook"], "send": SEND,
+                 "caption": f'{head}Kevin Trudeau says: "{quote}"\n\nWould you try this?\n\n{TAGS}'}
+            if c["slug"] in seen or place(c, words):
+                continue
+            seen.add(c["slug"]); cand.append(clean(c))
+    cand = gate_words(cand, words)
+    if not cand:
+        return 0
+    name = free_name(v); path = os.path.join(PLANS, name + ".json")
+    plan = {"source": f"{v}.mp4", "brand": brand_name(title.split()[0] if title else "CUT"), "test": False,
+            "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner, code windows judged by {', '.join(USED) or 'AI'}.",
+            "clips": cand}
+    SOFT_STAKES[0] = True
+    for _ in range(12):
+        probs, general = check(path, plan)
+        if not probs and not general:
+            break
+        bad = set(probs) or {plan["clips"][-1]["slug"]}
+        plan["clips"] = [c for c in plan["clips"] if c["slug"] not in bad]
+        if not plan["clips"]:
+            break
+    plan["clips"] = plan["clips"][:need]
+    if plan["clips"]:
+        check(path, plan)
+        print(f"  {v} (judged): {len(plan['clips'])} clips -> factory/plans/{name}.json: " + ", ".join(c["slug"] for c in plan["clips"]))
+        return len(plan["clips"])
+    os.path.exists(path) and os.remove(path)
+    print(f"  {v} (judged): 0 passed of {len(cand)}")
+    return 0
+
+
 def fallback_episode(v, title, need):
     # ONE EPISODE, NOT FOREVER (16 Dec 2026): the rule cut kept re-cutting the same windows of a guest
     # show (v5hsmvp, plans p2-p8) and every clip failed the face check. Two rule cuts per episode at most.
@@ -991,6 +1113,19 @@ def main():
     tried0 = dict(tried)
     eps.sort(key=lambda v: time.time() - float(tried.get(v, 0)) < 2 * 86400)
     total, done = 0, []
+    # CODE WINDOWS FIRST (25 Dec 2026): small judged prompts turn free calls into clips; the whole-episode
+    # reading below gets the calls that are left.
+    for v in eps:
+        if total >= TARGET or out_of_models() or calls >= MAX_CALLS * 0.7:
+            break
+        if os.path.exists(os.path.join(WORK, f"{v}.srt")):
+            try:
+                n = judge_episode(v, titles.get(v, v), min(4, TARGET - total))
+            except Exception as x:   # never let the new path stop the old one
+                print(f"  {v} judge skipped ({type(x).__name__}: {x})"); n = 0
+            total += n
+            if n and v not in done:
+                done.append(v)
     for v in eps:
         if total >= TARGET or out_of_models():
             break
