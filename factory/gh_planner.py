@@ -891,15 +891,15 @@ def fallback_clips(v, used):
 # sentence Kevin opens like a direct promise (the hook = his words), naming a lane word, clean of review/harsh
 # words, ending on a sentence 40-100 s on - and the model only answers "is this a complete, valuable moment, and
 # which sentence ends it?" for 6 windows a call. Small prompts: any free model, Groq included, can do it.
-JUDGE = ("You choose short-video clips of Kevin Trudeau speaking. For each numbered window decide if it is ONE complete, "
-         "valuable, self-contained teaching moment that pays off what its first sentence promises (no story that needs "
-         "earlier context, no advert, no guest speaking, no medical cure or income claim). If yes, pick the sentence number "
-         "that ends it best (a finished thought, clip at least 40 s). Reply JSON only: "
-         '{"keep": [{"id": <window id>, "end": <sentence number>}]}. Keep only windows you are sure about. ' +
-         ("This is a MONEY and SUCCESS page: keep only moments about money, business, wealth habits and the success "
-          "mindset; drop health, food, politics and spirituality." if KT else
-          "This is a HEALTH page: keep only moments that teach food, water, the body, sleep, toxins or a daily health "
-          "habit; drop money, manifesting, politics and spirituality."))
+JUDGE = ("You rate short-video clips of Kevin Trudeau speaking. Rate EVERY numbered window from 1 to 10: 10 = one "
+         "complete, valuable, self-contained teaching moment that pays off what its first sentence promises; 1 = a story "
+         "that needs earlier context, an advert, a guest speaking, or off the page's topic. Also give the sentence number "
+         "that ends it best (a finished thought, the clip at least 40 s). Reply JSON only, one entry per window: "
+         '{"windows": [{"id": <window id>, "score": <1-10>, "end": <sentence number>}]}. ' +
+         ("This is a MONEY and SUCCESS page: money, business, wealth habits and the success mindset score high; "
+          "health, food, politics and spirituality score 1." if KT else
+          "This is a HEALTH page: food, water, the body, sleep, toxins and daily health habits score high; "
+          "money, manifesting, politics and spirituality score 1."))
 
 
 def _windows(v, used):
@@ -987,10 +987,17 @@ def judge_episode(v, title, need):
         text = "\n\n".join(f"WINDOW {k + n}:\n" + "\n".join(f"  [{m}] {s[0]}" for m, s in enumerate(w["body"]))
                             for n, w in enumerate(batch))
         r = ask([{"role": "system", "content": JUDGE}, {"role": "user", "content": f"Episode '{title}'.\n\n{text}"}])
-        for x in ((r or {}).get("keep") or []):
+        got = (r or {}).get("windows") or (r or {}).get("keep") or (r or {}).get("clips") or []
+        print(f"    judged {len(batch)}: " + ", ".join(f"{x.get('id')}={x.get('score', '?')}" for x in got
+                                                     if isinstance(x, dict))[:160])
+        for x in got:
             try:
-                w = wins[int(x["id"])]; e = int(x["end"])
-            except (KeyError, ValueError, TypeError, IndexError):
+                w = wins[int(re.sub(r"\D", "", str(x["id"])))]
+                if float(x.get("score", 10)) < 7:
+                    continue
+                e = int(re.sub(r"\D", "", str(x.get("end", ""))) or len(w["body"]) - 1)
+                e = min(e, len(w["body"]) - 1)
+            except (KeyError, ValueError, TypeError, IndexError, AttributeError):
                 continue
             if w not in batch or not 0 < e < len(w["body"]) or w["body"][e][2] - w["start"] < 40:
                 continue
