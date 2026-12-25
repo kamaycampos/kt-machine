@@ -25472,14 +25472,28 @@
    "hook": "If you want to sit on the floor",
    "bytes": 14751083,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-25T11:01",
    "cta_keyword": "BRAIN",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhYKO8Yh6hl/",
+    "youtube": "https://youtube.com/shorts/7_EQBBBUD_8"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains a simple physical trick to instantly straighten your spine while meditating or sitting. He says to take your hand, put it under your butt cheek, and pull it out on both sides. This shifts you onto your sit bones, making your spine automatically straighten and relieving lower back pain like magic.\n\nHave you ever tried this adjustment while sitting at your desk?\n\n#kevintrudeau #mindset #meditation #posture #successhabits #wish",
+   "posted_at": "2026-12-25T11:03",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_INSIDE/01_HOW-TO-SHUT-OFF-YOUR-MIND_53s.mp4",
