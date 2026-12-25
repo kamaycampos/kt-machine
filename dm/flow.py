@@ -386,13 +386,20 @@ def run(dry=False):
         goto = "call" if step == "_legacy" else (tapped(last.get("message"), step) if step else None)
         if not goto and rid in d["people"]:
             goto = any_button(last.get("message"))
-        if not goto and rid not in d["people"] and keyword_dm(last.get("message")):
+        if not goto and step and keyword_dm(last.get("message")):
+            goto = c["order"][0]                     # mid-flow and sends the word again: the gift cards again
+        # A STORY REPLY OR A DM WITH THE WORD (25 Dec 2026, Kamay's daily free call stories): a reply to a story
+        # arrives here as a DM. Someone who got the flow days ago and now sends the word again gets DM 1
+        # again (their message opens the 24 h window); follow-ups already sent are not repeated.
+        if not goto and keyword_dm(last.get("message")) and (rid not in d["people"] or rid not in waiting):
             # 23 Dec 2026: someone DMs the keyword (we asked them to when Instagram blocked our DM)
             d.setdefault("answered", {})[last["id"]] = now.isoformat()
             if not dry:
                 try:
                     send_offer(page, tok, {"id": rid}, c["order"][0], d)
-                    d["people"][rid] = {"open": c["order"][0], "at": now.isoformat()}
+                    prev = d["people"].get(rid, {})
+                    d["people"][rid] = {"open": c["order"][0], "at": now.isoformat(),
+                                        **{k: prev[k] for k in ("got", "fu", "followed", "test") if k in prev}}
                     count(d, "dm keyword")
                     done += 1
                 except Exception as e:
