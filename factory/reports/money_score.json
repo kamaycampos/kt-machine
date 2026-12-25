@@ -1,9 +1,9 @@
 {
- "made_at": "2026-12-25T07:41Z",
+ "made_at": "2026-12-25T10:42Z",
  "days": 30,
- "clips": 156,
+ "clips": 154,
  "dms": 104,
- "dms_per_clip": 0.67,
+ "dms_per_clip": 0.68,
  "clips_with_dms": 26,
  "keywords": {
   "WISH": 58,
@@ -23,8 +23,8 @@
   "how to"
  ],
  "losing_openers": [
-  "rich people",
   "why",
+  "rich people",
   "stop"
  ],
  "best_length": "90 s and up",
@@ -49,6 +49,15 @@
     "median_ig_views": 1620
    },
    {
+    "group": "rich people habits",
+    "clips": 14,
+    "dms": 10,
+    "dms_per_clip": 0.71,
+    "clips_with_dms": 3,
+    "dms_per_1k_views": 0.1,
+    "median_ig_views": 931
+   },
+   {
     "group": "money system (banks, credit, taxes)",
     "clips": 7,
     "dms": 5,
@@ -56,15 +65,6 @@
     "clips_with_dms": 2,
     "dms_per_1k_views": 0.77,
     "median_ig_views": 605
-   },
-   {
-    "group": "rich people habits",
-    "clips": 15,
-    "dms": 10,
-    "dms_per_clip": 0.67,
-    "clips_with_dms": 3,
-    "dms_per_1k_views": 0.1,
-    "median_ig_views": 374
    },
    {
     "group": "words and thoughts",
@@ -77,12 +77,12 @@
    },
    {
     "group": "other",
-    "clips": 48,
+    "clips": 47,
     "dms": 15,
-    "dms_per_clip": 0.31,
+    "dms_per_clip": 0.32,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.45,
-    "median_ig_views": 293
+    "median_ig_views": 310
    },
    {
     "group": "famous person story",
@@ -160,12 +160,21 @@
    },
    {
     "group": "other",
-    "clips": 48,
+    "clips": 47,
     "dms": 10,
     "dms_per_clip": 0.21,
     "clips_with_dms": 6,
     "dms_per_1k_views": 0.34,
     "median_ig_views": 267
+   },
+   {
+    "group": "why",
+    "clips": 13,
+    "dms": 2,
+    "dms_per_clip": 0.15,
+    "clips_with_dms": 1,
+    "dms_per_1k_views": 0.18,
+    "median_ig_views": 727
    },
    {
     "group": "rich people",
@@ -175,15 +184,6 @@
     "clips_with_dms": 1,
     "dms_per_1k_views": 0.02,
     "median_ig_views": 1792
-   },
-   {
-    "group": "why",
-    "clips": 14,
-    "dms": 2,
-    "dms_per_clip": 0.14,
-    "clips_with_dms": 1,
-    "dms_per_1k_views": 0.18,
-    "median_ig_views": 556
    },
    {
     "group": "what",
@@ -216,21 +216,21 @@
    },
    {
     "group": "45-59 s",
-    "clips": 48,
+    "clips": 47,
     "dms": 36,
-    "dms_per_clip": 0.75,
+    "dms_per_clip": 0.77,
     "clips_with_dms": 10,
     "dms_per_1k_views": 0.26,
-    "median_ig_views": 619
+    "median_ig_views": 634
    },
    {
     "group": "60-89 s",
-    "clips": 46,
+    "clips": 45,
     "dms": 19,
-    "dms_per_clip": 0.41,
+    "dms_per_clip": 0.42,
     "clips_with_dms": 4,
-    "dms_per_1k_views": 0.3,
-    "median_ig_views": 305
+    "dms_per_1k_views": 0.31,
+    "median_ig_views": 311
    },
    {
     "group": "under 45 s",
@@ -254,12 +254,12 @@
    },
    {
     "group": "skip 40-60%",
-    "clips": 116,
+    "clips": 114,
     "dms": 81,
-    "dms_per_clip": 0.7,
+    "dms_per_clip": 0.71,
     "clips_with_dms": 18,
     "dms_per_1k_views": 0.46,
-    "median_ig_views": 395
+    "median_ig_views": 399
    },
    {
     "group": "skip over 60%",
@@ -273,13 +273,13 @@
   ]
  },
  "platform_views": {
-  "instagram": 305562,
-  "youtube": 50454,
+  "instagram": 305220,
+  "youtube": 50152,
   "facebook": 0,
-  "tiktok": 25223
+  "tiktok": 24881
  },
  "last_7_days": {
-  "clips": 42,
+  "clips": 41,
   "dms": 43
  },
  "winners": [

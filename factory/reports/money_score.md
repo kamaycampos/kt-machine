@@ -1,6 +1,6 @@
-# Money score (kt-machine) - 2026-12-25T07:41Z
+# Money score (kt-machine) - 2026-12-25T10:42Z
 
-Last 30 days: 156 clips, 104 link DMs (0.67 a clip), 26 clips brought any DM. Views by platform: instagram 305,562, youtube 50,454, facebook 0, tiktok 25,223. Keywords: WISH 58, MONEY 39, BRAIN 24, KT 1, GOLD 1
+Last 30 days: 154 clips, 104 link DMs (0.68 a clip), 26 clips brought any DM. Views by platform: instagram 305,220, youtube 50,152, facebook 0, tiktok 24,881. Keywords: WISH 58, MONEY 39, BRAIN 24, KT 1, GOLD 1
 
 ## Winners (link DMs first)
 - 26 DMs (1.0 per 1,000 IG views), 25,830 IG views, skip 48%, 142 s, goals, asking, wishes: "The secret to getting what you ask for"
@@ -25,10 +25,10 @@ Last 30 days: 156 clips, 104 link DMs (0.67 a clip), 26 clips brought any DM. Vi
 |---|---|---|---|---|---|
 | goals, asking, wishes | 35 | 48 | 1.37 | 0.56 | 394 |
 | secrets | 12 | 11 | 0.92 | 0.4 | 1,620 |
+| rich people habits | 14 | 10 | 0.71 | 0.1 | 931 |
 | money system (banks, credit, taxes) | 7 | 5 | 0.71 | 0.77 | 605 |
-| rich people habits | 15 | 10 | 0.67 | 0.1 | 374 |
 | words and thoughts | 28 | 14 | 0.5 | 0.35 | 695 |
-| other | 48 | 15 | 0.31 | 0.45 | 293 |
+| other | 47 | 15 | 0.32 | 0.45 | 310 |
 | famous person story | 11 | 1 | 0.09 | 0.07 | 673 |
 
 ## Hook opener
@@ -41,9 +41,9 @@ Last 30 days: 156 clips, 104 link DMs (0.67 a clip), 26 clips brought any DM. Vi
 | be careful | 4 | 3 | 0.75 | 0.53 | 344 |
 | never | 23 | 9 | 0.39 | 0.27 | 451 |
 | this is why | 13 | 5 | 0.38 | 0.45 | 326 |
-| other | 48 | 10 | 0.21 | 0.34 | 267 |
+| other | 47 | 10 | 0.21 | 0.34 | 267 |
+| why | 13 | 2 | 0.15 | 0.18 | 727 |
 | rich people | 7 | 1 | 0.14 | 0.02 | 1,792 |
-| why | 14 | 2 | 0.14 | 0.18 | 556 |
 | what | 1 | 0 | 0.0 | 0.0 | 2,070 |
 | stop | 8 | 0 | 0.0 | 0.0 | 565 |
 
@@ -51,16 +51,16 @@ Last 30 days: 156 clips, 104 link DMs (0.67 a clip), 26 clips brought any DM. Vi
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
 | 90 s and up | 43 | 46 | 1.07 | 0.51 | 608 |
-| 45-59 s | 48 | 36 | 0.75 | 0.26 | 619 |
-| 60-89 s | 46 | 19 | 0.41 | 0.3 | 305 |
+| 45-59 s | 47 | 36 | 0.77 | 0.26 | 634 |
+| 60-89 s | 45 | 19 | 0.42 | 0.31 | 311 |
 | under 45 s | 19 | 3 | 0.16 | 0.22 | 326 |
 
 ## Skip at start
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
 | skip under 40% | 16 | 20 | 1.25 | 0.17 | 2,122 |
-| skip 40-60% | 116 | 81 | 0.7 | 0.46 | 395 |
+| skip 40-60% | 114 | 81 | 0.71 | 0.46 | 399 |
 | skip over 60% | 24 | 3 | 0.12 | 0.28 | 222 |
 
 DO MORE: topics ['goals, asking, wishes']; openers ['the secret to', 'how to']; length 90 s and up.
-DO LESS: topics ['famous person story']; openers ['rich people', 'why', 'stop'].
+DO LESS: topics ['famous person story']; openers ['why', 'rich people', 'stop'].
