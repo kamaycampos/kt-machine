@@ -19062,6 +19062,24 @@
     "What is in your heart",
     "what is your dream"
    ]
+  },
+  "ep_v6q4znk_p2/MAKING-MONEY-TODAY-IS-EASIER": {
+   "plan": "ep_v6q4znk_p2",
+   "source": "v6q4znk.mp4",
+   "brand": "KT_WEALTH20",
+   "tries": 1,
+   "why": [
+    "FAIL 01_MAKING-MONEY-TODAY-IS-EASIER_52s.mp4: ends off the planned words: plan ends 'don't have the initiative that', clip ends 'another because it lowers testosterone levels'"
+   ],
+   "slug": "MAKING-MONEY-TODAY-IS-EASIER",
+   "in": 2252.16,
+   "out": 2314.08,
+   "start_words": "You can make more money",
+   "end_words": "don't have the initiative that",
+   "hook": [
+    "You can make more money",
+    "faster today than ever"
+   ]
   }
  },
  "attempts": {
@@ -19244,6 +19262,9 @@
   "ep_v7fa774_p3": 2,
   "ep_vy9181eaad_p3": 2,
   "ep_v6sg6dz_p3": 2,
-  "ep_v6q4znk_p2": 1
+  "ep_v6q4znk_p2": 2,
+  "ep_v5o7ea5_p6": 1,
+  "ep_v6sr8uf_p3": 1,
+  "ep_v6vm6pp_p3": 1
  }
 }
