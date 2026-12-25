@@ -18938,6 +18938,94 @@
     "don't do this if you want",
     "to become successful"
    ]
+  },
+  "ep_v4sow6o_p9/THE-SECRET-TO-MANISFESTING-MONEY-FAST": {
+   "plan": "ep_v4sow6o_p9",
+   "source": "v4sow6o.mp4",
+   "brand": "KT_MOVIES3",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-SECRET-TO-MANISFESTING-MONEY-FAST_94s.mp4` - stray full stop: \"out. bunch\""
+   ],
+   "slug": "THE-SECRET-TO-MANISFESTING-MONEY-FAST",
+   "in": 5239.34,
+   "out": 5339.26,
+   "start_words": "if you want to make",
+   "end_words": "zoom every single month",
+   "hook": [
+    "If you want",
+    "to make money"
+   ]
+  },
+  "ep_v4tz80x_p7/THE-GREATEST-KEPT-MONEY-MAKING-SECRET": {
+   "plan": "ep_v4tz80x_p7",
+   "source": "v4tz80x.mp4",
+   "brand": "KT_WEALTH19",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-GREATEST-KEPT-MONEY-MAKING-SECRET_95s.mp4: [FAIL] 02_THE-GREATEST-KEPT-MONEY-MAKING-SECRET_95s.mp4       30 captions vs the sound  median -0.00s  worst-10% 0.62s  | words captioned 100%"
+   ],
+   "slug": "THE-GREATEST-KEPT-MONEY-MAKING-SECRET",
+   "in": 5885.36,
+   "out": 5983.32,
+   "start_words": "the greatest kept money making",
+   "end_words": "and live every day.",
+   "hook": [
+    "The secret to wealthy people"
+   ]
+  },
+  "ep_v7fa774_p3/THE-BIGGEST-LIE-IN-SUCCESS": {
+   "plan": "ep_v7fa774_p3",
+   "source": "v7fa774.mp4",
+   "brand": "KT_MINDSET9",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-BIGGEST-LIE-IN-SUCCESS_47s.mp4: ends off the planned words: plan ends 'biggest disaster in myth.', clip ends 'so i think that the biggest'"
+   ],
+   "slug": "THE-BIGGEST-LIE-IN-SUCCESS",
+   "in": 2695.1,
+   "out": 2742.1,
+   "start_words": "I would say that",
+   "end_words": "biggest disaster in myth.",
+   "hook": [
+    "The biggest lie",
+    "being perpetrated out"
+   ]
+  },
+  "ep_vy9181eaad_p3/HOW-TO-GET-WHAT-YOU-WANT": {
+   "plan": "ep_vy9181eaad_p3",
+   "source": "vy9181eaad.mp4",
+   "brand": "KT_SUCCESS5",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-GET-WHAT-YOU-WANT_52s.mp4: not Kevin - his face in only 3 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-GET-WHAT-YOU-WANT",
+   "in": 1229.0,
+   "out": 1280.0,
+   "start_words": "If you can tell me",
+   "end_words": "almost all these people.",
+   "hook": [
+    "How to get",
+    "what you want"
+   ]
+  },
+  "ep_vyc71a87b2_p3/REDUCE-YOUR-OVERHEADS-AND-MAKE-MORE-MONEY": {
+   "plan": "ep_vyc71a87b2_p3",
+   "source": "vyc71a87b2.mp4",
+   "brand": "KT_WEALTH18",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_REDUCE-YOUR-OVERHEADS-AND-MAKE-MORE-MONEY_68s.mp4` - word repeated after one: \"me show me.\""
+   ],
+   "slug": "REDUCE-YOUR-OVERHEADS-AND-MAKE-MORE-MONEY",
+   "in": 400.64,
+   "out": 472.0,
+   "start_words": "Reducing overheads is simple. Don't",
+   "end_words": "these dumb subscription services.",
+   "hook": [
+    "How to reduce your overheads"
+   ]
   }
  },
  "attempts": {
@@ -19117,7 +19205,7 @@
   "ep_vycc1864da_p2": 2,
   "ep_vycc1864da_p3": 2,
   "ep_v6tccff_p2": 2,
-  "ep_v7fa774_p3": 1,
-  "ep_vy9181eaad_p3": 1
+  "ep_v7fa774_p3": 2,
+  "ep_vy9181eaad_p3": 2
  }
 }
