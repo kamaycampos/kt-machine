@@ -46,6 +46,13 @@ Adapted for Kamay from the master content prompt he was taught (Daniel's worksho
 plus what this account's own numbers have proven. Our hook is **two short lines, six words total**,
 burned on the clip for the first 3 seconds, so every pattern below is compressed to that size.
 
+## NEWEST: what 204 KT clips say (25 Dec 2026, Instagram, posted 15 Nov-24 Dec, latest sample per clip)
+- The first seconds decide everything: Dec 1-22, the 14 reels with skip rate under 40% got a median 2,399 views and 42% of all KT Instagram views; the other 102 got a median 394.
+- Opener, median views: How to 1,872 / Rich people 1,790 / The secret to 1,550 / The rich 1,167 / Stop 565 / Never 451 / This is why 326 / Why 268 / anything else 239 (76 of 204 reels opened with "anything else").
+- Wide "movie" look: 14 reels, median skip 62.7%, none under 40%, median 216 views. The archive look did better (median 323).
+- Length made no difference (45-60 s, 61-90 s, 90+ s all within 270-490 median).
+- So: when a source has more than one honest moment, take the one Kevin opens with "How to", "The secret to", "Rich people" or "The rich". His words only, always (CLIP RULES above).
+
 ## READ FIRST: what 259 KT clips say (1 Nov 2026, Instagram views, latest sample per clip)
 Kamay on 1 Nov: "our hooks and quality still are not as high as I want... something is missing."
 The numbers agree. Median 344 views. The winners are BOLD, CONTRARIAN MONEY CLAIMS with stakes:
