@@ -26,6 +26,7 @@ CONFIG = os.path.join(ROOT, "state", "dm_flow_config.json")
 STATE = os.path.join(ROOT, "state", "dm_flow.json")
 G = "https://graph.facebook.com/v21.0"
 T = 30
+MAX_GIFTS = 12                                 # per pass (~3 sends each), well inside the 60 s timeout
 DAY = timedelta(hours=23, minutes=30)          # inside Meta's 24 h window, with room to spare
 YES = re.compile(r"^\W*(yes+|yeah|yep|yup|ya|si+|sí|ok(ay)?|sure|send|please|pls|y|dale|claro|of course|i want|want)\b",
                  re.I)
@@ -335,19 +336,34 @@ def run(dry=False):
                if v.get("open") and (now - datetime.fromisoformat(v["at"]) < DAY
                                      or (v["open"] == c["order"][0] and not v.get("got")))}
     legacy = c.get("legacy_offer_text", "")
+    # A VIRAL HOUR (25 Dec 2026, Kamay: "make sure is all ready in case our clips ... get hiper viral"). One page
+    # is the 25 newest conversations; with more than 25 new messages between two passes (~30-60 s) the rest
+    # slid off that page and were never read. Now it pages back until it reaches what the last pass already
+    # saw (2 min overlap), at most 8 pages = 200 conversations a pass (Meta: 2 calls a second, plenty).
+    since = d.get("read_until")
     try:
-        convs = requests.get(f"{G}/{page}/conversations", timeout=T, params={
+        convs, url, params = {"data": []}, f"{G}/{page}/conversations", {
             "platform": "instagram", "limit": 25, "access_token": tok,
-            "fields": "participants,updated_time,messages.limit(4){id,message,from,created_time}"}).json()
-        if "error" in convs:
-            raise RuntimeError(convs["error"].get("message", "read failed")[:200])
+            "fields": "participants,updated_time,messages.limit(4){id,message,from,created_time}"}
+        for _ in range(8 if since else 1):
+            j = requests.get(url, timeout=T, params=params).json()
+            if "error" in j:
+                if convs["data"]:
+                    break                          # keep what was read; the rest waits for the next pass
+                raise RuntimeError(j["error"].get("message", "read failed")[:200])
+            convs["data"] += j.get("data", [])
+            url, params = (j.get("paging") or {}).get("next"), {}
+            oldest = min((c.get("updated_time", "") for c in j.get("data", [])), default="")
+            if not url or not oldest or oldest[:19] < since[:19]:
+                break
+        d["read_until"] = (now - timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S")
     except Exception as e:
         d["errors"].append({"at": now.isoformat(), "read": "conversations", "error": _safe(e)})
         print(f"button flow: could not read messages - {_safe(e)}")
         if not dry:
             save(d)
         return 0
-    done = 0
+    done, capped = 0, False
     for cv in convs.get("data", []):
         if now - datetime.strptime(cv["updated_time"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc) > DAY:
             continue
@@ -381,6 +397,11 @@ def run(dry=False):
             continue
         if not goto:
             continue
+        if done >= MAX_GIFTS:
+            # the pass runs under a 60 s timeout and saves only at the end: stop in time, keep the rest
+            # for the next pass (read_until stays put so they are read again)
+            capped = True
+            continue
         d["answered"][last["id"]] = now.isoformat()
         if dry:
             print(f"would send step {goto}")
@@ -391,6 +412,8 @@ def run(dry=False):
         except Exception as e:
             d["errors"].append({"at": now.isoformat(), "step": step, "error": _safe(e)})
             d["answered"].pop(last["id"], None)
+    if capped:
+        d["read_until"] = since
     if not dry:
         done += nudge(page, tok, d, now)
     cut = (now - timedelta(days=3)).isoformat()

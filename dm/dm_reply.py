@@ -63,7 +63,10 @@ WINDOW = timedelta(days=7)           # Meta's private-reply window
 # comments arrive on the newest posts. The 2-3 minute pass (pulse.yml) reads only the
 # newest few to stay far under Meta's rate limits; the 20-minute sweep reads 100.
 RECENT_POSTS = int(os.environ.get("DM_RECENT_POSTS") or 25)
-MAX_PER_RUN = 60                     # stay far under Meta's messaging limits
+# stay far under Meta's messaging limits (750 private replies an hour per account). 25 Dec 2026: the fast pass
+# runs under a 60 s timeout and saves only at the end, so on a viral post it takes 15 a pass (~2 calls each)
+# and the next pass, seconds later, takes the next 15 - nobody is dropped and nothing is sent twice.
+MAX_PER_RUN = int(os.environ.get("DM_MAX_PER_RUN") or (15 if os.environ.get("DM_FAST") else 60))
 PAGE_CAP = int(os.environ.get("DM_PAGE_CAP") or 40)      # pages of 50 comments read per post per pass
 WITHHELD = {}                        # media id -> what Instagram counted but did not hand over (or None)
 
