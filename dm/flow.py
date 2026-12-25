@@ -29,6 +29,9 @@ T = 30
 DAY = timedelta(hours=23, minutes=30)          # inside Meta's 24 h window, with room to spare
 YES = re.compile(r"^\W*(yes+|yeah|yep|yup|ya|si+|sí|ok(ay)?|sure|send|please|pls|y|dale|claro|of course|i want|want)\b",
                  re.I)
+# 25 Dec 2026, Kamay "Yes, add the line": DM 1 asks "Reply YES and I'll send you the rest." Any typed reply to
+# DM 1 counts as the tap (it opens Instagram's 24 h window), unless it is clearly a no.
+NO = re.compile(r"^\W*(no+|nope|nah|stop|unsubscribe|not interested|leave me|don'?t|do not|never)\b", re.I)
 
 
 def cfg():
@@ -208,8 +211,13 @@ def tapped(text, step):
     if cfg().get("taps_by") == "webhook":
         # the Worker (dm/worker) answers button taps the second they happen; here only typed words
         every = {b["title"].lower() for s in cfg()["steps"] for b in (buttons(s) if cfg()["steps"][s].get("offer") else [])}
-        return bs[0]["goto"] if YES.match(t) and t.lower() not in every else None
-    return titles.get(t.lower()) or (cfg().get("button_aliases") or {}).get(t.lower()) or (bs[0]["goto"] if YES.match(t) else None)
+        return bs[0]["goto"] if says_yes(t, step) and t.lower() not in every else None
+    return titles.get(t.lower()) or (cfg().get("button_aliases") or {}).get(t.lower()) or (bs[0]["goto"] if says_yes(t, step) else None)
+
+
+def says_yes(t, step):
+    """A typed yes; after DM 1 (the first step) any reply that is not a no counts too."""
+    return bool(YES.match(t)) or (step == cfg()["order"][0] and not NO.match(t))
 
 
 def first_name(tok, rid):
@@ -321,8 +329,11 @@ def run(dry=False):
         print("button flow: no Page key")
         return 0
     d, now = load(), datetime.now(timezone.utc)
+    # someone who never answered DM 1 can still reply days later: their reply reopens Instagram's
+    # 24 h window, so it still counts as the tap (25 Dec 2026)
     waiting = {k: v for k, v in d["people"].items()
-               if v.get("open") and now - datetime.fromisoformat(v["at"]) < DAY}
+               if v.get("open") and (now - datetime.fromisoformat(v["at"]) < DAY
+                                     or (v["open"] == c["order"][0] and not v.get("got")))}
     legacy = c.get("legacy_offer_text", "")
     try:
         convs = requests.get(f"{G}/{page}/conversations", timeout=T, params={

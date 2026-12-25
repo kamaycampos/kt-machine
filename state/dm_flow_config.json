@@ -9,7 +9,7 @@
  ],
  "steps": {
   "wish": {
-   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd before it's gone: Kevin's exclusive free call, where he shows why people fail, and how to neutralize what stops them. It comes down after December 31 ⏳\n\nGrab it while it's up. Want both?",
+   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd before it's gone: Kevin's exclusive free call, where he shows why people fail, and how to neutralize what stops them. It comes down after December 31 ⏳\n\nGrab it while it's up. Want both?\n\nReply YES and I'll send you the rest.",
    "button": "Yes, send me both",
    "cards": [
     {
@@ -30,7 +30,7 @@
    ],
    "until": "2026-12-31",
    "late": {
-    "offer": "Hey! 👋 Over 111,231 people paid over $1,000 to get the missing key to the Law of Attraction in Kevin's Your Wish Is Your Command.\n\nYou can get instant access right now, free: the full audio plus the 500-page ebook 🎧",
+    "offer": "Hey! 👋 Over 111,231 people paid over $1,000 to get the missing key to the Law of Attraction in Kevin's Your Wish Is Your Command.\n\nYou can get instant access right now, free: the full audio plus the 500-page ebook 🎧\n\nReply YES and I'll send you the rest.",
     "button": "Send me the link"
    }
   },
@@ -142,5 +142,6 @@
  ],
  "button_aliases": {
   "see other options": "more"
- }
+ },
+ "_why_reply_yes": "25 Dec 2026, Kamay 'Yes, add the line': DM 1 ends with 'Reply YES and I'll send you the rest.' A typed reply to DM 1 (YES or any words that are not a no/stop) counts as the tap: gift + follow-ups. dm/flow.py tapped()."
 }
