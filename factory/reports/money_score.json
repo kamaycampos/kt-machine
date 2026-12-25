@@ -1,12 +1,12 @@
 {
- "made_at": "2026-12-25T01:14Z",
+ "made_at": "2026-12-25T04:21Z",
  "days": 30,
- "clips": 154,
- "dms": 102,
+ "clips": 155,
+ "dms": 103,
  "dms_per_clip": 0.66,
  "clips_with_dms": 26,
  "keywords": {
-  "WISH": 56,
+  "WISH": 57,
   "MONEY": 39,
   "BRAIN": 24,
   "KT": 1,
@@ -32,12 +32,12 @@
   "topic": [
    {
     "group": "goals, asking, wishes",
-    "clips": 34,
-    "dms": 46,
-    "dms_per_clip": 1.35,
+    "clips": 35,
+    "dms": 47,
+    "dms_per_clip": 1.34,
     "clips_with_dms": 8,
-    "dms_per_1k_views": 0.54,
-    "median_ig_views": 389
+    "dms_per_1k_views": 0.55,
+    "median_ig_views": 385
    },
    {
     "group": "secrets",
@@ -107,10 +107,10 @@
    {
     "group": "the secret to",
     "clips": 15,
-    "dms": 35,
-    "dms_per_clip": 2.33,
+    "dms": 36,
+    "dms_per_clip": 2.4,
     "clips_with_dms": 4,
-    "dms_per_1k_views": 0.65,
+    "dms_per_1k_views": 0.66,
     "median_ig_views": 1550
    },
    {
@@ -160,9 +160,9 @@
    },
    {
     "group": "other",
-    "clips": 46,
+    "clips": 47,
     "dms": 10,
-    "dms_per_clip": 0.22,
+    "dms_per_clip": 0.21,
     "clips_with_dms": 6,
     "dms_per_1k_views": 0.34,
     "median_ig_views": 267
@@ -208,20 +208,20 @@
    {
     "group": "90 s and up",
     "clips": 43,
-    "dms": 44,
-    "dms_per_clip": 1.02,
+    "dms": 45,
+    "dms_per_clip": 1.05,
     "clips_with_dms": 9,
-    "dms_per_1k_views": 0.49,
+    "dms_per_1k_views": 0.5,
     "median_ig_views": 605
    },
    {
     "group": "45-59 s",
-    "clips": 47,
+    "clips": 48,
     "dms": 36,
-    "dms_per_clip": 0.77,
+    "dms_per_clip": 0.75,
     "clips_with_dms": 10,
     "dms_per_1k_views": 0.26,
-    "median_ig_views": 634
+    "median_ig_views": 619
    },
    {
     "group": "60-89 s",
@@ -255,10 +255,10 @@
    {
     "group": "skip 40-60%",
     "clips": 116,
-    "dms": 79,
-    "dms_per_clip": 0.68,
+    "dms": 80,
+    "dms_per_clip": 0.69,
     "clips_with_dms": 18,
-    "dms_per_1k_views": 0.45,
+    "dms_per_1k_views": 0.46,
     "median_ig_views": 389
    },
    {
@@ -269,6 +269,15 @@
     "clips_with_dms": 3,
     "dms_per_1k_views": 0.28,
     "median_ig_views": 230
+   },
+   {
+    "group": "unknown",
+    "clips": 1,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 0
    }
   ]
  },
@@ -276,17 +285,17 @@
   "instagram": 304003,
   "youtube": 49931,
   "facebook": 0,
-  "tiktok": 24826
+  "tiktok": 24925
  },
  "last_7_days": {
-  "clips": 40,
-  "dms": 41
+  "clips": 41,
+  "dms": 42
  },
  "winners": [
   {
    "file": "KT_CHIEFAIM/01_THE-CRIMINAL-EXCHANGE-WITH-THE-UNIVERSE_142s.mp4",
    "hook": "The secret to getting what you ask for",
-   "dms": 24,
+   "dms": 25,
    "ig_views": 25733,
    "skip": 48.1,
    "len": 142,
