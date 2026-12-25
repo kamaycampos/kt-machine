@@ -629,12 +629,41 @@ except (OSError, ValueError):
     HOOK_LANE = None
 
 
+_FONT = []
+
+
+def _fits(line):
+    """Same font, 44px floor and 780px safe zone as check_plan and the build gate."""
+    if not _FONT:
+        try:
+            from PIL import ImageFont
+            _FONT.append(ImageFont.truetype(os.path.join(ROOT, "factory", "assets", "mont_black.ttf"), 44))
+        except Exception:
+            _FONT.append(None)
+    if _FONT[0] is None:
+        return len(line) <= 24
+    bb = _FONT[0].getbbox(line.upper())
+    return bb[2] - bb[0] <= 760
+
+
 def _lines(w):
-    if len(w) <= 4:
-        return [" ".join(w)]
-    ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in STOP_END]
-    k = min(ks or [len(w) // 2], key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))))
-    return [" ".join(w[:k]).rstrip(","), " ".join(w[k:]).rstrip(",")]
+    """HIS SENTENCE IN TWO LINES THAT FIT THE PHONE (25 Dec 2026). The 2nd judged run lost 6 of 8 kept moments to
+    one width rule ("Be careful with corn fed beef" 834px). The break point is now chosen so both lines fit; when no
+    break fits, words come off the END only (still his words, still from the start of his sentence) down to 3.
+    [] when even that does not fit."""
+    w = list(w)
+    while len(w) >= 3:
+        while len(w) > 3 and re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE:
+            w.pop()
+        if len(w) <= 4 and _fits(" ".join(w)):
+            return [" ".join(w).rstrip(",")]
+        ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in STOP_END
+              and _fits(" ".join(w[:k])) and _fits(" ".join(w[k:]))]
+        if ks:
+            k = min(ks, key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))))
+            return [" ".join(w[:k]).rstrip(","), " ".join(w[k:]).rstrip(",")]
+        w.pop()
+    return []
 
 
 def code_hook(c, v, words):
@@ -656,6 +685,8 @@ def code_hook(c, v, words):
             while w and re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE:
                 w.pop()
             if len(w) < 4 or (HOOK_LANE and not HOOK_LANE.search(" ".join(w))) or (KT and OFF_LANE.search(" ".join(w))):
+                continue
+            if not _lines([x.strip('",') for x in w]):
                 continue
             new = dict(c, start_words=" ".join(q.split()[:5]), approx_start=a, approx_end=t_out,
                        hook=_lines([x.strip('",') for x in w]))
@@ -924,7 +955,10 @@ def _windows(v, used):
             j += 1; body.append(ss[j])
         if body[-1][2] - a < 40 or any(a < y and body[-1][2] > x for x, y in used):
             continue
-        out.append({"hook": _lines([x.strip('",') for x in w]), "start": a, "body": body,
+        hk = _lines([x.strip('",') for x in w])
+        if not hk:
+            continue
+        out.append({"hook": hk, "start": a, "body": body,
                     "strong": bool(STRONG_OPEN.match(q))})
         used = used + [(a, a + 45)]   # windows of one episode do not start on top of each other
     out.sort(key=lambda x: not x["strong"])
