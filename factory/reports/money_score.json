@@ -1,9 +1,9 @@
 {
- "made_at": "2026-12-25T13:42Z",
+ "made_at": "2026-12-25T16:28Z",
  "days": 30,
- "clips": 154,
+ "clips": 155,
  "dms": 104,
- "dms_per_clip": 0.68,
+ "dms_per_clip": 0.67,
  "clips_with_dms": 26,
  "keywords": {
   "WISH": 58,
@@ -68,30 +68,30 @@
    },
    {
     "group": "words and thoughts",
-    "clips": 28,
+    "clips": 27,
     "dms": 14,
-    "dms_per_clip": 0.5,
+    "dms_per_clip": 0.52,
     "clips_with_dms": 5,
     "dms_per_1k_views": 0.35,
-    "median_ig_views": 695
+    "median_ig_views": 846
    },
    {
     "group": "other",
-    "clips": 47,
+    "clips": 48,
     "dms": 15,
-    "dms_per_clip": 0.32,
+    "dms_per_clip": 0.31,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.44,
-    "median_ig_views": 312
+    "median_ig_views": 306
    },
    {
     "group": "famous person story",
-    "clips": 11,
+    "clips": 12,
     "dms": 1,
-    "dms_per_clip": 0.09,
+    "dms_per_clip": 0.08,
     "clips_with_dms": 1,
     "dms_per_1k_views": 0.07,
-    "median_ig_views": 682
+    "median_ig_views": 463
    }
   ],
   "opener": [
@@ -160,12 +160,12 @@
    },
    {
     "group": "other",
-    "clips": 47,
+    "clips": 48,
     "dms": 10,
     "dms_per_clip": 0.21,
     "clips_with_dms": 6,
-    "dms_per_1k_views": 0.33,
-    "median_ig_views": 267
+    "dms_per_1k_views": 0.34,
+    "median_ig_views": 266
    },
    {
     "group": "why",
@@ -225,12 +225,12 @@
    },
    {
     "group": "60-89 s",
-    "clips": 45,
+    "clips": 46,
     "dms": 19,
-    "dms_per_clip": 0.42,
+    "dms_per_clip": 0.41,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.3,
-    "median_ig_views": 312
+    "median_ig_views": 305
    },
    {
     "group": "under 45 s",
@@ -263,24 +263,33 @@
    },
    {
     "group": "skip over 60%",
-    "clips": 24,
+    "clips": 23,
     "dms": 3,
-    "dms_per_clip": 0.12,
+    "dms_per_clip": 0.13,
     "clips_with_dms": 3,
-    "dms_per_1k_views": 0.27,
-    "median_ig_views": 234
+    "dms_per_1k_views": 0.28,
+    "median_ig_views": 230
+   },
+   {
+    "group": "unknown",
+    "clips": 2,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 0
    }
   ]
  },
  "platform_views": {
-  "instagram": 306713,
-  "youtube": 50619,
+  "instagram": 306433,
+  "youtube": 50377,
   "facebook": 0,
   "tiktok": 25132
  },
  "last_7_days": {
-  "clips": 40,
-  "dms": 17
+  "clips": 41,
+  "dms": 16
  },
  "winners": [
   {
