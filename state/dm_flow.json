@@ -199,6 +199,11 @@
    "at": "2026-12-25T17:42:28.317653+00:00",
    "read": "conversations",
    "error": "'NoneType' object is not subscriptable"
+  },
+  {
+   "at": "2026-12-25T17:43:12.335803+00:00",
+   "read": "conversations",
+   "error": "'NoneType' object is not subscriptable"
   }
  ],
  "answered": {
