@@ -968,7 +968,7 @@ def _windows(v, used):
         hook_txt = " ".join(w)
         if len(w) < 4 or (HOOK_LANE and not HOOK_LANE.search(hook_txt)) or (KT and (OFF_LANE.search(hook_txt) or not LANE.search(txt))):
             continue
-        j, body = i, [(q, a, b)]
+        j, body = i, [(txt, a, b)]   # the clip starts where his sentence starts, lead-in included ("It is happening, because...")
         while j + 1 < len(ss) and ss[j + 1][2] - a <= 100 and clean_s(ss[j + 1][0]):
             j += 1; body.append(ss[j])
         if body[-1][2] - a < 40 or any(a < y and body[-1][2] > x for x, y in used):
