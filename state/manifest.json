@@ -25441,15 +25441,30 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains how supporters can get involved through the Kevin Trudeau Fan Club, mentioning special perks like numbered Guru Kev books for contributors and a full week at the world-famous Golden Door Spa in California for those making a larger contribution.\n\nHe details the activities available at the retreat, from massages and hiking to special programs with him.\n\nWhat kind of exclusive event would motivate you to take action?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #manifestation #wish",
    "hook": "If you make a contribution of 15,000",
    "bytes": 12742122,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-25T08:30",
    "cta_keyword": "DREAM",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1572050669319447/",
+    "instagram": "https://www.instagram.com/reel/DhX6Kkwh9EZ/",
+    "youtube": "https://youtube.com/shorts/ChTAio2n2VY"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains how supporters can get involved through the Kevin Trudeau Fan Club, mentioning special perks like numbered Guru Kev books for contributors and a full week at the world-famous Golden Door Spa in California for those making a larger contribution.\n\nHe details the activities available at the retreat, from massages and hiking to special programs with him.\n\nWhat kind of exclusive event would motivate you to take action?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #manifestation #wish",
+   "posted_at": "2026-12-25T08:42",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_MEDITATION/01_SIT-ON-YOUR-SIT-BONES_67s.mp4",
