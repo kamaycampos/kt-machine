@@ -74,13 +74,18 @@ def main():
         print("::warning::reading with the OLD saved stats token - this may be the old account")
         tok = token()
     fields = "id,create_time,duration,view_count,like_count,comment_count,share_count,video_description,share_url"
-    vids, cursor = [], None
-    for _ in range(10):
+    # 25 Dec 2026: this stopped after 10 pages (200 videos). KT passed 200 (247 on the profile), so the
+    # oldest ~47 fell off the list and were written down as "TAKEN DOWN" when they were still live.
+    # Now it reads up to 60 pages, and `listed_all` says whether the whole account was read. A clip is
+    # only called taken down when the list was complete.
+    vids, cursor, listed_all = [], None, False
+    for _ in range(60):
         body = {"max_count": 20, **({"cursor": cursor} if cursor else {})}
         r = post(f"https://open.tiktokapis.com/v2/video/list/?fields={fields}", token=tok, body=body)
         d = r.get("data") or {}
         vids += d.get("videos") or []
         if not d.get("has_more"):
+            listed_all = not ((r.get("error") or {}).get("code") not in (None, "ok"))
             break
         cursor = d.get("cursor")
     u = json.loads(urllib.request.urlopen(urllib.request.Request(
@@ -150,9 +155,15 @@ def main():
             continue
         e = hist["seen"].setdefault(k, {"first": now, "posted": v.get("posted"), "id": v.get("id")})
         e["last"], e["views"] = now, v.get("view_count")
+    # A clip on the "gone" list that is listed again was never taken down (it had only dropped off a
+    # short list): take it off the list so the take-down count stays true.
+    back = [g["file"] for g in hist["gone"] if g["file"] in matched]
+    if back:
+        hist["gone"] = [g for g in hist["gone"] if g["file"] not in matched]
+        print(f"  {len(back)} clip(s) wrongly marked taken down are live - removed from the take-down list")
     already = {g["file"] for g in hist["gone"]}
     for k, e in hist["seen"].items():
-        if k not in matched and k not in already and e.get("last", "") < now:
+        if listed_all and k not in matched and k not in already and e.get("last", "") < now:
             hist["gone"].append({"file": k, "posted": e.get("posted"), "last_seen": e["last"],
                                  "views_when_last_seen": e.get("views"), "noticed": now})
             print(f"  TAKEN DOWN from TikTok: {k} (last seen {e['last']}, {e.get('views')} views)")
