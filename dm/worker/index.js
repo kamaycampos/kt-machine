@@ -1,4 +1,4 @@
-// deploy: 22 Dec 2026
+// deploy: 25 Dec 2026
 // THE INSTANT ANSWER, FOR REAL (21 Dec 2026). Kamay: "soooo many creators ... is in the exact second
 // instant. do that yes or yes." A bot that has to LOOK is never instant. Here Meta PUSHES each comment
 // and each button tap to this Cloudflare Worker (free plan) the moment it happens, and it answers at once:
@@ -43,6 +43,22 @@ async function signed(secret, body, header) {
   let diff = 0;
   for (let i = 0; i < hex.length; i++) diff |= hex.charCodeAt(i) ^ want.charCodeAt(i);
   return diff === 0;
+}
+
+// THE DATE RULES dm/flow.py keeps (25 Dec 2026): on the New York date after a step's "until", its "late"
+// settings replace it, and a card with an "until" stops being sent (the free call after Dec 31).
+export function nyDate(now = new Date()) {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(now);   // YYYY-MM-DD
+}
+export function effective(c, today) {
+  if (!c || !c.steps) return c;
+  const steps = {};
+  for (const [k, s0] of Object.entries(c.steps)) {
+    const s = { ...s0, ...(s0.until && today > s0.until ? (s0.late || {}) : {}) };
+    if (s.cards) s.cards = s.cards.filter((k2) => !k2.until || today <= k2.until);
+    steps[k] = s;
+  }
+  return { ...c, steps };
 }
 
 export function buttons(c, step) {
@@ -133,9 +149,9 @@ export async function handle(req, env, f = fetch) {
   }
   let data;
   try { data = JSON.parse(raw); } catch (_) { return new Response("ok"); }
-  const c = await cfg();
+  const today = nyDate();
+  const c = effective(await cfg(), today);
   if (c.mode !== "test" && c.mode !== "live") return new Response("ok");
-  const today = new Date().toISOString().slice(0, 10);
   const jobs = [];
   for (const entry of data.entry || []) {
     for (const ch of entry.changes || []) if (ch.field === "comments") jobs.push(onComment(env, f, c, ch.value || {}).catch(() => "failed"));
