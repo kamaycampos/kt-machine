@@ -25410,15 +25410,30 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains how the Federal Trade Commission sued him over coral calcium claims.\n\nHe notes that the Supreme Court recently said that setup is unconstitutional. His lawyers looked into unwinding the whole case, but it would cost 20 million dollars in legal bills.\n\nWhat would you do if faced with a massive legal battle like that?\n\n#kevintrudeau #business #legal #successmindset #wealthmindset #wish",
    "hook": "That'll cost 20 million in legal bills",
    "bytes": 16943838,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-25T00:44",
    "cta_keyword": "GOLD",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2007768640183116/",
+    "instagram": "https://www.instagram.com/reel/DhXFaBsTt_-/",
+    "youtube": "https://youtube.com/shorts/nzO03zHKsNw"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains how the Federal Trade Commission sued him over coral calcium claims.\n\nHe notes that the Supreme Court recently said that setup is unconstitutional. His lawyers looked into unwinding the whole case, but it would cost 20 million dollars in legal bills.\n\nWhat would you do if faced with a massive legal battle like that?\n\n#kevintrudeau #business #legal #successmindset #wealthmindset #wish",
+   "posted_at": "2026-12-25T01:01",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_KEVIN/02_THE-WEEK-WITH-ME-OFFER_61s.mp4",
