@@ -88,6 +88,59 @@ def tt_too_soon(man, acct):
                and poster.cred_prefix(poster.brand_of(c)) == acct for c in man["clips"])
 
 
+# KT FACEBOOK: 3 REELS A DAY, SPACED, NEVER THE SAME FOOTAGE TWICE (25 Dec 2026, Kamay: "Yes, set it").
+# Read on the Page itself: Facebook showed only 0-3 of KT's 5-6 daily reels to new people (Dec 20 and
+# Dec 23: 0 of 6 past 57 plays) and gave the rest ~0; a second clip from the same source episode did
+# worse (KT_BABYLON 144 then 15). The best Kevin page measured posts 3 a day, 3-4 h apart (~1,000 plays).
+# Instagram, YouTube and TikTok are untouched; a held clip simply never goes to Facebook.
+# KT_FB_DAY_MAX / KT_FB_GAP_MIN / KT_FB_REPEAT_DAYS change it; KT_FB_DAY_MAX=0 turns the limit off.
+KT_FB_DAY = int(os.environ.get("KT_FB_DAY_MAX", "3"))
+KT_FB_GAP_MIN = int(os.environ.get("KT_FB_GAP_MIN", "240"))
+KT_FB_REPEAT_DAYS = int(os.environ.get("KT_FB_REPEAT_DAYS", "7"))
+
+
+def _source_group(f):
+    """The source episode a clip was cut from: its folder, without a re-plan suffix (KT_CHIEFAIMR2 -> KT_CHIEFAIM)."""
+    import re
+    return re.sub(r"R\d+$", "", (f or "").split("/")[0])
+
+
+def fb_hold_reason(man, clip):
+    """Why this KT clip should skip Facebook now ("" = post it). posted_at is New York local."""
+    import poster                                           # noqa: E402
+    import main as engine                                   # noqa: E402 (already loaded by main())
+    import datetime
+    acct = poster.cred_prefix(poster.brand_of(clip))
+    if KT_FB_DAY <= 0 or not (acct in poster.FALLBACK_BRANDS or acct == "KT"):
+        return ""
+    try:
+        now = engine.now_local().replace(tzinfo=None)
+    except Exception:
+        return ""
+    fb = []
+    for c in man["clips"]:
+        if c is clip or (c.get("status") or {}).get("facebook") != "posted" or not c.get("posted_at"):
+            continue
+        a = poster.cred_prefix(poster.brand_of(c))
+        if not (a in poster.FALLBACK_BRANDS or a == "KT"):
+            continue
+        try:
+            fb.append((datetime.datetime.strptime(c["posted_at"][:16], "%Y-%m-%dT%H:%M"), c["file"]))
+        except ValueError:
+            continue
+    today = [t for t, _f in fb if t.date() == now.date()]
+    if len(today) >= KT_FB_DAY:
+        return f"KT Facebook takes {KT_FB_DAY} reels a day and today's are out"
+    last = max((t for t, _f in fb), default=None)
+    if last and now - last < datetime.timedelta(minutes=KT_FB_GAP_MIN):
+        return f"last KT Facebook reel was under {KT_FB_GAP_MIN // 60} h ago"
+    grp = _source_group(clip.get("file"))
+    since = now - datetime.timedelta(days=KT_FB_REPEAT_DAYS)
+    if any(t >= since and _source_group(f) == grp for t, f in fb):
+        return f"a clip from the same footage ({grp}) went to Facebook in the last {KT_FB_REPEAT_DAYS} days"
+    return ""
+
+
 def tiktok_failed(status):
     """True when TikTok did not take the clip. Only two answers mean it did:
     it reached the inbox, or TikTok is still processing an upload it accepted."""
@@ -410,6 +463,10 @@ def main():
             _only = [p for p in (_only or poster.ENABLED) if p != "tiktok"]
             _tt_held = True
             log(f"  tiktok held: last TikTok under {TT_GAP_MIN} min ago - sent by a later run")
+        _fb_held = fb_hold_reason(m1, clip) if "facebook" in (_only or poster.ENABLED) else ""
+        if _fb_held:
+            _only = [p for p in (_only or poster.ENABLED) if p != "facebook"]
+            log(f"  facebook held: {_fb_held}")
         result, links = poster.publish(
             clip, path, media_url(clip["file"]), only=_only)
         if any(v == "posted" for v in (result or {}).values()):
@@ -439,6 +496,10 @@ def main():
             m2["clips"][i]["tiktok_resend"] = True
             m2["clips"][i]["tiktok_wait_until"] = time.strftime("%Y-%m-%dT%H:%M", time.gmtime(time.time() + 7200))
             log("  tiktok inbox full - re-sent in 2 hours")
+        if _fb_held:
+            st = dict(m2["clips"][i].get("status") or {})
+            st["facebook"] = f"not for Facebook - {_fb_held}"
+            m2["clips"][i]["status"] = st
         engine.save(m2)
         log(f"{clip['file']}: {result}")
     return 0
