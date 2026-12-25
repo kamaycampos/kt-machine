@@ -1,17 +1,17 @@
 {
- "at": "2026-12-25T06:55",
+ "at": "2026-12-25T08:00",
  "account": "what_do_you_wan7t",
  "profile": {
-  "follower_count": 693,
+  "follower_count": 694,
   "following_count": 2,
-  "likes_count": 15508,
+  "likes_count": 15515,
   "video_count": 248
  },
  "videos": {
   "KT_THE7/01_NEVER-EVEN-HEARD-OF-THE-BOOK_46s.mp4": {
    "id": "7723060859680951565",
-   "view_count": 222,
-   "like_count": 12,
+   "view_count": 236,
+   "like_count": 15,
    "comment_count": 0,
    "share_count": 1,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7723060859680951565?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,10 +20,10 @@
   },
   "KT_WEALTH10/01_HOW-TO-MAKE-THE-BIG-MONEY_54s.mp4": {
    "id": "7722906003271912718",
-   "view_count": 42,
+   "view_count": 44,
    "like_count": 4,
    "comment_count": 0,
-   "share_count": 0,
+   "share_count": 1,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7722906003271912718?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 56,
    "posted": "2026-12-24T16:19"
@@ -60,7 +60,7 @@
   },
   "KT_WEALTH8/01_THE-PRICE-OF-EVERYTHING-VALUE-OF-NOTHING_42s.mp4": {
    "id": "7722529178356141325",
-   "view_count": 110,
+   "view_count": 111,
    "like_count": 7,
    "comment_count": 0,
    "share_count": 0,
@@ -370,7 +370,7 @@
   },
   "KT_CATALYST/01_UNCLES-WEEKEND-TIP-CHANGED-HIM_67s.mp4": {
    "id": "7719402819341634829",
-   "view_count": 281,
+   "view_count": 282,
    "like_count": 15,
    "comment_count": 0,
    "share_count": 1,
@@ -1420,7 +1420,7 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 7309,
+   "view_count": 7311,
    "like_count": 559,
    "comment_count": 18,
    "share_count": 84,
@@ -1430,7 +1430,7 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14601,
+   "view_count": 14602,
    "like_count": 1625,
    "comment_count": 27,
    "share_count": 80,
@@ -1440,7 +1440,7 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 65973,
+   "view_count": 65979,
    "like_count": 2864,
    "comment_count": 85,
    "share_count": 285,
@@ -1820,7 +1820,7 @@
   },
   "KT_ADVERSITYR2R2/01_THE-BOOK-THAT-SOLD-50-MILLION-COPIES_62s.mp4": {
    "id": "7703549510210850079",
-   "view_count": 4255,
+   "view_count": 4256,
    "like_count": 361,
    "comment_count": 4,
    "share_count": 71,
