@@ -19026,6 +19026,42 @@
    "hook": [
     "How to reduce your overheads"
    ]
+  },
+  "ep_v6sg6dz_p3/THE-INFINITE-PATH-TO-SUCCESS": {
+   "plan": "ep_v6sg6dz_p3",
+   "source": "v6sg6dz.mp4",
+   "brand": "KT_PURPOSE2",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-INFINITE-PATH-TO-SUCCESS_54s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-INFINITE-PATH-TO-SUCCESS",
+   "in": 2301.44,
+   "out": 2360.08,
+   "start_words": "How does he just keep",
+   "end_words": "Jews, and the dream?",
+   "hook": [
+    "This is why you",
+    "keep growing and winning"
+   ]
+  },
+  "ep_v6sg6dz_p3/THE-SECRET-TO-FINDING-YOUR-PURPOSE": {
+   "plan": "ep_v6sg6dz_p3",
+   "source": "v6sg6dz.mp4",
+   "brand": "KT_PURPOSE2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-SECRET-TO-FINDING-YOUR-PURPOSE_39s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "THE-SECRET-TO-FINDING-YOUR-PURPOSE",
+   "in": 928.8,
+   "out": 977.04,
+   "start_words": "It's what's in your heart",
+   "end_words": "one of my friends.",
+   "hook": [
+    "What is in your heart",
+    "what is your dream"
+   ]
   }
  },
  "attempts": {
@@ -19207,6 +19243,7 @@
   "ep_v6tccff_p2": 2,
   "ep_v7fa774_p3": 2,
   "ep_vy9181eaad_p3": 2,
-  "ep_v6sg6dz_p3": 1
+  "ep_v6sg6dz_p3": 2,
+  "ep_v6q4znk_p2": 1
  }
 }
