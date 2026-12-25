@@ -18920,6 +18920,24 @@
     "How to buy real estate",
     "with nobody down"
    ]
+  },
+  "ep_v6tccff_p2/STOP-PROCRASTINATING-TO-WIN": {
+   "plan": "ep_v6tccff_p2",
+   "source": "v6tccff.mp4",
+   "brand": "KT_WEALTH17",
+   "tries": 1,
+   "why": [
+    "FAIL 01_STOP-PROCRASTINATING-TO-WIN_49s.mp4: not Kevin - his face in only 1 of 8 frames with a face"
+   ],
+   "slug": "STOP-PROCRASTINATING-TO-WIN",
+   "in": 2383.0,
+   "out": 2431.0,
+   "start_words": "don't do this if you",
+   "end_words": "which is now Primerica.",
+   "hook": [
+    "don't do this if you want",
+    "to become successful"
+   ]
   }
  },
  "attempts": {
@@ -19098,6 +19116,8 @@
   "ep_v6y4es4_p4": 2,
   "ep_vycc1864da_p2": 2,
   "ep_vycc1864da_p3": 2,
-  "ep_v6tccff_p2": 1
+  "ep_v6tccff_p2": 2,
+  "ep_v7fa774_p3": 1,
+  "ep_vy9181eaad_p3": 1
  }
 }
