@@ -1,0 +1,11 @@
+{
+ "why": "25 Dec 2026, Kamay: \"Yes to 1 and 2\" - keep health and money-claim clips off TikTok only (Instagram, Facebook and YouTube unchanged). KT's TikTok lost ~16 clips within 3 days of posting (state/tiktok_history.json). Clips with these lines were taken down about twice as often as the rest (5 of 37 vs 11 of 181), so they skip TikTok; a takedown is a strike, a skipped clip costs nothing.",
+ "evidence": {
+  "money claims": "taken down: $406K check in 24 hours, dream building $10K a night, studio apartment to millionaire, side hustle to freedom",
+  "health claims": "taken down: nature sounds grow your brain (hippocampus)"
+ },
+ "topics": {
+  "money claims (Kamay 25 Dec)": "\\$?\\d[\\d,]*\\s?(k|thousand|million)?\\s?(a|per|in|every)\\s?(night|day|week|month|24 hours|hours)\\b|\\bcheck in 24|millionaire|\\bget rich\\b|passive income|side hustle",
+  "health claims (Kamay 25 Dec)": "cancer|diabet|\\bcures?\\b|\\bheal(s|ed|ing)?\\b|disease|detox|cleanse|testosterone|burn\\w* fat|weight loss|lose weight|belly fat|grow your brain|hippocampus|nature sounds|toxin|vitamin|supplement"
+ }
+}

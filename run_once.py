@@ -154,6 +154,8 @@ def tiktok_failed(status):
     # more pending shares to the pile that caused it.
     if "spam_risk" in s:
         return False
+    if s.startswith("not for tiktok"):      # a claim TikTok takes down - see state/tiktok_avoid.json (25 Dec 2026)
+        return False
     if s == "posted":                       # published by itself through Buffer (5 Dec 2026)
         return False
     return not ("inbox" in s or "processing" in s)

@@ -2097,6 +2097,30 @@ def backfill_covers(clips, media, limit=5):
     return done
 
 
+# TIKTOK TAKES DOWN CLAIMS THE OTHER THREE KEEP (25 Dec 2026, Kamay: "Yes to 1 and 2").
+# The same gate as wb-factory: a clip whose hook or caption matches state/tiktok_avoid.json still
+# posts to Instagram, Facebook and YouTube, it just never goes to TikTok - a takedown is a strike on
+# the account, a skipped clip costs nothing. No file, no gate.
+_AVOID = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                      "state", "tiktok_avoid.json")
+
+
+def tiktok_risk(clip):
+    """The avoided topic this clip's hook or caption touches, or ''."""
+    try:
+        topics = json.load(open(_AVOID)).get("topics", {})
+    except (OSError, ValueError):
+        return ""
+    hook = clip.get("hook") or ""
+    hook = " ".join(hook) if isinstance(hook, list) else hook
+    text = (hook + " " + (clip.get("caption") or "") + " "
+            + (clip.get("file") or "").replace("-", " ").replace("_", " ")).lower()
+    for name, rx in topics.items():
+        if isinstance(rx, str) and re.search(rx, text, re.I):
+            return name
+    return ""
+
+
 def publish(clip, path, public_url, only=None):
     """Run every enabled adapter. Returns (status_by_platform, link_by_platform).
 
@@ -2132,6 +2156,11 @@ def publish(clip, path, public_url, only=None):
         if name in off:
             out[name] = clip.get("status", {}).get(name) or "off for this account"
             continue
+        if name == "tiktok" and not (only and name not in only):
+            risk = tiktok_risk(clip)
+            if risk:
+                out[name] = f"not for TikTok - {risk} (state/tiktok_avoid.json)"
+                continue
         if name != "facebook" and str(out.get("facebook", "")).startswith(
                 "DUPLICATE"):
             out[name] = "skipped - already published, see Facebook"
