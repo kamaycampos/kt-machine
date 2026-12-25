@@ -73,8 +73,8 @@ for brand, repo in REPOS.items():
     hours = (last - now).total_seconds() / 3600 if last else 0
     line = f"{brand} queue: {len(ahead)} booked ({waiting} built, not posted), last post {last:%a %d %b %H:%M} UTC" \
         if last else f"{brand} queue: EMPTY ({waiting} built, not posted)"
-    if hours < 24:
-        red.append((f"queue-{brand}", line + " - under 1 day"))
+    if hours < 72:   # 25 Dec 2026: the alarm comes while 3 days are still booked, not when the shelf is nearly empty
+        red.append((f"queue-{brand}", line + " - under 3 days"))
     elif hours < 168:   # 23 Dec 2026, Kamay: warn while a brand's bank is under 7 days, long before it is empty
         amber.append((f"queue-{brand}", line + " - under 7 days"))
     else:
