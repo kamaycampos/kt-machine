@@ -627,9 +627,18 @@ try:
     HOOK_LANE = re.compile(r"\b(" + "|".join(re.escape(w) for w in _lw) + r")\b", re.I) if _lw else None
 except (OSError, ValueError):
     HOOK_LANE = None
+try:   # the lane's claim words never go into a caption we write (check_plan refuses them)
+    _cw = json.load(open(os.path.join(ROOT, "my_brand", "lane.json"))).get("claim_words") or []
+    CAP_CLAIM = re.compile(r"\b(" + "|".join(re.escape(w) for w in _cw) + r")\b", re.I) if _cw else None
+except (OSError, ValueError):
+    CAP_CLAIM = None
 
 
 _FONT = []
+# check_plan's WEAK_END: line 1 must not end on these (it is read alone first)
+WEAK_BREAK = {"the", "a", "an", "your", "my", "his", "her", "our", "their", "its", "this", "that",
+              "these", "those", "of", "to", "in", "on", "at", "for", "with", "from", "by", "into",
+              "and", "or", "but", "so", "as", "than", "every", "each", "no", "any", "some"}
 
 
 def _fits(line):
@@ -657,8 +666,9 @@ def _lines(w):
             w.pop()
         if len(w) <= 4 and _fits(" ".join(w)):
             return [" ".join(w).rstrip(",")]
-        ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in STOP_END
-              and _fits(" ".join(w[:k])) and _fits(" ".join(w[k:]))]
+        ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in STOP_END | WEAK_BREAK
+              and _fits(" ".join(w[:k])) and _fits(" ".join(w[k:]))
+              and (len(w) >= 7 or min(k, len(w) - k) >= 3)]
         if ks:
             k = min(ks, key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))))
             return [" ".join(w[:k]).rstrip(","), " ".join(w[k:]).rstrip(",")]
@@ -944,9 +954,17 @@ def _windows(v, used):
         if not q or not DIRECT_OPEN.match(q) or WIND_UP.match(q) \
                 or re.search(r'"|\b(goes|says|said)\b', q) or not clean_s(txt):
             continue
-        w = re.split(r"[.?!;]|\s(?:because|which|but|and then|so that)\s", q)[0].split()[:9]
-        while w and re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE:
-            w.pop()
+        # A WHOLE THOUGHT, NEVER A SLICE (25 Dec 2026): the 9-word cut gave "If you buy running / water that does".
+        # The hook is now his first clause, whole: it ends at punctuation or before and/but/because/which/that...
+        # A clause over 9 words is no hook (no cut inside it), and an If/When opener needs its whole sentence.
+        first = re.split(r"[.?!;]", q)[0]
+        if re.match(r"(?i)(if|when|unless|once|whenever)\b", first):
+            clause = first if len(first.split()) <= 10 else ""
+        else:
+            clause = re.split(r",|\s(?:and|but|because|which|so|that|who|where|when|then|or|while|until)\s", first)[0]
+        w = clause.split()
+        if not 4 <= len(w) <= 10 or re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE | WEAK_BREAK:
+            continue
         hook_txt = " ".join(w)
         if len(w) < 4 or (HOOK_LANE and not HOOK_LANE.search(hook_txt)) or (KT and (OFF_LANE.search(hook_txt) or not LANE.search(txt))):
             continue
@@ -1038,9 +1056,9 @@ def judge_episode(v, title, need):
             body = w["body"][:e + 1]
             quote = ""
             for s_ in [y[0] for y in body]:
-                if AVOID_WORDS.search(s_) or CRUDE.search(s_):
+                if AVOID_WORDS.search(s_) or CRUDE.search(s_) or (CAP_CLAIM and CAP_CLAIM.search(s_)):
                     continue
-                if len(quote) + len(s_) > 380:
+                if len(quote) + len(s_) > 470:
                     break
                 quote += (" " if quote else "") + s_
             head = 'Comment "WISH" and I\'ll send you Kevin Trudeau\'s free manifesting training.\n\n' if KT else ""
@@ -1051,6 +1069,9 @@ def judge_episode(v, title, need):
                  "caption": f'{head}Kevin Trudeau says: "{quote}"\n\nWould you try this?\n\n{TAGS}'}
             if c["slug"] in seen or place(c, words):
                 continue
+            ci, co = float(c.get("in") or 0), float(c.get("out") or 0)
+            if any(ci < float(o.get("out") or 0) and co > float(o.get("in") or 0) for o in cand):
+                continue      # two windows of one plan may not share seconds: the later one waits for another run
             seen.add(c["slug"]); cand.append(clean(c))
     cand = gate_words(cand, words)
     if not cand:
@@ -1064,7 +1085,10 @@ def judge_episode(v, title, need):
         probs, general = check(path, plan)
         if not probs and not general:
             break
-        bad = set(probs) or {plan["clips"][-1]["slug"]}
+        held = re.findall(r"Held: ([A-Z0-9-]+):", " ".join(map(str, general)))
+        bad = set(probs) or ({held[0]} if held else {plan["clips"][-1]["slug"]})
+        for b_ in bad:
+            print(f"    judged drop {b_[:40]}: {str((probs or {}).get(b_) or general)[:150]}")
         plan["clips"] = [c for c in plan["clips"] if c["slug"] not in bad]
         if not plan["clips"]:
             break
