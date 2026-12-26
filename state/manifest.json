@@ -26425,8 +26425,13 @@
    "caption": "Yesterday's little voice clip blew up. Here's the next piece.\n\nKevin Trudeau says: \"You're going to hear that little voice in your head saying something. There's a voice talking. You're thinking thoughts. 'What am I going to have for dinner? Is this really worth the time and effort?' ... When that moment happens, do not criticize, do not be judgmental, do not be angry, have no emotion, do not be frustrated, this is meditation. The fact that thoughts will come up is part of meditation.\"\n\nWould you try this?\n\n#kevintrudeau #mindset #success #meditation #wealthmindset #financialfreedom",
    "hook": "Never criticize that little voice in your head",
    "bytes": 21238944,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -26434,7 +26439,17 @@
    "cta_keyword": "MIND",
    "cta_kind": "offer",
    "cta_variant": 0,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2367160844134804/",
+    "instagram": "https://www.instagram.com/reel/DhaYVlOB3ck/",
+    "youtube": "https://youtube.com/shorts/QYAFUErIHZM"
+   },
+   "caption_at_post": "Yesterday's little voice clip blew up. Here's the next piece.\n\nKevin Trudeau says: \"You're going to hear that little voice in your head saying something. There's a voice talking. You're thinking thoughts. 'What am I going to have for dinner? Is this really worth the time and effort?' ... When that moment happens, do not criticize, do not be judgmental, do not be angry, have no emotion, do not be frustrated, this is meditation. The fact that thoughts will come up is part of meditation.\"\n\nWould you try this?\n\n#kevintrudeau #mindset #success #meditation #wealthmindset #financialfreedom",
+   "posted_at": "2026-12-26T07:44",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   }
  ]
 }
