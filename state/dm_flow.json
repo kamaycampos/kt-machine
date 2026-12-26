@@ -110,8 +110,8 @@
    "got": [
     "wish"
    ],
-   "fu": 1,
-   "followed": "2026-12-26T15:24:58.178567+00:00"
+   "fu": 2,
+   "followed": "2026-12-26T21:23:02.604274+00:00"
   },
   "2483396612400207": {
    "open": "partner",
@@ -119,8 +119,8 @@
    "got": [
     "wish"
    ],
-   "fu": 1,
-   "followed": "2026-12-26T15:24:58.178567+00:00"
+   "fu": 2,
+   "followed": "2026-12-26T21:23:02.604274+00:00"
   },
   "41238464439132248": {
    "open": "wish",
@@ -132,8 +132,8 @@
    "got": [
     "wish"
    ],
-   "fu": 1,
-   "followed": "2026-12-26T15:24:58.178567+00:00"
+   "fu": 2,
+   "followed": "2026-12-26T21:23:02.604274+00:00"
   },
   "30241915092080978": {
    "open": null,
@@ -155,8 +155,8 @@
    "got": [
     "wish"
    ],
-   "fu": 1,
-   "followed": "2026-12-26T15:24:58.178567+00:00"
+   "fu": 2,
+   "followed": "2026-12-26T21:23:02.604274+00:00"
   },
   "1965061681570936": {
    "open": "wish",
@@ -207,8 +207,11 @@
    "followed": "2026-12-26T17:37:53.746447+00:00"
   },
   "1107367772320016": {
-   "open": "wish",
-   "at": "2026-12-26T13:35:44.003829+00:00"
+   "open": "partner",
+   "at": "2026-12-26T21:23:09.372991+00:00",
+   "got": [
+    "wish"
+   ]
   },
   "30024587223802550": {
    "open": "partner",
@@ -646,10 +649,11 @@
   },
   "2026-12-26": {
    "dm1 with button": 92,
-   "tap wish": 34,
+   "tap wish": 35,
    "dm keyword": 2,
    "follow-up 1": 26,
-   "tap partner": 4
+   "tap partner": 4,
+   "follow-up 2": 4
   }
  },
  "errors": [
@@ -845,8 +849,9 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3NzIwMjQ3OTM5OTkzNzozMzE3MzA2NTMyNTI3MDg3NTQ5MDMzNDM4NTIwNzUwODk5MgZDZD": "2026-12-26T20:06:21.549213+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY3NTI2MzYyOTE0Nzg0MTozMzE3MzA3NzkwMzU0NjQyNzg1OTUzOTA1MzM5MTExODMzNgZDZD": "2026-12-26T20:16:02.278144+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI4ODQ2NzY1MjYxNDE3ODM5NzozMzE3MzExMzk3NDEyNTMwMzcwMzcxNTExNDA5MTgwNjcyMAZDZD": "2026-12-26T20:48:29.394748+00:00",
-  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDAxNTk3MTE1NzU1MTQ1OTozMzE3MzE0NTgxNTEzMTMyMjc3Mzk3NjExMTk0ODc1OTA0MAZDZD": "2026-12-26T21:17:39.108787+00:00"
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDAxNTk3MTE1NzU1MTQ1OTozMzE3MzE0NTgxNTEzMTMyMjc3Mzk3NjExMTk0ODc1OTA0MAZDZD": "2026-12-26T21:17:39.108787+00:00",
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY4NTkwNjY5ODIyNzg5NzozMzE3MzE1MjAxOTcwNDg1MjI0NjM0ODM5MjI2OTA4NjcyMAZDZD": "2026-12-26T21:23:02.604274+00:00"
  },
- "read_until": "2026-12-26T21:20:39",
- "read_ok_at": "2026-12-26T21:22:39.234331+00:00"
+ "read_until": "2026-12-26T21:21:02",
+ "read_ok_at": "2026-12-26T21:23:02.604274+00:00"
 }
