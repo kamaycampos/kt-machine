@@ -25614,7 +25614,7 @@
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-26T07:38",
+   "scheduled_at": "2026-12-31T13:14",
    "cta_keyword": "MIND",
    "cta_variant": 3,
    "cta_kind": "offer",
@@ -25630,7 +25630,7 @@
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-26T00:08",
+   "scheduled_at": "2027-01-01T00:06",
    "cta_keyword": "GOLD",
    "cta_variant": 2,
    "cta_kind": "question",
@@ -25742,7 +25742,7 @@
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-27T01:03",
+   "scheduled_at": "2026-12-31T22:28",
    "cta_keyword": "SUCCESS",
    "cta_variant": 3,
    "cta_kind": "offer",
@@ -25930,7 +25930,12 @@
    "hook": "The Sound of Music teaches you about goals",
    "bytes": 7084038,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -25938,7 +25943,16 @@
    "cta_keyword": "WISH",
    "cta_variant": 0,
    "cta_kind": "offer",
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhZctj6R0wJ/",
+    "youtube": "https://youtube.com/shorts/_tlYVFZZkuA"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says The Sound of Music teaches you about having a goal and a dream and being in a state of allowing. When life throws you a curveball and you think you want something but life doesn't give it to you, remember that when one door closes in life, there is always another door that is opening.\n\nWhat closed door in your life is actually pointing you toward a brand new opening right now?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
+   "posted_at": "2026-12-25T23:03",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_SPIRITUALITY/01_THE-THIRD-MYTH-ABOUT-MONEY_43s.mp4",
@@ -26365,7 +26379,12 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-26T00:08",
+   "cta_keyword": "GOLD",
+   "cta_kind": "offer",
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_THE16/01_THE-BONUS-BOOK-IS-SIMPLY-THINK_65s.mp4",
@@ -26376,7 +26395,12 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-27T01:03",
+   "cta_keyword": "GOLD",
+   "cta_kind": "offer",
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_VOICE/01_THE-LITTLE-VOICE-IN-YOUR-HEAD_74s.mp4",
@@ -26387,7 +26411,12 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-26T07:38",
+   "cta_keyword": "MIND",
+   "cta_kind": "offer",
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   }
  ]
 }
