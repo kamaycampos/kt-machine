@@ -25933,7 +25933,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -25951,8 +25951,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says The Sound of Music teaches you about having a goal and a dream and being in a state of allowing. When life throws you a curveball and you think you want something but life doesn't give it to you, remember that when one door closes in life, there is always another door that is opening.\n\nWhat closed door in your life is actually pointing you toward a brand new opening right now?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-25T23:03",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-26T05:24",
+   "tiktok_buffer_at": "2026-12-26T05:24",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_SPIRITUALITY/01_THE-THIRD-MYTH-ABOUT-MONEY_43s.mp4",
@@ -26375,8 +26377,13 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You say you want to make money. Yeah, I want to increase my income. Maybe you think I want to become debt free. I want to make a lot of money. I want to make more. Maybe you're real specific. I want a Mercedes. I want a BMW. I want to get a different house. I want to get a lake house. I want a boat. I want to be able to spend more time with my kids. I want to travel to Hawaii or to Europe or different parts of the world and enjoy great vacations.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "hook": "You say you want to make money",
    "bytes": 21973024,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -26384,7 +26391,17 @@
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
    "cta_variant": 0,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1425246409497845/",
+    "instagram": "https://www.instagram.com/reel/DhZmEvXyplO/",
+    "youtube": "https://youtube.com/shorts/ZsFuKq9rTrQ"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You say you want to make money. Yeah, I want to increase my income. Maybe you think I want to become debt free. I want to make a lot of money. I want to make more. Maybe you're real specific. I want a Mercedes. I want a BMW. I want to get a different house. I want to get a lake house. I want a boat. I want to be able to spend more time with my kids. I want to travel to Hawaii or to Europe or different parts of the world and enjoy great vacations.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-26T00:25",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_THE16/01_THE-BONUS-BOOK-IS-SIMPLY-THINK_65s.mp4",
