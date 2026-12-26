@@ -376,6 +376,24 @@ def private_reply(page, tok, comment_id, text):
 # A state/extra_links.json "dated" item whose platforms hold "dm" adds its dm_line under the
 # message while today (New York) is inside from..until: Kevin's free success call until 31 Dec.
 # Kevin's account only; a fenced brand (AR_, Yaren's) never gets it. Any read error = no P.S.
+def drop_free_call(text):
+    """After the free recorded call comes down (Dec 31 ends, New York), any paragraph of the plain DM
+    that still offers it is left out, so no one is promised it on Jan 1 (26 Dec 2026). Same date as
+    the captions: state/extra_links.json dated "free_call_success" until."""
+    try:
+        d = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                        "state", "extra_links.json")))
+        until = next(i["until"] for i in d.get("dated") or [] if i.get("name") == "free_call_success")
+        from zoneinfo import ZoneInfo
+        if datetime.now(ZoneInfo("America/New_York")).date().isoformat() <= until:
+            return text
+    except Exception:
+        return text
+    keep = [p for p in re.split(r"\n\s*\n", text)
+            if not re.search(r"freecallwithkevin|recorded call|free call|recording|comes down", p, re.I)]
+    return "\n\n".join(keep).strip() or text
+
+
 def dated_ps():
     if BRAND:
         return ""
@@ -407,6 +425,7 @@ def run(dry=False):
     # DM_TEXT is Kevin's (his links are written into it); a brand uses its own or the plain line
     text = (env("DM_TEXT") or (BRAND and "Hey! Thanks for commenting. Here it is: {link}")
             or DEFAULT_TEXT).format(link=link, disclosure="").strip()
+    text = drop_free_call(text)
     # THE BUTTON FLOW (21 Dec 2026, dm/flow.py): DM 1 with a tap button, each tap sends the next gift.
     # Kevin's Instagram only. If the button message is refused, the plain DM_TEXT goes instead.
     try:

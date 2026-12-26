@@ -173,6 +173,10 @@ def deliver(page, tok, rid, step, d):
     # The gift as a card with its button (21 Dec 2026, Kamay: the Your Wish card "is good, in the
     # middle of the message"). If Instagram refuses the card, the same links go as words.
     for st in [step] + ([S(step)["also"]] if S(step).get("also") else []):
+        # 26 Dec 2026: a step whose only card has passed its date (the free recorded call after Dec 31,
+        # e.g. a late YES to an old DM) sends no empty card, which Instagram refuses; the next offer still goes
+        if not [c for c in S(st)["cards"] if not c.get("until") or today() <= c["until"]]:
+            continue
         try:
             send(page, tok, {"id": rid}, cards(st))
         except Exception as e:
