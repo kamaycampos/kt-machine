@@ -147,11 +147,11 @@ def fb_hold_reason(man, clip):
 # TikTok: TikTok takes 5 uploads a day, KT posts 8 new clips a day, every new clip took the next slot as it
 # posted, the waiting ones were tried newest-first and let go after TT_STALE_H hours ("newer clips went
 # first" - KT_CURTAIN, 51,962 views, was dropped that way on 8 Dec). It also missed Facebook because the
-# day's 3 Facebook reels were already out. Now: a clip past WINNER_MIN_VIEWS Instagram views in its first
+# day's 3 Facebook reels were already out. Now: a clip past WINNER_MIN_VIEWS (2,000, about 5x the usual KT reel and the median of the reels people did not swipe past) Instagram views in its first
 # WINNER_DAYS days is a winner. It takes the very next TikTok slot (new clips wait behind it), is never let
 # go for age, passes the TikTok claim filter (it has already proved itself), and takes the next free KT
 # Facebook slot inside the 3-a-day rule. YouTube already gets every clip.
-WIN_MIN = int(os.environ.get("WINNER_MIN_VIEWS", "5000"))
+WIN_MIN = int(os.environ.get("WINNER_MIN_VIEWS", "2000"))
 WIN_DAYS = int(os.environ.get("WINNER_DAYS", "30"))
 
 
