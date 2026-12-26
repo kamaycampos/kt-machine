@@ -762,7 +762,7 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     # reels of @abundantkevin that broke out (84K / 31K / 21K views, 415 / 322 / 141 comments) all
     # OPEN on the keyword line and name the gift; our Copy Lab: keyword first 11.3 comments per 1,000
     # views against 1.2. Every KT keyword sends the same message (repo variable DM_TEXT: the free
-    # Your Wish audios + the ebook), so the line promises exactly that and nothing else. Four
+    # Your Wish audios + the PDF of the book; Kamay 21 Dec: a PDF, never an "ebook"), so the line promises exactly that and nothing else. Four
     # wordings turn with the clip's variant so first lines do not repeat. A caption whose own first
     # line already asks (the planner's, an Episode's) is left as written. Not AR (Yaren's captions).
     if (mine_only and platform == "instagram" and ask != "question" and kw
@@ -775,10 +775,10 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
             # and since then the profile is not recommended to non-followers (reach 165K -> 34K that fortnight).
             # The ask line names the gift, never Kevin: a second strike of that kind would extend the limit.
             _lead = (
-                f"Comment {kw} and I\u2019ll send you the Your Wish Is Your Command audio + ebook. Free.",
-                f"Want the how behind this? Comment {kw} and the free audio + ebook land in your messages.",
+                f"Comment {kw} and I\u2019ll send you the Your Wish Is Your Command audio and PDF. Free.",
+                f"Want the how behind this? Comment {kw} and the free audio and PDF land in your messages.",
                 f"The full method is in a free audio training. Comment {kw} and I\u2019ll send it to you.",
-                f"This is one piece of it. Comment {kw} for the Your Wish Is Your Command audio + ebook, free.",
+                f"This is one piece of it. Comment {kw} for the Your Wish Is Your Command audio and PDF, free.",
             )[_v % 4]
             if _is_kt(brand) and free_call_link():
                 # FREE CALL FIRST UNTIL DEC 31 (22 Dec 2026, Kamay). The DM now opens on the free call
