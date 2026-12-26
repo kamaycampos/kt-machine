@@ -1255,6 +1255,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDQzMDYyODczNTczMTQ1NTozMzE3MTkwODY3NzkwNTE0OTI3MzU2ODA5Mjk1MDEwMjAxNgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "17984311838916092": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T03:59:02+0000",
+   "sent_at": "2026-12-26T04:26:16.448421+00:00",
+   "user": "cbega.ca",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTQxMDkxMDI0Mjc1MjQwNDozMzE3MjAyNjkzOTI2ODYyMzYzNDQ5NTM2NjA1MTY1OTc3NgZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -1532,7 +1543,8 @@
   "17961398787322969": "2026-12-26T03:43:29.807518+00:00",
   "18039868385907638": "2026-12-26T03:53:54.562193+00:00",
   "18021709796993893": "2026-12-26T04:02:16.340134+00:00",
-  "18156291136559613": "2026-12-26T04:22:13.888897+00:00"
+  "18156291136559613": "2026-12-26T04:22:13.888897+00:00",
+  "17984311838916092": "2026-12-26T04:26:16.448421+00:00"
  },
  "errors": [
   {
@@ -1955,7 +1967,7 @@
    "noticed": "2026-12-25T19:28"
   },
   "17947454064099107": {
-   "hidden": 46,
+   "hidden": 45,
    "counts": 62,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
