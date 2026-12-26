@@ -1,6 +1,6 @@
-# Money score (kt-machine) - 2026-12-25T23:23Z
+# Money score (kt-machine) - 2026-12-26T01:03Z
 
-Last 30 days: 155 clips, 105 link DMs (0.68 a clip), 26 clips brought any DM. Views by platform: instagram 307,173, youtube 50,511, facebook 0, tiktok 24,470. Keywords: WISH 59, MONEY 39, BRAIN 24, KT 1, GOLD 1
+Last 30 days: 155 clips, 105 link DMs (0.68 a clip), 26 clips brought any DM. Views by platform: instagram 307,173, youtube 50,511, facebook 0, tiktok 24,714. Keywords: WISH 59, MONEY 39, BRAIN 24, KT 1, GOLD 1
 
 ## Winners (link DMs first)
 - 27 DMs (1.0 per 1,000 IG views), 26,134 IG views, skip 48%, 142 s, goals, asking, wishes: "The secret to getting what you ask for"
