@@ -2354,6 +2354,17 @@
    "user": "st_shakes",
    "message": "skipped: already sent to this person",
    "public_reply": "Unsupported post request. Object with ID '17920784709476897' does not exist, cannot be loaded due to missing permissions"
+  },
+  "18466474744123738": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T21:35:11+0000",
+   "sent_at": "2026-12-26T21:35:18.314757+00:00",
+   "user": "rizmaster6_9",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg0MDk1MDc3MjMwMDEyMDozMzE3MzE2NTkyNDg1Mjg0MjcxNjMyOTY2MzUyNjg2Mjg0OAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2850,7 +2861,8 @@
   "18133235869846498": "2026-12-26T21:17:52.760601+00:00",
   "18114499004113112": "2026-12-26T21:22:21.854112+00:00",
   "17966944892999765": "2026-12-26T21:27:17.669754+00:00",
-  "17920784709476897": "2026-12-26T21:27:17.669754+00:00"
+  "17920784709476897": "2026-12-26T21:27:17.669754+00:00",
+  "18466474744123738": "2026-12-26T21:35:18.314757+00:00"
  },
  "errors": [
   {
@@ -3232,7 +3244,7 @@
   },
   "17947454064099107": {
    "hidden": 11,
-   "counts": 297,
+   "counts": 299,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
