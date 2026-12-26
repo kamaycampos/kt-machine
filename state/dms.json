@@ -2376,6 +2376,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyMTkzMzM4OTUxMDQwNjozMzE3MzE5MDY2MDU3ODcyNTM4OTM0MDM5OTM1OTc1NDI0MAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18407600047165668": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T22:04:12+0000",
+   "sent_at": "2026-12-26T22:04:08.188143+00:00",
+   "user": "pumpkin_thepumpkin",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDA5MjkwMTcxMjk1NjA1OTozMzE3MzE5OTIzNTIxNjYwNzQ0Mzg0NjQ1NTMxNTM5ODY1NgZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2875,7 +2886,9 @@
   "18466474744123738": "2026-12-26T21:35:18.314757+00:00",
   "18128979445931575": "2026-12-26T21:41:47.005819+00:00",
   "18647332810020003": "2026-12-26T21:44:05.617627+00:00",
-  "17987598242908250": "2026-12-26T21:57:40.614025+00:00"
+  "17987598242908250": "2026-12-26T21:57:40.614025+00:00",
+  "18407600047165668": "2026-12-26T22:04:08.188143+00:00",
+  "17910142281351615": "2026-12-26T22:04:08.188143+00:00"
  },
  "errors": [
   {
@@ -3256,7 +3269,7 @@
    "noticed": "2026-12-25T16:20"
   },
   "17947454064099107": {
-   "hidden": 9,
+   "hidden": 8,
    "counts": 300,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
