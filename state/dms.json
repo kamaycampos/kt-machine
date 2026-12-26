@@ -1863,6 +1863,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDQxNzU3NDgxNjc2MTY5MDozMzE3Mjc3MjYxNjUyOTE1Mzk0MzAyODcwMjk1NDY1MTY0OAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18150991177595958": {
+   "platform": "instagram",
+   "post": "18005737506107315",
+   "keyword": "GOLD",
+   "comment_at": "2026-12-26T15:54:23+0000",
+   "sent_at": "2026-12-26T15:54:25.907989+00:00",
+   "user": "valentina696933",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2Mjk0MDEwNjAxNzQ3Mzk2MjozMzE3Mjc4ODU3MDIyODkzMzMzNjU3ODk0NzgyNjA1NzIxNgZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2300,7 +2311,8 @@
   "17918809653662206": "2026-12-26T15:33:57.295416+00:00",
   "17955993735056113": "2026-12-26T15:39:58.280374+00:00",
   "17891235414625222": "2026-12-26T15:43:06.784303+00:00",
-  "18112784362976850": "2026-12-26T15:54:17.680003+00:00"
+  "18112784362976850": "2026-12-26T15:54:17.680003+00:00",
+  "18150991177595958": "2026-12-26T15:54:25.907989+00:00"
  },
  "errors": [
   {
@@ -2696,7 +2708,7 @@
   },
   "18005737506107315": {
    "hidden": 8,
-   "counts": 9,
+   "counts": 10,
    "link": "https://www.instagram.com/reel/DhZmEvXyplO/",
    "posted": "2026-12-26T05:25",
    "noticed": "2026-12-26T15:54"
