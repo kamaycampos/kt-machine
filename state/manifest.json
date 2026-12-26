@@ -25321,7 +25321,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25338,7 +25338,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau reveals how he built his first mail order company by studying ads in publications like The National Enquirer. He dug up five years of old issues from his aunt's house to identify ads that ran continuously.\n\nKevin Trudeau explains that if an offer runs for five straight years, it is proven to produce cash. He bought the products and modeled their sales letters.\n\nWhy try guessing when you can model what already works?\n\n#kevintrudeau #entrepreneurship #businessgrowth #marketingtips #wealthmindset #wish",
    "posted_at": "2026-12-24T15:03",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
