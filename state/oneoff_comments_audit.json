@@ -1,0 +1,62 @@
+{
+ "FB_ACCESS_TOKEN": {
+  "comments": {
+   "n": 17,
+   "err": null,
+   "oldest": "2026-12-26T00:09:40+0000",
+   "hidden_true": 0
+  },
+  "ordered_comments": {
+   "n": 70,
+   "err": null,
+   "oldest": "2026-12-25T21:58:04+0000",
+   "hidden_true": 0
+  },
+  "media": {
+   "id": "17947454064099107",
+   "comments_count": 144,
+   "media_product_type": "REELS"
+  },
+  "direct_known": {
+   "id": "18123410498044329",
+   "hidden": false,
+   "text": "Wish",
+   "timestamp": "2026-12-26T01:55:50+0000"
+  },
+  "app": {
+   "id": "1375569221086887",
+   "name": "KT_Student",
+   "link": "https://www.facebook.com/games/?app_id=1375569221086887"
+  }
+ },
+ "IG_ACCESS_TOKEN": {
+  "comments": {
+   "n": 17,
+   "err": null,
+   "oldest": "2026-12-26T00:09:40+0000",
+   "hidden_true": 0
+  },
+  "ordered_comments": {
+   "n": 70,
+   "err": null,
+   "oldest": "2026-12-25T21:58:04+0000",
+   "hidden_true": 0
+  },
+  "media": {
+   "id": "17947454064099107",
+   "comments_count": 144,
+   "media_product_type": "REELS"
+  },
+  "direct_known": {
+   "id": "18123410498044329",
+   "hidden": false,
+   "text": "Wish",
+   "timestamp": "2026-12-26T01:55:50+0000"
+  },
+  "app": {
+   "id": "1375569221086887",
+   "name": "KT_Student",
+   "link": "https://www.facebook.com/games/?app_id=1375569221086887"
+  }
+ }
+}
