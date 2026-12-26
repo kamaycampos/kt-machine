@@ -1211,6 +1211,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDI2NzU4MTc1ODc4NzQzMzozMzE3MTU2MjYzODQyOTYxNTAwMzY1NDkyOTA5OTI1OTkwNAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "17982303327171014": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "MONEY",
+   "comment_at": "2026-12-26T00:36:22+0000",
+   "sent_at": "2026-12-26T00:36:22.004325+00:00",
+   "user": "ricadmusic",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDI0Mjg4MDM5MDk4ODY5NjozMzE3MTc3MjQzODAxNDcyMjQwMzEzNjQ4NzYzMDU2OTQ3MgZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -1481,7 +1492,8 @@
   "18087232460549136": "2026-12-25T19:00:47.845016+00:00",
   "18113663735209636": "2026-12-25T21:26:48.893925+00:00",
   "18151648951601220": "2026-12-25T21:36:55.465493+00:00",
-  "18120924191019479": "2026-12-26T00:10:02.665118+00:00"
+  "18120924191019479": "2026-12-26T00:10:02.665118+00:00",
+  "17982303327171014": "2026-12-26T00:36:22.004325+00:00"
  },
  "errors": [
   {
@@ -1905,7 +1917,7 @@
   },
   "17947454064099107": {
    "hidden": 18,
-   "counts": 19,
+   "counts": 20,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
