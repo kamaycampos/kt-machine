@@ -1,43 +1,63 @@
 {
- "made_at": "2026-12-26T01:57Z",
+ "made_at": "2026-12-26T15:38Z",
  "days": 30,
- "clips": 156,
- "dms": 108,
- "dms_per_clip": 0.69,
- "clips_with_dms": 27,
+ "clips": 157,
+ "dms": 164,
+ "dms_per_clip": 1.04,
+ "clips_with_dms": 28,
  "keywords": {
-  "WISH": 61,
-  "MONEY": 40,
+  "WISH": 112,
+  "MONEY": 42,
   "BRAIN": 24,
-  "KT": 1,
-  "GOLD": 1
+  "GOLD": 4,
+  "KT": 1
  },
  "winning_topics": [
-  "goals, asking, wishes"
+  "words and thoughts"
  ],
  "losing_topics": [
   "famous person story"
  ],
  "winning_openers": [
-  "the secret to",
-  "how to"
+  "how to",
+  "the secret to"
  ],
  "losing_openers": [
+  "never",
+  "this is why",
   "why",
   "rich people",
   "stop"
  ],
- "best_length": "90 s and up",
+ "best_length": "45-59 s",
  "by": {
   "topic": [
    {
+    "group": "words and thoughts",
+    "clips": 29,
+    "dms": 67,
+    "dms_per_clip": 2.31,
+    "clips_with_dms": 6,
+    "dms_per_1k_views": 0.47,
+    "median_ig_views": 775
+   },
+   {
     "group": "goals, asking, wishes",
-    "clips": 34,
-    "dms": 49,
-    "dms_per_clip": 1.44,
+    "clips": 35,
+    "dms": 50,
+    "dms_per_clip": 1.43,
     "clips_with_dms": 8,
-    "dms_per_1k_views": 0.56,
-    "median_ig_views": 428
+    "dms_per_1k_views": 0.57,
+    "median_ig_views": 403
+   },
+   {
+    "group": "money system (banks, credit, taxes)",
+    "clips": 8,
+    "dms": 8,
+    "dms_per_clip": 1.0,
+    "clips_with_dms": 3,
+    "dms_per_1k_views": 1.17,
+    "median_ig_views": 479
    },
    {
     "group": "secrets",
@@ -46,43 +66,25 @@
     "dms_per_clip": 0.92,
     "clips_with_dms": 3,
     "dms_per_1k_views": 0.4,
-    "median_ig_views": 1642
+    "median_ig_views": 1649
    },
    {
     "group": "rich people habits",
     "clips": 14,
-    "dms": 10,
-    "dms_per_clip": 0.71,
+    "dms": 12,
+    "dms_per_clip": 0.86,
     "clips_with_dms": 3,
-    "dms_per_1k_views": 0.1,
-    "median_ig_views": 938
-   },
-   {
-    "group": "money system (banks, credit, taxes)",
-    "clips": 7,
-    "dms": 5,
-    "dms_per_clip": 0.71,
-    "clips_with_dms": 2,
-    "dms_per_1k_views": 0.77,
-    "median_ig_views": 605
-   },
-   {
-    "group": "words and thoughts",
-    "clips": 29,
-    "dms": 17,
-    "dms_per_clip": 0.59,
-    "clips_with_dms": 6,
-    "dms_per_1k_views": 0.33,
-    "median_ig_views": 846
+    "dms_per_1k_views": 0.12,
+    "median_ig_views": 942
    },
    {
     "group": "other",
-    "clips": 49,
+    "clips": 48,
     "dms": 15,
     "dms_per_clip": 0.31,
     "clips_with_dms": 4,
-    "dms_per_1k_views": 0.44,
-    "median_ig_views": 320
+    "dms_per_1k_views": 0.43,
+    "median_ig_views": 328
    },
    {
     "group": "famous person story",
@@ -91,10 +93,19 @@
     "dms_per_clip": 0.09,
     "clips_with_dms": 1,
     "dms_per_1k_views": 0.07,
-    "median_ig_views": 695
+    "median_ig_views": 718
    }
   ],
   "opener": [
+   {
+    "group": "how to",
+    "clips": 15,
+    "dms": 72,
+    "dms_per_clip": 4.8,
+    "clips_with_dms": 5,
+    "dms_per_1k_views": 0.46,
+    "median_ig_views": 2071
+   },
    {
     "group": "your",
     "clips": 3,
@@ -110,44 +121,35 @@
     "dms": 38,
     "dms_per_clip": 2.53,
     "clips_with_dms": 4,
-    "dms_per_1k_views": 0.69,
-    "median_ig_views": 1550
-   },
-   {
-    "group": "how to",
-    "clips": 15,
-    "dms": 22,
-    "dms_per_clip": 1.47,
-    "clips_with_dms": 5,
-    "dms_per_1k_views": 0.35,
-    "median_ig_views": 2065
+    "dms_per_1k_views": 0.68,
+    "median_ig_views": 1552
    },
    {
     "group": "the rich",
     "clips": 6,
-    "dms": 8,
-    "dms_per_clip": 1.33,
+    "dms": 10,
+    "dms_per_clip": 1.67,
     "clips_with_dms": 2,
-    "dms_per_1k_views": 0.14,
+    "dms_per_1k_views": 0.17,
     "median_ig_views": 1168
    },
    {
     "group": "be careful",
     "clips": 4,
-    "dms": 3,
-    "dms_per_clip": 0.75,
+    "dms": 4,
+    "dms_per_clip": 1.0,
     "clips_with_dms": 1,
-    "dms_per_1k_views": 0.52,
-    "median_ig_views": 347
+    "dms_per_1k_views": 0.69,
+    "median_ig_views": 348
    },
    {
     "group": "never",
-    "clips": 23,
+    "clips": 24,
     "dms": 9,
-    "dms_per_clip": 0.39,
+    "dms_per_clip": 0.38,
     "clips_with_dms": 2,
-    "dms_per_1k_views": 0.27,
-    "median_ig_views": 496
+    "dms_per_1k_views": 0.26,
+    "median_ig_views": 538
    },
    {
     "group": "this is why",
@@ -161,11 +163,11 @@
    {
     "group": "other",
     "clips": 48,
-    "dms": 10,
-    "dms_per_clip": 0.21,
-    "clips_with_dms": 6,
-    "dms_per_1k_views": 0.33,
-    "median_ig_views": 279
+    "dms": 13,
+    "dms_per_clip": 0.27,
+    "clips_with_dms": 7,
+    "dms_per_1k_views": 0.42,
+    "median_ig_views": 292
    },
    {
     "group": "why",
@@ -183,7 +185,7 @@
     "dms_per_clip": 0.14,
     "clips_with_dms": 1,
     "dms_per_1k_views": 0.02,
-    "median_ig_views": 1794
+    "median_ig_views": 1796
    },
    {
     "group": "what",
@@ -192,7 +194,7 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 2070
+    "median_ig_views": 2072
    },
    {
     "group": "stop",
@@ -201,36 +203,36 @@
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
     "dms_per_1k_views": 0.0,
-    "median_ig_views": 530
+    "median_ig_views": 538
    }
   ],
   "len_b": [
    {
-    "group": "90 s and up",
-    "clips": 44,
-    "dms": 47,
-    "dms_per_clip": 1.07,
-    "clips_with_dms": 9,
-    "dms_per_1k_views": 0.51,
-    "median_ig_views": 566
-   },
-   {
     "group": "45-59 s",
     "clips": 48,
-    "dms": 39,
-    "dms_per_clip": 0.81,
+    "dms": 91,
+    "dms_per_clip": 1.9,
     "clips_with_dms": 11,
-    "dms_per_1k_views": 0.26,
-    "median_ig_views": 659
+    "dms_per_1k_views": 0.37,
+    "median_ig_views": 668
+   },
+   {
+    "group": "90 s and up",
+    "clips": 44,
+    "dms": 51,
+    "dms_per_clip": 1.16,
+    "clips_with_dms": 10,
+    "dms_per_1k_views": 0.55,
+    "median_ig_views": 570
    },
    {
     "group": "60-89 s",
-    "clips": 45,
+    "clips": 46,
     "dms": 19,
-    "dms_per_clip": 0.42,
+    "dms_per_clip": 0.41,
     "clips_with_dms": 4,
-    "dms_per_1k_views": 0.3,
-    "median_ig_views": 320
+    "dms_per_1k_views": 0.29,
+    "median_ig_views": 344
    },
    {
     "group": "under 45 s",
@@ -244,59 +246,59 @@
   ],
   "skip_b": [
    {
+    "group": "skip over 60%",
+    "clips": 25,
+    "dms": 56,
+    "dms_per_clip": 2.24,
+    "clips_with_dms": 4,
+    "dms_per_1k_views": 0.49,
+    "median_ig_views": 252
+   },
+   {
     "group": "skip under 40%",
     "clips": 15,
-    "dms": 20,
-    "dms_per_clip": 1.33,
+    "dms": 22,
+    "dms_per_clip": 1.47,
     "clips_with_dms": 5,
-    "dms_per_1k_views": 0.16,
-    "median_ig_views": 2140
+    "dms_per_1k_views": 0.18,
+    "median_ig_views": 2149
    },
    {
     "group": "skip 40-60%",
     "clips": 117,
-    "dms": 85,
-    "dms_per_clip": 0.73,
+    "dms": 86,
+    "dms_per_clip": 0.74,
     "clips_with_dms": 19,
-    "dms_per_1k_views": 0.45,
-    "median_ig_views": 437
-   },
-   {
-    "group": "skip over 60%",
-    "clips": 23,
-    "dms": 3,
-    "dms_per_clip": 0.13,
-    "clips_with_dms": 3,
-    "dms_per_1k_views": 0.28,
-    "median_ig_views": 230
-   },
-   {
-    "group": "unknown",
-    "clips": 1,
-    "dms": 0,
-    "dms_per_clip": 0.0,
-    "clips_with_dms": 0,
-    "dms_per_1k_views": 0.0,
-    "median_ig_views": 0
+    "dms_per_1k_views": 0.48,
+    "median_ig_views": 404
    }
   ]
  },
  "platform_views": {
-  "instagram": 320543,
-  "youtube": 51194,
+  "instagram": 415548,
+  "youtube": 51995,
   "facebook": 0,
-  "tiktok": 24714
+  "tiktok": 25205
  },
  "last_7_days": {
   "clips": 42,
-  "dms": 19
+  "dms": 66
  },
  "winners": [
+  {
+   "file": "KT_INSIDE/01_HOW-TO-SHUT-OFF-YOUR-MIND_53s.mp4",
+   "hook": "How to shut off your mind",
+   "dms": 53,
+   "ig_views": 102628,
+   "skip": 65.1,
+   "len": 53,
+   "topic": "words and thoughts"
+  },
   {
    "file": "KT_CHIEFAIM/01_THE-CRIMINAL-EXCHANGE-WITH-THE-UNIVERSE_142s.mp4",
    "hook": "The secret to getting what you ask for",
    "dms": 27,
-   "ig_views": 26320,
+   "ig_views": 26777,
    "skip": 48,
    "len": 142,
    "topic": "goals, asking, wishes"
@@ -305,10 +307,19 @@
    "file": "KT_CHIEFAIM/02_BRUCE-LEES-10-MILLION-DOLLAR-PROMISE_79s.mp4",
    "hook": "How to write a goal like Bruce Lee's $10M",
    "dms": 13,
-   "ig_views": 28705,
+   "ig_views": 28911,
    "skip": 41.1,
    "len": 79,
    "topic": "goals, asking, wishes"
+  },
+  {
+   "file": "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4",
+   "hook": "The rich get in before you",
+   "dms": 9,
+   "ig_views": 51962,
+   "skip": 35.2,
+   "len": 55,
+   "topic": "rich people habits"
   },
   {
    "file": "KT_CALCULUS/01_HE-SCORED-100-TEACHER-ACCUSED-HIM_53s.mp4",
@@ -323,46 +334,28 @@
    "file": "KT_QUICKREAD/01_THE-LITTLE-RED-BOOK-THAT-WORKS_52s.mp4",
    "hook": "The secret to money fits in one small book",
    "dms": 8,
-   "ig_views": 8843,
+   "ig_views": 8887,
    "skip": 44,
    "len": 52,
    "topic": "secrets"
   },
   {
-   "file": "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4",
-   "hook": "The rich get in before you",
-   "dms": 7,
-   "ig_views": 51537,
-   "skip": 35.2,
-   "len": 55,
-   "topic": "rich people habits"
-  },
-  {
    "file": "KT_BLESSWORDS/01_CURSING-THEM-HURTS-YOU-100-TIMES-MORE_115s.mp4",
    "hook": "Never curse the person who hurt you",
    "dms": 7,
-   "ig_views": 12808,
-   "skip": 41.7,
+   "ig_views": 12956,
+   "skip": 41.8,
    "len": 115,
    "topic": "words and thoughts"
   },
   {
-   "file": "KT_OVERHEAD/01_SIDE-HUSTLE-TO-FREEDOM_59s.mp4",
-   "hook": "You need a side hustle to pay off debt",
+   "file": "KT_AUTHORITY/01_BE-CAREFUL-HOW-YOU-ASK-THE-UNIVERSE_99s.mp4",
+   "hook": "Be careful how you word your goals",
    "dms": 4,
-   "ig_views": 2891,
-   "skip": 45.7,
-   "len": 59,
-   "topic": "money system (banks, credit, taxes)"
-  },
-  {
-   "file": "KT_INSIDE/01_HOW-TO-SHUT-OFF-YOUR-MIND_53s.mp4",
-   "hook": "How to shut off your mind",
-   "dms": 3,
-   "ig_views": 11334,
-   "skip": 54.5,
-   "len": 53,
-   "topic": "words and thoughts"
+   "ig_views": 4962,
+   "skip": 50.9,
+   "len": 99,
+   "topic": "goals, asking, wishes"
   }
  ],
  "losers": [
@@ -407,11 +400,11 @@
    "topic": "rich people habits"
   },
   {
-   "file": "KT_MOUNTAIN/01_CAN-YOU-CHANGE-IT-OR-NOT_40s.mp4",
-   "hook": "If you can't change it don't resist it",
-   "ig_views": 157,
-   "skip": 49.6,
-   "len": 40,
+   "file": "KT_MAGNETISM/02_HOW-HE-TURNED-BROKE-INTO-MILLIONS_50s.mp4",
+   "hook": "How he turned broke into millions in a year",
+   "ig_views": 166,
+   "skip": 53.9,
+   "len": 50,
    "topic": "other"
   }
  ]
