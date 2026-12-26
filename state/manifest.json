@@ -22337,7 +22337,7 @@
     "instagram": "posted",
     "instagram_story": "story posted",
     "youtube": "posted",
-    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
+    "tiktok": "winner (51,962 Instagram views) - next TikTok slot is its"
    },
    "media_tag": "media3",
    "cover": true,
@@ -22354,7 +22354,9 @@
    },
    "caption_at_post": "Comment \"WISH\" and I will send you the free training on spotting the next opportunity before everyone else does.\n\nKevin Trudeau says the richest people in the world get into the next big thing before the public ever hears about it, and they keep it quiet on purpose.\n\nHe says he knew about Bitcoin when it was a single dollar, because a circle of billionaires he trusted told him to buy it and stay quiet. It trades near $80,000 today.\n\nThe institutions do the same thing with every new opportunity: get in first, then let everyone else fight over the leftovers.\n\n#kevintrudeau #money #investing #wealthmindset #financialfreedom #richmindset",
    "posted_at": "2026-12-08T07:54",
-   "tiktok_resend": true
+   "tiktok_winner": 51962,
+   "tiktok_retry": true,
+   "tiktok_tries": 0
   },
   {
    "file": "KT_EPISODE/18_TOO-MANY-ZEROS-TO-COUNT_82s.mp4",
@@ -24334,7 +24336,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
+    "tiktok": "winner (2,149 Instagram views) - next TikTok slot is its",
     "instagram_story": "winner story: story posted"
    },
    "media_tag": "media4",
@@ -24352,7 +24354,9 @@
    },
    "caption_at_post": "Kevin Trudeau says if Charlie Munger, Warren Buffett's partner and the brains behind the stock picks, called and said buy this, he would say yes, Charlie.\n\nThat is how he got into Bitcoin at a dollar, DirecTV and Apple when it was two guys in a garage. A billionaire friend called.\n\nHe did not question it. It came from someone he trusted with a proven track record.\n\nComment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nWhose advice do you take with money, and what is their record?\n\n#kevintrudeau #charliemunger #warrenbuffett #investing #wealth #money",
    "posted_at": "2026-12-19T15:13",
-   "tiktok_resend": true
+   "tiktok_winner": 2149,
+   "tiktok_retry": true,
+   "tiktok_tries": 0
   },
   {
    "file": "KT_LISTENMORE/01_WHY-YOURE-NOT-SUCCESSFUL-YET_46s.mp4",
@@ -24684,7 +24688,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
+    "tiktok": "winner (3,560 Instagram views) - next TikTok slot is its",
     "instagram_story": "winner story: story posted"
    },
    "media_tag": "media4",
@@ -24702,7 +24706,9 @@
    },
    "caption_at_post": "Comment \"MONEY\" and Kevin's free audios are in your messages in seconds.\n\nKevin Trudeau says he sits with people in their 20s, 30s and early 40s who have hundreds of millions of dollars in cash. Were they born under a lucky star?\n\nHe says no. They used the techniques, and nothing was pushing against them. He calls that counter intention.\n\nPlant a seed with no rain, 120 degrees and a strong wind, and it never grows. Money works the same way, he says.\n\nWhat feels like it is blowing against you right now?\n\n#kevintrudeau #counterintention #moneymindset #success #mindset #wealth",
    "posted_at": "2026-12-21T15:17",
-   "tiktok_resend": true
+   "tiktok_winner": 3560,
+   "tiktok_retry": true,
+   "tiktok_tries": 0
   },
   {
    "file": "KT_SETBACKS/01_RICH-PEOPLE-HAVE-MORE-PROBLEMS_39s.mp4",
@@ -25505,7 +25511,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "winner (102,628 Instagram views) - next TikTok slot is its",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out",
     "instagram_story": "winner story: story posted"
    },
@@ -25524,7 +25530,8 @@
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You know that little voice in your head that's always talking to you? How do you shut that off? Most people have no idea. They talk about, \"Oh yeah, you have this mind.\" They'll say, \"Quiet the mind.\" Great. How do I quiet the mind? They don't know how. The great book by Dr.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-25T15:25",
    "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_winner": 102628,
+   "tiktok_tries": 0
   },
   {
    "file": "KT_ALGORITHM2/01_STOP-TELLING-YOUR-VICTIM-STORY_60s.mp4",
