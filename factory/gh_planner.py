@@ -938,7 +938,10 @@ JUDGE = ("You rate short-video clips of Kevin Trudeau speaking. Rate EVERY numbe
          "that ends it best (a finished thought, the clip at least 40 s). Reply JSON only, one entry per window: "
          '{"windows": [{"id": <window id>, "score": <1-10>, "end": <sentence number>}]}. ' +
          ("This is a MONEY and SUCCESS page: money, business, wealth habits and the success mindset score high; "
-          "health, food, politics and spirituality score 1." if KT else
+          "health, food, politics and spirituality score 1. Score 9-10 only when the first sentence names a problem "
+          "the viewer has and Kevin then gives a surprising answer to it (what broke out: the little voice in your "
+          "head, living below your means, Bruce Lee's written goal, the cheeseburger exchange); a general statement "
+          "about wealth with no problem in it scores 7 at most." if KT else
           "This is a HEALTH page: food, water, the body, sleep, toxins and daily health habits score high; "
           "money, manifesting, politics and spirituality score 1."))
 
@@ -1023,7 +1026,7 @@ def judge_episode(v, title, need):
         if os.path.exists(os.path.join(WORK, f"{v}_blocks.txt")) else []
     used = used_ranges(v, blocks)
     words = load_srt(v)
-    seen = set()
+    seen, score_of = set(), {}
     for f in glob.glob(os.path.join(PLANS, "*.json")):
         try:
             seen |= {c.get("slug") for c in json.load(open(f)).get("clips", []) if isinstance(c, dict)}
@@ -1072,7 +1075,10 @@ def judge_episode(v, title, need):
             ci, co = float(c.get("in") or 0), float(c.get("out") or 0)
             if any(ci < float(o.get("out") or 0) and co > float(o.get("in") or 0) for o in cand):
                 continue      # two windows of one plan may not share seconds: the later one waits for another run
-            seen.add(c["slug"]); cand.append(clean(c))
+            seen.add(c["slug"]); cand.append(clean(c)); score_of[cand[-1]["slug"]] = float(x.get("score", 7))
+    # BEST FIRST (26 Dec 2026, Kamay's growth rules): a problem + Kevin's surprising answer scores 9-10, so when a
+    # plan is cut to what is needed, those are the clips kept.
+    cand.sort(key=lambda c: -score_of.get(c["slug"], 7))
     cand = gate_words(cand, words)
     if not cand:
         return 0
