@@ -1,0 +1,57 @@
+name: oneoff check
+on:
+  push:
+    paths: [".github/workflows/oneoff_check.yml"]
+permissions: { contents: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - name: Read-only checks, numbers only (no names, no message text)
+        run: |
+          cd dm && python - <<'P'
+          import json, os, requests, re, collections
+          import dm_reply as D
+          G="https://graph.facebook.com/v21.0"; ig=os.environ["IG_USER_ID"]; page=os.environ["FB_PAGE_ID"]; tok=os.environ["FB_ACCESS_TOKEN"]
+          d=json.load(open("../state/dms.json")); kws=D.keywords(); out={"people":[],"today":{}}
+          for i,cid in enumerate(["18169852138505873","18188781865429326","17902248873613793","18068887532527058"],1):
+              c=requests.get(f"{G}/{cid}",params={"fields":"timestamp,from{id}","access_token":tok}).json()
+              uid=(c.get("from") or {}).get("id")
+              conv=requests.get(f"{G}/{page}/conversations",params={"platform":"instagram","user_id":uid,"fields":"messages.limit(10){from,created_time}","access_token":tok}).json() if uid else {}
+              ours=sorted(m.get("created_time") for cv in conv.get("data",[]) for m in (cv.get("messages") or {}).get("data",[]) if (m.get("from") or {}).get("id")!=uid)
+              theirs=sorted(m.get("created_time") for cv in conv.get("data",[]) for m in (cv.get("messages") or {}).get("data",[]) if (m.get("from") or {}).get("id")==uid)
+              out["people"].append({"n":i,"comment_at":c.get("timestamp"),"our_messages_at":ours,"their_messages_at":theirs,"read_error":(conv.get("error") or {}).get("message")})
+          media=requests.get(f"{G}/{ig}/media",params={"fields":"id,comments_count,caption","limit":40,"access_token":tok}).json().get("data",[])
+          media=sorted(media,key=lambda m:-(m.get("comments_count") or 0))[:8]
+          tot=collections.Counter(); lost=collections.Counter(); kept=collections.Counter()
+          for m in media:
+              asked={w.upper() for w in re.findall(r"\b[Cc]omment\s+[\"“']?([A-Za-z]{2,})", m.get("caption") or "")}|{"WISH","MONEY"}
+              pk=[k for k in kws if k in asked]; seen=set()
+              for edge in ("ordered_comments","comments"):
+                  url=f"{G}/{m['id']}/{edge}"; p={"fields":"id,text,timestamp","limit":50,"access_token":tok}
+                  while url:
+                      j=requests.get(url,params=p).json()
+                      if "error" in j: break
+                      for c in j.get("data",[]):
+                          if c["id"] in seen or c["timestamp"]<"2026-12-26": continue
+                          seen.add(c["id"]); t=c.get("text") or ""; tot["comments today"]+=1
+                          old=D.matched(t,kws,strict=True); new=D.matched(t,pk,strict=True)
+                          if old: tot["old rule: keyword"]+=1
+                          if new: tot["new rule: keyword"]+=1; kept[new]+=1
+                          if old and not new: lost[old]+=1
+                          if c["id"] in d["sent"] and not new: tot["DMed earlier but new rule says not a request"]+=1
+                      url=(j.get("paging") or {}).get("next"); p={}
+          out["today"]={"counts":dict(tot),"new_rule_words":dict(kept),"no_longer_counted_words":dict(lost)}
+          json.dump(out,open("../state/oneoff_check.json","w"),indent=1)
+          P
+      - run: |
+          git config user.name kt-machine; git config user.email noreply@github.com
+          git add state/oneoff_check.json; git commit -q -m "oneoff check"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done
