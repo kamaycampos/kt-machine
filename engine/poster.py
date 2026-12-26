@@ -372,28 +372,40 @@ def ar_ask(body_text, kw, url, platform, variant=None):
 # in the account's live list (KT_CTA_KEYWORDS, which Meta and dm_reply listen for) are
 # never chosen; the rotation is the fallback when nothing matches.
 KEYWORD_THEMES = {
+    # 26 Dec 2026, Kamay: many words, each fitting the clip. MONEY stays here only so old clips can be read;
+    # it is never in the caption list (state/kt_keywords.json), Instagram hides comments that say it.
     "MONEY": r"money|income|rich|wealth|million|billion|\$|invest|broke|business|salary|debt|price|profit",
-    "WISH": r"wish|manifest|goal|universe|dream|desire|attract|write (it|them) down|70 ?x ?7|order",
-    "GOLD": r"money|income|rich|wealth|million|billion|\$|invest|broke|business|salary|debt|price|profit|gold",
-    "DREAM": r"wish|manifest|goal|universe|dream|desire|attract|write (it|them) down|70 ?x ?7|order",
-    "BRAIN": r"brain|mind|subconscious|frequency|wave|thought|belief|habit|program|imprint",
+    "WISH": r"wish|manifest|universe|desire|attract|write (it|them) down|70 ?x ?7|command",
+    "GOLD": r"money|income|rich|wealth|million|billion|\$|invest|broke|business|salary|debt|price|profit|gold|cash|credit",
+    "DREAM": r"dream|vision|imagine|someday|life you want|picture",
+    "BRAIN": r"brain|frequency|wave|imprint|program|neuro",
+    "SECRET": r"secret|hidden|nobody tells|they don.t|insider|truth|lie|know",
+    "MIND": r"mind|subconscious|think|thought|belief|believe|mental|attitude",
+    "SUCCESS": r"success|successful|win|winner|achieve|champion|best|top",
+    "FREEDOM": r"freedom|free|retire|escape|job|boss|own time|independen",
+    "POWER": r"power|strong|control|energy|force|confiden|courage",
+    "GOAL": r"goal|target|plan|focus|chief aim|definite|habit",
 }
 
 
 def keyword_for_clip(clip, allowed, previous=None):
-    """The allowed keyword whose theme the clip's hook and caption speak about most,
-    never the same as the previous post's when another fits."""
+    """The allowed keyword whose theme the clip's hook and caption speak about most.
+
+    `previous` is the word of the post before (a string) or the words used so far in posting order (a list,
+    26 Dec 2026, Kamay: "many as many as we can ... strategically"): a word used in the last 3 posts is not
+    picked again when another fits, and with nothing on theme the least-used word comes next, so the whole
+    list gets turns instead of the first word every time."""
     text = " ".join([str(clip.get("hook") or ""), str(clip.get("caption") or "")]).lower()
     allowed = [k.upper() for k in allowed]
+    used = [p.upper() for p in ([previous] if isinstance(previous, str) else (previous or [])) if p]
+    recent = set(used[-3:]) if len(allowed) > 3 else set(used[-1:])
     score = {k: len(re.findall(KEYWORD_THEMES[k], text)) for k in allowed if k in KEYWORD_THEMES}
-    ranked = sorted(allowed, key=lambda k: -score.get(k, 0))
+    ranked = sorted(allowed, key=lambda k: (-score.get(k, 0), used.count(k)))
     for k in ranked:
-        if k != (previous or "").upper() and score.get(k, 0) > 0:
+        if k not in recent and score.get(k, 0) > 0:
             return k
-    for k in allowed:                       # nothing on theme: rotate, never repeat
-        if k != (previous or "").upper():
-            return k
-    return allowed[0]
+    fresh = [k for k in allowed if k not in recent] or allowed
+    return min(fresh, key=lambda k: (used.count(k), allowed.index(k)))
 
 
 # Questions that end a post instead of selling it. Deliberately about THEM and

@@ -1,27 +1,50 @@
 {
  "_why": "23 Dec 2026, Kamay: MONEY (and WISH a little) can get comments restricted on Instagram; use normal, safe words. Captions ask only the 'ask' words; the bot still answers the old words so older reels keep working. BRAIN kept (his word: ok).",
  "ask": [
-  "MONEY"
+  "WISH",
+  "GOLD",
+  "DREAM",
+  "BRAIN",
+  "SECRET",
+  "MIND",
+  "SUCCESS",
+  "FREEDOM",
+  "POWER",
+  "GOAL"
  ],
  "also_answer": [
   "BRAIN",
   "DREAM",
   "FREE",
+  "FREEDOM",
+  "GOAL",
   "GOLD",
   "KT",
+  "MIND",
   "MONEY",
+  "POWER",
+  "SECRET",
+  "SUCCESS",
   "WISH",
   "YES"
  ],
  "_why_25dec": "25 Dec 2026, Kamay ('work with this and go ahead all in yes to all', on Muse's numbers: MONEY reel ~2,085 plays / 21 comments vs DREAM ~1,602 / 2): Instagram captions ask MONEY only through Dec 31 ('ask'); from Jan 1 they go back to 'ask_after'. Facebook keeps 'facebook_ask' (its Meta rule listens GOLD + DREAM). The bot answers every word in ask, ask_after and also_answer.",
  "ask_until": "2026-12-31",
  "ask_after": [
+  "WISH",
   "GOLD",
   "DREAM",
-  "BRAIN"
+  "BRAIN",
+  "SECRET",
+  "MIND",
+  "SUCCESS",
+  "FREEDOM",
+  "POWER",
+  "GOAL"
  ],
  "facebook_ask": [
   "GOLD",
   "DREAM"
- ]
+ ],
+ "_why_26dec": "26 Dec 2026, Kamay (Instagram hides the word money; 'we are putting strategically many as many as we can'): MONEY never in a public caption or story again, only a silent backup word the bot still answers (also_answer). Captions rotate many words, each matched to what Kevin says in that clip (engine/poster.py KEYWORD_THEMES), never the same word twice in a row. His list WISH, GOLD, DREAM, BRAIN plus words from Kevin's own themes. Same rotation after Jan 1 (ask_after). Facebook keeps facebook_ask (its Meta rule)."
 }

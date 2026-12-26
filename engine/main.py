@@ -368,6 +368,24 @@ def plan(man):
                 c["cta_keyword"] = kws[0]
             if c.get("cta_variant") is None:
                 c["cta_variant"] = 0
+    # RE-ROTATE WHEN THE WORD LIST CHANGES (26 Dec 2026, Kamay: MONEY out, "many as many as we can",
+    # matched to each clip). Every queued KT clip not yet posting gets the word that fits what Kevin says
+    # in it, in posting order, never the same word twice in a row. It runs again by itself whenever the
+    # list in state/kt_keywords.json changes, so no clip is left asking a word the captions dropped.
+    _prev, _sig = [], None
+    for c in sorted((c for c in man["clips"] if c.get("scheduled_at")), key=lambda c: str(c["scheduled_at"])):
+        if c.get("done") or c.get("posted_at") or c.get("posting") or any((c.get("status") or {}).values()):
+            continue
+        if poster.cred_prefix(brand_of(c)) not in poster.FALLBACK_BRANDS or not c.get("cta_keyword"):
+            continue
+        kws = poster.keywords_for(brand_of(c))
+        if not kws:
+            continue
+        _sig = ",".join(kws)
+        if c.get("kw_list") != _sig or c["cta_keyword"].upper() not in kws:
+            c["cta_keyword"] = poster.keyword_for_clip(c, kws, _prev)
+            c["kw_list"] = _sig
+        _prev.append(c["cta_keyword"])
     if not pool:
         return 0
 

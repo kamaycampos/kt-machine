@@ -305,7 +305,7 @@ def keyword_dm(text):
     except (OSError, ValueError):
         return False
     words = re.findall(r"[a-z]+", (text or "").lower())
-    allowed = {k.upper() for k in kw.get("ask", [])} | {"MONEY", "WISH"}
+    allowed = {k.upper() for k in kw.get("ask", []) + kw.get("ask_after", []) + kw.get("also_answer", [])} | {"MONEY", "WISH"}
     return 0 < len(words) <= 3 and any(w.upper() in allowed or w.upper().rstrip("S") in allowed for w in words)
 
 
