@@ -19239,6 +19239,113 @@
     "You never have",
     "to pay another nickel"
    ]
+  },
+  "ep_v6bge5y_p7/YOU-FEEL-LIKE-YOU-HAVE-A-HEADWIND": {
+   "plan": "ep_v6bge5y_p7",
+   "source": "v6bge5y.mp4",
+   "brand": "KT_THE14",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-FEEL-LIKE-YOU-HAVE-A-HEADWIND_99s.mp4` - ends mid-thought on \"remember,\"; sentence starts with no stop: \"of This\""
+   ],
+   "slug": "YOU-FEEL-LIKE-YOU-HAVE-A-HEADWIND",
+   "in": 1304.0,
+   "out": 1403.0,
+   "start_words": "You feel like you have",
+   "end_words": "world is exactly the same.",
+   "hook": [
+    "You feel like",
+    "you have a headwind"
+   ]
+  },
+  "ep_v6c74p7_p5/YOU-DONT-HAVE-A-LOT-OF-INVESTMENTS": {
+   "plan": "ep_v6c74p7_p5",
+   "source": "v6c74p7.mp4",
+   "brand": "KT_THE13",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-DONT-HAVE-A-LOT-OF-INVESTMENTS_90s.mp4` - opens mid-sentence on \"investments.\""
+   ],
+   "slug": "YOU-DONT-HAVE-A-LOT-OF-INVESTMENTS",
+   "in": 318.0,
+   "out": 410.0,
+   "start_words": "You don't have a lot",
+   "end_words": "I learned that in 1969.",
+   "hook": [
+    "You don't have",
+    "a lot of investments"
+   ]
+  },
+  "ep_v6y4es4_p5/IF-YOURE-RESTARTING": {
+   "plan": "ep_v6y4es4_p5",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN6",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOURE-RESTARTING_90s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "IF-YOURE-RESTARTING",
+   "in": 798.32,
+   "out": 895.6,
+   "start_words": "If you're restarting the business",
+   "end_words": "is it you won't tolerate.",
+   "hook": [
+    "If you're restarting"
+   ]
+  },
+  "ep_v6y4es4_p5/WHATS-ONE-THING-YOU-WOULD-TELL-ANY": {
+   "plan": "ep_v6y4es4_p5",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN6",
+   "tries": 1,
+   "why": [
+    "FAIL 02_WHATS-ONE-THING-YOU-WOULD-TELL-ANY_101s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "WHATS-ONE-THING-YOU-WOULD-TELL-ANY",
+   "in": 2037.28,
+   "out": 2146.24,
+   "start_words": "What's one thing you would",
+   "end_words": "Right. So how",
+   "hook": [
+    "What's one thing",
+    "you would tell any young"
+   ]
+  },
+  "ep_v75wjxi_p3/YOU-GET-THERE-BY-APPLYING-THE-MANIFESTING": {
+   "plan": "ep_v75wjxi_p3",
+   "source": "v75wjxi.mp4",
+   "brand": "KT_SUCCESS7",
+   "tries": 1,
+   "why": [
+    "FAIL YOU-GET-THERE-BY-APPLYING-THE-MANIFESTING: render crashed - the renderer made no file and printed no error (see the factory job log)"
+   ],
+   "slug": "YOU-GET-THERE-BY-APPLYING-THE-MANIFESTING",
+   "in": 1310.48,
+   "out": 1385.76,
+   "start_words": "You get there by applying",
+   "end_words": "your wish is your command.",
+   "hook": [
+    "You get there by applying",
+    "the manifesting formula"
+   ]
+  },
+  "ep_vy31b1421e_p6/HOW-DO-WE-CHANGE-THE-HABITS": {
+   "plan": "ep_vy31b1421e_p6",
+   "source": "vy31b1421e.mp4",
+   "brand": "KT_KEVIN4",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-DO-WE-CHANGE-THE-HABITS_65s.mp4: [FAIL] 01_HOW-DO-WE-CHANGE-THE-HABITS_65s.mp4                 27 captions vs the sound  median +0.00s  worst-10% 0.51s  | words captioned 100%"
+   ],
+   "slug": "HOW-DO-WE-CHANGE-THE-HABITS",
+   "in": 3149.12,
+   "out": 3219.44,
+   "start_words": "How do we change the",
+   "end_words": "habits are holding you back.",
+   "hook": [
+    "How do we",
+    "change the habits"
+   ]
   }
  },
  "attempts": {
@@ -19425,8 +19532,8 @@
   "ep_v5o7ea5_p6": 2,
   "ep_v6sr8uf_p3": 2,
   "ep_v6vm6pp_p3": 2,
-  "ep_v6y4es4_p5": 1,
-  "ep_v75wjxi_p3": 1,
-  "ep_vy31b1421e_p6": 1
+  "ep_v6y4es4_p5": 2,
+  "ep_v75wjxi_p3": 2,
+  "ep_vy31b1421e_p6": 2
  }
 }
