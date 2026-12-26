@@ -2409,6 +2409,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTMyMjg2MTcwMTgxNTczMDozMzE3MzIzMTA2MjI4Mjg4MzE4NjIwNjk4Nzc1NDkzMDE3NgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18423713356082917": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T23:01:09+0000",
+   "sent_at": "2026-12-26T23:01:43.411987+00:00",
+   "user": "saif_alsadah",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDc5MDg5MDQ1MjY2MzMwODozMzE3MzI2MTU2Mzc0NzA5Mjc1MTkxNTA3MjgxMTQzMzk4NAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2915,7 +2926,8 @@
   "18278848726305420": "2026-12-26T22:06:38.012786+00:00",
   "18040118738670457": "2026-12-26T22:27:24.818152+00:00",
   "18136860697830689": "2026-12-26T22:34:07.665125+00:00",
-  "18116015249630601": "2026-12-26T22:43:36.528730+00:00"
+  "18116015249630601": "2026-12-26T22:43:36.528730+00:00",
+  "18423713356082917": "2026-12-26T23:01:43.411987+00:00"
  },
  "errors": [
   {
@@ -3297,7 +3309,7 @@
   },
   "17947454064099107": {
    "hidden": 9,
-   "counts": 310,
+   "counts": 312,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
