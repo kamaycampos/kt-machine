@@ -329,6 +329,55 @@ def brand_of(clip):
     return clip["file"].split("/")[0]
 
 
+def hot_first(man, pool, now):
+    """A HOT TOPIC POSTS NEXT (26 Dec 2026, Kamay, Muse's point 4: "Replicate what breaks out").
+
+    factory/hot_topics.py finds the reels that beat the median 5x and the planner cuts new clips on the
+    same topics (plans list them under "hot"). With 40 clips booked at 8 a day a new clip would wait five
+    days, and a topic is hot NOW. So a built hot clip takes the earliest booked slot (1 h+ away) of a clip
+    that is not hot; that clip loses its time and is placed again below like any new clip. This is the one
+    exception to "nothing is ever moved once placed". At most 2 hot clips a day per account, never 2 of one
+    video in a day, never a clip that has started posting. HOT_FIRST=off turns it off."""
+    if os.environ.get("HOT_FIRST", "on").lower() == "off":
+        return
+    from datetime import timedelta
+    hot = set()
+    pd = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "factory", "plans")
+    try:
+        for f in os.listdir(pd):
+            if f.endswith(".json") and not f.startswith("_"):
+                q = json.load(open(os.path.join(pd, f)))
+                for sl in q.get("hot") or []:
+                    hot.add((q.get("brand"), sl))
+    except (OSError, ValueError, AttributeError):
+        return
+    if not hot:
+        return
+    slug = lambda c: re.sub(r"^\d+_|_\d+s\.mp4$", "", c["file"].split("/")[-1])
+    is_hot = lambda c: (brand_of(c), slug(c)) in hot
+    soon = (now + timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M")
+    for acct, idxs in pool.items():
+        for i in [i for i in idxs if is_hot(man["clips"][i])]:
+            c = man["clips"][i]
+            booked = sorted((j for j, d in enumerate(man["clips"])
+                             if d.get("scheduled_at") and d["scheduled_at"][:16] >= soon and not d.get("done")
+                             and not d.get("posted_at") and not d.get("posting") and not any((d.get("status") or {}).values())
+                             and poster.account_key(brand_of(d)) == acct and not is_hot(d)),
+                            key=lambda j: man["clips"][j]["scheduled_at"])
+            for j in booked:
+                day = man["clips"][j]["scheduled_at"][:10]
+                same = [d for d in man["clips"] if (d.get("scheduled_at") or "")[:10] == day and not d.get("done")
+                        and not d.get("posted_at") and poster.account_key(brand_of(d)) == acct]
+                if sum(1 for d in same if is_hot(d)) >= 2 or any(brand_of(d) == brand_of(c) for d in same):
+                    continue
+                d = man["clips"][j]
+                c["scheduled_at"], d["scheduled_at"] = d["scheduled_at"], None
+                c.pop("cta_keyword", None)
+                idxs.remove(i); idxs.append(j)
+                print(f"hot topic first: {c['file']} takes {c['scheduled_at']} from {d['file']}")
+                break
+
+
 def plan(man):
     """Give every unscheduled clip a time. Returns how many were placed.
 
@@ -352,6 +401,7 @@ def plan(man):
         if c.get("done") or c.get("scheduled_at") or c.get("posted_at"):
             continue
         pool.setdefault(poster.account_key(brand_of(c)), []).append(i)
+    hot_first(man, pool, now)
     # A SCHEDULED CLIP WITH NO ASK (4 Dec 2026). A clip that got its slot some other way (a rebuild
     # replacing a queued clip in factory/queue.py) never passed the keyword step below, so it posted
     # with no keyword of its own. Give it the word that fits it, before it posts.

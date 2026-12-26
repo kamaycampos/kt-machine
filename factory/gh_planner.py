@@ -58,6 +58,14 @@ try:
     import hook_sense
 except Exception:
     hook_sense = None
+try:
+    import hot_topics      # REPLICATE WHAT BREAKS OUT (26 Dec 2026)
+except Exception:
+    hot_topics = None
+HOT = {"topics": [], "cold": []}
+HOT_ONLY = [False]
+HOT_EXTRA = int(os.environ.get("HOT_EXTRA", 4))    # clips a run may still plan on hot topics when the queue is full
+HOT_ROOM = int(os.environ.get("HOT_ROOM", 12))      # ...until the queue is this far over full
 
 
 def sh(*a, **k):
@@ -1033,7 +1041,14 @@ def judge_episode(v, title, need):
         except (OSError, ValueError, AttributeError):
             pass
     wins = [w for w in _windows(v, used) if "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"])).upper().split()[:7]) not in seen]
-    print(f"  {v} judge: {len(wins)} code windows")
+    if HOT["topics"]:   # REPLICATE WHAT BREAKS OUT (26 Dec 2026): his moments on a topic that broke out are judged first
+        for w in wins:
+            w["hot"] = hot_topics.score(" ".join(s[0] for s in w["body"]), HOT)
+        wins.sort(key=lambda w: (-w["hot"], not w["strong"]))
+        if HOT_ONLY[0]:
+            wins = [w for w in wins if w["hot"] > 0]
+    print(f"  {v} judge: {len(wins)} code windows" + (f", {sum(1 for w in wins if w.get('hot'))} on hot topics" if HOT["topics"] else ""))
+    hot_slugs = set()
     cand = []
     for k in range(0, min(len(wins), 18), 6):
         if out_of_models() or len(cand) >= need * 3:
@@ -1076,9 +1091,12 @@ def judge_episode(v, title, need):
             if any(ci < float(o.get("out") or 0) and co > float(o.get("in") or 0) for o in cand):
                 continue      # two windows of one plan may not share seconds: the later one waits for another run
             seen.add(c["slug"]); cand.append(clean(c)); score_of[cand[-1]["slug"]] = float(x.get("score", 7))
+            if w.get("hot"):
+                hot_slugs.add(cand[-1]["slug"])
     # BEST FIRST (26 Dec 2026, Kamay's growth rules): a problem + Kevin's surprising answer scores 9-10, so when a
     # plan is cut to what is needed, those are the clips kept.
-    cand.sort(key=lambda c: -score_of.get(c["slug"], 7))
+    # Hot topics before anything else (26 Dec 2026, Kamay: "Replicate what breaks out").
+    cand.sort(key=lambda c: (c["slug"] not in hot_slugs, -score_of.get(c["slug"], 7)))
     cand = gate_words(cand, words)
     if not cand:
         return 0
@@ -1086,6 +1104,8 @@ def judge_episode(v, title, need):
     plan = {"source": f"{v}.mp4", "brand": brand_name(title.split()[0] if title else "CUT"), "test": False,
             "note": f"{dt.date.today():%d %b %Y} - '{title}' (Rumble {v}). GitHub planner, code windows judged by {', '.join(USED) or 'AI'}.",
             "clips": cand}
+    if hot_slugs:   # read by engine/main.py: a built hot clip gets an early slot
+        plan["hot"] = sorted(hot_slugs)
     SOFT_STAKES[0] = True
     for _ in range(12):
         probs, general = check(path, plan)
@@ -1099,6 +1119,9 @@ def judge_episode(v, title, need):
         if not plan["clips"]:
             break
     plan["clips"] = plan["clips"][:need]
+    if plan.get("hot"):
+        plan["hot"] = [c["slug"] for c in plan["clips"] if c["slug"] in hot_slugs]
+        plan["hot"] or plan.pop("hot")
     if plan["clips"]:
         check(path, plan)
         print(f"  {v} (judged): {len(plan['clips'])} clips -> factory/plans/{name}.json: " + ", ".join(c["slug"] for c in plan["clips"]))
@@ -1173,11 +1196,32 @@ def main():
                   "liver, kidney, blood pressure, cholesterol, diabetes, hormone, inflammation, metabolism, cramp. Choose "
                   "moments whose hook (his own words) is about food, ingredients, labels, cooking, water, sleep or habits.\n")
     money_rules()
+    global JUDGE, TARGET
+    if KT and hot_topics:
+        try:
+            HOT.update(hot_topics.build())
+            sh("git", "add", "state/hot_topics.json", cwd=ROOT)
+        except Exception as x:
+            print(f"hot topics skipped ({type(x).__name__}: {x})")
+        if HOT["topics"]:
+            print("hot topics (replicate what breaks out): " + "; ".join(
+                f"{t['hook'][:40]} ({t['x_median']}x)" for t in HOT["topics"]))
+            JUDGE += (" These topics broke out on this page, so a window that teaches one of them as a problem and "
+                      "Kevin's answer scores 9-10: " + "; ".join(t["hook"] for t in HOT["topics"]) + ".")
     for pv in PROVIDERS:   # the live list leads; GHP_MODELS is only the fallback when the list call fails (19 Dec 2026)
         if pv["name"] == "gemini":
             pv["models"] = [m for m in live_models(pv) if m not in pv["models"]] + pv["models"]; pv["listed"] = True
     gate = sh(sys.executable, os.path.join(HERE, "queue_gate.py"), cwd=ROOT).stdout.strip()
     print("gate:", gate[:200])
+    if gate.startswith("SKIP") and HOT["topics"] and not os.environ.get("GHP_FORCE"):
+        # HOT TOPICS STILL GET MADE ON A FULL QUEUE (26 Dec 2026): a breakout cannot wait a week for the queue to drain.
+        m = re.search(r"(\d+) clips waiting \+ (\d+) in plans", gate)
+        have = int(m.group(1)) + int(m.group(2)) if m else 999
+        full = int(os.environ.get("QUEUE_FULL", 42))
+        if have < full + HOT_ROOM:
+            HOT_ONLY[0] = True; TARGET = min(TARGET, HOT_EXTRA)
+            print(f"queue full ({have}), planning up to {TARGET} clips on hot topics only")
+            gate = "PLAN - hot topics only"
     if gate.startswith(("SKIP", "MOVIE ONLY")) and not os.environ.get("GHP_FORCE") and not DRY:   # a dry test always plans
         return
     start = time.time() - 5
@@ -1226,6 +1270,19 @@ def main():
     titles = {**lib, **titles}
     pool = eps + sorted((v for v in lib if v not in eps), key=lambda v: float(tried.get(v, 0)))
     pool = [v for v in pool if v not in NOT_KEVIN]
+    if HOT["topics"]:   # episodes where Kevin teaches a breakout topic most are read first (26 Dec 2026)
+        heat = {}
+        for v in pool:
+            try:
+                t = " ".join(x[0] for x in sentences(v)).split()
+            except OSError:
+                heat[v] = 0; continue
+            heat[v] = sum(1 for k in range(0, len(t), 120) if hot_topics.score(" ".join(t[k:k + 240]), HOT) > 0)
+        pool.sort(key=lambda v: -heat.get(v, 0))
+        if HOT_ONLY[0]:
+            pool = [v for v in pool if heat.get(v)]
+        print(f"hot topics: {sum(1 for v in pool if heat.get(v))} episodes teach one; first: "
+              + ", ".join(f"{v} ({heat[v]})" for v in pool[:5] if heat.get(v)))
     for v in pool:
         if total >= TARGET or out_of_models() or calls >= MAX_CALLS * 0.7:
             break
@@ -1240,7 +1297,7 @@ def main():
             total += n
             if n and v not in done:
                 done.append(v)
-    for v in eps:
+    for v in ([] if HOT_ONLY[0] else eps):
         if total >= TARGET or out_of_models():
             break
         if not os.path.exists(os.path.join(WORK, f"{v}.srt")):
@@ -1253,7 +1310,7 @@ def main():
             done.append(v); tried.pop(v, None)
         elif answers[0] > c0:
             tried[v] = int(time.time())
-    if total < 3:   # the models gave too little (quota, refusals): cut by rule, no AI
+    if total < 3 and not HOT_ONLY[0]:   # the models gave too little (quota, refusals): cut by rule, no AI
         for v in eps:
             if total >= TARGET:
                 break
@@ -1273,7 +1330,7 @@ def main():
         json.dump(tried, open(tried_path, "w"), indent=0, sort_keys=True)
         sh("git", "add", tried_path, cwd=ROOT)
     sh("git", "add", "factory/plans", cwd=ROOT)
-    sh("git", "add", "factory/reports/money_score.md", "factory/reports/money_score.json", cwd=ROOT)   # the day's score is kept
+    sh("git", "add", "factory/reports/money_score.md", "factory/reports/money_score.json", "state/hot_topics.json", cwd=ROOT)   # the day's score is kept
     sh("git", "commit", "-m", f"gh planner: {total} clips ({', '.join(done) or 'rotation memory'})", cwd=ROOT)
     for _ in range(4):
         sh("git", "pull", "-q", "--rebase", "--autostash", cwd=ROOT)

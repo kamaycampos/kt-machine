@@ -1,0 +1,131 @@
+{
+ "median_views": 267.0,
+ "hot_x": 5.0,
+ "topics": [
+  {
+   "hook": "The rich get in before you",
+   "file": "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4",
+   "views": 51537,
+   "dms": 7,
+   "x_median": 193.0,
+   "terms": [
+    "quiet",
+    "hears",
+    "trades",
+    "institutions",
+    "leftovers",
+    "fight"
+   ]
+  },
+  {
+   "hook": "Rich people never live within their means",
+   "file": "KT_BABYLON/02_LIVING-WITHIN-YOUR-MEANS-IS-A-LIE_45s.mp4",
+   "views": 35789,
+   "dms": 1,
+   "x_median": 134.0,
+   "terms": [
+    "means",
+    "subscription",
+    "service",
+    "fees",
+    "live",
+    "expenses"
+   ]
+  },
+  {
+   "hook": "How to write a goal like Bruce Lee's $10M",
+   "file": "KT_CHIEFAIM/02_BRUCE-LEES-10-MILLION-DOLLAR-PROMISE_79s.mp4",
+   "views": 28705,
+   "dms": 13,
+   "x_median": 107.5,
+   "terms": [
+    "bruce",
+    "return",
+    "write",
+    "wrote",
+    "fame",
+    "reached"
+   ]
+  },
+  {
+   "hook": "The secret to getting what you ask for",
+   "file": "KT_CHIEFAIM/01_THE-CRIMINAL-EXCHANGE-WITH-THE-UNIVERSE_142s.mp4",
+   "views": 26320,
+   "dms": 27,
+   "x_median": 98.6,
+   "terms": [
+    "exchange",
+    "burger",
+    "criminal",
+    "universe",
+    "cheeseburger",
+    "equal"
+   ]
+  },
+  {
+   "hook": "Never curse the person who hurt you",
+   "file": "KT_BLESSWORDS/01_CURSING-THEM-HURTS-YOU-100-TIMES-MORE_115s.mp4",
+   "views": 12808,
+   "dms": 7,
+   "x_median": 48.0,
+   "terms": [
+    "curse",
+    "regardless",
+    "forgive",
+    "lifts",
+    "power",
+    "bless"
+   ]
+  },
+  {
+   "hook": "How to shut off your mind",
+   "file": "KT_INSIDE/01_HOW-TO-SHUT-OFF-YOUR-MIND_53s.mp4",
+   "views": 11334,
+   "dms": 2,
+   "x_median": 42.4,
+   "terms": [
+    "quiet",
+    "shut",
+    "voice",
+    "head",
+    "talk",
+    "talking"
+   ]
+  },
+  {
+   "hook": "The secret to money fits in one small book",
+   "file": "KT_QUICKREAD/01_THE-LITTLE-RED-BOOK-THAT-WORKS_52s.mp4",
+   "views": 8843,
+   "dms": 8,
+   "x_median": 33.1,
+   "terms": [
+    "book",
+    "read",
+    "works",
+    "fits",
+    "simplest",
+    "nightstand"
+   ]
+  },
+  {
+   "hook": "Do this every day if you want more money",
+   "file": "KT_MONEYGOOD/01_SAY-MONEY-IS-GOOD-EVERY-DAY_84s.mp4",
+   "views": 6035,
+   "dms": 0,
+   "x_median": 22.6,
+   "terms": [
+    "true",
+    "ring",
+    "caller",
+    "rings",
+    "charity",
+    "daily"
+   ]
+  }
+ ],
+ "cold": [
+  "difference",
+  "learn",
+  "winners"
+ ]
+}
