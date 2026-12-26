@@ -348,7 +348,9 @@ def run(dry=False):
         convs, url, params = {"data": []}, f"{G}/{page}/conversations", {
             "platform": "instagram", "limit": 25, "access_token": tok,
             "fields": "participants,updated_time,messages.limit(4){id,message,from,created_time}"}
-        for _ in range(8 if since else 1):
+        # 26 Dec 2026: with no read_until yet (first pass, or after a failed pass) read back a full day, not one page
+        floor = since or (now - DAY).strftime("%Y-%m-%dT%H:%M:%S")
+        for _ in range(8):
             j = requests.get(url, timeout=T, params=params).json()
             if "error" in j:
                 if convs["data"]:
@@ -357,9 +359,13 @@ def run(dry=False):
             convs["data"] += j.get("data", [])
             url, params = (j.get("paging") or {}).get("next"), {}
             oldest = min((c.get("updated_time", "") for c in j.get("data", [])), default="")
-            if not url or not oldest or oldest[:19] < since[:19]:
+            # BUG FIXED 26 Dec 2026: this compared with since[:19] while since was still empty, so EVERY pass
+            # crashed ("'NoneType' object is not subscriptable") from 25 Dec 17:35 UTC: taps, WISH DMs and
+            # follow-ups went unanswered for ~20 hours and nothing told anyone (waiting_alarm.py does now).
+            if not url or not oldest or oldest[:19] < floor[:19]:
                 break
         d["read_until"] = (now - timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S")
+        d["read_ok_at"] = now.isoformat()
     except Exception as e:
         d["errors"].append({"at": now.isoformat(), "read": "conversations", "error": _safe(e)})
         print(f"button flow: could not read messages - {_safe(e)}")
