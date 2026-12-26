@@ -26271,9 +26271,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-31T13:53",
-   "cta_keyword": "WISH",
+   "cta_keyword": "MIND",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_INSIDE2/01_YOU-HAVE-A-WEALTH_98s.mp4",
@@ -26288,7 +26289,8 @@
    "scheduled_at": "2026-12-31T07:50",
    "cta_keyword": "SECRET",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_MINDSET10/01_HOW-DO-YOU-TURN-ADVERSITY-INTO-SUCCESS_49s.mp4",
@@ -26301,9 +26303,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-31T17:04",
-   "cta_keyword": "MIND",
+   "cta_keyword": "SUCCESS",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_SPIRITUAL2/01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4",
@@ -26318,7 +26321,8 @@
    "scheduled_at": "2026-12-31T00:17",
    "cta_keyword": "GOLD",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_SPIRITUAL2/02_THE-FACT-IS_45s.mp4",
@@ -26331,9 +26335,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-31T11:53",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "FREEDOM",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_THE15/01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_94s.mp4",
@@ -26348,7 +26353,8 @@
    "scheduled_at": "2026-12-31T19:50",
    "cta_keyword": "GOLD",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   }
  ]
 }
