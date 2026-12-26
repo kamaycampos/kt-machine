@@ -109,14 +109,18 @@
    "at": "2026-12-26T13:22:52.158106+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "fu": 1,
+   "followed": "2026-12-26T15:24:58.178567+00:00"
   },
   "2483396612400207": {
    "open": "partner",
    "at": "2026-12-26T13:22:48.292562+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "fu": 1,
+   "followed": "2026-12-26T15:24:58.178567+00:00"
   },
   "41238464439132248": {
    "open": "wish",
@@ -127,14 +131,18 @@
    "at": "2026-12-26T13:22:49.520769+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "fu": 1,
+   "followed": "2026-12-26T15:24:58.178567+00:00"
   },
   "30241915092080978": {
    "open": "partner",
    "at": "2026-12-26T13:22:46.843672+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "fu": 1,
+   "followed": "2026-12-26T15:24:58.178567+00:00"
   },
   "1646390733377436": {
    "open": "wish",
@@ -145,7 +153,9 @@
    "at": "2026-12-26T13:22:44.792684+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "fu": 1,
+   "followed": "2026-12-26T15:24:58.178567+00:00"
   },
   "1965061681570936": {
    "open": "wish",
@@ -160,7 +170,9 @@
    "at": "2026-12-26T13:24:08.697866+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "fu": 1,
+   "followed": "2026-12-26T15:24:58.178567+00:00"
   },
   "2394588267963048": {
    "open": "wish",
@@ -365,7 +377,8 @@
   "2026-12-26": {
    "dm1 with button": 50,
    "tap wish": 14,
-   "dm keyword": 2
+   "dm keyword": 2,
+   "follow-up 1": 6
   }
  },
  "errors": [
@@ -544,6 +557,6 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTEyNzcxMDkzMTU4NzE5ODozMzE3MjcxOTUwNjg4NTE1ODMwNzI4NDUzMTQ2ODU2NjUyOAZDZD": "2026-12-26T14:52:05.998607+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY1OTU2MTQyNzU5ODY1MTozMzE3MjczNDcxMDQ1ODQ1NzAxMzYwNTI4NDY0MzM0MDI4OAZDZD": "2026-12-26T15:05:54.545169+00:00"
  },
- "read_until": "2026-12-26T15:20:30",
- "read_ok_at": "2026-12-26T15:22:30.189059+00:00"
+ "read_until": "2026-12-26T15:22:58",
+ "read_ok_at": "2026-12-26T15:24:58.178567+00:00"
 }
