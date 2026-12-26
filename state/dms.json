@@ -1994,6 +1994,28 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM2NTc5MzUwNzEwMzk5NzozMzE3MjkyMjAyNDA2MDYxODg5NzUwMTIzNDM1MzE0MzgwOAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18132350308851654": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T18:06:17+0000",
+   "sent_at": "2026-12-26T18:07:14.902146+00:00",
+   "user": "asdf92600",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgwOTc5MTU5NzM1Njk5MjozMzE3MjkzNTY3NzIxMDcwMDczNjA1MjU1Njc3MDMxMjE5MgZDZD",
+   "flow": true,
+   "public_reply": "ok"
+  },
+  "17937293559163179": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T18:04:55+0000",
+   "sent_at": "2026-12-26T18:07:14.902146+00:00",
+   "user": "mighty0320",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM2MDQ1MzM2NDM4MzIxMDozMzE3MjkzNTc4NzM3MTM5MTI3MDU0NDk1MjQzMDQyODE2MAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2449,7 +2471,10 @@
   "17950562130388677": "2026-12-26T17:52:30.486559+00:00",
   "18124206281018085": "2026-12-26T17:54:59.952287+00:00",
   "17994190863075816": "2026-12-26T18:04:03.609939+00:00",
-  "17931763959441781": "2026-12-26T18:04:03.609939+00:00"
+  "17931763959441781": "2026-12-26T18:04:03.609939+00:00",
+  "18132350308851654": "2026-12-26T18:07:14.902146+00:00",
+  "17937293559163179": "2026-12-26T18:07:14.902146+00:00",
+  "18665855134042615": "2026-12-26T18:07:14.902146+00:00"
  },
  "errors": [
   {
@@ -2803,7 +2828,7 @@
   },
   "18123096551088694": {
    "hidden": 10,
-   "counts": 43,
+   "counts": 44,
    "link": "https://www.instagram.com/reel/DhOh2EdzuNZ/",
    "posted": "2026-12-21T22:16",
    "noticed": "2026-12-21T22:18"
@@ -2831,7 +2856,7 @@
   },
   "17947454064099107": {
    "hidden": 10,
-   "counts": 234,
+   "counts": 236,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
