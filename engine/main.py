@@ -341,7 +341,7 @@ def hot_first(man, pool, now):
     if os.environ.get("HOT_FIRST", "on").lower() == "off":
         return
     from datetime import timedelta
-    hot = set()
+    hot, want = set(), {}
     pd = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "factory", "plans")
     try:
         for f in os.listdir(pd):
@@ -349,6 +349,8 @@ def hot_first(man, pool, now):
                 q = json.load(open(os.path.join(pd, f)))
                 for sl in q.get("hot") or []:
                     hot.add((q.get("brand"), sl))
+                for sl, at in (q.get("slot") or {}).items():   # a sequel can name its slot (Part 2 the morning after)
+                    want[(q.get("brand"), sl)] = str(at)[:16]
     except (OSError, ValueError, AttributeError):
         return
     if not hot:
@@ -357,8 +359,20 @@ def hot_first(man, pool, now):
     is_hot = lambda c: (brand_of(c), slug(c)) in hot
     soon = (now + timedelta(hours=1)).strftime("%Y-%m-%dT%H:%M")
     for acct, idxs in pool.items():
-        for i in [i for i in idxs if is_hot(man["clips"][i])]:
+        for i in sorted([i for i in idxs if is_hot(man["clips"][i])],
+                        key=lambda i: (brand_of(man["clips"][i]), slug(man["clips"][i])) not in want):
             c = man["clips"][i]
+            at = want.get((brand_of(c), slug(c)))
+            if at and at >= soon:   # the named slot: free, or taken from the clip booked there
+                d_ = [j for j, d in enumerate(man["clips"]) if (d.get("scheduled_at") or "")[:16] == at
+                      and not d.get("done") and not d.get("posted_at") and poster.account_key(brand_of(d)) == acct]
+                if not d_ or not any(man["clips"][j].get("posting") or any((man["clips"][j].get("status") or {}).values()) for j in d_):
+                    c["scheduled_at"] = at; c.pop("cta_keyword", None); idxs.remove(i)
+                    for j in d_:
+                        man["clips"][j]["scheduled_at"] = None; idxs.append(j)
+                    print(f"hot topic first: {c['file']} takes its named slot {at}"
+                          + (f" from {man['clips'][d_[0]]['file']}" if d_ else ""))
+                    continue
             booked = sorted((j for j, d in enumerate(man["clips"])
                              if d.get("scheduled_at") and d["scheduled_at"][:16] >= soon and not d.get("done")
                              and not d.get("posted_at") and not d.get("posting") and not any((d.get("status") or {}).values())
