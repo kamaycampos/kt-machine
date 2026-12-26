@@ -786,7 +786,7 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
                 # 25 Dec 2026, Kamay ("work with this ... yes to all"): one lead line, his wording, without
                 # Kevin's name in it (the Nov 23 public-figure rule above still stands).
                 _lead = (f"Comment {kw} and I\u2019ll send you the free recorded call plus the Your Wish Is Your Command "
-                         f"audio and PDF. The recording comes down after Dec 31.")
+                         f"audio and ebook. The recording comes down after Dec 31.")
             out = [_lead, ""] + out
     if tags:
         out += [""] + tags
