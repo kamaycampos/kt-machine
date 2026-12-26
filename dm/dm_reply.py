@@ -69,6 +69,7 @@ RECENT_POSTS = int(os.environ.get("DM_RECENT_POSTS") or 25)
 MAX_PER_RUN = int(os.environ.get("DM_MAX_PER_RUN") or (8 if os.environ.get("DM_FAST") else 40))
 PAGE_CAP = int(os.environ.get("DM_PAGE_CAP") or 40)      # pages of 50 comments read per post per pass
 WITHHELD = {}                        # media id -> what Instagram counted but did not hand over (or None)
+POST_KWS = {}                        # media id -> the words that post asked for (+ WISH, MONEY)
 FROM = {}                            # comment id -> the commenter's Instagram id (to look at their DM thread)
 
 
@@ -203,7 +204,7 @@ def instagram_comments(ig, tok):
     # reel was never read: the account posts ~7 reels a day, so the newest 25 posts were 3 days,
     # while Meta lets a comment be answered for 7 - and people comment on older reels. The sweep
     # and the fast pass now ask for 100 (pulse.yml), paged because one page may hold fewer.
-    media, url, params = [], f"{G}/{ig}/media", {"fields": "id,timestamp,comments_count,permalink",
+    media, url, params = [], f"{G}/{ig}/media", {"fields": "id,timestamp,comments_count,permalink,caption",
                                                  "limit": min(RECENT_POSTS, 100), "access_token": tok}
     while url and len(media) < RECENT_POSTS:
         j = _get(url, params)
@@ -214,6 +215,12 @@ def instagram_comments(ig, tok):
     out = []
     seen_counts = _counts()
     for m in media:
+        # ONLY THE WORD THIS POST ASKED FOR (26 Dec 2026, Kamay: "make sure to not get confused between normal
+        # comments ... and key words"). With ten everyday words (MIND, POWER, SUCCESS, GOAL...) plus old YES/FREE/KT,
+        # "mind blown" or "yes!" under a post would have looked like a request. A comment counts only with the word
+        # in that post's own "Comment X" line, plus WISH (the headline word) and MONEY (silent backup).
+        asked = {w.upper() for w in re.findall(r"\b[Cc]omment\s+[\"“']?([A-Za-z]{2,})", m.get("caption") or "")}
+        POST_KWS[m["id"]] = asked | {"WISH", "MONEY"}
         if _ts(m["timestamp"]) < datetime.now(timezone.utc) - WINDOW - timedelta(days=30):
             continue
         if m.get("comments_count") == 0 and not diag:
@@ -459,7 +466,7 @@ def run(dry=False):
             continue
         for cid, body, when, post, author, repliers in comments:
             if blocked:
-                kw_b = matched(body, kws, strict=not BRAND)
+                kw_b = matched(body, [k for k in kws if k in POST_KWS[post]] if (platform == "instagram" and post in POST_KWS) else kws, strict=not BRAND)
                 if kw_b and cid not in d["sent"] and cid not in d["seen"] and author not in me and not repliers & me:
                     tally["waiting for permission"] += 1
                     d["waiting"].setdefault(cid, {"since": when, "post": post, "user": author, "kw": kw_b})
@@ -492,7 +499,8 @@ def run(dry=False):
             d["seen"][cid] = now.isoformat()
             if SINCE and when[:19] < SINCE:
                 continue
-            kw = matched(body, kws, strict=not BRAND) or (flow_test and matched(body, [flow_test]))
+            pk = [k for k in kws if k in POST_KWS[post]] if (platform == "instagram" and post in POST_KWS) else kws
+            kw = matched(body, pk, strict=not BRAND) or (flow_test and matched(body, [flow_test]))
             if not kw:
                 continue
             tally["keyword comments"] += 1

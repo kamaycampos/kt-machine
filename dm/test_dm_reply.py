@@ -36,7 +36,7 @@ def get(url, params=None, timeout=None):
     if url.endswith("/IG"):
         return R({"username": "me_myself"})
     if url.endswith("/IG/media"):
-        return R({"data": [{"id": "M1", "timestamp": iso(timedelta(days=1))},
+        return R({"data": [{"id": "M1", "timestamp": iso(timedelta(days=1)), "caption": "Comment BRAIN and I'll send it"},
                            {"id": "M2", "timestamp": iso(timedelta(days=1)), "caption": "Comment MONEY and I’ll send it"},
                            {"id": "M3", "timestamp": iso(timedelta(days=1)), "caption": "No ask here. MONEY talk."}]})
     # 4 Nov 2026: a blank comment (a GIF, or words Instagram withheld) is never answered, even on an asking post

@@ -324,8 +324,15 @@ def keyword_dm(text):
     except (OSError, ValueError):
         return False
     words = re.findall(r"[a-z]+", (text or "").lower())
-    allowed = {k.upper() for k in kw.get("ask", []) + kw.get("ask_after", []) + kw.get("also_answer", [])} | {"MONEY", "WISH"}
-    return 0 < len(words) <= 3 and any(w.upper() in allowed or w.upper().rstrip("S") in allowed for w in words)
+    allowed = {k.upper() for k in kw.get("ask", []) + kw.get("ask_after", []) + kw.get("also_answer", [])} - {"YES", "FREE", "KT"}
+    # 26 Dec 2026 (Kamay: never mix normal DMs with keyword requests): WISH or MONEY in a short DM counts (stories
+    # ask WISH); any other caption word counts only when it is the whole message ("Gold", "MIND"), so "mind blown"
+    # or "thank you for the power" stays an ordinary message for Muse / Kamay to answer.
+    if not 0 < len(words) <= 3:
+        return False
+    if any(w.upper().rstrip("S") in ("WISH", "MONEY") or w.upper() in ("WISH", "MONEY", "WISHES") for w in words):
+        return True
+    return len(words) == 1 and (words[0].upper() in allowed or words[0].upper().rstrip("S") in allowed)
 
 
 def public_reply(cid, user):
