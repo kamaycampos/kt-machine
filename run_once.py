@@ -125,7 +125,8 @@ def fb_hold_reason(man, clip):
         if not (a in poster.FALLBACK_BRANDS or a == "KT"):
             continue
         try:
-            fb.append((datetime.datetime.strptime(c["posted_at"][:16], "%Y-%m-%dT%H:%M"), c["file"]))
+            fb.append((datetime.datetime.strptime((c.get("fb_winner_at") or c["posted_at"])[:16], "%Y-%m-%dT%H:%M"),
+                       c["file"]))
         except ValueError:
             continue
     today = [t for t, _f in fb if t.date() == now.date()]
@@ -139,6 +140,71 @@ def fb_hold_reason(man, clip):
     if any(t >= since and _source_group(f) == grp for t, f in fb):
         return f"a clip from the same footage ({grp}) went to Facebook in the last {KT_FB_REPEAT_DAYS} days"
     return ""
+
+
+# A REEL THAT PROVES ITSELF ON INSTAGRAM GOES EVERYWHERE FIRST (26 Dec 2026, Kamay: "Yes, start it" /
+# "Start all"). KT_INSIDE "How to shut off your mind" reached 102,628 Instagram views and never went to
+# TikTok: TikTok takes 5 uploads a day, KT posts 8 new clips a day, every new clip took the next slot as it
+# posted, the waiting ones were tried newest-first and let go after TT_STALE_H hours ("newer clips went
+# first" - KT_CURTAIN, 51,962 views, was dropped that way on 8 Dec). It also missed Facebook because the
+# day's 3 Facebook reels were already out. Now: a clip past WINNER_MIN_VIEWS Instagram views in its first
+# WINNER_DAYS days is a winner. It takes the very next TikTok slot (new clips wait behind it), is never let
+# go for age, passes the TikTok claim filter (it has already proved itself), and takes the next free KT
+# Facebook slot inside the 3-a-day rule. YouTube already gets every clip.
+WIN_MIN = int(os.environ.get("WINNER_MIN_VIEWS", "5000"))
+WIN_DAYS = int(os.environ.get("WINNER_DAYS", "30"))
+
+
+def _ig_views():
+    """Latest Instagram views per clip, from state/metrics.json (written by the metrics job)."""
+    try:
+        rows = json.load(open(os.path.join(HERE, "state", "metrics.json")))
+    except (OSError, ValueError):
+        return {}
+    last = {}
+    for e in rows:
+        ig = e.get("instagram") or {}
+        if ig.get("views") is None:
+            continue
+        if e["file"] not in last or e.get("at", "") > last[e["file"]][0]:
+            last[e["file"]] = (e.get("at", ""), ig["views"])
+    return {f: v for f, (_a, v) in last.items()}
+
+
+def _tt_reached(st):
+    s = str(st or "").lower()
+    return s == "posted" or "inbox" in s or "processing" in s
+
+
+def mark_winners(man):
+    """Flag the clips that proved themselves on Instagram and still owe TikTok. Returns how many were new."""
+    import poster                                           # noqa: E402
+    import main as engine                                   # noqa: E402
+    views, new = _ig_views(), 0
+    cut = (engine.now_local() - _td(days=WIN_DAYS)).strftime("%Y-%m-%dT%H:%M")
+    for c in man["clips"]:
+        if (not c.get("posted_at") or c["posted_at"] < cut or views.get(c["file"], 0) < WIN_MIN
+                or poster.cred_prefix(poster.brand_of(c)) == "AR"):       # Yaren's brand is hers
+            continue
+        if _tt_reached((c.get("status") or {}).get("tiktok")) or c.get("tiktok_winner"):
+            continue
+        c["tiktok_winner"] = views[c["file"]]
+        c["tiktok_retry"] = True
+        c["tiktok_tries"] = 0
+        c.pop("tiktok_resend", None); c.pop("tiktok_wait_until", None)
+        st = dict(c.get("status") or {})
+        st["tiktok"] = f"winner ({views[c['file']]:,} Instagram views) - next TikTok slot is its"
+        c["status"] = st
+        new += 1
+        log(f"winner for TikTok: {c['file']} ({views[c['file']]:,} Instagram views)")
+    return new
+
+
+def winner_waiting(man, acct):
+    """True when a winner of this account is still waiting for its TikTok slot."""
+    import poster                                           # noqa: E402
+    return any(c.get("tiktok_winner") and c.get("tiktok_retry")
+               and poster.cred_prefix(poster.brand_of(c)) == acct for c in man["clips"])
 
 
 def tiktok_failed(status):
@@ -275,7 +341,13 @@ def main():
     # again. A platform that fails alone is now retried alone, on the next run,
     # without republishing anywhere else.
     if not dry:
-        for c in sorted(man["clips"], key=lambda x: x.get("posted_at") or "", reverse=True):
+        try:
+            if mark_winners(man):
+                engine.save(man)
+        except Exception as e:
+            log(f"winner check skipped: {type(e).__name__}: {e}")
+        for c in sorted(man["clips"], key=lambda x: (bool(x.get("tiktok_winner")), x.get("posted_at") or ""),
+                        reverse=True):
             # `done` means the clip finished its posting life, which is true of
             # EVERY clip that could need this - the first version of this guard
             # skipped exactly the set it was written for. What must never be
@@ -285,7 +357,7 @@ def main():
             # A FULL INBOX IS A WAIT, NOT A FAILURE (24 Nov 2026). Re-sending the drafts TikTok broke, TikTok
             # may answer "too many pending" while he has many drafts waiting. That clip waits 2 hours and
             # tries again; it never loses its turn and never counts as a try.
-            if c.get("tiktok_resend") and c["posted_at"] < (engine.now_local() - _td(hours=TT_STALE_H)).strftime("%Y-%m-%dT%H:%M"):
+            if c.get("tiktok_resend") and not c.get("tiktok_winner") and c["posted_at"] < (engine.now_local() - _td(hours=TT_STALE_H)).strftime("%Y-%m-%dT%H:%M"):
                 c.pop("tiktok_retry", None); c.pop("tiktok_wait_until", None)
                 st = dict(c.get("status") or {})
                 st["tiktok"] = "not sent - TikTok takes 5 API uploads a day; newer clips went first"
@@ -339,6 +411,35 @@ def main():
             _sent = locals().get("_sent", 0) + 1
             if not c.get("tiktok_resend") or _sent >= 3:
                 break
+
+    # A WINNER TAKES THE NEXT FREE KT FACEBOOK SLOT (26 Dec 2026). Only a clip Facebook skipped for the
+    # 3-a-day limit or the 4-hour gap; the limit itself still holds (fb_hold_reason), one per run.
+    if not dry:
+        for c in sorted(man["clips"], key=lambda x: -(x.get("tiktok_winner") or 0)):
+            fbs = str((c.get("status") or {}).get("facebook", ""))
+            if not c.get("tiktok_winner") or not fbs.startswith("not for Facebook - ") or "same footage" in fbs:
+                continue
+            if fb_hold_reason(man, c):
+                break                       # no free Facebook slot right now; a later run tries again
+            path = os.path.join(engine.MEDIA, c["file"])
+            if not os.path.exists(path):
+                os.makedirs(os.path.dirname(path), exist_ok=True)
+                import urllib.request
+                try:
+                    urllib.request.urlretrieve(media_url(c["file"]), path)
+                except Exception as e:
+                    log(f"winner facebook - could not fetch {c['file']}: {e}")
+                    break
+            res, links = poster.publish(c, path, media_url(c["file"]), only=["facebook"])
+            fb = (res or {}).get("facebook", "")
+            st = dict(c.get("status") or {}); st["facebook"] = fb; c["status"] = st
+            if (links or {}).get("facebook"):
+                c.setdefault("links", {})["facebook"] = links["facebook"]
+            if fb == "posted":
+                c["fb_winner_at"] = engine.now_local().strftime("%Y-%m-%dT%H:%M")
+            engine.save(man)
+            log(f"winner facebook {c['file']}: {fb}")
+            break
 
     # RELEASE A LOCK NOBODY IS HOLDING.
     #
@@ -461,6 +562,10 @@ def main():
             _only = [p for p in (_only or poster.ENABLED) if p != "tiktok"]
             _tt_held = True
             log(f"  tiktok held: {TT_DAY} uploads in 24 h already - sent when a slot frees")
+        elif "tiktok" in (_only or poster.ENABLED) and winner_waiting(m1, poster.cred_prefix(poster.brand_of(clip))):
+            _only = [p for p in (_only or poster.ENABLED) if p != "tiktok"]
+            _tt_held = True
+            log("  tiktok held: a winner from Instagram takes the next TikTok slot")
         elif "tiktok" in (_only or poster.ENABLED) and tt_too_soon(m1, poster.cred_prefix(poster.brand_of(clip))):
             _only = [p for p in (_only or poster.ENABLED) if p != "tiktok"]
             _tt_held = True

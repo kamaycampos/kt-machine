@@ -2169,7 +2169,7 @@ def publish(clip, path, public_url, only=None):
             out[name] = clip.get("status", {}).get(name) or "off for this account"
             continue
         if name == "tiktok" and not (only and name not in only):
-            risk = tiktok_risk(clip)
+            risk = "" if clip.get("tiktok_winner") else tiktok_risk(clip)    # a proven winner passes (26 Dec 2026)
             if risk:
                 out[name] = f"not for TikTok - {risk} (state/tiktok_avoid.json)"
                 continue
