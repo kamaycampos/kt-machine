@@ -123,6 +123,10 @@
   "30241915092080978": {
    "open": "wish",
    "at": "2026-12-26T07:16:26.624229+00:00"
+  },
+  "1646390733377436": {
+   "open": "wish",
+   "at": "2026-12-26T07:58:14.816346+00:00"
   }
  },
  "counts": {
@@ -149,15 +153,10 @@
    "follow-up 3": 1
   },
   "2026-12-26": {
-   "dm1 with button": 9
+   "dm1 with button": 10
   }
  },
  "errors": [
-  {
-   "at": "2026-12-26T07:42:07.413299+00:00",
-   "read": "conversations",
-   "error": "'NoneType' object is not subscriptable"
-  },
   {
    "at": "2026-12-26T07:43:18.370169+00:00",
    "read": "conversations",
@@ -300,6 +299,11 @@
   },
   {
    "at": "2026-12-26T07:57:45.347993+00:00",
+   "read": "conversations",
+   "error": "'NoneType' object is not subscriptable"
+  },
+  {
+   "at": "2026-12-26T07:58:16.691957+00:00",
    "read": "conversations",
    "error": "'NoneType' object is not subscriptable"
   }
