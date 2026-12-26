@@ -25566,9 +25566,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-26T12:04",
-   "cta_keyword": "BRAIN",
+   "cta_keyword": "POWER",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_NEURO2/02_THE-POVERTY-WAVE-TRAP_64s.mp4",
@@ -25583,7 +25584,8 @@
    "scheduled_at": "2026-12-25T20:27",
    "cta_keyword": "BRAIN",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_READING/01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s.mp4",
@@ -25596,9 +25598,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-26T07:38",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "MIND",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_WEALTH14/01_HOW-TO-RAISE-10000-CASH_46s.mp4",
@@ -25613,7 +25616,8 @@
    "scheduled_at": "2026-12-26T00:08",
    "cta_keyword": "GOLD",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_CRYPTO4/01_SAVE-UP-FOR-A-NICE-RESTAURANT_43s.mp4",
@@ -25626,9 +25630,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-27T14:27",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "SUCCESS",
    "cta_variant": 6,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_MARKETING/01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s.mp4",
@@ -25641,9 +25646,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-26T15:06",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "GOLD",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_MARKETING/02_CLEARING-ANSTRAL-FINANCIAL-BLOCKS_77s.mp4",
@@ -25658,7 +25664,8 @@
    "scheduled_at": "2026-12-27T07:59",
    "cta_keyword": "GOLD",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_MINDSET5/02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_58s.mp4",
@@ -25671,9 +25678,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-26T19:57",
-   "cta_keyword": "BRAIN",
+   "cta_keyword": "MIND",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_TEACHABILITY2/01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s.mp4",
@@ -25686,9 +25694,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-27T11:41",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "FREEDOM",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_WHY/01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s.mp4",
@@ -25701,9 +25710,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-26T17:07",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "SECRET",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_WHY/02_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s.mp4",
@@ -25716,9 +25726,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-27T01:03",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "SUCCESS",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_KEVIN2/01_THE-HIPPOCAMPUS-AND-WEALTH_62s.mp4",
@@ -25731,9 +25742,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-27T21:06",
-   "cta_keyword": "BRAIN",
+   "cta_keyword": "GOLD",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_MINDSET6/01_HOW-TO-THINK-BIG-LIKE-A-BILLIONAIRE_57s.mp4",
@@ -25746,9 +25758,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-27T18:04",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "MIND",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_MINDSET6/01_STOP-WAITING-FOR-PERMISSION-TO-ACT_69s.mp4",
@@ -25761,9 +25774,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-28T00:17",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "WISH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_PERSISTENCE/01_RAY-KROC-BROKE-AT-52_82s.mp4",
@@ -25776,9 +25790,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-28T07:31",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "SUCCESS",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_TEACHABILITY3/01_SUCCESSFUL-PEOPLE-ARE-WILLING-TO-DO_46s.mp4",
@@ -25791,9 +25806,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-28T11:04",
-   "cta_keyword": "BRAIN",
+   "cta_keyword": "MIND",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_HOW4/01_IT-IS-EASIER-TODAY-TO-GET-RICH_52s.mp4",
@@ -25806,9 +25822,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-28T14:20",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_MEMORY3/02_THE-5000-PERCENT-MEMORY-BOOST_63s.mp4",
@@ -25821,9 +25838,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-28T19:59",
-   "cta_keyword": "BRAIN",
+   "cta_keyword": "MIND",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_TEACHABILITY4/01_HOW-TO-BE-TEACHABLE-AND-SUCCEED_103s.mp4",
@@ -25836,9 +25854,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-28T17:13",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "SECRET",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_WEALTH16/01_WHY-MONEY-WONT-WORK-FOR-YOU_94s.mp4",
@@ -25851,9 +25870,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-29T00:50",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_MINDSET8/01_WHAT-YOU-RESIST-PERSISTS-IN-LIFE_107s.mp4",
@@ -25898,9 +25918,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-25T22:43",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_SPIRITUALITY/01_THE-THIRD-MYTH-ABOUT-MONEY_43s.mp4",
@@ -25913,9 +25934,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-26T13:49",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "WISH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_WEALTH19/01_THE-SECRET-DIFFERENCE-BETWEEN-WEALTHY-PEOPLE_81s.mp4",
@@ -25928,9 +25950,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-26T22:18",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "GOAL",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_HABITS/01_HOW-TO-MANIFEST-MONEY-REAL-WAY_121s.mp4",
@@ -25943,9 +25966,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-27T13:47",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_HOLIDAY/01_NEVER-EXPECTED-TO-SEE-THE-MONEY-EVER_50s.mp4",
@@ -25958,9 +25982,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-27T22:05",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "FREEDOM",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_TIPS2/01_THE-99-PERCENT-CONVICTION-RATE_41s.mp4",
@@ -25973,9 +25998,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-28T13:04",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "GOLD",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_ADVERSITY2/01_THE-SECRET-TO-ATTACKING-ADVERSITY_64s.mp4",
@@ -25988,9 +26014,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-28T22:08",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "SUCCESS",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_MANIFESTING3/01_THE-REAL-SECRET-TO-MANIFESTING_56s.mp4",
@@ -26003,9 +26030,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-29T08:15",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "GOLD",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_GIVING/01_THE-SECRET-TO-WEALTH-CREATION_65s.mp4",
@@ -26018,9 +26046,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-29T14:37",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "WISH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_GIVING/02_ATTITUDE-GIVES-YOU-THE-MONEY_51s.mp4",
@@ -26033,9 +26062,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-29T12:06",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "MIND",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_I2/01_YOU-CAN-MAKE-MONEY-IN-ALL-THOSE_106s.mp4",
@@ -26048,9 +26078,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-29T22:42",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "FREEDOM",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_IS2/01_YOU-PUT-IN-10-GRAND-INTO-SOME_100s.mp4",
@@ -26063,9 +26094,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-29T20:00",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "MIND",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_KEVIN3/01_THE-RICH-ARE-GETTING_86s.mp4",
@@ -26078,9 +26110,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-29T17:47",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "GOLD",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_KEVIN3/02_YOU-WILL-LOSE-MONEY-TRADING-COINS_88s.mp4",
@@ -26093,9 +26126,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-30T08:05",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "SECRET",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_SUCCESS6/01_HOW-MUCH-MORE-MONEY-IM-EARNING_100s.mp4",
@@ -26108,9 +26142,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-29T13:00",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "FREEDOM",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_WHY2/01_THE-FIRST-GROUP-ARE-THE-PEOPLE_92s.mp4",
@@ -26123,9 +26158,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-30T10:56",
-   "cta_keyword": "MONEY",
+   "cta_keyword": "GOLD",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_HOW9/01_WHAT-IS-YOUR-GOAL_98s.mp4",
@@ -26136,7 +26172,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-30T15:03",
+   "cta_keyword": "GOAL",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_IF/01_DONT-TELL-ANYONE_100s.mp4",
@@ -26147,7 +26187,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-30T22:41",
+   "cta_keyword": "WISH",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_KEVIN5/02_YOU-SHOULD-BE-CHARGING-995-A-MONTH_98s.mp4",
@@ -26158,7 +26202,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-30T17:21",
+   "cta_keyword": "FREEDOM",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE11/01_YOU-HAD-TO-BE-YOUR-OWN-BOSS_91s.mp4",
@@ -26169,7 +26217,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-30T13:20",
+   "cta_keyword": "GOLD",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE12/01_THE-VERY-FIRST-STEP-IS-NOT-IN_99s.mp4",
@@ -26180,7 +26232,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-30T20:39",
+   "cta_keyword": "WISH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   }
  ]
 }
