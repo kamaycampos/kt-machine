@@ -244,6 +244,15 @@ def nudge(page, tok, d, now):
     3 steps (everyone else keeps the old one), live = everyone, off = old way for everyone."""
     mode = cfg().get("followups_mode", "off")
     sent = 0
+    # NEW PEOPLE FIRST (26 Dec 2026, Kamay/Muse: an account-wide daily limit stopped sends twice). Follow-ups
+    # wait 2 hours after any limit message, and wait while any keyword commenter is still in line.
+    if d.get("pause_followups_until", "") > now.isoformat():
+        return 0
+    try:
+        if json.load(open(os.path.join(ROOT, "state", "dms.json"))).get("waiting"):
+            return 0
+    except (OSError, ValueError):
+        pass
     for rid, v in d["people"].items():
         if not set(v.get("got", [])) & {"wish", "call"}:
             continue
@@ -261,6 +270,15 @@ def _late(x):
     return dict(x, **(x.get("late") or {})) if x.get("until") and today() > x["until"] else x
 
 
+def limit_hit(e, d, now):
+    """A daily or hourly limit message from Meta pauses follow-ups for 2 hours (new leads keep priority)."""
+    es = str(e).lower()
+    if any(k in es for k in ("limit", "too many", "(#4)", "(#17)", "(#32)", "(#613)", "429", "reduce the amount")):
+        d["pause_followups_until"] = (now + timedelta(hours=2)).isoformat()
+        d.setdefault("limit_hits", []).append({"at": now.isoformat(), "error": _safe(e)[:160]})
+        d["limit_hits"] = d["limit_hits"][-50:]
+
+
 def _say(page, tok, rid, text, now, d, what):
     name = first_name(tok, rid)
     msg = text.replace("{hey}", f"Hey {name}, " if name else "Hey, ")
@@ -270,6 +288,7 @@ def _say(page, tok, rid, text, now, d, what):
         return 1
     except Exception as e:
         d["errors"].append({"at": now.isoformat(), "followup": rid[-4:], "error": _safe(e)})
+        limit_hit(e, d, now)
         return 0
 
 
@@ -410,6 +429,9 @@ def run(dry=False):
                     done += 1
                 except Exception as e:
                     d["errors"].append({"at": now.isoformat(), "dm_keyword": rid[-4:], "error": _safe(e)})
+                    d["answered"].pop(last["id"], None)
+                    limit_hit(e, d, now)
+                    capped = True
             continue
         if not goto:
             continue
@@ -428,6 +450,8 @@ def run(dry=False):
         except Exception as e:
             d["errors"].append({"at": now.isoformat(), "step": step, "error": _safe(e)})
             d["answered"].pop(last["id"], None)
+            limit_hit(e, d, now)
+            capped = True        # 26 Dec 2026: a failed send is read again next pass (it was lost before)
     if capped:
         d["read_until"] = since
     if not dry:

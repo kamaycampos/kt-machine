@@ -1,7 +1,8 @@
 """Email Kamay when Instagram hides keyword comments from the DM bot (23 Dec 2026).
 
-Proof (23 Dec): on the 23 Dec MONEY reel Instagram counted 11 comments and handed the app 0, so
-Angela's and Broctavious's "Money" never reached any bot (Muse answered them by hand). No sweep can
+CORRECTED 26 Dec 2026: most of that "hiding" was our reader, not Instagram. dm_reply.py read only /comments,
+which on the viral reel gave 17 of 144; /ordered_comments gave 70 more (MONEY ones included). With both read,
+2 were still missing. What this reports now is only what neither list hands over. No sweep can
 answer a comment Instagram does not hand over. dm_reply.py already writes the gap per post
 (state/dms.json "withheld"); this turns a NEW gap into an email: one GitHub issue (GitHub emails the
 owner), a comment on it for each new gap, closed by itself once 7 days pass with nothing new.
