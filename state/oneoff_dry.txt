@@ -1,5 +1,6 @@
 would DM instagram comment ID (GOLD, 2026-12-26T08:56)
 would skip (already messaged) instagram comment ID (GOLD, 2026-12-26T06:39)
+would DM instagram comment ID (WISH, 2026-12-26T13:09)
 would skip (already messaged) instagram comment ID (WISH, 2026-12-26T01:00)
 would DM instagram comment ID (WISH, 2026-12-26T12:59)
 would skip (already messaged) instagram comment ID (WISH, 2026-12-26T12:57)
@@ -38,4 +39,4 @@ would DM instagram comment ID (MONEY, 2026-12-26T01:35)
 instagram: 2 comment(s) counted but NOT handed to us on https://www.instagram.com/reel/DhYoTUjiHt6/
 instagram: 2 comment(s) counted but NOT handed to us on https://www.instagram.com/reel/DhGQauoqXvs/
 instagram: 7 comment(s) counted but NOT handed to us on https://www.instagram.com/reel/DgsDHuOPqyL/
-comment -> DM: 0 sent this run, 144 total | keyword comments 38, already answered 56, outside 7 days 1, failed 0, waiting for permission 0
+comment -> DM: 0 sent this run, 144 total | keyword comments 39, already answered 56, outside 7 days 1, failed 0, waiting for permission 0
