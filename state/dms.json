@@ -2279,6 +2279,16 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTk1NzA0MzIzMzc2MjAzODozMzE3MzExNjg4NTkwNjE2OTA0MDYyNTI0ODA2MzQ1NTIzMgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18000309981074676": {
+   "platform": "instagram",
+   "post": "17984110664924630",
+   "keyword": "GOLD",
+   "comment_at": "2026-12-26T20:52:37+0000",
+   "sent_at": "2026-12-26T20:52:44.717001+00:00",
+   "user": "ahmadi_ali_1400",
+   "message": "skipped: already sent to this person",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2768,7 +2778,8 @@
   "18104970566381714": "2026-12-26T20:46:25.513893+00:00",
   "18134031988870235": "2026-12-26T20:47:23.676527+00:00",
   "18224006800359379": "2026-12-26T20:48:44.043480+00:00",
-  "18423017665089316": "2026-12-26T20:50:59.950023+00:00"
+  "18423017665089316": "2026-12-26T20:50:59.950023+00:00",
+  "18000309981074676": "2026-12-26T20:52:44.717001+00:00"
  },
  "errors": [
   {
