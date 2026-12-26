@@ -183,7 +183,10 @@ def save(d):
     d["seen"] = {k: v for k, v in d["seen"].items() if v >= cutoff}
     d["waiting"] = {k: v for k, v in d.get("waiting", {}).items()
                     if k not in d["sent"] and _ts(v["since"]) > datetime.now(timezone.utc) - WINDOW}
-    json.dump(d, open(STATE, "w"), indent=1)
+    # written whole or not at all (26 Dec 2026): a timeout mid-write must never leave half a file
+    with open(STATE + ".tmp", "w") as _f:
+        json.dump(d, _f, indent=1)
+    os.replace(STATE + ".tmp", STATE)
 
 
 def _get(url, params):
@@ -664,7 +667,9 @@ def run(dry=False):
             # that started before flow_pass existed still answers them
             # FAST (every 5 s) looks only while someone got an offer in the last 10 minutes: a tap is
             # answered in seconds, and no extra calls are made when nobody is waiting.
-            if not FAST or _flow.hot(flow_state):
+            # 26 Dec 2026, Kamay "It must be instant everything": a DM 1 from hours ago can be tapped any
+            # time (fertilizer199441 tapped 8 h later), so the fast look reads taps on every pass
+            if True:
                 try:
                     _flow.run()
                 except Exception as fe:
@@ -675,4 +680,20 @@ def run(dry=False):
 
 
 if __name__ == "__main__":
-    sys.exit(run(dry="--dry" in sys.argv))
+    # THE INSTANT LOOP (26 Dec 2026, Kamay: "It must be instant everything"). The fast look used to run once
+    # per heartbeat step, and every step also waited 5 s and saved to GitHub (3-6 s), so a tap or a keyword
+    # waited 12-15 s. Now one fast run keeps looking every DM_LOOP_EVERY seconds for DM_LOOP seconds (comments
+    # and taps), saving to disk each time; the heartbeat saves to GitHub once at the end.
+    _dry = "--dry" in sys.argv
+    if FAST and not _dry and float(os.environ.get("DM_LOOP", "25")) > 0:
+        import time
+        _end = time.time() + float(os.environ.get("DM_LOOP", "25"))
+        _rc = run()
+        while time.time() < _end:
+            time.sleep(float(os.environ.get("DM_LOOP_EVERY", "2.5")))
+            try:
+                _rc = run()
+            except Exception as _e:
+                print(f"fast loop: {_safe(_e)}")
+        sys.exit(_rc)
+    sys.exit(run(dry=_dry))

@@ -57,7 +57,10 @@ def save(d):
     d["errors"] = d["errors"][-30:]
     cut = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
     d["people"] = {k: v for k, v in d["people"].items() if v.get("at", "") >= cut}
-    json.dump(d, open(STATE, "w"), indent=1)
+    # written whole or not at all (26 Dec 2026): a timeout mid-write must never leave half a file
+    with open(STATE + ".tmp", "w") as _f:
+        json.dump(d, _f, indent=1)
+    os.replace(STATE + ".tmp", STATE)
 
 
 def _safe(e):
