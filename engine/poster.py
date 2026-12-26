@@ -1445,7 +1445,7 @@ def tiktok_cover_first(path, public_url, clip):
         import subprocess
         cover = None
         if (clip or {}).get("cover") and str(public_url).startswith("https://"):
-            cu = re.sub(r"__yt59(?=\.mp4$)", "", str(public_url))[:-4] + "__cover.jpg"
+            cu = re.sub(r"__(yt59|ytfull_regular|ytfull)(?=\.mp4$)", "", str(public_url))[:-4] + "__cover.jpg"
             try:
                 cr = requests.get(cu, timeout=T)
                 if cr.status_code == 200 and len(cr.content) > 5000:
@@ -2133,6 +2133,62 @@ def tiktok_risk(clip):
     return ""
 
 
+
+# THE FULL-SCREEN TEST (26 Dec 2026, Kamay: "Yes, test it"). KT Instagram keeps the banded archive
+# look he chose. On TikTok and Facebook, half of the KT clips (a stable hash of the file name, so a
+# clip is always in the same half) go out in the full-screen copy the factory already renders for
+# YouTube (Kevin's face filling the phone, "__ytfull_regular" first because "__ytfull" can be a
+# reaction cut). The other half stay banded. YouTube is not split: full-screen there is already
+# proven (19 Nov, YouTube Studio: 90-92% stayed vs 47-79% banded). Each send is written to
+# state/look_test.json so the read compares like with like. KT_FULL_TEST=off stops it.
+LOOK_TEST_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "look_test.json")
+
+
+def look_arm(clip):
+    """'full' or 'banded' for a KT archive-look clip in the test, '' for anything else."""
+    if (os.environ.get("KT_FULL_TEST") or "on").lower() == "off":
+        return ""
+    acct = cred_prefix(brand_of(clip))
+    if ("KT" if acct in FALLBACK_BRANDS else acct) != "KT" or str(clip.get("look") or "") != "archive":
+        return ""
+    import hashlib
+    return "full" if int(hashlib.md5(str(clip.get("file", "")).encode()).hexdigest(), 16) % 2 else "banded"
+
+
+def full_copy(path, public_url):
+    """(path, url) of the full-screen copy beside a clip, or None when there is none."""
+    for sfx in ("__ytfull_regular", "__ytfull"):
+        fp = os.path.splitext(path)[0] + sfx + ".mp4"
+        fu = str(public_url or "")[:-4] + sfx + ".mp4" if str(public_url or "").endswith(".mp4") else ""
+        if not (os.path.exists(fp) and os.path.getsize(fp) > 1_000_000) and fu.startswith("https://"):
+            try:
+                r = requests.get(fu, timeout=300, stream=True)
+                if r.status_code == 200:
+                    with open(fp, "wb") as fh:
+                        for chunk in r.iter_content(1 << 20):
+                            fh.write(chunk)
+            except Exception:
+                pass
+        if os.path.exists(fp) and os.path.getsize(fp) > 1_000_000:
+            return fp, fu
+        if os.path.exists(fp):
+            os.remove(fp)
+    return None
+
+
+def _look_log(clip, platform, look, result):
+    try:
+        d = json.load(open(LOOK_TEST_FILE)) if os.path.exists(LOOK_TEST_FILE) else {}
+        e = d.setdefault(str(clip.get("file", "")), {"arm": look_arm(clip)})
+        if clip.get("tiktok_winner"):
+            e["winner"] = clip["tiktok_winner"]
+        e[platform] = {"look": look, "at": time.strftime("%Y-%m-%dT%H:%M", time.gmtime()),
+                       "result": str(result)[:60]}
+        json.dump(d, open(LOOK_TEST_FILE, "w"), indent=1, ensure_ascii=False)
+    except Exception:
+        pass                                   # the record is a nice-to-have, never a failure
+
+
 def publish(clip, path, public_url, only=None):
     """Run every enabled adapter. Returns (status_by_platform, link_by_platform).
 
@@ -2216,7 +2272,16 @@ def publish(clip, path, public_url, only=None):
                     cap = f"{head}\n{clip['caption_link']}\n\n{rest}"
             if name == "youtube" and cred_prefix(brand_of(clip)) != "AR":
                 cap = short_youtube_description(clip)
-            res = fn(path, cap, public_url, clip)
+            _p, _u, _look = path, public_url, ""
+            if name in ("tiktok", "facebook") and look_arm(clip):
+                _look = "banded"
+                if look_arm(clip) == "full":
+                    _fc = full_copy(path, public_url)
+                    if _fc:
+                        _p, _u, _look = _fc[0], _fc[1], "full"
+            res = fn(_p, cap, _u, clip)
+            if _look:
+                _look_log(clip, name, _look, res[0] if isinstance(res, tuple) else res)
         except Exception as e:
             res = f"{type(e).__name__}: {e}"
         if isinstance(res, tuple):
