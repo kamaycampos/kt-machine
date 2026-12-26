@@ -2289,6 +2289,17 @@
    "user": "ahmadi_ali_1400",
    "message": "skipped: already sent to this person",
    "public_reply": "ok"
+  },
+  "17919012759663668": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T20:53:47+0000",
+   "sent_at": "2026-12-26T20:54:05.104651+00:00",
+   "user": "anj_4829",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTIxNTY4MzUyNjcwNzQ5NjozMzE3MzEyMDMyMzI0NTE5NTQ0NzkyMjE1MzQ3MTYwNjc4NAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2779,7 +2790,8 @@
   "18134031988870235": "2026-12-26T20:47:23.676527+00:00",
   "18224006800359379": "2026-12-26T20:48:44.043480+00:00",
   "18423017665089316": "2026-12-26T20:50:59.950023+00:00",
-  "18000309981074676": "2026-12-26T20:52:44.717001+00:00"
+  "18000309981074676": "2026-12-26T20:52:44.717001+00:00",
+  "17919012759663668": "2026-12-26T20:54:05.104651+00:00"
  },
  "errors": [
   {
@@ -3161,7 +3173,7 @@
   },
   "17947454064099107": {
    "hidden": 11,
-   "counts": 282,
+   "counts": 283,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
