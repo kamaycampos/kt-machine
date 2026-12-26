@@ -346,7 +346,7 @@ def main():
                 engine.save(man)
         except Exception as e:
             log(f"winner check skipped: {type(e).__name__}: {e}")
-        for c in sorted(man["clips"], key=lambda x: (bool(x.get("tiktok_winner")), x.get("posted_at") or ""),
+        for c in sorted(man["clips"], key=lambda x: (x.get("tiktok_winner") or 0, x.get("posted_at") or ""),
                         reverse=True):
             # `done` means the clip finished its posting life, which is true of
             # EVERY clip that could need this - the first version of this guard
