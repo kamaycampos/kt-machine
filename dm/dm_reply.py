@@ -66,7 +66,7 @@ RECENT_POSTS = int(os.environ.get("DM_RECENT_POSTS") or 25)
 # stay far under Meta's messaging limits (750 private replies an hour per account). 25 Dec 2026: the fast pass
 # runs under a 60 s timeout and saves only at the end, so on a viral post it takes 15 a pass (~2 calls each)
 # and the next pass, seconds later, takes the next 15 - nobody is dropped and nothing is sent twice.
-MAX_PER_RUN = int(os.environ.get("DM_MAX_PER_RUN") or (15 if os.environ.get("DM_FAST") else 60))
+MAX_PER_RUN = int(os.environ.get("DM_MAX_PER_RUN") or (8 if os.environ.get("DM_FAST") else 40))
 PAGE_CAP = int(os.environ.get("DM_PAGE_CAP") or 40)      # pages of 50 comments read per post per pass
 WITHHELD = {}                        # media id -> what Instagram counted but did not hand over (or None)
 FROM = {}                            # comment id -> the commenter's Instagram id (to look at their DM thread)
@@ -532,6 +532,8 @@ def run(dry=False):
                 d["sent"][cid] = rec
                 d["waiting"].pop(cid, None)
                 sent += 1
+                if not dry:
+                    save(d)      # 26 Dec 2026: written after every send, so a pass cut by its timeout never loses one
                 # THE PUBLIC REPLY, like Meta's own rule did (14 Oct 2026, Kamay: "before it
                 # replied to the comment"). It tells the viewer to check their messages -
                 # a DM from a page they don't follow lands in Requests - and other viewers
