@@ -889,6 +889,7 @@ def scheduler_loop():
                     man["clips"][i]["posting"] = True
                 if idxs or changed or bad or moved or KW_REDONE:
                     save(man)
+                    globals()["KW_REDONE"] = 0
                 if moved:
                     sys.stderr.write(f"spacing: pushed {moved} clip(s) past "
                                      f"the {MIN_GAP // 60}min gap\n")
