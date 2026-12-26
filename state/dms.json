@@ -2333,6 +2333,27 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDAxNTk3MTE1NzU1MTQ1OTozMzE3MzE0NTcyNjQ2NDk5OTc5NTA5ODk3MDM0NjIyNTY2NAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "17966944892999765": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T21:27:16+0000",
+   "sent_at": "2026-12-26T21:27:17.669754+00:00",
+   "user": "st_shakes",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDA1MTQ1MjI5MDY4MTE4NzozMzE3MzE1NzEzMTk5MjAyNTg1ODQzMTc5MzcxNDE2NzgwOAZDZD",
+   "flow": true,
+   "public_reply": "ok"
+  },
+  "17920784709476897": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T21:27:08+0000",
+   "sent_at": "2026-12-26T21:27:17.669754+00:00",
+   "user": "st_shakes",
+   "message": "skipped: already sent to this person",
+   "public_reply": "Unsupported post request. Object with ID '17920784709476897' does not exist, cannot be loaded due to missing permissions"
   }
  },
  "seen": {
@@ -2828,7 +2849,9 @@
   "18002451141113956": "2026-12-26T21:10:29.461779+00:00",
   "18106512497668942": "2026-12-26T21:17:03.000870+00:00",
   "18133235869846498": "2026-12-26T21:17:52.760601+00:00",
-  "18114499004113112": "2026-12-26T21:22:21.854112+00:00"
+  "18114499004113112": "2026-12-26T21:22:21.854112+00:00",
+  "17966944892999765": "2026-12-26T21:27:17.669754+00:00",
+  "17920784709476897": "2026-12-26T21:27:17.669754+00:00"
  },
  "errors": [
   {
@@ -3210,7 +3233,7 @@
   },
   "17947454064099107": {
    "hidden": 11,
-   "counts": 295,
+   "counts": 297,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
