@@ -138,6 +138,7 @@ JITTER_MIN = int(os.environ.get("KT_JITTER_MIN", "40"))  # drift each slot +/- t
 HORIZON_DAYS = 30
 BACK_AFTER_H = int(os.environ.get("KT_BACK_AFTER_H") or 12)   # dark this long -> next clip posts at once
 AUTOPLAN = os.environ.get("KT_AUTOPLAN", "1") != "0"
+KW_REDONE = 0          # queued clips whose comment word plan() re-picked this run (saved like a schedule change)
 try:
     from zoneinfo import ZoneInfo
     ZONE = ZoneInfo(TZ)
@@ -372,6 +373,7 @@ def plan(man):
     # matched to each clip). Every queued KT clip not yet posting gets the word that fits what Kevin says
     # in it, in posting order, never the same word twice in a row. It runs again by itself whenever the
     # list in state/kt_keywords.json changes, so no clip is left asking a word the captions dropped.
+    global KW_REDONE
     _prev, _sig = [], None
     for c in sorted((c for c in man["clips"] if c.get("scheduled_at")), key=lambda c: str(c["scheduled_at"])):
         if c.get("done") or c.get("posted_at") or c.get("posting") or any((c.get("status") or {}).values()):
@@ -385,6 +387,7 @@ def plan(man):
         if c.get("kw_list") != _sig or c["cta_keyword"].upper() not in kws:
             c["cta_keyword"] = poster.keyword_for_clip(c, kws, _prev)
             c["kw_list"] = _sig
+            KW_REDONE += 1
         _prev.append(c["cta_keyword"])
     if not pool:
         return 0
@@ -884,7 +887,7 @@ def scheduler_loop():
                 idxs, moved = due_clips(man)
                 for i in idxs:
                     man["clips"][i]["posting"] = True
-                if idxs or changed or bad or moved:
+                if idxs or changed or bad or moved or KW_REDONE:
                     save(man)
                 if moved:
                     sys.stderr.write(f"spacing: pushed {moved} clip(s) past "
