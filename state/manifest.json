@@ -26176,7 +26176,8 @@
    "scheduled_at": "2026-12-30T15:03",
    "cta_keyword": "GOAL",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_IF/01_DONT-TELL-ANYONE_100s.mp4",
@@ -26189,9 +26190,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-30T22:41",
-   "cta_keyword": "WISH",
+   "cta_keyword": "DREAM",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_KEVIN5/02_YOU-SHOULD-BE-CHARGING-995-A-MONTH_98s.mp4",
@@ -26206,7 +26208,8 @@
    "scheduled_at": "2026-12-30T17:21",
    "cta_keyword": "FREEDOM",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_THE11/01_YOU-HAD-TO-BE-YOUR-OWN-BOSS_91s.mp4",
@@ -26219,9 +26222,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-30T13:20",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "SUCCESS",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_THE12/01_THE-VERY-FIRST-STEP-IS-NOT-IN_99s.mp4",
@@ -26236,7 +26240,8 @@
    "scheduled_at": "2026-12-30T20:39",
    "cta_keyword": "WISH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   }
  ]
 }
