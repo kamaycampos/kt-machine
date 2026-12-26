@@ -2082,6 +2082,28 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM1MjQzMDM5MTc4NTgxNjozMzE3Mjk4OTY0MzM5MTQ5Njk0OTM4MDg3NDA5MzE5OTM2MAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18119504639182013": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T19:25:34+0000",
+   "sent_at": "2026-12-26T19:27:01.100317+00:00",
+   "user": "pahlavon_mahmud_",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY1NjYyMzkwNDAyNDE0NjozMzE3MzAyMzk1MDQ2MzY4NjkzNTUxNTk4MjA2NDUxNzEyMAZDZD",
+   "flow": true,
+   "public_reply": "ok"
+  },
+  "18199563670410410": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T19:25:26+0000",
+   "sent_at": "2026-12-26T19:27:01.100317+00:00",
+   "user": "nom.as09",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTI1MTAxMDYyMjYwMzE4MzozMzE3MzAyNDA1OTgwMDYzODExMzM5Njg3NzY5NzIyMDYwOAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2545,7 +2567,10 @@
   "18138734287668622": "2026-12-26T18:56:02.332597+00:00",
   "18127851296319567": "2026-12-26T19:03:30.259413+00:00",
   "18152364199579280": "2026-12-26T19:23:29.301182+00:00",
-  "17922009915536381": "2026-12-26T19:23:29.301182+00:00"
+  "17922009915536381": "2026-12-26T19:23:29.301182+00:00",
+  "18136377220688639": "2026-12-26T19:27:01.100317+00:00",
+  "18119504639182013": "2026-12-26T19:27:01.100317+00:00",
+  "18199563670410410": "2026-12-26T19:27:01.100317+00:00"
  },
  "errors": [
   {
@@ -2926,8 +2951,8 @@
    "noticed": "2026-12-25T16:20"
   },
   "17947454064099107": {
-   "hidden": 10,
-   "counts": 244,
+   "hidden": 60,
+   "counts": 247,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
