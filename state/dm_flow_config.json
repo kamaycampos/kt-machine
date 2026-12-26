@@ -9,7 +9,7 @@
  ],
  "steps": {
   "wish": {
-   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page PDF of the book 🎧\n\nAnd before it's gone: Kevin's exclusive free recorded call, where he shows why people fail, and how to neutralize what stops them. It comes down after December 31 ⏳\n\nGrab it while it's up. Want both?\n\nReply YES and I'll send you the rest.",
+   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd before it's gone: Kevin's exclusive free recorded call, where he shows why people fail, and how to neutralize what stops them. It comes down after December 31 ⏳\n\nGrab it while it's up. Want both?\n\nReply YES and I'll send you the rest.",
    "button": "Yes, send me both",
    "cards": [
     {
@@ -22,7 +22,7 @@
     },
     {
      "title": "Your Wish Is Your Command",
-     "subtitle": "The full audio + the 500-page PDF. Free, instant access",
+     "subtitle": "The full audio + the 500-page ebook. Free, instant access",
      "button": "Get FREE access",
      "url": "https://freeyourwish.kevintrudeau.com/?ref=a43c8j",
      "image": "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/dm/wish_sq.jpg"
@@ -30,7 +30,7 @@
    ],
    "until": "2026-12-31",
    "late": {
-    "offer": "Hey! 👋 Over 111,231 people paid over $1,000 to get the missing key to the Law of Attraction in Kevin's Your Wish Is Your Command.\n\nYou can get instant access right now, free: the full audio plus the 500-page PDF of the book 🎧\n\nReply YES and I'll send you the rest.",
+    "offer": "Hey! 👋 Over 111,231 people paid over $1,000 to get the missing key to the Law of Attraction in Kevin's Your Wish Is Your Command.\n\nYou can get instant access right now, free: the full audio plus the 500-page ebook 🎧\n\nReply YES and I'll send you the rest.",
     "button": "Send me the link"
    }
   },
@@ -106,7 +106,7 @@
  ],
  "public_replies_late": [
   "@{user} Just sent it to your DMs 📩 Tap the button inside to get Your Wish Is Your Command 🎧",
-  "Check your DMs @{user} ⭐ Tap the button, your free audio + PDF are waiting",
+  "Check your DMs @{user} ⭐ Tap the button, your free audio + ebook are waiting",
   "@{user} Sent! 📩 Open your messages (check Requests too) and tap the button ✨",
   "It's in your inbox @{user} 🎧 Tap the button inside to start",
   "Done @{user} ✅ Check your DMs and tap the button, your free gift is there 🎁"
@@ -131,7 +131,7 @@
    "until": "2026-12-31",
    "text": "{hey}one thing most people miss 👇\n\nIn the free recorded call, Kevin shows why people fail, and how to neutralize what stops them.\n\nIt's free until December 31. The card is right above 👆",
    "late": {
-    "text": "{hey}one thing most people miss 👇\n\nYour Wish Is Your Command is the full audio plus the 500-page PDF of the book. Free.\n\nStart with the first part today. The card is right above 👆"
+    "text": "{hey}one thing most people miss 👇\n\nYour Wish Is Your Command is the full audio plus the 500-page ebook. Free.\n\nStart with the first part today. The card is right above 👆"
    }
   },
   {
