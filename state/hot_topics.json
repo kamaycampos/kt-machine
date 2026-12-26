@@ -28,8 +28,8 @@
     "subscription",
     "service",
     "fees",
-    "live",
-    "expenses"
+    "expenses",
+    "streaming"
    ]
   },
   {
@@ -41,10 +41,10 @@
    "terms": [
     "bruce",
     "return",
-    "write",
-    "wrote",
     "fame",
-    "reached"
+    "reached",
+    "washing",
+    "dishes"
    ]
   },
   {
@@ -57,9 +57,9 @@
     "exchange",
     "burger",
     "criminal",
-    "universe",
     "cheeseburger",
-    "equal"
+    "equal",
+    "abundance"
    ]
   },
   {
@@ -88,8 +88,7 @@
     "shut",
     "voice",
     "head",
-    "talk",
-    "talking"
+    "talk"
    ]
   },
   {
@@ -99,12 +98,12 @@
    "dms": 8,
    "x_median": 33.1,
    "terms": [
-    "book",
-    "read",
-    "works",
     "fits",
     "simplest",
-    "nightstand"
+    "nightstand",
+    "tiny",
+    "shelf",
+    "instruction"
    ]
   },
   {

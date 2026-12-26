@@ -113,7 +113,7 @@ def build(write=True):
     for r in hot:
         tf = Counter(words(r["text"]))
         terms = sorted(tf, key=lambda w: -(min(tf[w], 3) * idf(w)))
-        terms = [w for w in terms if df.get(w, 0) <= max(4, n * 0.08)][:6]
+        terms = [w for w in terms if df.get(w, 0) <= max(3, n * 0.03)][:6]
         if len(terms) < 3 or tuple(terms[:3]) in seen:
             continue
         seen.add(tuple(terms[:3]))
@@ -144,7 +144,7 @@ def score(text, ht):
     s = 0.0
     for t in ht.get("topics", []):
         k = len(ws & set(t["terms"]))
-        if k >= 2:
+        if k >= 2 and ws & set(t["terms"][:2]):   # one of its two rarest words must be there
             s = max(s, k + math.log10(max(t.get("x_median", 1), 1)))
     if s:
         s -= 0.25 * len(ws & set(ht.get("cold", [])))

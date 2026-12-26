@@ -64,6 +64,8 @@ except Exception:
     hot_topics = None
 HOT = {"topics": [], "cold": []}
 HOT_ONLY = [False]
+HOT_NOT = re.compile(r"available now|copies|shipped|leather.?bound|order (it|yours|now|today)|call now|"
+                     r"(his|her) (explosive )?books|he's built|she's built|welcome to", re.I)
 HOT_EXTRA = int(os.environ.get("HOT_EXTRA", 4))    # clips a run may still plan on hot topics when the queue is full
 HOT_ROOM = int(os.environ.get("HOT_ROOM", 12))      # ...until the queue is this far over full
 
@@ -1043,7 +1045,9 @@ def judge_episode(v, title, need):
     wins = [w for w in _windows(v, used) if "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"])).upper().split()[:7]) not in seen]
     if HOT["topics"]:   # REPLICATE WHAT BREAKS OUT (26 Dec 2026): his moments on a topic that broke out are judged first
         for w in wins:
-            w["hot"] = hot_topics.score(" ".join(s[0] for s in w["body"]), HOT)
+            body_txt = " ".join(s[0] for s in w["body"])
+            # never a sales pitch or a second voice (">>" = someone else speaking), however hot the words
+            w["hot"] = 0 if (">>" in body_txt or HOT_NOT.search(body_txt)) else hot_topics.score(body_txt, HOT)
         wins.sort(key=lambda w: (-w["hot"], not w["strong"]))
         if HOT_ONLY[0]:
             wins = [w for w in wins if w["hot"] > 0]
