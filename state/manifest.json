@@ -25581,7 +25581,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -25599,8 +25599,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau reveals that 90% of people are broadcasting their desires on the beta brainwave frequency, which he calls the slave or poverty wave.\n\nIn contrast, people who successfully manifest their goals broadcast in alpha and theta significantly more often. This is especially true when they are focusing on achieving something or making a change in their life.\n\nHow much of your day is spent in the poverty wave frequency?\n\n#kevintrudeau #wealth #successhabits #mindset #manifestation #wish",
    "posted_at": "2026-12-25T20:44",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-26T02:25",
+   "tiktok_buffer_at": "2026-12-26T02:25",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_READING/01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s.mp4",
