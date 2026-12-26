@@ -10,45 +10,37 @@ jobs:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
-      KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests
-      - name: Read every comment on the busiest recent posts (read only, sends nothing)
+      - name: Compare the comment edges on the viral reel (read only)
         run: |
-          cd dm && python - <<'P'
-          import json, os, hashlib, requests, sys
-          sys.argv=["x"]; import dm_reply as D
-          G="https://graph.facebook.com/v21.0"; ig=os.environ["IG_USER_ID"]; tok=os.environ.get("FB_ACCESS_TOKEN") or os.environ["IG_ACCESS_TOKEN"]
-          kws=D.keywords(); d=json.load(open("../state/dms.json"))
-          me=requests.get(f"{G}/{ig}",params={"fields":"username","access_token":tok}).json().get("username")
-          media=requests.get(f"{G}/{ig}/media",params={"fields":"id,timestamp,comments_count,permalink,like_count,media_type","limit":60,"access_token":tok}).json().get("data",[])
-          media=sorted([m for m in media if m["timestamp"]>="2026-12-19"],key=lambda m:-(m.get("comments_count") or 0))[:8]
-          out={"me":me,"kws":kws,"posts":[]}
-          for m in media:
-              cs=[]; url=f"{G}/{m['id']}/comments"; p={"fields":"id,text,timestamp,username,hidden,replies{username,text,timestamp}","limit":50,"access_token":tok}
-              while url:
-                  j=requests.get(url,params=p).json()
-                  if "error" in j: cs.append({"error":j["error"].get("message")}); break
-                  cs+=j.get("data",[]); url=(j.get("paging") or {}).get("next"); p={}
-              rows=[]
-              for c in cs:
-                  if "error" in c: rows.append(c); continue
-                  reps=(c.get("replies") or {}).get("data",[])
-                  mine=[r for r in reps if r.get("username")==me]
-                  u=c.get("username","")
-                  rows.append({"id":c["id"],"at":c["timestamp"],"text":(c.get("text") or "")[:70],"hidden":c.get("hidden"),
-                    "u":hashlib.sha1(u.encode()).hexdigest()[:8],"is_me":u==me,
-                    "strict":D.matched(c.get("text"),kws,strict=True),"loose":D.matched(c.get("text"),kws),
-                    "sent":c["id"] in d["sent"],"seen":c["id"] in d["seen"],"tries":d.get("tries",{}).get(c["id"]),
-                    "my_replies":[{"at":r.get("timestamp"),"text":(r.get("text") or "")[:60]} for r in mine],
-                    "dm_sent_to_user":any(r.get("user")==u for r in d["sent"].values())})
-              got=len(cs)+sum(len((c.get("replies") or {}).get("data",[])) for c in cs if isinstance(c,dict) and "replies" in c)
-              out["posts"].append({"id":m["id"],"at":m["timestamp"],"link":m.get("permalink"),"count":m.get("comments_count"),"top_level_got":len(cs),"got_incl_replies":got,"rows":rows})
-          json.dump(out,open("../state/oneoff_comments_audit.json","w"),indent=1,ensure_ascii=False)
-          print("done")
+          python - <<'P'
+          import json, os, requests
+          G="https://graph.facebook.com/v21.0"; mid="17947454064099107"
+          out={}
+          for tname in ("FB_ACCESS_TOKEN","IG_ACCESS_TOKEN"):
+              tok=os.environ.get(tname)
+              if not tok: continue
+              r={}
+              for edge in ("comments","ordered_comments"):
+                  ids=[]; url=f"{G}/{mid}/{edge}"; p={"fields":"id,timestamp,hidden","limit":50,"access_token":tok}; err=None
+                  while url:
+                      j=requests.get(url,params=p).json()
+                      if "error" in j: err=j["error"].get("message"); break
+                      ids+=[(c["id"],c["timestamp"],c.get("hidden")) for c in j.get("data",[])]; url=(j.get("paging") or {}).get("next"); p={}
+                  r[edge]={"n":len(ids),"err":err,"oldest":min([i[1] for i in ids]) if ids else None,"hidden_true":sum(1 for i in ids if i[2])}
+              m=requests.get(f"{G}/{mid}",params={"fields":"comments_count,media_product_type","access_token":tok}).json()
+              r["media"]=m
+              # one known answered comment (preetynasreen, 01:55 UTC) - can we still read it directly?
+              r["direct_known"]=requests.get(f"{G}/18123410498044329",params={"fields":"id,timestamp,hidden,text","access_token":tok}).json()
+              app=requests.get(f"{G}/app",params={"access_token":tok}).json()
+              r["app"]={k:app.get(k) for k in ("id","name","link")}
+              out[tname]=r
+          json.dump(out,open("state/oneoff_comments_audit.json","w"),indent=1)
+          print(json.dumps(out)[:2000])
           P
       - run: |
           git config user.name kt-machine; git config user.email noreply@github.com
-          git add state/oneoff_comments_audit.json; git commit -q -m "oneoff comments audit"
+          git add state/oneoff_comments_audit.json; git commit -q -m "oneoff comments audit 2"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done
