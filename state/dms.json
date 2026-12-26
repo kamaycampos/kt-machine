@@ -1819,6 +1819,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI4NzM5MjAxMTE3ODQwMTAyNjozMzE3MjcwNjUzMjc2NjY0MzM1MTAwOTQ0NTExODIxNDE0NAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "17918194980481854": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-26T14:51:35+0000",
+   "sent_at": "2026-12-26T14:51:37.650677+00:00",
+   "user": "frizzbeedawg",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTEyNzcxMDkzMTU4NzE5ODozMzE3MjcxOTA3MzUzMTE4NDM2ODE4MzUwOTExOTkyNjI3MgZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2248,7 +2259,8 @@
   "18123411082813550": "2026-12-26T14:38:24.691363+00:00",
   "18136042723922252": "2026-12-26T14:40:17.238321+00:00",
   "18084701213715951": "2026-12-26T14:43:07.082680+00:00",
-  "18013537931782916": "2026-12-26T14:43:07.082680+00:00"
+  "18013537931782916": "2026-12-26T14:43:07.082680+00:00",
+  "17918194980481854": "2026-12-26T14:51:37.650677+00:00"
  },
  "errors": [
   {
@@ -2630,7 +2642,7 @@
   },
   "17947454064099107": {
    "hidden": 8,
-   "counts": 199,
+   "counts": 200,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
