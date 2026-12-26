@@ -19080,6 +19080,165 @@
     "You can make more money",
     "faster today than ever"
    ]
+  },
+  "ep_v5o7ea5_p6/WHICH-IN-IS-A-BUFFET-TABLE-FOR": {
+   "plan": "ep_v5o7ea5_p6",
+   "source": "v5o7ea5.mp4",
+   "brand": "KT_I",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHICH-IN-IS-A-BUFFET-TABLE-FOR_99s.mp4: not Kevin - his face in only 1 of 6 frames with a face"
+   ],
+   "slug": "WHICH-IN-IS-A-BUFFET-TABLE-FOR",
+   "in": 2465.56,
+   "out": 2561.96,
+   "start_words": "Which in is a buffet",
+   "end_words": "You've got greatness in you.",
+   "hook": [
+    "Which in is a buffet",
+    "table for success"
+   ]
+  },
+  "ep_v6sr8uf_p3/YOU-SCORE-THE-GOAL": {
+   "plan": "ep_v6sr8uf_p3",
+   "source": "v6sr8uf.mp4",
+   "brand": "KT_HOW7",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-SCORE-THE-GOAL_99s.mp4: ends off the planned words: plan ends 'probably feel the same way.', clip ends 'overwhelmed some of you probably f'"
+   ],
+   "slug": "YOU-SCORE-THE-GOAL",
+   "in": 47.2,
+   "out": 151.84,
+   "start_words": "You score the goal.",
+   "end_words": "probably feel the same way.",
+   "hook": [
+    "You score the goal"
+   ]
+  },
+  "ep_v6vm6pp_p3/YOU-KNOW-HOW-MUCH-MONEY-I-SAVED": {
+   "plan": "ep_v6vm6pp_p3",
+   "source": "v6vm6pp.mp4",
+   "brand": "KT_HOW8",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-KNOW-HOW-MUCH-MONEY-I-SAVED_92s.mp4: speaker not in the posted frame (face in only 1 of 4 moments of the posted frame)"
+   ],
+   "slug": "YOU-KNOW-HOW-MUCH-MONEY-I-SAVED",
+   "in": 1034.08,
+   "out": 1129.6,
+   "start_words": "You know how much money",
+   "end_words": "now I'm paying on $90,000.",
+   "hook": [
+    "You know how much",
+    "money I saved you today"
+   ]
+  },
+  "ep_v6vm6pp_p3/WHAT-ARE-MY-SOURCES": {
+   "plan": "ep_v6vm6pp_p3",
+   "source": "v6vm6pp.mp4",
+   "brand": "KT_HOW8",
+   "tries": 1,
+   "why": [
+    "FAIL 02_WHAT-ARE-MY-SOURCES_93s.mp4: not Kevin - his face in only 3 of 8 frames with a face"
+   ],
+   "slug": "WHAT-ARE-MY-SOURCES",
+   "in": 1279.44,
+   "out": 1379.2,
+   "start_words": "What are my sources of",
+   "end_words": "tax deduction I can take.",
+   "hook": [
+    "What are my sources"
+   ]
+  },
+  "ep_v6vm6pp_p3/HOW-AM-I-GOING-TO-WRITE-OFF": {
+   "plan": "ep_v6vm6pp_p3",
+   "source": "v6vm6pp.mp4",
+   "brand": "KT_HOW8",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "HOW-AM-I-GOING-TO-WRITE-OFF",
+   "in": 1397.84,
+   "out": 1454.16,
+   "start_words": "how am I going to",
+   "end_words": "And that's possible.",
+   "hook": [
+    "How am I going",
+    "to write off auto"
+   ]
+  },
+  "ep_v6vm6pp_p3/THE-ACCOUNTANTS-ARE": {
+   "plan": "ep_v6vm6pp_p3",
+   "source": "v6vm6pp.mp4",
+   "brand": "KT_HOW8",
+   "tries": 1,
+   "why": [
+    "no clip came out of the render"
+   ],
+   "slug": "THE-ACCOUNTANTS-ARE",
+   "in": 1510.16,
+   "out": 1577.2,
+   "start_words": "The accountants are just as",
+   "end_words": "it can do, you're unstoppable.",
+   "hook": [
+    "The accountants are"
+   ]
+  },
+  "ep_v6zdmb0_p4/THIS-IS-WHY-WEALTHY-PEOPLE-SUCCESS-BREEDS": {
+   "plan": "ep_v6zdmb0_p4",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_HOW9",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `02_THIS-IS-WHY-WEALTHY-PEOPLE-SUCCESS-BREEDS_97s.mp4` - ends mid-thought on \"example\"; phrase scrambled around \"then you start then\"; word repeated after one: \"success breeds success\""
+   ],
+   "slug": "THIS-IS-WHY-WEALTHY-PEOPLE-SUCCESS-BREEDS",
+   "in": 2437.92,
+   "out": 2538.08,
+   "start_words": "This is why wealthy people",
+   "end_words": "the rest of your life.",
+   "hook": [
+    "This is why wealthy people",
+    "success breeds success"
+   ]
+  },
+  "ep_v6zdmb0_p4/HOW-CAN-OTHER-PEOPLE-MAKE-ALL-THIS": {
+   "plan": "ep_v6zdmb0_p4",
+   "source": "v6zdmb0.mp4",
+   "brand": "KT_HOW9",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-CAN-OTHER-PEOPLE-MAKE-ALL-THIS_79s.mp4: [FAIL] 01_HOW-CAN-OTHER-PEOPLE-MAKE-ALL-THIS_79s.mp4          28 captions vs the sound  median +0.00s  worst-10% 0.53s  | words captioned 101%"
+   ],
+   "slug": "HOW-CAN-OTHER-PEOPLE-MAKE-ALL-THIS",
+   "in": 2595.36,
+   "out": 2687.84,
+   "start_words": "How can other people make",
+   "end_words": "Nothing. And he",
+   "hook": [
+    "How can other people",
+    "make all this money"
+   ]
+  },
+  "ep_v6zos3k_p4/YOU-NEVER-HAVE-TO-PAY-ANOTHER-NICKEL": {
+   "plan": "ep_v6zos3k_p4",
+   "source": "v6zos3k.mp4",
+   "brand": "KT_KEVIN5",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-NEVER-HAVE-TO-PAY-ANOTHER-NICKEL_89s.mp4` - phrase scrambled around \"dollars into 2011 dollars\""
+   ],
+   "slug": "YOU-NEVER-HAVE-TO-PAY-ANOTHER-NICKEL",
+   "in": 2330.08,
+   "out": 2427.2,
+   "start_words": "You never have to pay",
+   "end_words": "on another, 300 on another.",
+   "hook": [
+    "You never have",
+    "to pay another nickel"
+   ]
   }
  },
  "attempts": {
@@ -19263,8 +19422,11 @@
   "ep_vy9181eaad_p3": 2,
   "ep_v6sg6dz_p3": 2,
   "ep_v6q4znk_p2": 2,
-  "ep_v5o7ea5_p6": 1,
-  "ep_v6sr8uf_p3": 1,
-  "ep_v6vm6pp_p3": 1
+  "ep_v5o7ea5_p6": 2,
+  "ep_v6sr8uf_p3": 2,
+  "ep_v6vm6pp_p3": 2,
+  "ep_v6y4es4_p5": 1,
+  "ep_v75wjxi_p3": 1,
+  "ep_vy31b1421e_p6": 1
  }
 }
