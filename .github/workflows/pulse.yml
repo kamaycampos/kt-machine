@@ -75,6 +75,9 @@ jobs:
             # 23 Dec 2026: comments Instagram counts but never hands over -> email Kamay (dm/hidden_alarm.py)
             timeout 60 python dm/hidden_alarm.py || echo "hidden alarm failed"
             git add state/hidden_alarm.json 2>/dev/null || true
+            # 26 Dec 2026: a queued Instagram carousel posts at its set time (engine/carousel_post.py)
+            timeout 200 python engine/carousel_post.py || echo "carousel post failed"
+            git add state/carousel_queue.json 2>/dev/null || true
             git add state/dms.json 2>/dev/null || true
             git add state/dms_ar.json 2>/dev/null || true
             git add state/dm_flow.json 2>/dev/null || true

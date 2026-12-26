@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Post a queued Instagram carousel at its set time (26 Dec 2026, Kamay: "Yes post it").
+
+state/carousel_queue.json holds a list of carousels: {"name", "at" (UTC ISO), "images" (public JPEG URLs,
+2-10, 4:5), "caption", "account" ("KT")}. The heartbeat (pulse.yml dm_pass) runs this every few minutes;
+a carousel whose time has come is published once, and its result (media id, link, time) is written back
+so it can never post twice. Picks the time so it stays 2+ hours away from the account's reels (planned
+by hand when queued). Instagram's comment bot already reads every post, carousels included.
+"""
+import json, os, sys, time
+from datetime import datetime, timezone
+import requests
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+Q = os.path.join(ROOT, "state", "carousel_queue.json")
+G = "https://graph.facebook.com/v21.0"
+T = 60
+
+
+def _j(r):
+    try:
+        return r.json()
+    except ValueError:
+        return {"error": {"message": r.text[:200]}}
+
+
+def publish(c, ig, tok):
+    kids = []
+    for url in c["images"]:
+        r = _j(requests.post(f"{G}/{ig}/media", timeout=T,
+                             data={"image_url": url, "is_carousel_item": "true", "access_token": tok}))
+        if "id" not in r:
+            return {"error": f"slide {len(kids) + 1}: {r.get('error', {}).get('message', r)}"}
+        kids.append(r["id"])
+    r = _j(requests.post(f"{G}/{ig}/media", timeout=T, data={
+        "media_type": "CAROUSEL", "children": ",".join(kids), "caption": c["caption"], "access_token": tok}))
+    if "id" not in r:
+        return {"error": f"album: {r.get('error', {}).get('message', r)}"}
+    cid = r["id"]
+    for _ in range(30):
+        s = _j(requests.get(f"{G}/{cid}", timeout=T, params={"fields": "status_code", "access_token": tok}))
+        if s.get("status_code") == "FINISHED":
+            break
+        if s.get("status_code") == "ERROR":
+            return {"error": "Instagram could not build the album"}
+        time.sleep(5)
+    p = _j(requests.post(f"{G}/{ig}/media_publish", timeout=T, data={"creation_id": cid, "access_token": tok}))
+    if "id" not in p:
+        return {"error": f"publish: {p.get('error', {}).get('message', p)}"}
+    m = _j(requests.get(f"{G}/{p['id']}", timeout=T, params={"fields": "permalink,timestamp", "access_token": tok}))
+    return {"media_id": p["id"], "permalink": m.get("permalink"), "posted": m.get("timestamp")}
+
+
+def main():
+    try:
+        q = json.load(open(Q))
+    except (OSError, ValueError):
+        return 0
+    now = datetime.now(timezone.utc)
+    changed = False
+    for c in q:
+        if c.get("result") or c.get("off"):
+            continue
+        if now < datetime.fromisoformat(c["at"].replace("Z", "+00:00")):
+            continue
+        ig, tok = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
+        if not ig or not tok:
+            print("carousel: no Instagram key here"); return 0
+        tries = c.get("tries", 0)
+        if tries >= 3:
+            continue
+        c["tries"] = tries + 1
+        res = publish(c, ig, tok)
+        print(f"carousel {c['name']}: {res}")
+        if "error" in res:
+            c["last_error"] = res["error"]
+        else:
+            c["result"] = res
+        changed = True
+    if changed:
+        json.dump(q, open(Q, "w"), indent=1, ensure_ascii=False)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
