@@ -785,8 +785,8 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
                 # + the audios, so the ask names both, with the deadline. Still never names Kevin.
                 # 25 Dec 2026, Kamay ("work with this ... yes to all"): one lead line, his wording, without
                 # Kevin's name in it (the Nov 23 public-figure rule above still stands).
-                _lead = (f"Comment {kw} and I\u2019ll send you the free call plus the Your Wish Is Your Command "
-                         f"audio and PDF. The call comes down after Dec 31.")
+                _lead = (f"Comment {kw} and I\u2019ll send you the free recorded call plus the Your Wish Is Your Command "
+                         f"audio and PDF. The recording comes down after Dec 31.")
             out = [_lead, ""] + out
     if tags:
         out += [""] + tags
@@ -845,7 +845,7 @@ def short_youtube_description(clip):
         url = DEFAULT_OFFER if cred_prefix(brand) in FALLBACK_BRANDS or not brand else ""
     if _is_kt(brand) and free_call_link():
         # until Dec 31 the one link is Kevin's free call (22 Dec 2026, Kamay); Jan 1 back to OFFER_URL
-        return_line = "Watch the free call before it comes down after Dec 31: " + free_call_link()
+        return_line = "Watch the free recorded call before it comes down after Dec 31: " + free_call_link()
     else:
         return_line = ""
     skip = ("http", "comment", "message", "bio", "dm ", "follow")

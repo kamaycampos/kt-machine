@@ -9,11 +9,11 @@
  ],
  "steps": {
   "wish": {
-   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd before it's gone: Kevin's exclusive free call, where he shows why people fail, and how to neutralize what stops them. It comes down after December 31 ⏳\n\nGrab it while it's up. Want both?\n\nReply YES and I'll send you the rest.",
+   "offer": "Hey! 👋 Your free Your Wish Is Your Command is ready: the full audio plus the 500-page ebook 🎧\n\nAnd before it's gone: Kevin's exclusive free recorded call, where he shows why people fail, and how to neutralize what stops them. It comes down after December 31 ⏳\n\nGrab it while it's up. Want both?\n\nReply YES and I'll send you the rest.",
    "button": "Yes, send me both",
    "cards": [
     {
-     "title": "Kevin's exclusive free call",
+     "title": "Kevin's exclusive free recorded call",
      "subtitle": "Why people fail, and how to neutralize what stops them. Free until Dec 31",
      "button": "Watch it now",
      "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j",
@@ -76,7 +76,7 @@
   "call": {
    "cards": [
     {
-     "title": "Kevin's exclusive free call",
+     "title": "Kevin's exclusive free recorded call",
      "subtitle": "Why people fail, and how to neutralize what stops them. Free until Dec 31",
      "button": "Watch it now",
      "url": "https://freecallwithkevin.com/exclusive?ref=a43c8j",
@@ -90,19 +90,19 @@
  "followup": {
   "after_hours": 2,
   "until": "2026-12-31",
-  "text": "{hey}did you get a chance to watch Kevin's free call? 🎥 It comes down after December 31, so watch it while it's still up. Just tap the card above 👆",
+  "text": "{hey}did you get a chance to watch Kevin's free recorded call? 🎥 It comes down after December 31, so watch it while it's still up. Just tap the card above 👆",
   "late": {
    "text": "{hey}have you listened to Kevin's Your Wish Is Your Command yet? 🎧 Tap the card above and start today 👆"
   }
  },
  "public_replies_until": "2026-12-31",
  "public_replies": [
-  "@{user} Just sent it to your DMs 📩 Tap the button inside. Kevin's free call comes down after Dec 31 ⏳",
-  "Check your DMs @{user} 🎧 Tap \"Yes, send me both\" before Kevin's free call comes down ⭐",
-  "@{user} Sent! 📩 Open your messages (check Requests too) and tap the button ✨ The call is only up until Dec 31",
-  "Just DM'd you @{user} ⭐ Tap the button inside, the free call is only up until Dec 31",
-  "@{user} It's in your inbox 📬 Tap the button and watch Kevin's free call today, it's gone after Dec 31 🔥",
-  "Done @{user} ✅ Check your DMs (or Requests) and tap the button. Kevin's free call won't stay up past Dec 31 ⏳"
+  "@{user} Just sent it to your DMs 📩 Tap the button inside. Kevin's free recorded call comes down after Dec 31 ⏳",
+  "Check your DMs @{user} 🎧 Tap \"Yes, send me both\" before Kevin's free recorded call comes down ⭐",
+  "@{user} Sent! 📩 Open your messages (check Requests too) and tap the button ✨ The recording is only up until Dec 31",
+  "Just DM'd you @{user} ⭐ Tap the button inside, the free recording is only up until Dec 31",
+  "@{user} It's in your inbox 📬 Tap the button and watch Kevin's free recorded call today, it's gone after Dec 31 🔥",
+  "Done @{user} ✅ Check your DMs (or Requests) and tap the button. Kevin's free recorded call won't stay up past Dec 31 ⏳"
  ],
  "public_replies_late": [
   "@{user} Just sent it to your DMs 📩 Tap the button inside to get Your Wish Is Your Command 🎧",
@@ -121,7 +121,7 @@
   {
    "after_hours": 2,
    "until": "2026-12-31",
-   "text": "{hey}did you get a chance to watch Kevin's free call? 🎥 It comes down after December 31, so watch it while it's still up. Just tap the card above 👆",
+   "text": "{hey}did you get a chance to watch Kevin's free recorded call? 🎥 It comes down after December 31, so watch it while it's still up. Just tap the card above 👆",
    "late": {
     "text": "{hey}have you listened to Kevin's Your Wish Is Your Command yet? 🎧 Tap the card above and start today 👆"
    }
@@ -129,7 +129,7 @@
   {
    "after_hours": 8,
    "until": "2026-12-31",
-   "text": "{hey}one thing most people miss 👇\n\nIn the free call, Kevin shows why people fail, and how to neutralize what stops them.\n\nIt's free until December 31. The card is right above 👆",
+   "text": "{hey}one thing most people miss 👇\n\nIn the free recorded call, Kevin shows why people fail, and how to neutralize what stops them.\n\nIt's free until December 31. The card is right above 👆",
    "late": {
     "text": "{hey}one thing most people miss 👇\n\nYour Wish Is Your Command is the full audio plus the 500-page ebook. Free.\n\nStart with the first part today. The card is right above 👆"
    }
@@ -143,5 +143,6 @@
  "button_aliases": {
   "see other options": "more"
  },
- "_why_reply_yes": "25 Dec 2026, Kamay 'Yes, add the line': DM 1 ends with 'Reply YES and I'll send you the rest.' A typed reply to DM 1 (YES or any words that are not a no/stop) counts as the tap: gift + follow-ups. dm/flow.py tapped()."
+ "_why_reply_yes": "25 Dec 2026, Kamay 'Yes, add the line': DM 1 ends with 'Reply YES and I'll send you the rest.' A typed reply to DM 1 (YES or any words that are not a no/stop) counts as the tap: gift + follow-ups. dm/flow.py tapped().",
+ "_why_recording": "26 Dec 2026, Kamay: it's a RECORDING, not a live call -> 'free recorded call' / 'the recording comes down' everywhere."
 }
