@@ -30,6 +30,9 @@ class R:
 
 
 def get(url, params=None, timeout=None):
+    url = url.replace("/ordered_comments", "/comments")   # 26 Dec 2026: both lists are read, merged by id
+    if url.endswith("/conversations"):
+        return R({"data": []})
     if url.endswith("/IG"):
         return R({"username": "me_myself"})
     if url.endswith("/IG/media"):

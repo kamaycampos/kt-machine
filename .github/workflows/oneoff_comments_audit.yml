@@ -7,40 +7,24 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     env:
+      DM_AUTO: ${{ vars.DM_AUTO }}
+      KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
+      OFFER_URL: ${{ secrets.OFFER_URL }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
       FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+      KT_PLATFORMS_OFF: facebook
+      DM_RECENT_POSTS: "100"
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests
-      - name: Compare the comment edges on the viral reel (read only)
+      - name: Dry run of the new reader (sends nothing)
         run: |
-          python - <<'P'
-          import json, os, requests
-          G="https://graph.facebook.com/v21.0"; mid="17947454064099107"
-          out={}
-          for tname in ("FB_ACCESS_TOKEN","IG_ACCESS_TOKEN"):
-              tok=os.environ.get(tname)
-              if not tok: continue
-              r={}
-              for edge in ("comments","ordered_comments"):
-                  ids=[]; url=f"{G}/{mid}/{edge}"; p={"fields":"id,timestamp,hidden","limit":50,"access_token":tok}; err=None
-                  while url:
-                      j=requests.get(url,params=p).json()
-                      if "error" in j: err=j["error"].get("message"); break
-                      ids+=[(c["id"],c["timestamp"],c.get("hidden")) for c in j.get("data",[])]; url=(j.get("paging") or {}).get("next"); p={}
-                  r[edge]={"n":len(ids),"err":err,"oldest":min([i[1] for i in ids]) if ids else None,"hidden_true":sum(1 for i in ids if i[2])}
-              m=requests.get(f"{G}/{mid}",params={"fields":"comments_count,media_product_type","access_token":tok}).json()
-              r["media"]=m
-              # one known answered comment (preetynasreen, 01:55 UTC) - can we still read it directly?
-              r["direct_known"]=requests.get(f"{G}/18123410498044329",params={"fields":"id,timestamp,hidden,text","access_token":tok}).json()
-              app=requests.get(f"{G}/app",params={"access_token":tok}).json()
-              r["app"]={k:app.get(k) for k in ("id","name","link")}
-              out[tname]=r
-          json.dump(out,open("state/oneoff_comments_audit.json","w"),indent=1)
-          print(json.dumps(out)[:2000])
-          P
+          python dm/dm_reply.py --dry > /tmp/dry.txt 2>&1 || true
+          grep -v "^  post" /tmp/dry.txt | sed -E 's/[0-9]{15,}/ID/g' > state/oneoff_dry.txt
+          cat state/oneoff_dry.txt | tail -60
       - run: |
           git config user.name kt-machine; git config user.email noreply@github.com
-          git add state/oneoff_comments_audit.json; git commit -q -m "oneoff comments audit 2"
+          git add state/oneoff_dry.txt; git commit -q -m "oneoff dry run"
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done

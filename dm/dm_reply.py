@@ -69,6 +69,7 @@ RECENT_POSTS = int(os.environ.get("DM_RECENT_POSTS") or 25)
 MAX_PER_RUN = int(os.environ.get("DM_MAX_PER_RUN") or (15 if os.environ.get("DM_FAST") else 60))
 PAGE_CAP = int(os.environ.get("DM_PAGE_CAP") or 40)      # pages of 50 comments read per post per pass
 WITHHELD = {}                        # media id -> what Instagram counted but did not hand over (or None)
+FROM = {}                            # comment id -> the commenter's Instagram id (to look at their DM thread)
 
 
 # ONLY AN AUTOMATIC ANSWER COUNTS AS "ALREADY ANSWERED" (16 Nov 2026). A new viewer commented "Wish";
@@ -146,6 +147,7 @@ def matched(text, kws, strict=False):
             # 23 Dec 2026 (Kamay, Muse's audit): only the keyword, repeated, or the keyword plus at most
             # two other words. "money" inside a sentence is a conversation, not a request.
             rest = re.sub(r"(?<![A-Z0-9])" + body + r"(?:'?S|ES)?(?![A-Z0-9])", " ", up)
+            rest = re.sub(r"@[\w.]+", " ", rest)      # 26 Dec: "@kevin_trudeau_student wish" is an ask (Pourya)
             if len(re.findall(r"[A-Z0-9]+", rest)) > 2:
                 continue
         if m:
@@ -161,6 +163,7 @@ def load():
     d.setdefault("sent", {})
     d.setdefault("seen", {})
     d.setdefault("errors", [])
+    d.setdefault("waiting", {})        # 26 Dec 2026: keyword comments not answered yet (dm/waiting_alarm.py)
     # WITHHELD COMMENTS ANSWERED BY ID (5 Dec 2026, dm/answer_ids.py) are written to their own file, so
     # the heartbeat stays the only writer of this one; they join "sent" here and are never DMed twice.
     try:
@@ -177,6 +180,8 @@ def save(d):
     # seen ids older than the window can never be answered again - drop them
     cutoff = (datetime.now(timezone.utc) - WINDOW - timedelta(days=1)).isoformat()
     d["seen"] = {k: v for k, v in d["seen"].items() if v >= cutoff}
+    d["waiting"] = {k: v for k, v in d.get("waiting", {}).items()
+                    if k not in d["sent"] and _ts(v["since"]) > datetime.now(timezone.utc) - WINDOW}
     json.dump(d, open(STATE, "w"), indent=1)
 
 
@@ -221,18 +226,28 @@ def instagram_comments(ig, tok):
         # been answered. Now it follows the pages. When Instagram lists newest first, it stops
         # at the first page that holds nothing new (cheap on a huge post); when it lists oldest
         # first, it reads to the end. PAGE_CAP pages of 50 is the ceiling per post per pass.
-        cs, url_, params_, pages = [], f"{G}/{m['id']}/comments", {
-            "fields": "id,text,timestamp,username,replies{username,text}", "limit": 50, "access_token": tok}, 0
-        known = _known_ids()
-        while url_ and pages < PAGE_CAP:
-            j_ = _get(url_, params_)
-            page = j_.get("data", [])
-            cs += page
-            pages += 1
-            url_, params_ = (j_.get("paging") or {}).get("next"), {}
-            newest_first = len(page) > 1 and page[0]["timestamp"] >= page[-1]["timestamp"]
-            if newest_first and page and all(c["id"] in known for c in page):
-                break
+        # TWO LISTS, NOT ONE (26 Dec 2026). The viral reel said 144 comments; /comments handed over the
+        # newest 17 top-level ones (none older than 00:09 UTC), while /ordered_comments - the list "in the same
+        # order as displayed in Instagram" - handed over 70, back to 21:58. A "Wish" the bot had answered at
+        # 01:55 was no longer in /comments at all. That, not a sending limit, is why people waited: the bot
+        # never saw them. Both lists are read and merged by comment id; replies count as asks too.
+        fields = "id,text,timestamp,username,from{id,username},replies{id,username,text,timestamp,from{id,username}}"
+        by_id, pages = {}, 0
+        for edge in ("ordered_comments", "comments"):
+            url_, params_ = f"{G}/{m['id']}/{edge}", {"fields": fields, "limit": 50, "access_token": tok}
+            while url_ and pages < PAGE_CAP:
+                try:
+                    j_ = _get(url_, params_)
+                except RuntimeError:
+                    if edge == "comments":
+                        raise
+                    break                # ordered_comments refused: the plain list still runs
+                for c in j_.get("data", []):
+                    by_id.setdefault(c["id"], c)
+                pages += 1
+                url_, params_ = (j_.get("paging") or {}).get("next"), {}
+        cs = list(by_id.values())
+        url_ = None
         # WHAT INSTAGRAM COUNTS BUT DOES NOT HAND OVER (15 Nov 2026). On Episode 1 it said 3
         # comments and gave both our keys 2: one person's "WISH" was never shown to us, so
         # nothing could answer it. When every page was read and the numbers still differ, the
@@ -253,10 +268,15 @@ def instagram_comments(ig, tok):
         # Nothing in the API tells them apart, so for one evening blanks on a "Comment RISE" post
         # were DMed; Yaren: a GIF-only comment "got the link, that's not right". Instagram also
         # hid that DM from the flagged account, so answering blanks gained nothing. Only words count.
-        out += [(c["id"], c.get("text") or "", c["timestamp"], m["id"], c.get("username", ""),
-                 {r.get("username", "") for r in (c.get("replies") or {}).get("data", [])
-                  if _is_auto_reply(r.get("text"))})
-                for c in cs]
+        for c in cs:
+            reps = (c.get("replies") or {}).get("data", [])
+            out.append((c["id"], c.get("text") or "", c["timestamp"], m["id"], c.get("username", ""),
+                        {r.get("username", "") for r in reps if _is_auto_reply(r.get("text"))}))
+            FROM[c["id"]] = (c.get("from") or {}).get("id")
+            for r in reps:               # "wish" written as a reply under someone's comment is an ask too
+                if r.get("id") and r.get("timestamp"):
+                    out.append((r["id"], r.get("text") or "", r["timestamp"], m["id"], r.get("username", ""), set()))
+                    FROM[r["id"]] = (r.get("from") or {}).get("id")
         seen_counts[m["id"]] = m.get("comments_count")
     try:
         json.dump(seen_counts, open(COUNTS, "w"))
@@ -309,6 +329,26 @@ def _safe(e):
     """An error text with every access token blanked: requests puts the full URL,
     token included, in its errors, and state/ + the Actions log are public (3 Dec 2026)."""
     return re.sub(r"(access_token=)[^&\s'\"\\]+", r"\1REDACTED", str(e))
+
+
+def already_messaged(page, tok, igsid, now):
+    """True when our account already wrote to this person in the last 7 days (26 Dec 2026). Muse answered
+    keyword comments by hand from the phone; those DMs leave no record here, and the bot then sent its own:
+    two messages to one person. The person's DM thread is the truth, so it is read before every send.
+    Any read error = False (a lead is never dropped because the check failed)."""
+    if not igsid:
+        return False
+    try:
+        j = _get(f"{G}/{page}/conversations", {"platform": "instagram", "user_id": igsid,
+                                                "fields": "messages.limit(10){from,created_time}", "access_token": tok})
+        cut = (now - WINDOW).strftime("%Y-%m-%dT%H:%M:%S")
+        for conv in j.get("data", []):
+            for msg in (conv.get("messages") or {}).get("data", []):
+                if (msg.get("from") or {}).get("id") != igsid and msg.get("created_time", "")[:19] >= cut:
+                    return True
+    except Exception:
+        return False
+    return False
 
 
 def private_reply(page, tok, comment_id, text):
@@ -419,9 +459,21 @@ def run(dry=False):
             continue
         for cid, body, when, post, author, repliers in comments:
             if blocked:
-                if (matched(body, kws) and cid not in d["sent"] and cid not in d["seen"]
-                        and author not in me and not repliers & me):
+                kw_b = matched(body, kws, strict=not BRAND)
+                if kw_b and cid not in d["sent"] and cid not in d["seen"] and author not in me and not repliers & me:
                     tally["waiting for permission"] += 1
+                    d["waiting"].setdefault(cid, {"since": when, "post": post, "user": author, "kw": kw_b})
+                    # STILL WAITING AFTER 15 MINUTES (26 Dec 2026, Kamay): tell them in public how to get it now.
+                    # A DM from them opens a normal conversation (dm/flow.py answers the word at once); the queued
+                    # private reply is then skipped, because their DM thread already holds our message.
+                    if (not BRAND and platform == "instagram" and author and now - _ts(when) > timedelta(minutes=15)
+                            and cid not in d.setdefault("fallback_asked", {})):
+                        try:
+                            requests.post(f"{G}/{cid}/replies", timeout=T, params={"access_token": tok, "message":
+                                f"@{author} Instagram is holding my messages for a moment 🙏 Send me a DM with the word {kw_b} and I'll send it right away"})
+                            d["fallback_asked"][cid] = now.isoformat()
+                        except Exception:
+                            pass
                 continue
             if cid in d["sent"] or cid in d["seen"] or author in me:
                 continue
@@ -431,6 +483,7 @@ def run(dry=False):
             # the one mistake this must never make.
             if repliers & me:
                 d["seen"][cid] = now.isoformat()
+                d["waiting"].pop(cid, None)
                 tally["already answered"] += matched(body, kws) is not None
                 continue
             if WAIT and now - _ts(when) < WAIT and matched(body, kws):      # FB too since 6 Dec (Meta rule on FB)
@@ -448,6 +501,7 @@ def run(dry=False):
                 continue
             if sent >= MAX_PER_RUN:
                 d["seen"].pop(cid, None)          # next run picks it up
+                d["waiting"].setdefault(cid, {"since": when, "post": post, "user": author, "kw": kw})
                 continue
             rec = {"platform": platform, "post": post, "keyword": kw,
                    "comment_at": when, "sent_at": now.isoformat(), **({"user": author} if author else {})}
@@ -456,9 +510,12 @@ def run(dry=False):
             dup = (not BRAND and author and any(
                 r.get("user") == author and r.get("platform") == platform and not str(r.get("message", "")).startswith("skipped")
                 and r.get("sent_at", "") >= (now - timedelta(days=7)).isoformat() for r in d["sent"].values()))
+            if not dup and not BRAND and platform == "instagram" and already_messaged(page, tok, FROM.get(cid), now):
+                dup = True
             if dry:
-                print(f"would DM {platform} comment {cid} ({kw})")
+                print(f"would {'skip (already messaged)' if dup else 'DM'} {platform} comment {cid} ({kw}, {when[:16]})")
                 continue
+
             try:
                 if dup:
                     rec["message"] = "skipped: already sent to this person"
@@ -473,6 +530,7 @@ def run(dry=False):
                 else:
                     rec["message"] = private_reply(page, tok, cid, text)
                 d["sent"][cid] = rec
+                d["waiting"].pop(cid, None)
                 sent += 1
                 # THE PUBLIC REPLY, like Meta's own rule did (14 Oct 2026, Kamay: "before it
                 # replied to the comment"). It tells the viewer to check their messages -
@@ -511,11 +569,15 @@ def run(dry=False):
                 # handled, no retry, no public reply of ours on top.
                 if "already" in _es and ("repl" in _es or "sent" in _es):
                     d["seen"][cid] = now.isoformat()
+                    d["waiting"].pop(cid, None)
                     tally["already answered"] += 1
                     continue
                 if any(k in _es for k in ("rate limit", "too many", "limit reached", "(#4)", "(#17)", "(#32)", "(#613)",
                                           "80002", "80006", "reduce the amount")):
                     d["seen"].pop(cid, None)
+                    d["waiting"].setdefault(cid, {"since": when, "post": post, "user": author, "kw": kw})
+                    d.setdefault("limit_hits", []).append({"at": now.isoformat(), "error": _safe(e)[:160]})
+                    d["limit_hits"] = d["limit_hits"][-50:]
                     tally["waiting for Meta's limit"] = tally.get("waiting for Meta's limit", 0) + 1
                     blocked = True
                     print(f"{platform}: Meta's sending limit reached - waiting ({e})")
