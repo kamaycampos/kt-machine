@@ -126,11 +126,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-26T01:18:49.164328+00:00",
-   "read": "conversations",
-   "error": "'NoneType' object is not subscriptable"
-  },
-  {
    "at": "2026-12-26T01:19:27.515610+00:00",
    "read": "conversations",
    "error": "'NoneType' object is not subscriptable"
@@ -272,6 +267,11 @@
   },
   {
    "at": "2026-12-26T01:36:21.757798+00:00",
+   "read": "conversations",
+   "error": "'NoneType' object is not subscriptable"
+  },
+  {
+   "at": "2026-12-26T01:36:59.911259+00:00",
    "read": "conversations",
    "error": "'NoneType' object is not subscriptable"
   }
