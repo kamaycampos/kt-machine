@@ -25560,8 +25560,13 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says that because of technology, we are getting dumber and dumber. Our memory power is weaker than ever because we are not exercising our brain power. He explains that the brain is effectively a muscle.\n\nIf you don't use it, it gets weaker and smaller, but if you exercise it, it gets bigger and stronger.\n\nDo you feel like your focus and memory have gotten worse in the last five years?\n\n#kevintrudeau #mindset #successhabits #brainpower #memory #wish",
    "hook": "The brain is effectively a muscle",
    "bytes": 16161929,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -25569,7 +25574,17 @@
    "cta_keyword": "POWER",
    "cta_variant": 4,
    "cta_kind": "offer",
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1176899605227297/",
+    "instagram": "https://www.instagram.com/reel/Dha2mj9Bpz1/",
+    "youtube": "https://youtube.com/shorts/K9qOac7ZNUo"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says that because of technology, we are getting dumber and dumber. Our memory power is weaker than ever because we are not exercising our brain power. He explains that the brain is effectively a muscle.\n\nIf you don't use it, it gets weaker and smaller, but if you exercise it, it gets bigger and stronger.\n\nDo you feel like your focus and memory have gotten worse in the last five years?\n\n#kevintrudeau #mindset #successhabits #brainpower #memory #wish",
+   "posted_at": "2026-12-26T12:09",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_NEURO2/02_THE-POVERTY-WAVE-TRAP_64s.mp4",
@@ -26430,7 +26445,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -26448,8 +26463,10 @@
    },
    "caption_at_post": "Yesterday's little voice clip blew up. Here's the next piece.\n\nKevin Trudeau says: \"You're going to hear that little voice in your head saying something. There's a voice talking. You're thinking thoughts. 'What am I going to have for dinner? Is this really worth the time and effort?' ... When that moment happens, do not criticize, do not be judgmental, do not be angry, have no emotion, do not be frustrated, this is meditation. The fact that thoughts will come up is part of meditation.\"\n\nWould you try this?\n\n#kevintrudeau #mindset #success #meditation #wealthmindset #financialfreedom",
    "posted_at": "2026-12-26T07:44",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-26T17:07",
+   "tiktok_buffer_at": "2026-12-26T17:07",
+   "tiktok_tries": 1
   }
  ]
 }
