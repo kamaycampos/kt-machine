@@ -188,8 +188,8 @@
     "wish",
     "partner"
    ],
-   "fu": 1,
-   "followed": "2026-12-27T05:09:17.596234+00:00"
+   "fu": 2,
+   "followed": "2026-12-27T11:09:00.535660+00:00"
   },
   "1182647381178090": {
    "open": "wish",
@@ -904,7 +904,7 @@
   },
   "2026-12-27": {
    "follow-up 1": 15,
-   "follow-up 2": 27,
+   "follow-up 2": 28,
    "dm1 with button": 23,
    "tap wish": 16,
    "tap partner": 3,
@@ -1132,6 +1132,6 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg3MzEwMzQ2MjM4NjkyNzozMzE3NDAwOTkxMzM3OTgzNjk2MDE5Mjc4Mzk4OTA4MDA2NAZDZD": "2026-12-27T10:18:03.806641+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTMwMzA4NTI0MTI5ODM3MjozMzE3NDAxNzA2ODI5ODAwMzM5MDczODgyNTM5NDI1NzkyMAZDZD": "2026-12-27T10:24:35.074856+00:00"
  },
- "read_until": "2026-12-27T11:06:42",
- "read_ok_at": "2026-12-27T11:08:42.769344+00:00"
+ "read_until": "2026-12-27T11:07:16",
+ "read_ok_at": "2026-12-27T11:09:16.035856+00:00"
 }
