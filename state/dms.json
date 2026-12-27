@@ -2486,6 +2486,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTU1OTAyNzc1NTU1MTg0OTozMzE3MzM5MDIzMjgyNjg4MjcyNTQzMjMzODg0MTMzNzg1NgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18367811116247314": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-27T01:32:44+0000",
+   "sent_at": "2026-12-27T01:32:58.854128+00:00",
+   "user": "dr.dentalwise",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTE1NzU1OTQyOTIwNzQ1OTozMzE3MzQyODk3OTU4MTY5MTA5NzM1MTY4MzM1OTg5OTY0OAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3000,7 +3011,8 @@
   "18092640878312188": "2026-12-27T00:08:51.496151+00:00",
   "18122905030825059": "2026-12-27T00:38:03.596861+00:00",
   "18125620628083388": "2026-12-27T00:47:36.369570+00:00",
-  "18115323251217378": "2026-12-27T00:58:00.015929+00:00"
+  "18115323251217378": "2026-12-27T00:58:00.015929+00:00",
+  "18367811116247314": "2026-12-27T01:32:58.854128+00:00"
  },
  "errors": [
   {
@@ -3381,8 +3393,8 @@
    "noticed": "2026-12-25T16:20"
   },
   "17947454064099107": {
-   "hidden": 156,
-   "counts": 327,
+   "hidden": 10,
+   "counts": 329,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
