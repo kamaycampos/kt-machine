@@ -1043,7 +1043,7 @@ def all_episodes():
     out = {}
     for v, e in idx.items():
         if not isinstance(e, dict) or e.get("status") != "stocked" or not e.get("transcript") \
-                or v.lower().startswith("ar_") or (e.get("height") or 0) < 720 or GUEST.search(e.get("title", "")):
+                or v.lower().startswith("ar_") or (e.get("height") or 0) < 360 or GUEST.search(e.get("title", "")):
             continue
         srt = os.path.join(WORK, f"{v}.srt")
         if not os.path.exists(srt) and os.environ.get("TRANSCRIPT_KEY"):

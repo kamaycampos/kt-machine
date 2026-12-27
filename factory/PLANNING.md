@@ -13,6 +13,15 @@
 <!-- CLIP-RULES:END -->
 
 
+## RUMBLE HOLDS EVERY KEVIN EPISODE (27 Dec 2026, Kamay)
+Kamay: "there is same or more episodes in rumble than yt". Rumble (rumble.com/c/TheKevinTrudeauOfficial, videos AND
+livestreams tabs, every page) carries the same episodes as his YouTube, sometimes more. An earlier "not on Rumble"
+was a bug, never a fact. Never assume Rumble has fewer episodes, never say a brand is short of footage. The factory
+stocks every full episode there at any watchable quality (360p+, sharpest first): factory/rumble_stock.py,
+factory/rumble_catalog.py, factory/gh_planner.py all_episodes(). If an episode seems missing, the crawl or a filter
+is wrong - fix the code, not the expectation.
+
+
 > **TOKEN RULE - EVERY TURN SPENDS KAMAY'S WEEKLY CLAUDE LIMIT (12 Dec 2026).** A run that hit the limit 8-11 Dec
 > stopped ALL planning for 3 days. The 12 Dec KT run read ~100K tokens (7 docs, check_plan.py's source, six whole
 > transcripts) for 2 clips. So: (1) never read a .py file - `check_plan.py` prints every problem, fix what it prints;

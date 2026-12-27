@@ -204,7 +204,7 @@ def _second_pass(_theirs):
                 t += max(0.0, a - end); end = max(end, b)
             return t + max(0.0, idx[v].get("duration", 0) - 60 - end)
         _cand = sorted(((_free(v), v) for v in _used
-                        if v in idx and idx[v].get("transcript") and idx[v].get("height", 0) >= 720
+                        if v in idx and idx[v].get("transcript") and idx[v].get("height", 0) >= 360
                         and idx[v].get("duration", 0) >= SECOND_MIN_EP * 60
                         and v not in _busy and v not in _fenced and v not in ready), reverse=True)
         _cand = [(t, v) for t, v in _cand if t >= SECOND_FREE * 60]
@@ -328,7 +328,7 @@ if not AR:
         _scored = []
         for v, e in idx.items():
             if (v in ready or v in _theirs or not e.get("transcript") or e.get("test")
-                    or e.get("height", 0) < 1080 or e.get("status") in ("fetch_failed", "rejected")
+                    or e.get("height", 0) < 360 or e.get("status") in ("fetch_failed", "rejected")
                     or f'"{v}.mp4"' in plans_txt):
                 continue
             try:
@@ -378,7 +378,7 @@ if not AR and not LANE:
         _qsrc = {_bsrc.get(c["file"].split("/")[0]) for c in queue}
         _unbuilt = {q.get("source", "")[:-4] for k, q in _allplans.items() if k.startswith(MINE) and k not in _builtplans} \
             if "_builtplans" in globals() else set()
-        _gone_src = [v for v in _gone_src if v in idx and idx[v].get("transcript") and idx[v].get("height", 0) >= 720
+        _gone_src = [v for v in _gone_src if v in idx and idx[v].get("transcript") and idx[v].get("height", 0) >= 360
                      and v not in _qsrc and v not in _unbuilt and v not in again and v not in ready]
         for _i, v in enumerate(_gone_src[:TT_REPL]):
             second[v] = sorted((float(c["in"]), float(c["out"]), c["slug"]) for k, q in _allplans.items()
@@ -552,7 +552,7 @@ if len(_left) < 6:
         _other = set()
     # An episode he named may be short; one stocked by hand for a list may be too.
     # Listed episodes only need to hold a clip (rumble_stock.py takes 3 min and up).
-    cands = [(e["date"], u, e) for u, e in cat.items() if not e["short"] and e["dur"] >= 300 and e["height"] >= 1080
+    cands = [(e["date"], u, e) for u, e in cat.items() if not e["short"] and e["dur"] >= 300 and e["height"] >= 360
              and norm(e["title"]) not in used and re.search(r"/(v[a-z0-9]+)-", u)[1] not in order
              and re.search(r"/(v[a-z0-9]+)-", u)[1] not in _other
              and f'"{re.search(r"/(v[a-z0-9]+)-", u)[1]}.mp4"' not in plans_txt]
