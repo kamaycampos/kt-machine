@@ -25712,8 +25712,13 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau reveals why people struggle financially even with the right attitude and techniques. He explains that 33 energetic counter-intention blocks often come from your ancestors' line.\n\nWhile rich people inherently know money is good and use it to help others, many poor people were taught that money is evil.\n\nWhat money beliefs did you inherit from your family?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "hook": "The rich know that money is good",
    "bytes": 17300232,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -25721,7 +25726,17 @@
    "cta_keyword": "GOLD",
    "cta_variant": 4,
    "cta_kind": "offer",
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/2678105962633713/",
+    "instagram": "https://www.instagram.com/reel/DhdAdKVzxOF/",
+    "youtube": "https://youtube.com/shorts/GSvbmoq1-UI"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau reveals why people struggle financially even with the right attitude and techniques. He explains that 33 energetic counter-intention blocks often come from your ancestors' line.\n\nWhile rich people inherently know money is good and use it to help others, many poor people were taught that money is evil.\n\nWhat money beliefs did you inherit from your family?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
+   "posted_at": "2026-12-27T08:13",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_MINDSET5/02_LISTEN-TO-POSITIVE-MOTIVATIONAL-AUDIOS-EVERY-DAY_58s.mp4",
