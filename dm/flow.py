@@ -74,10 +74,11 @@ def count(d, what):
 
 
 def today():
-    # New York date, like the captions (engine/poster.py): the free call stays in the DMs through the
+    # 27 Dec 2026: Chicago date - the free training page says it "ends December 31 at 11:59 p.m. CT".
+    # (was New York, like the captions): the free call stays in the DMs through the
     # whole of Dec 31 ET instead of dropping at 7 PM ET (25 Dec 2026)
     from zoneinfo import ZoneInfo
-    return datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+    return datetime.now(ZoneInfo("America/Chicago")).strftime("%Y-%m-%d")
 
 
 def S(step):

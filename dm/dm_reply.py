@@ -388,7 +388,7 @@ def drop_free_call(text):
                                         "state", "extra_links.json")))
         until = next(i["until"] for i in d.get("dated") or [] if i.get("name") == "free_call_success")
         from zoneinfo import ZoneInfo
-        if datetime.now(ZoneInfo("America/New_York")).date().isoformat() <= until:
+        if datetime.now(ZoneInfo("America/Chicago")).date().isoformat() <= until:
             return text
     except Exception:
         return text
@@ -405,7 +405,7 @@ def dated_ps():
                                         "state", "extra_links.json")))
         try:
             from zoneinfo import ZoneInfo
-            today = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+            today = datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
         except Exception:
             today = datetime.now(timezone.utc).date().isoformat()
         out = [i["dm_line"].format(**(d.get("links") or {}))

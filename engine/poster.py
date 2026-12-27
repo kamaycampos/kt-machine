@@ -457,7 +457,7 @@ def extra_link_lines(platform, seed="", lead=False):
     import datetime
     try:
         from zoneinfo import ZoneInfo
-        today = datetime.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+        today = datetime.datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
     except Exception:
         today = datetime.date.today().isoformat()
     for item in d.get("dated") or []:
@@ -479,7 +479,7 @@ def free_call_link():
     try:
         d = json.load(open(_EXTRA))
         from zoneinfo import ZoneInfo
-        today = datetime.datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+        today = datetime.datetime.now(ZoneInfo("America/Chicago")).date().isoformat()
     except Exception:
         return ""
     for item in d.get("dated") or []:
