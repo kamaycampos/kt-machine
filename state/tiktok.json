@@ -1,17 +1,27 @@
 {
- "at": "2026-12-27T05:27",
+ "at": "2026-12-27T06:30",
  "account": "what_do_you_wan7t",
  "profile": {
-  "follower_count": 710,
+  "video_count": 258,
+  "follower_count": 711,
   "following_count": 2,
-  "likes_count": 15904,
-  "video_count": 257
+  "likes_count": 15922
  },
  "videos": {
+  "KT_CLEAR/01_YOU-SAY-YOU-WANT-TO-MAKE-MONEY_91s.mp4": {
+   "id": "7723545874181147918",
+   "view_count": 149,
+   "like_count": 8,
+   "comment_count": 0,
+   "share_count": 0,
+   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7723545874181147918?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
+   "duration": 91,
+   "posted": "2026-12-26T09:43"
+  },
   "KT_HOW3/01_THE-BRAIN-IS-A-MUSCLE_55s.mp4": {
    "id": "7723716726633942286",
-   "view_count": 371,
-   "like_count": 47,
+   "view_count": 407,
+   "like_count": 51,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7723716726633942286?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -20,23 +30,13 @@
   },
   "KT_WHY/01_THE-ONLY-3-KEYS-TO-INTERNET-MILLIONS_71s.mp4": {
    "id": "7723659854568639757",
-   "view_count": 255,
+   "view_count": 256,
    "like_count": 21,
    "comment_count": 1,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7723659854568639757?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 73,
    "posted": "2026-12-26T17:05"
-  },
-  "KT_CLEAR/01_YOU-SAY-YOU-WANT-TO-MAKE-MONEY_91s.mp4": {
-   "id": "7723545874181147918",
-   "view_count": 146,
-   "like_count": 8,
-   "comment_count": 0,
-   "share_count": 0,
-   "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7723545874181147918?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
-   "duration": 91,
-   "posted": "2026-12-26T09:43"
   },
   "KT_MOVIES2/01_THE-SOUND-OF-MUSIC-SECRET_49s.mp4": {
    "id": "7723478830228213006",
@@ -60,8 +60,8 @@
   },
   "KT_MINDSET8/01_WHAT-YOU-RESIST-PERSISTS-IN-LIFE_107s.mp4": {
    "id": "7723339514256592142",
-   "view_count": 334,
-   "like_count": 40,
+   "view_count": 335,
+   "like_count": 41,
    "comment_count": 2,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7723339514256592142?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -150,7 +150,7 @@
   },
   "KT_WEALTH6H/01_WHAT-EVERY-MILLIONAIRE-DID-FIRST_73s.mp4": {
    "id": "7722353941127777549",
-   "view_count": 995,
+   "view_count": 997,
    "like_count": 54,
    "comment_count": 0,
    "share_count": 2,
@@ -840,7 +840,7 @@
   },
   "KT_CRUNCHR2/01_WHY-ASKING-WHY-MAKES-YOU-SMARTER_50s.mp4": {
    "id": "7715881740232969485",
-   "view_count": 243,
+   "view_count": 244,
    "like_count": 8,
    "comment_count": 0,
    "share_count": 0,
@@ -980,7 +980,7 @@
   },
   "KT_GILDTOUCH/01_THE-ONE-BLOCK-BLOCKING-YOUR-MONEY_40s.mp4": {
    "id": "7714336396340661534",
-   "view_count": 607,
+   "view_count": 609,
    "like_count": 25,
    "comment_count": 5,
    "share_count": 0,
@@ -1360,7 +1360,7 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 4842,
+   "view_count": 4846,
    "like_count": 431,
    "comment_count": 11,
    "share_count": 35,
@@ -1490,7 +1490,7 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 7399,
+   "view_count": 7404,
    "like_count": 571,
    "comment_count": 18,
    "share_count": 84,
@@ -1500,8 +1500,8 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 14707,
-   "like_count": 1638,
+   "view_count": 14710,
+   "like_count": 1639,
    "comment_count": 27,
    "share_count": 81,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708198574059736351?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1510,8 +1510,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 66195,
-   "like_count": 2877,
+   "view_count": 66210,
+   "like_count": 2878,
    "comment_count": 85,
    "share_count": 285,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1890,7 +1890,7 @@
   },
   "KT_ADVERSITYR2R2/01_THE-BOOK-THAT-SOLD-50-MILLION-COPIES_62s.mp4": {
    "id": "7703549510210850079",
-   "view_count": 4406,
+   "view_count": 4408,
    "like_count": 366,
    "comment_count": 4,
    "share_count": 74,
