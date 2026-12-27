@@ -19346,6 +19346,57 @@
     "How do we",
     "change the habits"
    ]
+  },
+  "ep_v625tet_p3/DONT-GIVE-YOUR-RENT": {
+   "plan": "ep_v625tet_p3",
+   "source": "v625tet.mp4",
+   "brand": "KT_THE17",
+   "tries": 1,
+   "why": [
+    "FAIL 01_DONT-GIVE-YOUR-RENT_98s.mp4: [FAIL] 01_DONT-GIVE-YOUR-RENT_98s.mp4                         36 captions vs the sound  median +0.00s  worst-10% 0.61s  | words captioned 97%  UNCAPTIONED SPEECH [(35.6, 37.9)]"
+   ],
+   "slug": "DONT-GIVE-YOUR-RENT",
+   "in": 1720.04,
+   "out": 1818.64,
+   "start_words": "Don't give your rent money",
+   "end_words": "Then you'll find out.",
+   "hook": [
+    "Don't give your rent"
+   ]
+  },
+  "ep_v6s6277_p3/THE-SWEET-SPOT-MEDITATION-TIME": {
+   "plan": "ep_v6s6277_p3",
+   "source": "v6s6277.mp4",
+   "brand": "KT_MEDITATION2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-SWEET-SPOT-MEDITATION-TIME_87s.mp4` - the spoken word was on screen in only 7 of 12 moments"
+   ],
+   "slug": "THE-SWEET-SPOT-MEDITATION-TIME",
+   "in": 862.4,
+   "out": 956.32,
+   "start_words": "How long should you meditate?",
+   "end_words": "yourself without any stimulation.",
+   "hook": [
+    "How long should you meditate"
+   ]
+  },
+  "ep_vy31b1421e_p7/HOW-DO-THEY-DEVELOP": {
+   "plan": "ep_vy31b1421e_p7",
+   "source": "vy31b1421e.mp4",
+   "brand": "KT_KEVIN8",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-DO-THEY-DEVELOP_67s.mp4: ends off the planned words: plan ends 'and specifically what to do.', clip ends 'to know exactly and specifically wh'"
+   ],
+   "slug": "HOW-DO-THEY-DEVELOP",
+   "in": 158.4,
+   "out": 226.56,
+   "start_words": "How do they develop all",
+   "end_words": "and specifically what to do.",
+   "hook": [
+    "How do they develop"
+   ]
   }
  },
  "attempts": {
@@ -19534,6 +19585,8 @@
   "ep_v6vm6pp_p3": 2,
   "ep_v6y4es4_p5": 2,
   "ep_v75wjxi_p3": 2,
-  "ep_vy31b1421e_p6": 2
+  "ep_vy31b1421e_p6": 2,
+  "ep_v53gz1i_p7": 1,
+  "ep_v5lvgyl_p5": 1
  }
 }
