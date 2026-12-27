@@ -1394,25 +1394,73 @@ def main():
         open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(line + "\n")
     if DRY:
         return
-    if tried != tried0:
-        os.makedirs(os.path.dirname(tried_path), exist_ok=True)
-        json.dump(tried, open(tried_path, "w"), indent=0, sort_keys=True)
-        sh("git", "add", tried_path, cwd=ROOT)
-    if os.path.exists(JUDGED):
-        sh("git", "add", JUDGED, cwd=ROOT)   # the judged-windows memory is kept even on a run that planned nothing
-    sh("git", "add", "factory/plans", cwd=ROOT)
-    if sh("git", "diff", "--cached", "--quiet", cwd=ROOT).returncode == 0:
-        return
-    sh("git", "add", "factory/reports/money_score.md", "factory/reports/money_score.json", "state/hot_topics.json", cwd=ROOT)   # the day's score is kept
-    sh("git", "commit", "-m", f"gh planner: {total} clips ({', '.join(done) or 'rotation memory'})", cwd=ROOT)
-    for _ in range(4):
-        sh("git", "pull", "-q", "--rebase", "--autostash", cwd=ROOT)
-        if sh("git", "push", "-q", "origin", "HEAD:main", cwd=ROOT).returncode == 0:
+    save_and_push(total, done, tried, tried0, tried_path)
+
+
+def save_and_push(total, done, tried, tried0, tried_path):
+    """NOTHING PLANNED IS EVER LOST (27 Dec 2026). The 18:10 UTC run of 27 Dec planned 7 WB clips, printed "pushed" -
+    and no commit reached main: it had started on an older copy, its rebase stopped on state/gh_planner_tried.json
+    (the run before had changed it too) and the push then sent the unchanged tip, which git reports as success.
+    Now the run's own work is kept aside, laid on top of the newest main each try (new plan files under a free name,
+    the two memory files merged key by key), and a push only counts when main really holds it."""
+    import shutil
+    mine = sh("git", "ls-files", "--others", "--modified", "--exclude-standard", "factory/plans", cwd=ROOT).stdout.split()
+    keep = os.path.join("/tmp", "ghp_keep"); shutil.rmtree(keep, ignore_errors=True); os.makedirs(keep)
+    for f in mine:
+        if f.endswith(".json") and os.path.exists(os.path.join(ROOT, f)):
+            shutil.copy(os.path.join(ROOT, f), os.path.join(keep, os.path.basename(f)))
+            os.remove(os.path.join(ROOT, f))    # a reset keeps untracked files; ours are re-laid from the copy
+    extra = {}   # the day's score and hot topics this run wrote are kept too (whole files, this run's version)
+    for f in ("factory/reports/money_score.md", "factory/reports/money_score.json", "state/hot_topics.json"):
+        if os.path.exists(os.path.join(ROOT, f)) and sh("git", "status", "--porcelain", f, cwd=ROOT).stdout.strip():
+            extra[f] = open(os.path.join(ROOT, f), "rb").read()
+    try:
+        judged = json.load(open(JUDGED))
+    except (OSError, ValueError):
+        judged = {}
+    gone = {k for k in tried0 if k not in tried}
+    msg = f"gh planner: {total} clips ({', '.join(done) or 'rotation memory'})"
+    for attempt in range(5):
+        sh("git", "fetch", "-q", "origin", "main", cwd=ROOT)
+        sh("git", "reset", "-q", "--hard", "origin/main", cwd=ROOT)
+        for f in sorted(os.listdir(keep)):
+            src, base = json.load(open(os.path.join(keep, f))), f[:-5]
+            m = re.match(r"ep_(.+?)(?:_p\d+)?$", base)
+            name = base if not os.path.exists(os.path.join(PLANS, f)) else free_name(m.group(1) if m else base)
+            json.dump(src, open(os.path.join(PLANS, name + ".json"), "w"), indent=1, ensure_ascii=False)
+            sh("git", "add", os.path.join(PLANS, name + ".json"), cwd=ROOT)
+        if judged:
+            try:
+                theirs = json.load(open(JUDGED))
+            except (OSError, ValueError):
+                theirs = {}
+            json.dump({**theirs, **judged}, open(JUDGED, "w"), indent=0, sort_keys=True)
+            sh("git", "add", JUDGED, cwd=ROOT)
+        if tried != tried0:
+            try:
+                theirs = json.load(open(tried_path))
+            except (OSError, ValueError):
+                theirs = {}
+            merged = {k: v for k, v in {**theirs, **tried}.items() if k not in gone}
+            os.makedirs(os.path.dirname(tried_path), exist_ok=True)
+            json.dump(merged, open(tried_path, "w"), indent=0, sort_keys=True)
+            sh("git", "add", tried_path, cwd=ROOT)
+        for f, data in extra.items():
+            open(os.path.join(ROOT, f), "wb").write(data)
+            sh("git", "add", f, cwd=ROOT)
+        if sh("git", "diff", "--cached", "--quiet", cwd=ROOT).returncode == 0:
+            return
+        sh("git", "commit", "-q", "-m", msg, cwd=ROOT)
+        head = sh("git", "rev-parse", "HEAD", cwd=ROOT).stdout.strip()
+        sh("git", "push", "-q", "origin", "HEAD:main", cwd=ROOT)
+        remote = sh("git", "ls-remote", "origin", "refs/heads/main", cwd=ROOT).stdout.split()[:1]
+        if remote == [head]:
             if total:
                 print("pushed;", (sh("gh", "workflow", "run", "factory.yml", cwd=ROOT).stderr or "factory dispatched").strip())
             return
-        time.sleep(10)
-    sys.exit("push failed")
+        print(f"push try {attempt + 1}: main moved on - laying this run's work on the newest main again")
+        time.sleep(8)
+    sys.exit("push failed - this run's plans are in the job log above")
 
 
 if __name__ == "__main__":
