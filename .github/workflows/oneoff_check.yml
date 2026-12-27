@@ -1,0 +1,59 @@
+name: oneoff check
+on:
+  push:
+    paths: [".github/workflows/oneoff_check.yml"]
+permissions: { contents: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - name: KT captions that still say PDF -> ebook (Kamay's yes, 27 Dec)
+        run: |
+          python - <<'P'
+          import json, os, re, requests
+          G="https://graph.facebook.com/v21.0"; page=os.environ["FB_PAGE_ID"]; tok=os.environ["FB_ACCESS_TOKEN"]; ig=os.environ.get("IG_USER_ID","")
+          if not ig:
+              ig=requests.get(f"{G}/{page}",params={"fields":"instagram_business_account","access_token":tok}).json().get("instagram_business_account",{}).get("id","")
+          def fix(t):
+              t=re.sub(r"audio and PDF","full audio and ebook",t); t=re.sub(r"audio \+ PDF","full audio + ebook",t)
+              return re.sub(r"\bPDF\b","ebook",t)
+          out={"instagram":[],"facebook":[]}
+          url=f"{G}/{ig}/media"; params={"fields":"id,caption,permalink,timestamp","limit":50,"access_token":tok}
+          media=[]
+          for _ in range(4):
+              j=requests.get(url,params=params).json(); media+=j.get("data",[])
+              if not j.get("paging",{}).get("next") or (media and media[-1].get("timestamp","")<"2026-12-15"): break
+              url=j["paging"]["next"]; params={}
+          hits=[m for m in media if re.search(r"\bPDF\b",m.get("caption") or "")]
+          part2=[m for m in hits if "DhaYVlOB3ck" in (m.get("permalink") or "")]
+          order=part2+[m for m in hits if m not in part2]
+          can=None
+          for m in order:
+              r=requests.post(f"{G}/{m['id']}",data={"caption":fix(m["caption"]),"access_token":tok}).json()
+              ok=bool(r.get("success")) and "error" not in r
+              if not ok:
+                  chk=requests.get(f"{G}/{m['id']}",params={"fields":"caption","access_token":tok}).json()
+                  ok=not re.search(r"\bPDF\b",chk.get("caption") or "")
+              out["instagram"].append({"link":m.get("permalink"),"at":m.get("timestamp"),"edited":ok,"error":(r.get("error") or {}).get("message")})
+              if can is None: can=ok
+              if not can: 
+                  out["instagram"]+= [{"link":x.get("permalink"),"at":x.get("timestamp"),"edited":False,"error":"not tried (Instagram refused the first edit)"} for x in order[1:]]
+                  break
+          vids=requests.get(f"{G}/{page}/videos",params={"fields":"id,description,permalink_url,created_time","limit":100,"access_token":tok}).json().get("data",[])
+          for v in vids:
+              if v.get("created_time","")<"2026-12-15" or not re.search(r"\bPDF\b",v.get("description") or ""): continue
+              r=requests.post(f"{G}/{v['id']}",data={"description":fix(v["description"]),"access_token":tok}).json()
+              out["facebook"].append({"link":"https://facebook.com"+(v.get("permalink_url") or ""),"at":v.get("created_time"),"edited":bool(r.get("success")),"error":(r.get("error") or {}).get("message")})
+          out["ig_scanned"]=len(media); out["fb_scanned"]=len(vids)
+          json.dump(out,open("state/oneoff_check.json","w"),indent=1)
+          P
+      - run: |
+          git config user.name kt-machine; git config user.email noreply@github.com
+          git add state/oneoff_check.json; git commit -q -m "oneoff check"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done
