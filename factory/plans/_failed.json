@@ -19432,6 +19432,59 @@
    "hook": [
     "You can't control"
    ]
+  },
+  "ep_v5v95gt_p4/WHY-DONT-WE-ASK-A-RICH-PERSON": {
+   "plan": "ep_v5v95gt_p4",
+   "source": "v5v95gt.mp4",
+   "brand": "KT_THE21",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_WHY-DONT-WE-ASK-A-RICH-PERSON_99s.mp4` - ends mid-thought on \"where you are\"; word repeated after one: \"which is which\""
+   ],
+   "slug": "WHY-DONT-WE-ASK-A-RICH-PERSON",
+   "in": 709.36,
+   "out": 810.56,
+   "start_words": "why don't we ask a",
+   "end_words": "has been where you are.",
+   "hook": [
+    "why don't we ask",
+    "a rich person"
+   ]
+  },
+  "ep_v6jxezj_p2/HOW-TO-DEAL-WITH-ENERGY-VAMPIRES": {
+   "plan": "ep_v6jxezj_p2",
+   "source": "v6jxezj.mp4",
+   "brand": "KT_LOSE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-TO-DEAL-WITH-ENERGY-VAMPIRES_99s.mp4` - word repeated after one: \"It's you It's\""
+   ],
+   "slug": "HOW-TO-DEAL-WITH-ENERGY-VAMPIRES",
+   "in": 1064.8,
+   "out": 1165.44,
+   "start_words": "How to deal with energy",
+   "end_words": "at cause over the environment.",
+   "hook": [
+    "How to deal",
+    "with energy vampires"
+   ]
+  },
+  "ep_v6jxezj_p2/THE-MASTERMIND-WAS": {
+   "plan": "ep_v6jxezj_p2",
+   "source": "v6jxezj.mp4",
+   "brand": "KT_LOSE",
+   "tries": 1,
+   "why": [
+    "FAIL 02_THE-MASTERMIND-WAS_87s.mp4: [FAIL] 02_THE-MASTERMIND-WAS_87s.mp4                          18 captions vs the sound  median -0.00s  worst-10% 0.69s  | words captioned 98%  UNCAPTIONED SPEECH [(54.3, 55.5)]"
+   ],
+   "slug": "THE-MASTERMIND-WAS",
+   "in": 1831.8,
+   "out": 1926.64,
+   "start_words": "The mastermind was defined and",
+   "end_words": "That's the goal.",
+   "hook": [
+    "The mastermind was"
+   ]
   }
  },
  "attempts": {
@@ -19622,6 +19675,9 @@
   "ep_v75wjxi_p3": 2,
   "ep_vy31b1421e_p6": 2,
   "ep_v53gz1i_p7": 2,
-  "ep_v5lvgyl_p5": 2
+  "ep_v5lvgyl_p5": 2,
+  "ep_v66j311_p4": 1,
+  "ep_v6xt8s2_p6": 1,
+  "ep_vy7c395894_p2": 1
  }
 }
