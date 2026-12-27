@@ -416,8 +416,8 @@
    "got": [
     "wish"
    ],
-   "fu": 1,
-   "followed": "2026-12-26T18:06:57.068358+00:00"
+   "fu": 2,
+   "followed": "2026-12-27T00:06:46.734342+00:00"
   },
   "1858544525466583": {
    "open": null,
@@ -731,7 +731,8 @@
    "follow-up 2": 15
   },
   "2026-12-27": {
-   "follow-up 1": 1
+   "follow-up 1": 1,
+   "follow-up 2": 1
   }
  },
  "errors": [
@@ -935,6 +936,6 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDc5MDg5MDQ1MjY2MzMwODozMzE3MzI2MjEwNzU5NjkxNjExODU4MzcxOTY2MzUwMTMxMgZDZD": "2026-12-26T23:02:20.467137+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDA5MjkwMTcxMjk1NjA1OTozMzE3MzMwODc0NjIyMjE2ODE1OTQzNzA3ODI1ODUxNTk2OAZDZD": "2026-12-26T23:44:34.186000+00:00"
  },
- "read_until": "2026-12-27T00:02:55",
- "read_ok_at": "2026-12-27T00:04:55.455653+00:00"
+ "read_until": "2026-12-27T00:04:46",
+ "read_ok_at": "2026-12-27T00:06:46.734342+00:00"
 }
