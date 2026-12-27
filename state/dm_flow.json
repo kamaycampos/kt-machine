@@ -743,6 +743,10 @@
     "wish",
     "partner"
    ]
+  },
+  "1518899803497484": {
+   "open": "wish",
+   "at": "2026-12-27T03:28:44.503028+00:00"
   }
  },
  "counts": {
@@ -779,7 +783,7 @@
   "2026-12-27": {
    "follow-up 1": 5,
    "follow-up 2": 12,
-   "dm1 with button": 6,
+   "dm1 with button": 7,
    "tap wish": 4,
    "tap partner": 2
   }
@@ -991,6 +995,6 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTU5MjcxNjAzMDY4Mzk2MDozMzE3MzUzMzE0NDE2NDcyMzcwNTA2ODE5OTg0MzIwMTAyNAZDZD": "2026-12-27T03:07:59.060737+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTU5MjcxNjAzMDY4Mzk2MDozMzE3MzUzNDkxNjMxNjkzNzM0MTg1NDk3NjY3NjIwMDQ0OAZDZD": "2026-12-27T03:08:52.194583+00:00"
  },
- "read_until": "2026-12-27T03:26:19",
- "read_ok_at": "2026-12-27T03:28:19.165006+00:00"
+ "read_until": "2026-12-27T03:26:58",
+ "read_ok_at": "2026-12-27T03:28:58.512060+00:00"
 }
