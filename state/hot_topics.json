@@ -1,13 +1,13 @@
 {
- "median_views": 268.0,
+ "median_views": 269,
  "hot_x": 5.0,
  "topics": [
   {
    "hook": "How to shut off your mind",
    "file": "KT_INSIDE/01_HOW-TO-SHUT-OFF-YOUR-MIND_53s.mp4",
    "views": 366797,
-   "dms": 131,
-   "x_median": 1368.6,
+   "dms": 135,
+   "x_median": 1363.6,
    "terms": [
     "quiet",
     "shut",
@@ -21,7 +21,7 @@
    "file": "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4",
    "views": 52776,
    "dms": 9,
-   "x_median": 196.9,
+   "x_median": 196.2,
    "terms": [
     "quiet",
     "hears",
@@ -36,7 +36,7 @@
    "file": "KT_BABYLON/02_LIVING-WITHIN-YOUR-MEANS-IS-A-LIE_45s.mp4",
    "views": 37944,
    "dms": 1,
-   "x_median": 141.6,
+   "x_median": 141.1,
    "terms": [
     "means",
     "subscription",
@@ -50,8 +50,8 @@
    "hook": "How to write a goal like Bruce Lee's $10M",
    "file": "KT_CHIEFAIM/02_BRUCE-LEES-10-MILLION-DOLLAR-PROMISE_79s.mp4",
    "views": 29235,
-   "dms": 14,
-   "x_median": 109.1,
+   "dms": 15,
+   "x_median": 108.7,
    "terms": [
     "return",
     "bruce",
@@ -66,7 +66,7 @@
    "file": "KT_CHIEFAIM/01_THE-CRIMINAL-EXCHANGE-WITH-THE-UNIVERSE_142s.mp4",
    "views": 27385,
    "dms": 29,
-   "x_median": 102.2,
+   "x_median": 101.8,
    "terms": [
     "exchange",
     "burger",
@@ -81,7 +81,7 @@
    "file": "KT_BLESSWORDS/01_CURSING-THEM-HURTS-YOU-100-TIMES-MORE_115s.mp4",
    "views": 13247,
    "dms": 7,
-   "x_median": 49.4,
+   "x_median": 49.2,
    "terms": [
     "curse",
     "regardless",
@@ -96,7 +96,7 @@
    "file": "KT_QUICKREAD/01_THE-LITTLE-RED-BOOK-THAT-WORKS_52s.mp4",
    "views": 8975,
    "dms": 8,
-   "x_median": 33.5,
+   "x_median": 33.4,
    "terms": [
     "fits",
     "simplest",
@@ -111,7 +111,7 @@
    "file": "KT_MASTERMIND/02_THE-700-BILLION-DOLLAR-MASTERMIND_105s.mp4",
    "views": 6130,
    "dms": 0,
-   "x_median": 22.9,
+   "x_median": 22.8,
    "terms": [
     "mastermind",
     "hill",
