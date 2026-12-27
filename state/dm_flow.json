@@ -938,11 +938,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-26T13:08:01.094288+00:00",
-   "read": "conversations",
-   "error": "'NoneType' object is not subscriptable"
-  },
-  {
    "at": "2026-12-26T13:08:15.370629+00:00",
    "read": "conversations",
    "error": "'NoneType' object is not subscriptable"
@@ -1086,6 +1081,11 @@
    "at": "2026-12-27T09:22:49.584812+00:00",
    "followup": "8117",
    "error": "(#10) Este mensaje se envi\u00f3 fuera del per\u00edodo permitido."
+  },
+  {
+   "at": "2026-12-27T12:08:33.698646+00:00",
+   "read": "conversations",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
   }
  ],
  "answered": {
