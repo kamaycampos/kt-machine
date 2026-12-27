@@ -26590,9 +26590,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-02T00:00",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "MIND",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_KEVIN8/02_A-MASTERMIND-IS-TWO_101s.mp4",
@@ -26605,9 +26606,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-01T14:06",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_KEVINTRUDEAU/01_THE-SECRET-SUCCESS-MASTERY-COURSE_51s.mp4",
@@ -26620,9 +26622,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-01T21:09",
-   "cta_keyword": "WISH",
+   "cta_keyword": "GOAL",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_KEVINTRUDEAU/02_HOW-TO-USE-YOUR-MIND_47s.mp4",
@@ -26637,7 +26640,8 @@
    "scheduled_at": "2027-01-01T11:55",
    "cta_keyword": "MIND",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_THE17/02_YOUR-FUTURE-IS_100s.mp4",
@@ -26650,9 +26654,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-01T17:09",
-   "cta_keyword": "FREEDOM",
+   "cta_keyword": "GOLD",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   }
  ]
 }
