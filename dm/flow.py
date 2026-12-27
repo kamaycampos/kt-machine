@@ -335,6 +335,19 @@ def three_step(page, tok, rid, v, age, now, d):
     return _say(page, tok, rid, text, now, d, f"follow-up {done + 1}") if text else 0
 
 
+LINK_ASK = re.compile(r"\b(links?|send (it|me|the|over)|i want (it|the|this|one)|how (do|can) i get|where (do|can) i (get|find)|"
+                      r"e-?book|the (free )?(audio|gift|call|recording|training|book)|please send|give me (the|it)|interested|"
+                      r"i'?m in|me too|i need (it|this|the))\b", re.I)
+
+
+def link_ask(text):
+    """A short message that asks for the link or the gift in its own words (27 Dec 2026, Kamay: "There must be so
+    many in general that have not been answered"): "link please", "send it to me", "the ebook?", "interested".
+    Only short messages (12 words or fewer), so a long story or a real question stays for a person to answer."""
+    t = (text or "").strip()
+    return bool(t) and len(re.findall(r"\w+", t)) <= 12 and bool(LINK_ASK.search(t))
+
+
 def keyword_dm(text):
     """A short DM (up to 3 words) with one of Kamay's comment words (state/kt_keywords.json "ask",
     plus the old MONEY/WISH)."""
@@ -392,9 +405,14 @@ def run(dry=False):
     try:
         convs, url, params = {"data": []}, f"{G}/{page}/conversations", {
             "platform": "instagram", "limit": 25, "access_token": tok,
-            "fields": "participants,updated_time,messages.limit(4){id,message,from,created_time}"}
+            "fields": "participants,updated_time,messages.limit(8){id,message,from,created_time}"}
         # 26 Dec 2026: with no read_until yet (first pass, or after a failed pass) read back a full day, not one page
         floor = since or (now - DAY).strftime("%Y-%m-%dT%H:%M:%S")
+        # 27 Dec 2026: a one-time look back over the last 24 h (config "sweep_once": a label), for DMs the old
+        # newest-message-only rule missed; done once, remembered in d["swept"]
+        sweep = c.get("sweep_once")
+        if sweep and d.get("swept") != sweep:
+            floor = min(floor, (now - DAY).strftime("%Y-%m-%dT%H:%M:%S"))
         for _ in range(8):
             j = requests.get(url, timeout=T, params=params).json()
             if "error" in j:
@@ -430,6 +448,14 @@ def run(dry=False):
             continue                                         # our message is the newest: nothing to answer
         if last["id"] in d.setdefault("answered", {}):
             continue
+        # EVERY UNANSWERED MESSAGE COUNTS, NOT ONLY THE NEWEST (27 Dec 2026, Kamay: 9mgad wrote "Wish", then shared a
+        # Kevin reel and later a sticker, and got nothing - the word was in an older message than the newest one).
+        theirs = []
+        for m in msgs:
+            if (m.get("from") or {}).get("id") != rid:
+                break
+            theirs.append(m)
+        asked = any(keyword_dm(m.get("message")) or link_ask(m.get("message")) for m in theirs)
         step = (waiting.get(rid) or {}).get("open")
         if not step and legacy and len(msgs) > 1 and legacy in (msgs[1].get("message") or ""):
             if YES.match((last.get("message") or "").strip()) and "call" in c["steps"]:
@@ -437,12 +463,12 @@ def run(dry=False):
         goto = "call" if step == "_legacy" else (tapped(last.get("message"), step) if step else None)
         if not goto and rid in d["people"]:
             goto = any_button(last.get("message"))
-        if not goto and step and keyword_dm(last.get("message")):
+        if not goto and step and asked:
             goto = c["order"][0]                     # mid-flow and sends the word again: the gift cards again
         # A STORY REPLY OR A DM WITH THE WORD (25 Dec 2026, Kamay's daily free call stories): a reply to a story
         # arrives here as a DM. Someone who got the flow days ago and now sends the word again gets DM 1
         # again (their message opens the 24 h window); follow-ups already sent are not repeated.
-        if not goto and keyword_dm(last.get("message")) and (rid not in d["people"] or rid not in waiting):
+        if not goto and asked and (rid not in d["people"] or rid not in waiting):
             # 23 Dec 2026: someone DMs the keyword (we asked them to when Instagram blocked our DM)
             d.setdefault("answered", {})[last["id"]] = now.isoformat()
             if not dry:
@@ -480,6 +506,8 @@ def run(dry=False):
             capped = True        # 26 Dec 2026: a failed send is read again next pass (it was lost before)
     if capped:
         d["read_until"] = since
+    elif sweep:
+        d["swept"] = sweep                   # the one-time 24 h look back is done (only once nothing was left over)
     if not dry:
         done += nudge(page, tok, d, now)
     cut = (now - timedelta(days=3)).isoformat()

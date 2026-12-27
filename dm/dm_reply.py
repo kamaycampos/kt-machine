@@ -442,6 +442,12 @@ def run(dry=False):
     if ps and ps not in text and len(text) + len(ps) + 2 <= 950:   # Instagram caps a DM at 1,000
         text = f"{text}\n\n{ps}"
     kws, d, now = keywords(), load(), datetime.now(timezone.utc)
+    # 27 Dec 2026: a one-time re-read of the last 7 days of comments (config "reread_comments_once": a label), so
+    # link asks in their own words that were passed over before get DM 1 now. Anyone already sent to, answered in
+    # public, or messaged in the last 7 days is still skipped (sent / repliers / already_messaged).
+    _once = (fc or {}).get("reread_comments_once")
+    if _once and not BRAND and d.get("reread") != _once:
+        d["seen"], d["reread"] = {}, _once
     if not kws:
         print(f"comment -> DM ({BRAND or 'KT'}): no keywords set ({BRAND}CTA_KEYWORDS)")
         return 0
@@ -523,6 +529,10 @@ def run(dry=False):
                 continue
             pk = [k for k in kws if k in POST_KWS[post]] if (platform == "instagram" and post in POST_KWS) else kws
             kw = matched(body, pk, strict=not BRAND) or (flow_test and matched(body, [flow_test]))
+            # 27 Dec 2026, Kamay ("There must be so many ... that have not been answered"): a short comment that asks
+            # for the link or the gift in its own words ("link please", "send me the ebook") gets DM 1 too
+            if not kw and not BRAND and platform == "instagram" and _flow and _flow.link_ask(body):
+                kw = "WISH"
             if not kw:
                 continue
             tally["keyword comments"] += 1
