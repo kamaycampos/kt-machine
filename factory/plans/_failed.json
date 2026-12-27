@@ -19397,6 +19397,41 @@
    "hook": [
     "How do they develop"
    ]
+  },
+  "ep_v53gz1i_p7/SUCCESSFUL-PEOPLE-DO-THE-RIGHT-THINGS-LONG": {
+   "plan": "ep_v53gz1i_p7",
+   "source": "v53gz1i.mp4",
+   "brand": "KT_KEVIN7",
+   "tries": 1,
+   "why": [
+    "FAIL 01_SUCCESSFUL-PEOPLE-DO-THE-RIGHT-THINGS-LONG_94s.mp4: [FAIL] 01_SUCCESSFUL-PEOPLE-DO-THE-RIGHT-THINGS-LONG_94s.mp   27 captions vs the sound  median +0.00s  worst-10% 0.58s  | words captioned 100%"
+   ],
+   "slug": "SUCCESSFUL-PEOPLE-DO-THE-RIGHT-THINGS-LONG",
+   "in": 1502.56,
+   "out": 1605.28,
+   "start_words": "Successful people do the right",
+   "end_words": "What keeps you going?",
+   "hook": [
+    "Successful people do",
+    "the right things long"
+   ]
+  },
+  "ep_v5lvgyl_p5/YOU-CANT-CONTROL": {
+   "plan": "ep_v5lvgyl_p5",
+   "source": "v5lvgyl.mp4",
+   "brand": "KT_THE18",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CANT-CONTROL_98s.mp4: ends off the planned words: plan ends 'it's the simplest and easiest.', clip ends 'it the simplest and the easiest'"
+   ],
+   "slug": "YOU-CANT-CONTROL",
+   "in": 2614.64,
+   "out": 2719.48,
+   "start_words": "You can't control your mind",
+   "end_words": "it's the simplest and easiest.",
+   "hook": [
+    "You can't control"
+   ]
   }
  },
  "attempts": {
@@ -19586,7 +19621,7 @@
   "ep_v6y4es4_p5": 2,
   "ep_v75wjxi_p3": 2,
   "ep_vy31b1421e_p6": 2,
-  "ep_v53gz1i_p7": 1,
-  "ep_v5lvgyl_p5": 1
+  "ep_v53gz1i_p7": 2,
+  "ep_v5lvgyl_p5": 2
  }
 }
