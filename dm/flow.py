@@ -95,12 +95,17 @@ def buttons(step):
     return s.get("buttons") or [{"title": s["button"], "goto": step}]
 
 
-def offer(step):
+def offer(step, link=True):
     """The text with its tap buttons INSIDE the message bubble (Instagram's button template), like
-    the sample Kamay sent (21 Dec 2026: the side chip of quick replies was "less easy to see")."""
+    the sample Kamay sent (21 Dec 2026: the side chip of quick replies was "less easy to see").
+    27 Dec 2026, Kamay "Yes, add the button": a step's "link_button" adds a button that opens the gift
+    straight away, so someone who never taps still gets it (55% of DM 1s were never tapped)."""
+    bs = [{"type": "postback", "title": b["title"], "payload": "KTFLOW_" + b["goto"].upper()} for b in buttons(step)]
+    lb = S(step).get("link_button")
+    if link and lb and lb.get("url") and (not lb.get("until") or today() <= lb["until"]):
+        bs.append({"type": "web_url", "url": lb["url"], "title": lb["title"][:20]})
     return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": S(step)["offer"],
-            "buttons": [{"type": "postback", "title": b["title"], "payload": "KTFLOW_" + b["goto"].upper()}
-                        for b in buttons(step)]}}}
+            "buttons": bs[:3]}}}
 
 
 def offer_chip(step):
@@ -114,7 +119,13 @@ def send_offer(page, tok, recipient, step, d):
         return send(page, tok, recipient, offer(step))
     except Exception as e:
         d["errors"].append({"at": datetime.now(timezone.utc).isoformat(), "offer": step, "error": _safe(e)})
-        return send(page, tok, recipient, offer_chip(step))
+    if S(step).get("link_button"):
+        # if Instagram ever refuses the link button, the same message goes without it (never a worse DM)
+        try:
+            return send(page, tok, recipient, offer(step, link=False))
+        except Exception as e:
+            d["errors"].append({"at": datetime.now(timezone.utc).isoformat(), "offer": step + " (no link)", "error": _safe(e)})
+    return send(page, tok, recipient, offer_chip(step))
 
 
 def hot(d, minutes=10):
