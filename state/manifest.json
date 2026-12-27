@@ -26492,7 +26492,12 @@
    "hook": "The bonus book is simply Think",
    "bytes": 13963204,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -26500,7 +26505,16 @@
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
    "cta_variant": 0,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhcP6WwietX/",
+    "youtube": "https://youtube.com/shorts/VZZnHouQmdc"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"The bonus book is simply Think and Grow Rich. It will explain a simple method. It's a little bit difficult to read, but the concepts in there are the absolute 100% fundamentals for making wealth. Bruce Lee used that book, and virtually dozens of the most successful celebrities back in the '60s and '70s said that they read that book, and it was the catalyst. It was the reason for their success because they applied the principles.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-27T01:09",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_VOICE/01_THE-LITTLE-VOICE-IN-YOUR-HEAD_74s.mp4",
@@ -26574,7 +26588,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-02T00:00",
+   "cta_keyword": "GOLD",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_KEVIN8/02_A-MASTERMIND-IS-TWO_101s.mp4",
@@ -26585,7 +26603,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-01T14:06",
+   "cta_keyword": "GOLD",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_KEVINTRUDEAU/01_THE-SECRET-SUCCESS-MASTERY-COURSE_51s.mp4",
@@ -26596,7 +26618,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-01T21:09",
+   "cta_keyword": "WISH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_KEVINTRUDEAU/02_HOW-TO-USE-YOUR-MIND_47s.mp4",
@@ -26607,7 +26633,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-01T11:55",
+   "cta_keyword": "MIND",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE17/02_YOUR-FUTURE-IS_100s.mp4",
@@ -26618,7 +26648,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-01T17:09",
+   "cta_keyword": "FREEDOM",
+   "cta_variant": 2,
+   "cta_kind": "question"
   }
  ]
 }
