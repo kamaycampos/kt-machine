@@ -2858,6 +2858,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3NzY2MDQ2NjMwOTg1MjozMzE3NDU1ODE1NjQ2MjkzMDM0NjE2NzE1MjEwMjM0MjY1NgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "17906723733386256": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-27T19:53:44+0000",
+   "sent_at": "2026-12-27T19:53:53.048865+00:00",
+   "user": "kristeennzien",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDQ2NjA3NjA0NTU3ODM4MDozMzE3NDY0NzQ3MDk1MjE4MTAwNzI2OTM1ODEzMzU3NTY4MAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3390,7 +3401,8 @@
   "18105839840068435": "2026-12-27T19:13:50.498804+00:00",
   "17982110952170284": "2026-12-27T19:20:20.951253+00:00",
   "17955647496353917": "2026-12-27T19:34:12.227880+00:00",
-  "18026030921730953": "2026-12-27T19:34:12.227880+00:00"
+  "18026030921730953": "2026-12-27T19:34:12.227880+00:00",
+  "17906723733386256": "2026-12-27T19:53:53.048865+00:00"
  },
  "errors": [
   {
@@ -3771,8 +3783,8 @@
    "noticed": "2026-12-25T16:20"
   },
   "17947454064099107": {
-   "hidden": 111,
-   "counts": 388,
+   "hidden": 9,
+   "counts": 389,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
