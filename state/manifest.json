@@ -26732,9 +26732,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-02T07:39",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "FREEDOM",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_THE19/01_HOW-TO-CONTROL_76s.mp4",
@@ -26765,7 +26766,8 @@
    "scheduled_at": "2027-01-02T11:24",
    "cta_keyword": "POWER",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_THE22/01_YOU-HAVE-A-BUCKET-OF-THE-COMMON_94s.mp4",
@@ -26780,7 +26782,8 @@
    "scheduled_at": "2027-01-02T17:37",
    "cta_keyword": "SUCCESS",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   },
   {
    "file": "KT_YOUR2/01_HOW-TO-USE_99s.mp4",
@@ -26793,9 +26796,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-02T14:15",
-   "cta_keyword": "MIND",
+   "cta_keyword": "SECRET",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   }
  ]
 }
