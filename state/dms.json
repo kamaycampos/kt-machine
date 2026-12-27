@@ -2650,6 +2650,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2MjcyOTUwNjYzOTM1MjozMzE3MzkyNjk3NzMzMDM5NzE1NjgzODIzMjIxOTk3NTY4MAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "17880509049638409": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-27T09:08:18+0000",
+   "sent_at": "2026-12-27T09:08:20.075967+00:00",
+   "user": "mmzakariad",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3NjAzNTg4NjE2Nzc4MTozMzE3MzkzMjk1MzE4MTg0Mjk2ODgyNjE3MDI4NTQ5MDE3NgZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3178,7 +3189,8 @@
   "18295439929292389": "2026-12-27T07:55:41.143008+00:00",
   "18180532639455291": "2026-12-27T08:27:27.725601+00:00",
   "17922658818263784": "2026-12-27T08:48:35.307937+00:00",
-  "17923739868497805": "2026-12-27T09:02:54.605168+00:00"
+  "17923739868497805": "2026-12-27T09:02:54.605168+00:00",
+  "17880509049638409": "2026-12-27T09:08:20.075967+00:00"
  },
  "errors": [
   {
@@ -3560,7 +3572,7 @@
   },
   "17947454064099107": {
    "hidden": 4,
-   "counts": 347,
+   "counts": 348,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
