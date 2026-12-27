@@ -25451,7 +25451,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25468,7 +25468,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains how supporters can get involved through the Kevin Trudeau Fan Club, mentioning special perks like numbered Guru Kev books for contributors and a full week at the world-famous Golden Door Spa in California for those making a larger contribution.\n\nHe details the activities available at the retreat, from massages and hiking to special programs with him.\n\nWhat kind of exclusive event would motivate you to take action?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #manifestation #wish",
    "posted_at": "2026-12-25T08:42",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
@@ -26060,7 +26059,7 @@
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-26T22:18",
+   "scheduled_at": "2027-01-01T08:19",
    "cta_keyword": "GOAL",
    "cta_variant": 0,
    "cta_kind": "offer",
@@ -26541,7 +26540,12 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-26T22:18",
+   "cta_keyword": "GOLD",
+   "cta_kind": "offer",
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
   }
  ]
 }
