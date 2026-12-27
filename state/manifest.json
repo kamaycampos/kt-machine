@@ -25547,7 +25547,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -25564,7 +25564,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says most people have a habit of constantly repeating their story of how they were a victim and why things are hard. He explains that holding onto this story of woe is the exact thing keeping people broke and stuck in life.\n\nHe warns that every time you repeat it, you reinforce that reality, and you must stop telling it to change your life.\n\nAre you ready to drop your story?\n\n#kevintrudeau #mindset #manifestation #successhabits #wealthmindset #wish",
    "posted_at": "2026-12-25T17:42",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
