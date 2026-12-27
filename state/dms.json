@@ -3029,11 +3029,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-20T19:25:15.446170+00:00",
-   "platform": "instagram",
-   "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
-  },
-  {
    "at": "2026-12-20T19:25:22.179259+00:00",
    "platform": "instagram",
    "error": "You cannot access the app till you log in to www.facebook.com and follow the instructions given."
@@ -3178,6 +3173,11 @@
    "platform": "instagram",
    "comment": "18018868931763915",
    "error": "(#-1) El comentario al que intentas responder ya tiene una respuesta."
+  },
+  {
+   "at": "2026-12-27T02:05:31.746965+00:00",
+   "platform": "instagram",
+   "error": "Please reduce the amount of data you're asking for, then retry your request"
   }
  ],
  "withheld": {
