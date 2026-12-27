@@ -2672,6 +2672,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgzODYwNDQxNDU0MzUyNTozMzE3MzkzODc0NzE3ODQ2MDQwNjg3ODA3NTk4NjM3ODc1MgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18098536427694909": {
+   "platform": "instagram",
+   "post": "18000647769065761",
+   "keyword": "WISH",
+   "comment_at": "2026-12-27T09:46:11+0000",
+   "sent_at": "2026-12-27T09:46:23.132511+00:00",
+   "user": "daniela_spatola24",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDEwMTU2NDAxODc2MjkxNDozMzE3Mzk3NTA0ODkyNDc1NzE5OTMzNzU2NDUyMzIwMDUxMgZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3206,7 +3217,8 @@
   "18083175386740729": "2026-12-27T09:08:37.494040+00:00",
   "17915653659667348": "2026-12-27T09:08:37.494040+00:00",
   "18136284536310873": "2026-12-27T09:13:33.122362+00:00",
-  "18136737869302452": "2026-12-27T09:18:28.961415+00:00"
+  "18136737869302452": "2026-12-27T09:18:28.961415+00:00",
+  "18098536427694909": "2026-12-27T09:46:23.132511+00:00"
  },
  "errors": [
   {
@@ -3538,8 +3550,8 @@
    "noticed": "2026-12-18T03:15"
   },
   "18000647769065761": {
-   "hidden": 3,
-   "counts": 117,
+   "hidden": 2,
+   "counts": 119,
    "link": "https://www.instagram.com/reel/DhGQauoqXvs/",
    "posted": "2026-12-18T17:10",
    "noticed": "2026-12-19T06:43"
