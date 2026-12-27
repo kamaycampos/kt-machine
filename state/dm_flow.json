@@ -119,8 +119,8 @@
    "got": [
     "wish"
    ],
-   "fu": 2,
-   "followed": "2026-12-26T21:23:02.604274+00:00"
+   "fu": 3,
+   "followed": "2026-12-27T09:22:49.584812+00:00"
   },
   "41238464439132248": {
    "open": "wish",
@@ -132,8 +132,8 @@
    "got": [
     "wish"
    ],
-   "fu": 2,
-   "followed": "2026-12-26T21:23:02.604274+00:00"
+   "fu": 3,
+   "followed": "2026-12-27T09:22:49.584812+00:00"
   },
   "30241915092080978": {
    "open": null,
@@ -155,8 +155,8 @@
    "got": [
     "wish"
    ],
-   "fu": 2,
-   "followed": "2026-12-26T21:23:02.604274+00:00"
+   "fu": 3,
+   "followed": "2026-12-27T09:22:49.584812+00:00"
   },
   "1965061681570936": {
    "open": "wish",
@@ -877,20 +877,11 @@
    "dm1 with button": 19,
    "tap wish": 13,
    "tap partner": 3,
-   "tap more": 1
+   "tap more": 1,
+   "follow-up 3": 1
   }
  },
  "errors": [
-  {
-   "at": "2026-12-26T13:07:40.458355+00:00",
-   "read": "conversations",
-   "error": "'NoneType' object is not subscriptable"
-  },
-  {
-   "at": "2026-12-26T13:07:48.277099+00:00",
-   "read": "conversations",
-   "error": "'NoneType' object is not subscriptable"
-  },
   {
    "at": "2026-12-26T13:08:01.094288+00:00",
    "read": "conversations",
@@ -1030,6 +1021,16 @@
    "at": "2026-12-26T13:22:03.056075+00:00",
    "read": "conversations",
    "error": "'NoneType' object is not subscriptable"
+  },
+  {
+   "at": "2026-12-27T09:22:49.584812+00:00",
+   "followup": "0207",
+   "error": "(#10) Este mensaje se envi\u00f3 fuera del per\u00edodo permitido."
+  },
+  {
+   "at": "2026-12-27T09:22:49.584812+00:00",
+   "followup": "8117",
+   "error": "(#10) Este mensaje se envi\u00f3 fuera del per\u00edodo permitido."
   }
  ],
  "answered": {
@@ -1097,6 +1098,6 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgzODYwNDQxNDU0MzUyNTozMzE3MzkzOTEzNDExOTAyNDMwMzk3NjI2NDU0MzI0MDE5MgZDZD": "2026-12-27T09:14:06.004833+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2MjcyOTUwNjYzOTM1MjozMzE3Mzk0MjkwMzk0MDIxMDU0MDk0MjMxNTA2NTcwNDQ0OAZDZD": "2026-12-27T09:17:33.637813+00:00"
  },
- "read_until": "2026-12-27T09:20:20",
- "read_ok_at": "2026-12-27T09:22:20.040786+00:00"
+ "read_until": "2026-12-27T09:20:49",
+ "read_ok_at": "2026-12-27T09:22:49.584812+00:00"
 }
