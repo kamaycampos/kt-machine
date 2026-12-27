@@ -25670,7 +25670,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -25688,8 +25688,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau passes along wisdom from Aristotle Onassis: if you are broke, save up your money to eat once a month at a high-end restaurant just to sit in the same room as wealthy people. Being around high-frequency, motivated individuals transforms your own mindset.\n\nWhen was the last time you put yourself in a room full of winners?\n\n#kevintrudeau #successhabits #environment #mindset #wealthy #wish",
    "posted_at": "2026-12-27T14:55",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-27T20:57",
+   "tiktok_buffer_at": "2026-12-27T20:57",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MARKETING/01_ATTITUDE-IS-MORE-IMPORTANT-THAN-SKILLS_67s.mp4",
