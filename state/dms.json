@@ -2453,6 +2453,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY4NDUxMjc3NDkwNTY3NzozMzE3MzMyMjg3NTYzNDI1NDU0Mjk5NzQ1MTg1MTE2OTc5MgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18092640878312188": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-27T00:08:39+0000",
+   "sent_at": "2026-12-27T00:08:51.496151+00:00",
+   "user": "rickvanmeijgaarden",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2MjkyOTM5NjU3MzA2OTozMzE3MzMzNTg0ODcxMzQ2MTQ5MTQxNTY2ODM1MzkyNTEyMAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -2964,7 +2975,8 @@
   "17956007880057016": "2026-12-26T23:44:23.686951+00:00",
   "18180678823456473": "2026-12-26T23:45:38.535072+00:00",
   "18138771955826964": "2026-12-26T23:57:04.055924+00:00",
-  "18148934335614570": "2026-12-27T00:05:12.277997+00:00"
+  "18148934335614570": "2026-12-27T00:05:12.277997+00:00",
+  "18092640878312188": "2026-12-27T00:08:51.496151+00:00"
  },
  "errors": [
   {
@@ -3346,7 +3358,7 @@
   },
   "17947454064099107": {
    "hidden": 9,
-   "counts": 320,
+   "counts": 322,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"

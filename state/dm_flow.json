@@ -697,6 +697,10 @@
   "2207107566585013": {
    "open": "wish",
    "at": "2026-12-26T23:57:16.916046+00:00"
+  },
+  "1423262386360617": {
+   "open": "wish",
+   "at": "2026-12-27T00:09:00.228775+00:00"
   }
  },
  "counts": {
@@ -732,7 +736,8 @@
   },
   "2026-12-27": {
    "follow-up 1": 1,
-   "follow-up 2": 1
+   "follow-up 2": 1,
+   "dm1 with button": 1
   }
  },
  "errors": [
@@ -936,6 +941,6 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDc5MDg5MDQ1MjY2MzMwODozMzE3MzI2MjEwNzU5NjkxNjExODU4MzcxOTY2MzUwMTMxMgZDZD": "2026-12-26T23:02:20.467137+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDA5MjkwMTcxMjk1NjA1OTozMzE3MzMwODc0NjIyMjE2ODE1OTQzNzA3ODI1ODUxNTk2OAZDZD": "2026-12-26T23:44:34.186000+00:00"
  },
- "read_until": "2026-12-27T00:06:41",
- "read_ok_at": "2026-12-27T00:08:41.021398+00:00"
+ "read_until": "2026-12-27T00:07:15",
+ "read_ok_at": "2026-12-27T00:09:15.340587+00:00"
 }
