@@ -987,6 +987,10 @@
   "1202764669224686": {
    "open": "wish",
    "at": "2026-12-27T21:50:51.604151+00:00"
+  },
+  "2152072032080736": {
+   "open": "wish",
+   "at": "2026-12-27T21:56:24.426721+00:00"
   }
  },
  "counts": {
@@ -1023,7 +1027,7 @@
   "2026-12-27": {
    "follow-up 1": 27,
    "follow-up 2": 46,
-   "dm1 with button": 38,
+   "dm1 with button": 39,
    "tap wish": 25,
    "tap partner": 5,
    "tap more": 2,
@@ -1264,7 +1268,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDAzODA2NDMyNTQzOTU5OTozMzE3NDcxOTc5NjM4MTg1NjM5MjI3OTc0ODE1NzM3NDQ2NAZDZD": "2026-12-27T20:59:24.665019+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTk3MDA2MTkzNTM0NjA3NjozMzE3NDU1MDU4OTAwNjI5ODkwMzQ3ODc1NzE5NzA4NjcyMAZDZD": "2026-12-27T21:50:51.604151+00:00"
  },
- "read_until": "2026-12-27T21:52:48",
- "read_ok_at": "2026-12-27T21:54:48.322051+00:00",
+ "read_until": "2026-12-27T21:54:56",
+ "read_ok_at": "2026-12-27T21:56:56.206085+00:00",
  "swept": "2026-12-27 missed DMs"
 }
