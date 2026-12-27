@@ -2792,6 +2792,17 @@
    "user": "tm461966",
    "message": "skipped: already sent to this person",
    "public_reply": "ok"
+  },
+  "17918917779482016": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-27T14:30:29+0000",
+   "sent_at": "2026-12-27T14:30:42.370186+00:00",
+   "user": "moooooood",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg5NjUyODU0Mzc0Mjk5NjozMzE3NDI4OTc4NzY2NjIyMDYyNTM1Mzg5Mzg2NjM3MzEyMAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3330,7 +3341,8 @@
   "17960995062295498": "2026-12-27T13:00:25.258125+00:00",
   "17888965866628730": "2026-12-27T13:31:46.950099+00:00",
   "18085414838721437": "2026-12-27T13:51:46.922092+00:00",
-  "18132273149488641": "2026-12-27T13:51:46.922092+00:00"
+  "18132273149488641": "2026-12-27T13:51:46.922092+00:00",
+  "17918917779482016": "2026-12-27T14:30:42.370186+00:00"
  },
  "errors": [
   {
@@ -3712,7 +3724,7 @@
   },
   "17947454064099107": {
    "hidden": 11,
-   "counts": 369,
+   "counts": 371,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
