@@ -623,7 +623,10 @@ DANGLE = {"they", "he", "she", "we", "i", "it's", "its", "because", "which", "wh
           "goes", "well", "then", "immediately", "start", "working", "one", "some", "any"}
 try:
     _av = json.load(open(os.path.join(ROOT, "state", "tiktok_avoid.json"))).get("topics", {})
-    AVOID_WORDS = re.compile("|".join(re.escape(w) for ws in _av.values() for w in (ws if isinstance(ws, list) else [])) or "zzzz", re.I)
+    # the values are regexes (check_plan reads them the same way); the old list reading matched nothing (27 Dec 2026)
+    AVOID_WORDS = re.compile("|".join(f"(?:{ws})" for ws in _av.values() if isinstance(ws, str))
+                             or "|".join(re.escape(w) for ws in _av.values() for w in (ws if isinstance(ws, list) else []))
+                             or "zzzz", re.I)
 except (OSError, ValueError, AttributeError):
     AVOID_WORDS = re.compile("zzzz")
 STRONG_OPEN = re.compile(r"^(the secret (to|of)|this is why|why you|you should|you need|you have to|you must|you can|"
@@ -976,8 +979,7 @@ def _windows(v, used):
     (19), the hook missing a health word after its line break (13), 10-word hooks (12), "So ..." wind-up openings (25),
     he/she/they hooks (8), number fragments (4). Each of those is now ruled out here, so a free call is never spent on it."""
     ss, out = sentences(v), []
-    clean_s = lambda t: not (CRUDE.search(t) or ADS.search(t) or (not KT and REVIEW.search(t))
-                             or AVOID_WORDS.search(t) or (HARSH and HARSH.search(t)))
+    clean_s = lambda t: not (CRUDE.search(t) or ADS.search(t) or (not KT and REVIEW.search(t)) or (HARSH and HARSH.search(t)))
     for i, (sen, a, b) in enumerate(ss):
         if any(x - 5 <= a <= y + 5 for x, y in used):
             continue
@@ -1010,6 +1012,8 @@ def _windows(v, used):
         if not hk:
             continue
         hook_txt = " ".join(hk)          # the lane word must survive the line break
+        if not KT and AVOID_WORDS.search(hook_txt.lower()):
+            continue                     # TikTok's hold list reads the hook: a held hook sinks a one-clip plan
         if (HOOK_LANE and not HOOK_LANE.search(hook_txt)) or (KT and (OFF_LANE.search(hook_txt) or not LANE.search(txt))):
             continue
         j, body = i, [(q, a, b)]
