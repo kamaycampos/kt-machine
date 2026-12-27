@@ -782,8 +782,8 @@
     "wish",
     "partner"
    ],
-   "fu": 2,
-   "followed": "2026-12-27T10:38:31.375625+00:00"
+   "fu": 3,
+   "followed": "2026-12-27T22:38:38.140217+00:00"
   },
   "1518899803497484": {
    "open": "partner",
@@ -1033,7 +1033,7 @@
    "tap wish": 25,
    "tap partner": 5,
    "tap more": 2,
-   "follow-up 3": 39,
+   "follow-up 3": 40,
    "dm keyword": 1
   }
  },
@@ -1270,7 +1270,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDAzODA2NDMyNTQzOTU5OTozMzE3NDcxOTc5NjM4MTg1NjM5MjI3OTc0ODE1NzM3NDQ2NAZDZD": "2026-12-27T20:59:24.665019+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTk3MDA2MTkzNTM0NjA3NjozMzE3NDU1MDU4OTAwNjI5ODkwMzQ3ODc1NzE5NzA4NjcyMAZDZD": "2026-12-27T21:50:51.604151+00:00"
  },
- "read_until": "2026-12-27T22:35:57",
- "read_ok_at": "2026-12-27T22:37:57.843847+00:00",
+ "read_until": "2026-12-27T22:36:54",
+ "read_ok_at": "2026-12-27T22:38:54.987032+00:00",
  "swept": "2026-12-27 missed DMs"
 }
