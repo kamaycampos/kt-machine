@@ -1,0 +1,33 @@
+name: oneoff check
+on:
+  push:
+    paths: [".github/workflows/oneoff_check.yml"]
+permissions: { contents: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - name: Our own captions only (viral reel, the SUCCESS reel); comment counts as numbers
+        run: |
+          python - <<'P'
+          import json, os, re, requests
+          G="https://graph.facebook.com/v21.0"; tok=os.environ["FB_ACCESS_TOKEN"]; ig=os.environ["IG_USER_ID"]
+          j=requests.get(f"{G}/{ig}/media",params={"fields":"id,caption,permalink,timestamp,comments_count","limit":40,"access_token":tok}).json()
+          out=[]
+          for m in j.get("data",[]):
+              cap=m.get("caption") or ""
+              asked=re.findall(r"\b[Cc]omment\s+[\"“']?([A-Za-z]{2,})",cap)
+              if "DhYoTUjiHt6" in (m.get("permalink") or "") or "SUCCESS" in [a.upper() for a in asked]:
+                  out.append({"link":m["permalink"],"at":m["timestamp"],"asked":asked,"comments":m.get("comments_count"),"caption":cap})
+          json.dump(out,open("state/oneoff_check.json","w"),indent=1,ensure_ascii=False)
+          P
+      - run: |
+          git config user.name kt-machine; git config user.email noreply@github.com
+          git add state/oneoff_check.json; git commit -q -m "oneoff check"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done
