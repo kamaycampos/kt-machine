@@ -26757,7 +26757,12 @@
    "hook": "how to control",
    "bytes": 24693069,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -26765,7 +26770,16 @@
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
    "cta_variant": 0,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DheaZNUpUcT/",
+    "youtube": "https://youtube.com/shorts/kdWVqWrhLmw"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"We knew how to control the mind, actually shut it off instead of having that chatter going nonstop in your head. We could control the mind and actually broadcast a picture of what we wanted on a very narrow beam right in between alpha and theta. And we call that the wealth wave or the billionaire brainwave. And when you do that, people like yourself that are psychic or intuitives and can see or feel energy or are empaths.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-27T21:19",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_THE21/02_HOW-TO-HAVE-POWER_96s.mp4",
