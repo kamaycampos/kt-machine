@@ -197,13 +197,19 @@ def facebook_stats(clips):
         tok = cache.get(prefix)
         if not tok:
             continue
+        # VIEWS TOO (28 Dec 2026). Facebook gives a reel's view count on the same call ("views"), read
+        # and checked on KT and WB reels; the factory only asked for likes and comments, so the panel and
+        # every report had no Facebook views at all. A video that refuses the field is asked again without it.
+        f_all = "likes.summary(true),comments.summary(true)"
         d = _j(requests.get(f"https://graph.facebook.com/v21.0/{vid}", timeout=T,
-                            params={"access_token": tok,
-                                    "fields": "likes.summary(true),"
-                                              "comments.summary(true)"}))
+                            params={"access_token": tok, "fields": f_all + ",views"}))
+        if d.get("error"):
+            d = _j(requests.get(f"https://graph.facebook.com/v21.0/{vid}", timeout=T,
+                                params={"access_token": tok, "fields": f_all}))
         if d.get("error"):
             continue
         out[c["file"]] = {
+            "views": d.get("views"),
             "likes": ((d.get("likes") or {}).get("summary") or {}).get(
                 "total_count"),
             "comments": ((d.get("comments") or {}).get("summary") or {}).get(
