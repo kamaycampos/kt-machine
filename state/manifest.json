@@ -25701,7 +25701,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -25719,7 +25719,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains the training balance scale. Most people spend all their time on techniques, methods, and strategies when trying to make money.\n\nWithout the right vibration, doing everything right still will not bring great results. But with the right attitude, even using the wrong technique can yield spectacular outcomes.\n\nAre you focusing more on skills or your mindset?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-26T15:25",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
