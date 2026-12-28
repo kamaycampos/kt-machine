@@ -1,0 +1,24 @@
+name: oneoff check
+on:
+  push:
+    paths: [".github/workflows/oneoff_check.yml"]
+permissions: { contents: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - name: First line of our own viral reel caption
+        run: |
+          python - <<'P'
+          import json, os, requests
+          j=requests.get("https://graph.facebook.com/v21.0/17947454064099107",params={"fields":"caption","access_token":os.environ["FB_ACCESS_TOKEN"]}).json()
+          json.dump({"first_lines":(j.get("caption") or "").split("\n\n")[0],"error":(j.get("error") or {}).get("message")},open("state/oneoff_check.json","w"),ensure_ascii=False)
+          P
+      - run: |
+          git config user.name kt-machine; git config user.email noreply@github.com
+          git add state/oneoff_check.json; git commit -q -m "oneoff check"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done
