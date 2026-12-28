@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install -q gradio_client
-      - run: python3 ktseva/ltx.py 25 23
+      - run: python3 ktseva/ltx.py 25
         env: {HF_TOKEN: "${{ secrets.HF_TOKEN }}"}
       - uses: actions/upload-artifact@v4
         with: {name: ltx, path: /tmp/ks, retention-days: 7}

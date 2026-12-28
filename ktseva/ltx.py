@@ -12,7 +12,7 @@ def find(o):
     for x in (o.values() if isinstance(o, dict) else o if isinstance(o, (list, tuple)) else []):
         r = find(x)
         if r: return r
-RUNS = {"25": ("Lightricks/LTX-2.5", "/run", dict(prompt=P, image_path=handle_file(IMG), height=832, width=1088, duration_s=8, seed=7, auto_len=False, randomize_seed=False, do_enhance=False)),
+RUNS = {"25": ("Lightricks/LTX-2.5", "/run", dict(prompt=P, image_path=handle_file(IMG), height=832, width=1088, duration_s=5, seed=7, auto_len=False, randomize_seed=False, do_enhance=False)),
         "23": ("Lightricks/LTX-2-3", "/generate_video", dict(input_image=handle_file(IMG), prompt=P, duration=6, enhance_prompt=False, seed=7, randomize_seed=False, height=832, width=1088))}
 for k in sys.argv[1:]:
     s, api, kw = RUNS[k]; t = time.time()
