@@ -21,6 +21,7 @@ mixing, the keyword freezing, the fence between the two accounts. All of that
 is hard-won and lives in engine/. This file only decides when it runs and where
 the files are.
 """
+from datetime import datetime as _dt_ig
 import json
 import os
 import sys
@@ -472,6 +473,30 @@ def main():
         freed += 1
         log(f"released a dead posting lock: {c['file']}")
     if freed:
+        engine.save(man)
+
+    # INSTAGRAM GETS ONE MORE TRY (28 Dec 2026). WB KT_THE14 went out on Facebook, YouTube and TikTok on
+    # 27 Dec, but Instagram "timed out waiting for Instagram to fetch the video (3 min)" - its media was never
+    # published, and nothing ever sent it again (TikTok has its own retry; Instagram had none). A clip whose
+    # Instagram leg timed out or could not be fetched is now re-sent to Instagram ONLY, once, 30+ min later.
+    # publish() skips every platform already marked posted, so nothing else is posted twice.
+    _now = engine.now_local()
+    for c in man["clips"]:
+        _ig = str((c.get("status") or {}).get("instagram", ""))
+        if c.get("ig_retried") or c.get("posting") or c.get("retry_only") or not c.get("posted_at") or not (
+                _ig.startswith("timed out waiting for Instagram") or _ig.startswith("could not fetch the video")):
+            continue
+        try:
+            _age = (_now - _dt_ig.strptime(c["posted_at"][:16], "%Y-%m-%dT%H:%M")).total_seconds()
+        except ValueError:
+            continue
+        if not 1800 <= _age <= 2 * 86400:
+            continue
+        c["ig_retried"] = True
+        c["retry_only"] = ["instagram"]
+        c["done"] = False
+        c["status"].pop("instagram", None)
+        log(f"instagram retry queued: {c['file']} (last try: {_ig[:60]})")
         engine.save(man)
 
     changed = engine.plan(man)
