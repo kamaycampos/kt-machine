@@ -19608,6 +19608,76 @@
    "hook": [
     "You try to follow"
    ]
+  },
+  "ep_v6qh3hy_p2/DONT-LOOK-AT-MILLIONAIRES": {
+   "plan": "ep_v6qh3hy_p2",
+   "source": "v6qh3hy.mp4",
+   "brand": "KT_THE23",
+   "tries": 1,
+   "why": [
+    "FAIL 01_DONT-LOOK-AT-MILLIONAIRES_86s.mp4: [FAIL] 01_DONT-LOOK-AT-MILLIONAIRES_86s.mp4                   25 captions vs the sound  median +0.00s  worst-10% 0.56s  | words captioned 100%"
+   ],
+   "slug": "DONT-LOOK-AT-MILLIONAIRES",
+   "in": 417.68,
+   "out": 504.8,
+   "start_words": "we don't look at millionaires",
+   "end_words": "up maybe something they loved.",
+   "hook": [
+    "don't look at millionaires"
+   ]
+  },
+  "ep_v6y4es4_p6/YOU-DONT-REALLY-NEED-ITS-OVERKILL": {
+   "plan": "ep_v6y4es4_p6",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN9",
+   "tries": 1,
+   "why": [
+    "FAIL 02_YOU-DONT-REALLY-NEED-ITS-OVERKILL_97s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "YOU-DONT-REALLY-NEED-ITS-OVERKILL",
+   "in": 1934.08,
+   "out": 2037.28,
+   "start_words": "you don't really need it's",
+   "end_words": "tell you that that's secondary.",
+   "hook": [
+    "you don't really",
+    "need it's overkill"
+   ]
+  },
+  "ep_v6y4es4_p6/HOW-IS-IT-POSSIBLE": {
+   "plan": "ep_v6y4es4_p6",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN9",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-IS-IT-POSSIBLE_54s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "HOW-IS-IT-POSSIBLE",
+   "in": 356.8,
+   "out": 406.16,
+   "start_words": "how is it possible that",
+   "end_words": "I expose things like that.",
+   "hook": [
+    "how is it possible"
+   ]
+  },
+  "ep_v7j9ofw_p12/YOU-DID-NOT-GROW-UP-IN-A": {
+   "plan": "ep_v7j9ofw_p12",
+   "source": "v7j9ofw.mp4",
+   "brand": "KT_IS3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-DID-NOT-GROW-UP-IN-A_97s.mp4: [FAIL] 01_YOU-DID-NOT-GROW-UP-IN-A_97s.mp4                    21 captions vs the sound  median +0.03s  worst-10% 0.21s  | words captioned 99%  UNCAPTIONED SPEECH [(24.5, 26.1)]"
+   ],
+   "slug": "YOU-DID-NOT-GROW-UP-IN-A",
+   "in": 85.68,
+   "out": 184.88,
+   "start_words": "You did not grow up",
+   "end_words": "Let me get into it.",
+   "hook": [
+    "You did not grow up",
+    "in a wealthy family"
+   ]
   }
  },
  "attempts": {
@@ -19802,8 +19872,9 @@
   "ep_v66j311_p4": 2,
   "ep_v6xt8s2_p6": 2,
   "ep_vy7c395894_p2": 2,
-  "ep_v6qh3hy_p2": 1,
-  "ep_v6y4es4_p6": 1,
-  "ep_v7j9ofw_p12": 1
+  "ep_v6qh3hy_p2": 2,
+  "ep_v6y4es4_p6": 2,
+  "ep_v7j9ofw_p12": 2,
+  "ep_v6s6277_p4": 1
  }
 }
