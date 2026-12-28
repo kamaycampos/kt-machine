@@ -103,7 +103,13 @@ def offer(step, link=True):
     bs = [{"type": "postback", "title": b["title"], "payload": "KTFLOW_" + b["goto"].upper()} for b in buttons(step)]
     lb = S(step).get("link_button")
     if link and lb and lb.get("url") and (not lb.get("until") or today() <= lb["until"]):
-        bs.append({"type": "web_url", "url": lb["url"], "title": lb["title"][:20]})
+        if lb.get("as_tap"):
+            # 28 Dec 2026: as a straight link it cut taps from 47% to 18% (people opened the page and never wrote
+            # back, so no follow-ups and no $25 offer). As a tap it sends the gift cards in the chat AND opens
+            # Instagram's 24 h window, like "Yes, send me both".
+            bs.append({"type": "postback", "title": lb["title"][:20], "payload": "KTFLOW_" + step.upper()})
+        else:
+            bs.append({"type": "web_url", "url": lb["url"], "title": lb["title"][:20]})
     return {"attachment": {"type": "template", "payload": {"template_type": "button", "text": S(step)["offer"],
             "buttons": bs[:3]}}}
 
@@ -291,7 +297,26 @@ def nudge(page, tok, d, now):
             sent += three_step(page, tok, rid, v, age, now, d)
         else:
             sent += one_step(page, tok, rid, v, age, now, d)
+        sent += last_call(page, tok, rid, v, now, d)
     return sent
+
+
+def last_call(page, tok, rid, v, now, d):
+    """LAST CALL (28 Dec 2026, built for Kamay's OK, off until he says yes): once, between "from" and "until"
+    (Chicago date, like the free training page), to someone who tapped and is still inside Instagram's 24 h
+    window: the free recording comes down and GIN's joining fee goes up. mode: off | test (testers) | live."""
+    lc = cfg().get("last_call") or {}
+    mode = lc.get("mode", "off")
+    if mode == "off" or v.get("last_call") or not lc.get("text"):
+        return 0
+    if not (lc.get("from", "9999") <= today() <= lc.get("until", "0000")):
+        return 0
+    if mode == "test" and not tester(rid, v):
+        return 0
+    if now - datetime.fromisoformat(v["at"]) < timedelta(minutes=30):
+        return 0                                  # never on top of a message they just got
+    v["last_call"] = now.isoformat()
+    return _say(page, tok, rid, lc["text"], now, d, "last call")
 
 
 def _late(x):
