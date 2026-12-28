@@ -1051,11 +1051,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-26T13:08:40.489459+00:00",
-   "read": "conversations",
-   "error": "'NoneType' object is not subscriptable"
-  },
-  {
    "at": "2026-12-26T13:08:52.451711+00:00",
    "read": "conversations",
    "error": "'NoneType' object is not subscriptable"
@@ -1199,6 +1194,11 @@
    "at": "2026-12-27T14:51:47.827403+00:00",
    "read": "conversations",
    "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
+  },
+  {
+   "at": "2026-12-28T00:02:54.432610+00:00",
+   "read": "conversations",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
   }
  ],
  "answered": {
@@ -1284,7 +1284,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg4MTMyNDQ2NDY1NDk2NDozMzE3NDg4NTYyMDM4MTcxNzgyMzc2MjY2MDIwNTc4OTE4NAZDZD": "2026-12-27T23:29:14.121861+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTI0MjUyNDkxMzM0MjEyMjozMzE3NDkxMTc1NDYyNjI3MDI0MjYzNDIxMjExMTgxMDU2MAZDZD": "2026-12-27T23:52:56.138937+00:00"
  },
- "read_until": "2026-12-28T00:00:36",
- "read_ok_at": "2026-12-28T00:02:36.435518+00:00",
+ "read_until": "2026-12-28T00:00:47",
+ "read_ok_at": "2026-12-28T00:02:47.534809+00:00",
  "swept": "2026-12-27 missed DMs"
 }
