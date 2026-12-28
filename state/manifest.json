@@ -26167,7 +26167,12 @@
    "hook": "Never expected to see the money ever again",
    "bytes": 12830935,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -26175,7 +26180,16 @@
    "cta_keyword": "FREEDOM",
    "cta_variant": 1,
    "cta_kind": "offer",
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,SECRET,MIND,SUCCESS,FREEDOM,POWER,GOAL",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhehV1lSVcc/",
+    "youtube": "https://youtube.com/shorts/Xp1YKrc4IrE"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"I never asked for the money. To me, it was a gift if he wanted to pay it fine. If he didn't, he didn't have to. Well, he got sideways and was never in a position to pay it back. And I never asked and I still remained a friend, but he was afraid to call me.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-27T22:20",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_TIPS2/01_THE-99-PERCENT-CONVICTION-RATE_41s.mp4",
