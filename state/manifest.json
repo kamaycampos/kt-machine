@@ -25823,7 +25823,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -25841,7 +25841,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau breaks down the foundational keys to making millions on the internet, starting with communication skills. Because of social media, most people have forgotten how to truly get their point across.\n\nHe explains that all income generated online comes down to your ability to communicate with a customer in 60 seconds or less.\n\nHow clearly are you communicating your message to the world?\n\n#kevintrudeau #communication #mindset #businessstrategy #success #wish",
    "posted_at": "2026-12-26T17:25",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
