@@ -51,6 +51,37 @@ def publish(c, ig, tok):
     return {"media_id": p["id"], "permalink": m.get("permalink"), "posted": m.get("timestamp")}
 
 
+def score(c, ig, tok, now):
+    """28 Dec 2026: read a posted carousel's numbers once an hour (views, reach, saves, shares,
+    likes, comments) so it can be judged by keyword DMs per 1,000 views against the reels.
+    Each metric is asked alone: one name Instagram refuses must not blank the rest."""
+    mid = (c.get("result") or {}).get("media_id")
+    last = (c.get("score") or {}).get("read_at")
+    if not mid or (last and (now - datetime.fromisoformat(last)).total_seconds() < 3500):
+        return False
+    out = {"read_at": now.isoformat(timespec="seconds")}
+    m = _j(requests.get(f"{G}/{mid}", timeout=T,
+                        params={"fields": "like_count,comments_count", "access_token": tok}))
+    out["likes"], out["comments"] = m.get("like_count"), m.get("comments_count")
+    for k in ("views", "reach", "saved", "shares", "total_interactions"):
+        r = _j(requests.get(f"{G}/{mid}/insights", timeout=T, params={"metric": k, "access_token": tok}))
+        try:
+            out[k] = r["data"][0]["values"][0]["value"]
+        except (KeyError, IndexError, TypeError):
+            out[k] = None
+            out.setdefault("refused", []).append(k)
+    try:
+        sent = json.load(open(os.path.join(ROOT, "state", "dms.json"))).get("sent", {})
+        out["dms"] = sum(1 for v in sent.values() if v.get("post") == mid)
+    except (OSError, ValueError, AttributeError):
+        pass
+    if out.get("views") and out.get("dms") is not None:
+        out["dms_per_1000_views"] = round(out["dms"] * 1000 / out["views"], 2)
+    c["score"] = out
+    print(f"carousel {c['name']} score: {out}")
+    return True
+
+
 def main():
     try:
         q = json.load(open(Q))
@@ -58,8 +89,15 @@ def main():
         return 0
     now = datetime.now(timezone.utc)
     changed = False
+    ig, tok = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
     for c in q:
-        if c.get("result") or c.get("off"):
+        if c.get("result") and ig and tok:
+            try:
+                changed = score(c, ig, tok, now) or changed
+            except requests.RequestException as e:
+                print(f"carousel {c.get('name')} score failed: {e}")
+            continue
+        if c.get("off"):
             continue
         if now < datetime.fromisoformat(c["at"].replace("Z", "+00:00")):
             continue
