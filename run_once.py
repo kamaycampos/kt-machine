@@ -186,7 +186,8 @@ def mark_winners(man):
         if (not c.get("posted_at") or c["posted_at"] < cut or views.get(c["file"], 0) < WIN_MIN
                 or poster.cred_prefix(poster.brand_of(c)) == "AR"):       # Yaren's brand is hers
             continue
-        if _tt_reached((c.get("status") or {}).get("tiktok")) or c.get("tiktok_winner"):
+        if (_tt_reached((c.get("status") or {}).get("tiktok")) or c.get("tiktok_winner")
+                or poster.tiktok_already(c)):           # TikTok already has it (28 Dec 2026)
             continue
         c["tiktok_winner"] = views[c["file"]]
         c["tiktok_retry"] = True

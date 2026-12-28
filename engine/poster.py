@@ -2117,6 +2117,28 @@ _AVOID = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))
                       "state", "tiktok_avoid.json")
 
 
+
+# NEVER SEND TIKTOK A CLIP IT ALREADY HAS (28 Dec 2026). On 27 Dec KT re-uploaded KT_CURTAIN, a reel that had
+# been on TikTok since 8 Dec: its status had been overwritten ("not sent - 5 API uploads a day"), so the
+# winner rule took it for one that never went. TikTok treats a second upload of the same video as duplicate
+# content and pulls it, and every take-down cuts the reach of the account's next posts (KT's next two got 30
+# and 0 views). The account's own record (state/tiktok_history.json, written from TikTok's list of the
+# account's videos) is the truth, whatever the status says: a clip TikTok shows, or took down, is never sent again.
+def tiktok_already(clip):
+    """'' when TikTok has never had this clip, else why it must not be sent again."""
+    try:
+        h = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                        "state", "tiktok_history.json")))
+    except (OSError, ValueError):
+        return ""
+    f = str(clip.get("file", ""))
+    if any(g.get("file") == f for g in (h.get("gone") or [])):
+        return "not for TikTok - TikTok took this clip down before; never upload it twice"
+    if f in (h.get("seen") or {}):
+        return "posted"
+    return ""
+
+
 def tiktok_risk(clip):
     """The avoided topic this clip's hook or caption touches, or ''."""
     try:
@@ -2225,6 +2247,10 @@ def publish(clip, path, public_url, only=None):
             out[name] = clip.get("status", {}).get(name) or "off for this account"
             continue
         if name == "tiktok" and not (only and name not in only):
+            _had = tiktok_already(clip)                 # never twice on TikTok (28 Dec 2026)
+            if _had:
+                out[name] = _had
+                continue
             risk = "" if clip.get("tiktok_winner") else tiktok_risk(clip)    # a proven winner passes (26 Dec 2026)
             if risk:
                 out[name] = f"not for TikTok - {risk} (state/tiktok_avoid.json)"
