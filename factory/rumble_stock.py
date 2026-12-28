@@ -91,8 +91,9 @@ def main():
             _lists |= {x["id"] for x in json.load(open(os.path.join(HERE, _f)))["episodes"]}
     # A listed episode refused only for its resolution gets another try (10 Nov 2026: four of
     # Kevin's 720p shows were downloaded, then thrown away by the old 1080p gate).
-    for _v in [v for v, e in idx.items() if e.get("status") == "rejected" and v in _lists
-               and (e.get("height") or 0) >= 360]:
+    # 27 Dec 2026: and any show refused only by the old 1080p gate (720p+, now the floor everywhere) is tried again too.
+    for _v in [v for v, e in idx.items() if e.get("status") == "rejected"
+               and (e.get("height") or 0) >= (360 if v in _lists else 720)]:
         del idx[_v]
     waiting = [v for v, e in idx.items() if e.get("status") == "stocked" and not e.get("test")
                and v not in planned and v in _lists]
