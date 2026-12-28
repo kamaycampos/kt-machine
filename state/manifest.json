@@ -25977,7 +25977,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
    },
    "media_tag": "media4",
@@ -25995,8 +25995,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says most people think they have a high willingness to learn, but when things get hard, they quit and go back to living in debt.\n\nHe explains that true teachability means having a high willingness to learn and a willingness to accept change. When he tells students to change something and they start arguing, he tells them the session is over.\n\nWhat are you willing to change today to get what you want?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #manifestation #wish",
    "posted_at": "2026-12-28T11:08",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-28T17:29",
+   "tiktok_buffer_at": "2026-12-28T17:29",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_HOW4/01_IT-IS-EASIER-TODAY-TO-GET-RICH_52s.mp4",
