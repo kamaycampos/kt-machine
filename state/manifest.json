@@ -25761,7 +25761,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -25779,7 +25779,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says every day you should be listening to positive motivational and inspirational audios. Every time you are driving, shut off the radio.\n\nHe explains that when you feed your mind with positive and inspirational material every single day, your life will change. There are thousands of hours of spectacular material available to members.\n\nWhat are you feeding your mind with first thing in the morning?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-26T20:07",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
