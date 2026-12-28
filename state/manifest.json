@@ -26760,7 +26760,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "processing via Buffer - not confirmed live after 4 min (Buffer post 6b31cbd6ff2c8162daaa668c)",
+    "tiktok": "posted",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -26774,14 +26774,16 @@
    "posting": false,
    "links": {
     "instagram": "https://www.instagram.com/reel/DheaZNUpUcT/",
-    "youtube": "https://youtube.com/shorts/kdWVqWrhLmw"
+    "youtube": "https://youtube.com/shorts/kdWVqWrhLmw",
+    "tiktok": "https://tiktok.com/@what_do_you_wan7t/video/7724178855686180126"
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"We knew how to control the mind, actually shut it off instead of having that chatter going nonstop in your head. We could control the mind and actually broadcast a picture of what we wanted on a very narrow beam right in between alpha and theta. And we call that the wealth wave or the billionaire brainwave. And when you do that, people like yourself that are psychic or intuitives and can see or feel energy or are empaths.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-27T21:19",
    "tiktok_resend": true,
    "tt_copy": "2026-12-28T02:43",
    "tiktok_at": "2026-12-28T02:43",
-   "tiktok_tries": 1
+   "tiktok_tries": 1,
+   "buffer_checks": 1
   },
   {
    "file": "KT_THE21/02_HOW-TO-HAVE-POWER_96s.mp4",
