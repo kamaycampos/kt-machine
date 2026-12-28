@@ -151,7 +151,7 @@
  "_why_reply_yes": "25 Dec 2026, Kamay 'Yes, add the line': DM 1 ends with 'Reply YES and I'll send you the rest.' A typed reply to DM 1 (YES or any words that are not a no/stop) counts as the tap: gift + follow-ups. dm/flow.py tapped().",
  "_why_recording": "26 Dec 2026, Kamay: it's a RECORDING, not a live call -> 'free recorded call' / 'the recording comes down' everywhere.",
  "_why_link_button": "27 Dec 2026, Kamay 'Yes, add the button': DM 1 also carries a button that opens the free Your Wish Is Your Command audio + ebook page straight away, next to 'Yes, send me both' (55% never tapped DM 1, so never got the gift). Tappers still get the cards and follow-ups. If Instagram refuses it, DM 1 goes without it (dm/flow.py send_offer).",
- "sweep_once": "2026-12-27 missed DMs",
+ "sweep_once": "2026-12-28 typed yes",
  "reread_comments_once": "2026-12-27 link asks",
  "_why_sweep": "27 Dec 2026, Kamay ('There must be so many ... not answered', 'Fill every hole'): one look back over 24 h of DMs (Instagram lets us answer only within 24 h of their last message) and one re-read of 7 days of comments; each runs once (dm_flow.json swept / dms.json reread)."
 }

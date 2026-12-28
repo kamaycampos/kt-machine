@@ -238,9 +238,18 @@ def tapped(text, step):
     return titles.get(t.lower()) or (cfg().get("button_aliases") or {}).get(t.lower()) or (bs[0]["goto"] if says_yes(t, step) else None)
 
 
+YES_MORE = re.compile(r"\b(mentor me|both|send (it|me|both|the link)|i'?m in|count me in|let'?s go|interested|"
+                      r"yes,? (please|mentor me|send me both))\b", re.I)
+YES_EMOJI = set("👍✅🙏❤️🔥💯🙌👌☑️✔️💪😊🥰")
+
+
 def says_yes(t, step):
-    """A typed yes; after DM 1 (the first step) any reply that is not a no counts too."""
-    return bool(YES.match(t)) or (step == cfg()["order"][0] and not NO.match(t))
+    """A typed yes; after DM 1 (the first step) any reply that is not a no counts too. 28 Dec 2026: people type
+    instead of tapping ("Yes", "mentor me", "send it", "both", a 👍), so those count as the button too."""
+    if NO.match(t):
+        return False
+    only_emoji = t and not re.search(r"\w", t) and any(ch in YES_EMOJI for ch in t)
+    return bool(YES.match(t)) or bool(YES_MORE.search(t)) or bool(only_emoji) or step == cfg()["order"][0]
 
 
 def first_name(tok, rid):
@@ -393,9 +402,9 @@ def run(dry=False):
     d, now = load(), datetime.now(timezone.utc)
     # someone who never answered DM 1 can still reply days later: their reply reopens Instagram's
     # 24 h window, so it still counts as the tap (25 Dec 2026)
-    waiting = {k: v for k, v in d["people"].items()
-               if v.get("open") and (now - datetime.fromisoformat(v["at"]) < DAY
-                                     or (v["open"] == c["order"][0] and not v.get("got")))}
+    # 28 Dec 2026 (Doobie typed "Yes" a day after the $25 offer and got nothing): anyone with an offer open counts,
+    # however long ago it was sent - their new message reopens Instagram's 24 h window, so the step can go now
+    waiting = {k: v for k, v in d["people"].items() if v.get("open")}
     legacy = c.get("legacy_offer_text", "")
     # A VIRAL HOUR (25 Dec 2026, Kamay: "make sure is all ready in case our clips ... get hiper viral"). One page
     # is the 25 newest conversations; with more than 25 new messages between two passes (~30-60 s) the rest

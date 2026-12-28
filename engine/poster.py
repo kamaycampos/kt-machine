@@ -261,7 +261,19 @@ def kt_ask_words():
                 today = datetime.date.today().isoformat()
             if today > d["ask_until"]:
                 words = d["ask_after"]
-        return [k.strip().upper() for k in words if k.strip()]
+        words = [k.strip().upper() for k in words if k.strip()]
+        # ONLY PROVEN WORDS IN A CAPTION (28 Dec 2026, Kamay via Muse: "No new keyword goes live unproven again").
+        # A word goes in a caption only after the bot has answered at least one real comment for it (an Instagram
+        # message id in state/dms.json); the other words stay a silent backup the bot still answers. WISH always.
+        try:
+            with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "dms.json")) as f:
+                sent = json.load(f).get("sent", {})
+            proven = {str(v.get("keyword", "")).upper() for v in sent.values()
+                      if str(v.get("message", "")).startswith("aWdf") and v.get("platform") == "instagram"}
+            words = [w for w in words if w in proven or w == "WISH"] or ["WISH"]
+        except (OSError, ValueError):
+            words = [w for w in words if w == "WISH"] or ["WISH"]
+        return words
     except (OSError, ValueError):
         return []
 
