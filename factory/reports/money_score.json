@@ -1,12 +1,12 @@
 {
- "made_at": "2026-12-28T19:57Z",
+ "made_at": "2026-12-28T23:12Z",
  "days": 30,
  "clips": 161,
- "dms": 273,
+ "dms": 274,
  "dms_per_clip": 1.7,
  "clips_with_dms": 30,
  "keywords": {
-  "WISH": 218,
+  "WISH": 219,
   "MONEY": 42,
   "BRAIN": 24,
   "GOLD": 7,
@@ -38,10 +38,10 @@
    {
     "group": "words and thoughts",
     "clips": 27,
-    "dms": 168,
-    "dms_per_clip": 6.22,
+    "dms": 169,
+    "dms_per_clip": 6.26,
     "clips_with_dms": 7,
-    "dms_per_1k_views": 0.36,
+    "dms_per_1k_views": 0.37,
     "median_ig_views": 544
    },
    {
@@ -73,21 +73,21 @@
    },
    {
     "group": "rich people habits",
-    "clips": 17,
+    "clips": 18,
     "dms": 13,
-    "dms_per_clip": 0.76,
+    "dms_per_clip": 0.72,
     "clips_with_dms": 4,
     "dms_per_1k_views": 0.12,
-    "median_ig_views": 361
+    "median_ig_views": 332
    },
    {
     "group": "other",
-    "clips": 54,
+    "clips": 53,
     "dms": 17,
-    "dms_per_clip": 0.31,
+    "dms_per_clip": 0.32,
     "clips_with_dms": 5,
-    "dms_per_1k_views": 0.43,
-    "median_ig_views": 350
+    "dms_per_1k_views": 0.44,
+    "median_ig_views": 352
    },
    {
     "group": "famous person story",
@@ -102,12 +102,12 @@
   "opener": [
    {
     "group": "how to",
-    "clips": 17,
-    "dms": 176,
-    "dms_per_clip": 10.35,
+    "clips": 19,
+    "dms": 177,
+    "dms_per_clip": 9.32,
     "clips_with_dms": 5,
     "dms_per_1k_views": 0.37,
-    "median_ig_views": 1713
+    "median_ig_views": 1704
    },
    {
     "group": "your",
@@ -174,12 +174,12 @@
    },
    {
     "group": "other",
-    "clips": 54,
+    "clips": 52,
     "dms": 17,
-    "dms_per_clip": 0.31,
+    "dms_per_clip": 0.33,
     "clips_with_dms": 9,
     "dms_per_1k_views": 0.48,
-    "median_ig_views": 346
+    "median_ig_views": 348
    },
    {
     "group": "rich people",
@@ -212,12 +212,12 @@
   "len_b": [
    {
     "group": "45-59 s",
-    "clips": 49,
-    "dms": 192,
-    "dms_per_clip": 3.92,
+    "clips": 50,
+    "dms": 193,
+    "dms_per_clip": 3.86,
     "clips_with_dms": 11,
     "dms_per_1k_views": 0.34,
-    "median_ig_views": 643
+    "median_ig_views": 632
    },
    {
     "group": "90 s and up",
@@ -230,12 +230,12 @@
    },
    {
     "group": "60-89 s",
-    "clips": 48,
+    "clips": 47,
     "dms": 24,
-    "dms_per_clip": 0.5,
+    "dms_per_clip": 0.51,
     "clips_with_dms": 6,
-    "dms_per_1k_views": 0.36,
-    "median_ig_views": 369
+    "dms_per_1k_views": 0.37,
+    "median_ig_views": 377
    },
    {
     "group": "under 45 s",
@@ -250,12 +250,12 @@
   "skip_b": [
    {
     "group": "skip over 60%",
-    "clips": 34,
-    "dms": 160,
-    "dms_per_clip": 4.71,
+    "clips": 33,
+    "dms": 161,
+    "dms_per_clip": 4.88,
     "clips_with_dms": 6,
-    "dms_per_1k_views": 0.36,
-    "median_ig_views": 309
+    "dms_per_1k_views": 0.37,
+    "median_ig_views": 316
    },
    {
     "group": "skip under 40%",
@@ -268,16 +268,16 @@
    },
    {
     "group": "skip 40-60%",
-    "clips": 112,
+    "clips": 111,
     "dms": 91,
-    "dms_per_clip": 0.81,
+    "dms_per_clip": 0.82,
     "clips_with_dms": 19,
     "dms_per_1k_views": 0.5,
-    "median_ig_views": 423
+    "median_ig_views": 432
    },
    {
     "group": "unknown",
-    "clips": 1,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -287,20 +287,20 @@
   ]
  },
  "platform_views": {
-  "instagram": 742027,
-  "youtube": 56133,
+  "instagram": 741608,
+  "youtube": 55434,
   "facebook": 8077,
-  "tiktok": 29670
+  "tiktok": 29752
  },
  "last_7_days": {
-  "clips": 47,
-  "dms": 167
+  "clips": 48,
+  "dms": 168
  },
  "winners": [
   {
    "file": "KT_INSIDE/01_HOW-TO-SHUT-OFF-YOUR-MIND_53s.mp4",
    "hook": "How to shut off your mind",
-   "dms": 154,
+   "dms": 155,
    "ig_views": 420524,
    "skip": 67.7,
    "len": 53,
