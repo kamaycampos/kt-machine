@@ -19678,6 +19678,24 @@
     "You did not grow up",
     "in a wealthy family"
    ]
+  },
+  "ep_v6s6277_p4/EVERY-THOUGHT-IS-A-BLESSING": {
+   "plan": "ep_v6s6277_p4",
+   "source": "v6s6277.mp4",
+   "brand": "KT_VOICE3",
+   "tries": 1,
+   "why": [
+    "drop KT_VOICE3/EVERY-THOUGHT-IS-A-BLESSING: hook - not a direct promise: \"Every time you're thinking thoughts,\""
+   ],
+   "slug": "EVERY-THOUGHT-IS-A-BLESSING",
+   "in": 2377.84,
+   "out": 2454.0,
+   "start_words": "And then, at a certain point,",
+   "end_words": "This is the beauty of it.",
+   "hook": [
+    "Every time you're thinking thoughts,",
+    "it's a blessing"
+   ]
   }
  },
  "attempts": {
@@ -19875,6 +19893,6 @@
   "ep_v6qh3hy_p2": 2,
   "ep_v6y4es4_p6": 2,
   "ep_v7j9ofw_p12": 2,
-  "ep_v6s6277_p4": 1
+  "ep_v6s6277_p4": 2
  }
 }
