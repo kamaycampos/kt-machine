@@ -108,19 +108,40 @@ def main():
 
     man = json.load(open(os.path.join(STATE, "manifest.json")))["clips"]
     ours = [c for c in man if not c["file"].startswith("AR_") and c.get("posted_at")]
+    # ONE TIKTOK VIDEO = ONE CLIP, FOR GOOD (28 Dec 2026). Videos were matched to clips by length and time
+    # on every run, and the result was keyed by clip name. Two videos of the same length both landed on one
+    # clip (the second overwrote the first), and a video could be matched to a different clip on the next
+    # run - so a clip whose video was still live dropped out of the list and was written down as TAKEN DOWN.
+    # His Chrome showed all 21 KT "take-downs" since 16 Dec still live (one went 321 -> 4,447 views).
+    # Now a video keeps the clip it was first matched to (state/tiktok_history.json remembers its id),
+    # each clip takes at most one video, and a take-down is decided by the VIDEO ID being gone.
+    hpath = os.path.join(STATE, "tiktok_history.json")
+    try:
+        _h0 = json.load(open(hpath))
+    except Exception:
+        _h0 = {}
+    by_id = {e.get("id"): f for f, e in (_h0.get("seen") or {}).items() if e.get("id")}
+    listed = {v["id"] for v in vids}
+    claimed = {by_id[i] for i in listed if i in by_id}
     matched = {}
-    for v in vids:
+    for v in sorted(vids, key=lambda x: x.get("create_time", 0)):
         vt = datetime.datetime.utcfromtimestamp(v["create_time"])
-        best = None
-        for c in ours:
-            m = re.search(r"_(\d+)s\.mp4$", c["file"])
-            if not m or abs(int(m.group(1)) - int(v.get("duration", 0))) > 2:
-                continue
-            sent = datetime.datetime.fromisoformat(c["posted_at"][:16])
-            lag = (vt - sent).total_seconds() / 3600
-            if -12 <= lag <= 24 * 10 and (best is None or abs(lag) < best[0]):
-                best = (abs(lag), c["file"])
-        key = best[1] if best else f"unmatched/{v['id']}"
+        key = by_id.get(v["id"])
+        if not key:
+            best = None
+            for c in ours:
+                if c["file"] in claimed:
+                    continue
+                m = re.search(r"_(\d+)s\.mp4$", c["file"])
+                if not m or abs(int(m.group(1)) - int(v.get("duration", 0))) > 2:
+                    continue
+                sent = datetime.datetime.fromisoformat(c["posted_at"][:16])
+                lag = (vt - sent).total_seconds() / 3600
+                if -12 <= lag <= 24 * 10 and (best is None or abs(lag) < best[0]):
+                    best = (abs(lag), c["file"])
+            key = best[1] if best else f"unmatched/{v['id']}"
+            if best:
+                claimed.add(key)
         matched[key] = {k: v.get(k) for k in ("id", "view_count", "like_count", "comment_count", "share_count", "share_url", "duration")}
         matched[key]["posted"] = vt.strftime("%Y-%m-%dT%H:%M")
     out = {"at": datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M"), "account": account, "profile": prof, "videos": matched}
@@ -157,13 +178,15 @@ def main():
         e["last"], e["views"] = now, v.get("view_count")
     # A clip on the "gone" list that is listed again was never taken down (it had only dropped off a
     # short list): take it off the list so the take-down count stays true.
-    back = [g["file"] for g in hist["gone"] if g["file"] in matched]
+    _gid = lambda g: (hist["seen"].get(g["file"]) or {}).get("id")
+    back = [g["file"] for g in hist["gone"] if g["file"] in matched or _gid(g) in listed]
     if back:
-        hist["gone"] = [g for g in hist["gone"] if g["file"] not in matched]
+        hist["gone"] = [g for g in hist["gone"] if g["file"] not in back]
         print(f"  {len(back)} clip(s) wrongly marked taken down are live - removed from the take-down list")
     already = {g["file"] for g in hist["gone"]}
     for k, e in hist["seen"].items():
-        if listed_all and k not in matched and k not in already and e.get("last", "") < now:
+        if (listed_all and e.get("id") and e["id"] not in listed and k not in already
+                and e.get("last", "") < now):
             hist["gone"].append({"file": k, "posted": e.get("posted"), "last_seen": e["last"],
                                  "views_when_last_seen": e.get("views"), "noticed": now})
             print(f"  TAKEN DOWN from TikTok: {k} (last seen {e['last']}, {e.get('views')} views)")
