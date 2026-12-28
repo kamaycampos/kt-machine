@@ -17,9 +17,10 @@
 Kamay: "there is same or more episodes in rumble than yt". Rumble (rumble.com/c/TheKevinTrudeauOfficial, videos AND
 livestreams tabs, every page) carries the same episodes as his YouTube, sometimes more. An earlier "not on Rumble"
 was a bug, never a fact. Never assume Rumble has fewer episodes, never say a brand is short of footage. The factory
-stocks every full episode there at any watchable quality (360p+, sharpest first): factory/rumble_stock.py,
-factory/rumble_catalog.py, factory/gh_planner.py all_episodes(). If an episode seems missing, the crawl or a filter
-is wrong - fix the code, not the expectation.
+stocks every full episode there at 720p+ (the build gate; sharpest first): factory/rumble_stock.py,
+factory/rumble_catalog.py, factory/gh_planner.py all_episodes(). His older shows are on Rumble only at 480p or lower
+(27 Dec 2026 downloads: 480p); they stay out while the 720p gate stands. If an episode seems missing, the crawl or a
+filter is wrong - fix the code, not the expectation.
 
 
 > **TOKEN RULE - EVERY TURN SPENDS KAMAY'S WEEKLY CLAUDE LIMIT (12 Dec 2026).** A run that hit the limit 8-11 Dec
