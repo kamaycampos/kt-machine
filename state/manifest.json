@@ -26009,7 +26009,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not for TikTok - money claims (Kamay 25 Dec) (state/tiktok_avoid.json)",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -26027,8 +26027,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says it is easier today to make money than ever before in history because you do not need startup cash or specialized skills. Everything you need is available online.\n\nHe points to an example of someone who made over $26,000 a month working roughly 10 hours a week from anywhere in the world.\n\nWhat would you do with an extra stream of income like that?\n\n#kevintrudeau #money #sidehustle #wealthmindset #financialfreedom #wish",
    "posted_at": "2026-12-28T15:09",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tiktok_tries": 1
   },
   {
    "file": "KT_MEMORY3/02_THE-5000-PERCENT-MEMORY-BOOST_63s.mp4",
@@ -26260,7 +26260,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -26278,9 +26278,11 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau exposes the reality of how government agencies like the FTC and FDA operate. He explains that when these agencies come after you, they don't use a neutral court.\n\nWith a 99.9% conviction rate in these administrative hearings, Kevin Trudeau says the system is designed to bankrupt you before you ever reach a federal court.\n\nDo you believe the legal system is truly fair for the average business owner?\n\n#kevintrudeau #money #wealth #business #successhabits #wish",
    "posted_at": "2026-12-28T14:08",
-   "tiktok_retry": true,
    "tiktok_resend": true,
-   "ig_retried": true
+   "ig_retried": true,
+   "tt_copy": "2026-12-28T21:08",
+   "tiktok_buffer_at": "2026-12-28T21:08",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_ADVERSITY2/01_THE-SECRET-TO-ATTACKING-ADVERSITY_64s.mp4",
