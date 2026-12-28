@@ -1,0 +1,22 @@
+name: oneoff check
+on:
+  push:
+    paths: [".github/workflows/oneoff_check.yml"]
+permissions: { contents: write, actions: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: What the factory is doing now; start it if nothing is running or waiting
+        run: |
+          gh run list --workflow factory.yml --limit 5 --json status,conclusion,createdAt,event,displayTitle > /tmp/r.json || echo "[]" > /tmp/r.json
+          cat /tmp/r.json
+          if ! grep -q '"status":"in_progress"\|"status":"queued"\|"status":"pending"' /tmp/r.json; then gh workflow run factory.yml && echo dispatched > /tmp/d; fi
+          python3 -c "import json;r=json.load(open('/tmp/r.json'));import os;json.dump({'runs':r,'dispatched':os.path.exists('/tmp/d')},open('state/oneoff_check.json','w'),indent=1)"
+      - run: |
+          git config user.name kt-machine; git config user.email noreply@github.com
+          git add state/oneoff_check.json; git commit -q -m "oneoff check"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 3; done
