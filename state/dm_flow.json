@@ -1171,11 +1171,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-26T13:09:50.247920+00:00",
-   "read": "conversations",
-   "error": "'NoneType' object is not subscriptable"
-  },
-  {
    "at": "2026-12-26T13:10:07.443000+00:00",
    "read": "conversations",
    "error": "'NoneType' object is not subscriptable"
@@ -1319,6 +1314,11 @@
    "at": "2026-12-28T12:34:02.654885+00:00",
    "read": "conversations",
    "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
+  },
+  {
+   "at": "2026-12-28T23:35:43.622621+00:00",
+   "read": "conversations",
+   "error": "Please reduce the amount of data you're asking for, then retry your request"
   }
  ],
  "answered": {
@@ -1412,7 +1412,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI4ODA1NzQ2NDM1ODQ2NjU5OTozMzE3NjE5NTExOTIxMjg4NjIxNjMyMjUxMjE5NjczMDg4MAZDZD": "2026-12-28T19:12:25.169814+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTk1MjEwNjUwNzc2Njg4MzozMzE3NjMyMzM3NDc2MTk0MjM2NzIyODUxNDIzNTU4MDQxNgZDZD": "2026-12-28T21:08:15.474086+00:00"
  },
- "read_until": "2026-12-28T23:33:28",
- "read_ok_at": "2026-12-28T23:35:28.381319+00:00",
+ "read_until": "2026-12-28T23:34:09",
+ "read_ok_at": "2026-12-28T23:36:09.738146+00:00",
  "swept": "2026-12-28 typed yes"
 }
