@@ -26677,7 +26677,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -26695,7 +26695,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"Two months after I became a partner, I got an unexpected raise at work and a large amount of money due me for many years that I forgot about came in. I feel like daily miracles in my life are natural now since becoming a partner. It is the power of giving and action. There is a technology or a truth that what you give will come back. What you sow, you reap. J.D.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-26T22:27",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
