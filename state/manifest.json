@@ -26644,7 +26644,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
    },
    "media_tag": "media4",
@@ -26662,7 +26662,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"The bonus book is simply Think and Grow Rich. It will explain a simple method. It's a little bit difficult to read, but the concepts in there are the absolute 100% fundamentals for making wealth. Bruce Lee used that book, and virtually dozens of the most successful celebrities back in the '60s and '70s said that they read that book, and it was the catalyst. It was the reason for their success because they applied the principles.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-27T01:09",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
