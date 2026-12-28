@@ -19485,6 +19485,77 @@
    "hook": [
     "The mastermind was"
    ]
+  },
+  "ep_v66j311_p4/HOW-TO-IMPROVE": {
+   "plan": "ep_v66j311_p4",
+   "source": "v66j311.mp4",
+   "brand": "KT_YOUR3",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-IMPROVE_91s.mp4: [FAIL] 02_HOW-TO-IMPROVE_91s.mp4                              33 captions vs the sound  median +0.14s  worst-10% 0.68s  | words captioned 100%  UNCAPTIONED SPEECH [(58.1, 60.0)]"
+   ],
+   "slug": "HOW-TO-IMPROVE",
+   "in": 2640.12,
+   "out": 2740.96,
+   "start_words": "I was selling memory training",
+   "end_words": "most of their time there.",
+   "hook": [
+    "how to improve"
+   ]
+  },
+  "ep_v66j311_p4/HOW-YOU-SPEND-YOUR-MONEY-IS-YOUR": {
+   "plan": "ep_v66j311_p4",
+   "source": "v66j311.mp4",
+   "brand": "KT_YOUR3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-YOU-SPEND-YOUR-MONEY-IS-YOUR_99s.mp4: [FAIL] 01_HOW-YOU-SPEND-YOUR-MONEY-IS-YOUR_99s.mp4            30 captions vs the sound  median +0.00s  worst-10% 0.56s  | words captioned 100%"
+   ],
+   "slug": "HOW-YOU-SPEND-YOUR-MONEY-IS-YOUR",
+   "in": 2409.92,
+   "out": 2518.04,
+   "start_words": "I mean, how you spend",
+   "end_words": "people fall flat right here.",
+   "hook": [
+    "how you spend your money",
+    "is your own thing"
+   ]
+  },
+  "ep_v6xt8s2_p6/HOW-TO-BECOME-SUCCESSFUL-IN-LIFE": {
+   "plan": "ep_v6xt8s2_p6",
+   "source": "v6xt8s2.mp4",
+   "brand": "KT_NETWORK",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-BECOME-SUCCESSFUL-IN-LIFE_61s.mp4: ends off the planned words: plan ends 'formula that never fails.', clip ends 'know the success formula that nev'"
+   ],
+   "slug": "HOW-TO-BECOME-SUCCESSFUL-IN-LIFE",
+   "in": 2132.64,
+   "out": 2195.46,
+   "start_words": "Or are you going to",
+   "end_words": "formula that never fails.",
+   "hook": [
+    "How to become",
+    "successful in life"
+   ]
+  },
+  "ep_vy7c395894_p2/IF-YOU-WANT-MONEY-YOU-GIVE-MONEY": {
+   "plan": "ep_vy7c395894_p2",
+   "source": "vy7c395894.mp4",
+   "brand": "KT_THE20",
+   "tries": 1,
+   "why": [
+    "FAIL 01_IF-YOU-WANT-MONEY-YOU-GIVE-MONEY_95s.mp4: ends off the planned words: plan ends 'are like-minded, positive, motivated, inspired.', clip ends 'like minded positive motivated and inspired'"
+   ],
+   "slug": "IF-YOU-WANT-MONEY-YOU-GIVE-MONEY",
+   "in": 134.88,
+   "out": 239.44,
+   "start_words": "If you want money, you",
+   "end_words": "are like-minded, positive, motivated, inspired.",
+   "hook": [
+    "If you want money",
+    "you give money first"
+   ]
   }
  },
  "attempts": {
@@ -19676,8 +19747,8 @@
   "ep_vy31b1421e_p6": 2,
   "ep_v53gz1i_p7": 2,
   "ep_v5lvgyl_p5": 2,
-  "ep_v66j311_p4": 1,
-  "ep_v6xt8s2_p6": 1,
-  "ep_vy7c395894_p2": 1
+  "ep_v66j311_p4": 2,
+  "ep_v6xt8s2_p6": 2,
+  "ep_vy7c395894_p2": 2
  }
 }
