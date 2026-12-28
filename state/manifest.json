@@ -26244,14 +26244,13 @@
    "done": false,
    "status": {
     "facebook": "posted",
-    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
     "youtube": "posted",
     "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
    },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-28T13:04",
+   "scheduled_at": "2026-12-28T13:56",
    "cta_keyword": "GOLD",
    "cta_variant": 0,
    "cta_kind": "offer",
@@ -26264,7 +26263,11 @@
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau exposes the reality of how government agencies like the FTC and FDA operate. He explains that when these agencies come after you, they don't use a neutral court.\n\nWith a 99.9% conviction rate in these administrative hearings, Kevin Trudeau says the system is designed to bankrupt you before you ever reach a federal court.\n\nDo you believe the legal system is truly fair for the average business owner?\n\n#kevintrudeau #money #wealth #business #successhabits #wish",
    "posted_at": "2026-12-28T13:11",
    "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "ig_retried": true,
+   "retry_only": [
+    "instagram"
+   ]
   },
   {
    "file": "KT_ADVERSITY2/01_THE-SECRET-TO-ATTACKING-ADVERSITY_64s.mp4",
