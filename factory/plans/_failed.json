@@ -19556,6 +19556,58 @@
     "If you want money",
     "you give money first"
    ]
+  },
+  "ep_v5sykye/YOUR-HOUSE-COULD-CREATE-AN-ATTRACTOR-FIELD": {
+   "plan": "ep_v5sykye",
+   "source": "v5sykye.mp4",
+   "brand": "KT_CONQUER",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOUR-HOUSE-COULD-CREATE-AN-ATTRACTOR-FIELD_81s.mp4` - ends mid-thought on \"You\"; phrase scrambled around \"your field in your\""
+   ],
+   "slug": "YOUR-HOUSE-COULD-CREATE-AN-ATTRACTOR-FIELD",
+   "in": 747.84,
+   "out": 835.68,
+   "start_words": "Virtually just having the physical",
+   "end_words": "prosperity, abundance, love, and health.",
+   "hook": [
+    "your house could create",
+    "an attractor field"
+   ]
+  },
+  "ep_vye758bc70_p2/YOU-HAVE-TO-GO": {
+   "plan": "ep_vye758bc70_p2",
+   "source": "vye758bc70.mp4",
+   "brand": "KT_WHY4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-HAVE-TO-GO_78s.mp4` - opens mid-sentence on \"website,\""
+   ],
+   "slug": "YOU-HAVE-TO-GO",
+   "in": 315.0,
+   "out": 395.0,
+   "start_words": "You have to go out",
+   "end_words": "But you quit.",
+   "hook": [
+    "You have to go"
+   ]
+  },
+  "ep_vye758bc70_p2/YOU-TRY-TO-FOLLOW": {
+   "plan": "ep_vye758bc70_p2",
+   "source": "vye758bc70.mp4",
+   "brand": "KT_WHY4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-TRY-TO-FOLLOW_84s.mp4` - stray full stop: \"goals. dream\""
+   ],
+   "slug": "YOU-TRY-TO-FOLLOW",
+   "in": 468.0,
+   "out": 553.0,
+   "start_words": "You try to follow the",
+   "end_words": "What is the problem?",
+   "hook": [
+    "You try to follow"
+   ]
   }
  },
  "attempts": {
@@ -19749,6 +19801,9 @@
   "ep_v5lvgyl_p5": 2,
   "ep_v66j311_p4": 2,
   "ep_v6xt8s2_p6": 2,
-  "ep_vy7c395894_p2": 2
+  "ep_vy7c395894_p2": 2,
+  "ep_v6qh3hy_p2": 1,
+  "ep_v6y4es4_p6": 1,
+  "ep_v7j9ofw_p12": 1
  }
 }
