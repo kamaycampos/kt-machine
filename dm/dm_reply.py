@@ -223,8 +223,6 @@ def instagram_comments(ig, tok):
         # "mind blown" or "yes!" under a post would have looked like a request. A comment counts only with the word
         # in that post's own "Comment X" line, plus WISH (the headline word) and MONEY (silent backup).
         asked = {w.upper() for w in re.findall(r"\b[Cc]omment\s+[\"“']?([A-Za-z]{2,})", m.get("caption") or "")}
-        # 28 Dec 2026 (Muse: a new caption word must work before its post goes live): the post's own "Comment X"
-        # word counts even if it is not yet in state/kt_keywords.json, so a new word can never go unanswered
         POST_KWS[m["id"]] = asked | {"WISH", "MONEY"}
         if _ts(m["timestamp"]) < datetime.now(timezone.utc) - WINDOW - timedelta(days=30):
             continue
@@ -496,7 +494,7 @@ def run(dry=False):
             continue
         for cid, body, when, post, author, repliers in comments:
             if blocked:
-                kw_b = matched(body, sorted(POST_KWS[post]) if (platform == "instagram" and post in POST_KWS) else kws, strict=not BRAND)
+                kw_b = matched(body, [k for k in kws if k in POST_KWS[post]] if (platform == "instagram" and post in POST_KWS) else kws, strict=not BRAND)
                 if kw_b and cid not in d["sent"] and cid not in d["seen"] and author not in me and not repliers & me:
                     tally["waiting for permission"] += 1
                     d["waiting"].setdefault(cid, {"since": when, "post": post, "user": author, "kw": kw_b})
@@ -529,7 +527,7 @@ def run(dry=False):
             d["seen"][cid] = now.isoformat()
             if SINCE and when[:19] < SINCE:
                 continue
-            pk = sorted(POST_KWS[post]) if (platform == "instagram" and post in POST_KWS) else kws
+            pk = [k for k in kws if k in POST_KWS[post]] if (platform == "instagram" and post in POST_KWS) else kws
             kw = matched(body, pk, strict=not BRAND) or (flow_test and matched(body, [flow_test]))
             # 27 Dec 2026, Kamay ("There must be so many ... that have not been answered"): a short comment that asks
             # for the link or the gift in its own words ("link please", "send me the ebook") gets DM 1 too
