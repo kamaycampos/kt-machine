@@ -68,5 +68,113 @@
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
+ },
+ {
+  "name": "story-dec29-1_book",
+  "kind": "story",
+  "account": "KT",
+  "at": "2026-12-29T14:00:00Z",
+  "off": true,
+  "_why": "Story plan (his 'Yes, start it' Dec 28): 3 a day, his book photo, Kevin quote, Reply WISH. OFF until his yes on the final images.",
+  "caption": "",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day29_1_book.jpg"
+  ]
+ },
+ {
+  "name": "story-dec29-2_quote",
+  "kind": "story",
+  "account": "KT",
+  "at": "2026-12-29T18:00:00Z",
+  "off": true,
+  "_why": "Story plan (his 'Yes, start it' Dec 28): 3 a day, his book photo, Kevin quote, Reply WISH. OFF until his yes on the final images.",
+  "caption": "",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day29_2_quote.jpg"
+  ]
+ },
+ {
+  "name": "story-dec29-3_wish",
+  "kind": "story",
+  "account": "KT",
+  "at": "2026-12-30T00:00:00Z",
+  "off": true,
+  "_why": "Story plan (his 'Yes, start it' Dec 28): 3 a day, his book photo, Kevin quote, Reply WISH. OFF until his yes on the final images.",
+  "caption": "",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day29_3_wish.jpg"
+  ]
+ },
+ {
+  "name": "story-dec30-1_book",
+  "kind": "story",
+  "account": "KT",
+  "at": "2026-12-30T14:00:00Z",
+  "off": true,
+  "_why": "Story plan (his 'Yes, start it' Dec 28): 3 a day, his book photo, Kevin quote, Reply WISH. OFF until his yes on the final images.",
+  "caption": "",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day30_1_book.jpg"
+  ]
+ },
+ {
+  "name": "story-dec30-2_quote",
+  "kind": "story",
+  "account": "KT",
+  "at": "2026-12-30T18:00:00Z",
+  "off": true,
+  "_why": "Story plan (his 'Yes, start it' Dec 28): 3 a day, his book photo, Kevin quote, Reply WISH. OFF until his yes on the final images.",
+  "caption": "",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day30_2_quote.jpg"
+  ]
+ },
+ {
+  "name": "story-dec30-3_wish",
+  "kind": "story",
+  "account": "KT",
+  "at": "2026-12-31T00:00:00Z",
+  "off": true,
+  "_why": "Story plan (his 'Yes, start it' Dec 28): 3 a day, his book photo, Kevin quote, Reply WISH. OFF until his yes on the final images.",
+  "caption": "",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day30_3_wish.jpg"
+  ]
+ },
+ {
+  "name": "story-dec31-1_book",
+  "kind": "story",
+  "account": "KT",
+  "at": "2026-12-31T14:00:00Z",
+  "off": true,
+  "_why": "Story plan (his 'Yes, start it' Dec 28): 3 a day, his book photo, Kevin quote, Reply WISH. OFF until his yes on the final images.",
+  "caption": "",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_1_book.jpg"
+  ]
+ },
+ {
+  "name": "story-dec31-2_quote",
+  "kind": "story",
+  "account": "KT",
+  "at": "2026-12-31T18:00:00Z",
+  "off": true,
+  "_why": "Story plan (his 'Yes, start it' Dec 28): 3 a day, his book photo, Kevin quote, Reply WISH. OFF until his yes on the final images.",
+  "caption": "",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_2_quote.jpg"
+  ]
+ },
+ {
+  "name": "story-dec31-3_wish",
+  "kind": "story",
+  "account": "KT",
+  "at": "2027-01-01T00:00:00Z",
+  "off": true,
+  "_why": "Story plan (his 'Yes, start it' Dec 28): 3 a day, his book photo, Kevin quote, Reply WISH. OFF until his yes on the final images.",
+  "caption": "",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_3_wish.jpg"
+  ]
  }
 ]

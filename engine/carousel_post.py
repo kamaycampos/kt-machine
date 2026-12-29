@@ -24,7 +24,28 @@ def _j(r):
         return {"error": {"message": r.text[:200]}}
 
 
+def publish_story(c, ig, tok):
+    """28 Dec 2026: an image story (one 9:16 JPEG in c["images"][0]) through Instagram's own STORIES route."""
+    r = _j(requests.post(f"{G}/{ig}/media", timeout=T,
+                         data={"image_url": c["images"][0], "media_type": "STORIES", "access_token": tok}))
+    if "id" not in r:
+        return {"error": f"story: {r.get('error', {}).get('message', r)}"}
+    for _ in range(20):
+        s = _j(requests.get(f"{G}/{r['id']}", timeout=T, params={"fields": "status_code", "access_token": tok}))
+        if s.get("status_code") in ("FINISHED", None):
+            break
+        if s.get("status_code") == "ERROR":
+            return {"error": "Instagram could not build the story"}
+        time.sleep(3)
+    p = _j(requests.post(f"{G}/{ig}/media_publish", timeout=T, data={"creation_id": r["id"], "access_token": tok}))
+    if "id" not in p:
+        return {"error": f"publish: {p.get('error', {}).get('message', p)}"}
+    return {"media_id": p["id"], "posted": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+
+
 def publish(c, ig, tok):
+    if c.get("kind") == "story":
+        return publish_story(c, ig, tok)
     kids = []
     for url in c["images"]:
         r = _j(requests.post(f"{G}/{ig}/media", timeout=T,
@@ -63,7 +84,11 @@ def score(c, ig, tok, now):
     m = _j(requests.get(f"{G}/{mid}", timeout=T,
                         params={"fields": "like_count,comments_count", "access_token": tok}))
     out["likes"], out["comments"] = m.get("like_count"), m.get("comments_count")
-    for k in ("views", "reach", "saved", "shares", "total_interactions"):
+    keys = ("reach", "replies", "views", "navigation") if c.get("kind") == "story" else \
+        ("views", "reach", "saved", "shares", "total_interactions")
+    if c.get("kind") == "story" and (now - datetime.fromisoformat(c["result"]["posted"].replace("Z", "+00:00"))).total_seconds() > 86000:
+        return False          # a story's numbers vanish after 24 h: keep the last read
+    for k in keys:
         r = _j(requests.get(f"{G}/{mid}/insights", timeout=T, params={"metric": k, "access_token": tok}))
         try:
             out[k] = r["data"][0]["values"][0]["value"]
