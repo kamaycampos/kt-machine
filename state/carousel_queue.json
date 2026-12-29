@@ -57,11 +57,11 @@
    "posted": "2026-12-28T20:50:46+0000"
   },
   "score": {
-   "read_at": "2026-12-29T14:13:48+00:00",
+   "read_at": "2026-12-29T15:16:24+00:00",
    "likes": 6,
    "comments": 0,
-   "views": 533,
-   "reach": 239,
+   "views": 542,
+   "reach": 244,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6,
@@ -204,7 +204,13 @@
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/momentum/slide_6.jpg",
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/momentum/slide_7.jpg",
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/momentum/slide_8.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "18140623003708204",
+   "permalink": "https://www.instagram.com/p/DhiYRIBt0bz/",
+   "posted": "2026-12-29T15:17:00+0000"
+  }
  },
  {
   "name": "decision",
