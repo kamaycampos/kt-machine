@@ -25731,7 +25731,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media4",
    "cover": true,
@@ -25749,7 +25749,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau reveals why people struggle financially even with the right attitude and techniques. He explains that 33 energetic counter-intention blocks often come from your ancestors' line.\n\nWhile rich people inherently know money is good and use it to help others, many poor people were taught that money is evil.\n\nWhat money beliefs did you inherit from your family?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-27T08:13",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
@@ -27007,7 +27006,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-04T13:50",
+   "cta_keyword": "WISH",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_GOING/01_HOW-TO-OVERCOME_97s.mp4",
@@ -27018,7 +27021,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-05T00:42",
+   "cta_keyword": "GOLD",
+   "cta_variant": 8,
+   "cta_kind": "question"
   },
   {
    "file": "KT_GOING/02_YOU-LOOK-AT-ALL-OF-THESE-PEOPLE_74s.mp4",
@@ -27029,7 +27036,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-03T15:10",
+   "cta_keyword": "WISH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_HOW13/01_DONT-KNOW-IF_96s.mp4",
@@ -27040,7 +27051,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-04T20:48",
+   "cta_keyword": "MIND",
+   "cta_variant": 7,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SPIRITUAL3/01_DO-NOT-DESERVE-MONEY_96s.mp4",
@@ -27051,7 +27066,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-04T18:09",
+   "cta_keyword": "GOLD",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_SPIRITUAL3/02_YOU-CAN-BE-RICH_60s.mp4",
@@ -27062,7 +27081,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-03T21:03",
+   "cta_keyword": "GOLD",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_THREE/01_THE-MONEY-DIDNT-GO-BACK-TO-ME_96s.mp4",
@@ -27073,7 +27096,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-04T07:31",
+   "cta_keyword": "WISH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_TIPS3/02_WHAT-DO-YOU-HAVE-IN-YOUR-HOUSE_96s.mp4",
@@ -27084,7 +27111,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-04T11:07",
+   "cta_keyword": "GOLD",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WHY5/01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_97s.mp4",
@@ -27095,7 +27126,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-05T08:20",
+   "cta_keyword": "MIND",
+   "cta_variant": 9,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WHY5/02_NEVER-BEEN-ON-TV_88s.mp4",
@@ -27106,7 +27141,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-03T17:03",
+   "cta_keyword": "MIND",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
