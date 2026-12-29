@@ -1,7 +1,10 @@
 {
- "convs_updated": 8,
- "our_msgs": 9,
- "page_link_text_msgs": 6,
- "people_with_link_text_msg": 6,
- "people_with_2plus": 0
+ "comments": 5,
+ "replies_total": 6,
+ "own_replies": 5,
+ "own_exact_meta": 0,
+ "own_startswith_just_sent": 0,
+ "own_has_check_your_messages": 0,
+ "own_already_in_dms": 0,
+ "replies_without_username": 0
 }
