@@ -19696,6 +19696,24 @@
     "Every time you're thinking thoughts,",
     "it's a blessing"
    ]
+  },
+  "ep_v5gwj11_p6/HOW-TO-MAKE-MILLIONS-OF-DOLLARS-FAST": {
+   "plan": "ep_v5gwj11_p6",
+   "source": "v5gwj11.mp4",
+   "brand": "KT_TIPS3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-MAKE-MILLIONS-OF-DOLLARS-FAST_100s.mp4: ends off the planned words: plan ends 'You're intelligent. You've', clip ends 'you good you smart you intelligent'"
+   ],
+   "slug": "HOW-TO-MAKE-MILLIONS-OF-DOLLARS-FAST",
+   "in": 2068.2,
+   "out": 2167.2,
+   "start_words": "How to make millions of",
+   "end_words": "You're intelligent. You've",
+   "hook": [
+    "How to make millions",
+    "of dollars fast"
+   ]
   }
  },
  "attempts": {
@@ -19893,6 +19911,7 @@
   "ep_v6qh3hy_p2": 2,
   "ep_v6y4es4_p6": 2,
   "ep_v7j9ofw_p12": 2,
-  "ep_v6s6277_p4": 2
+  "ep_v6s6277_p4": 2,
+  "ep_v6jjx1s_p3": 1
  }
 }
