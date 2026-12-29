@@ -19732,6 +19732,60 @@
     "This is why you've",
     "got to feed your mind"
    ]
+  },
+  "ep_v5dm94d_p5/THE-FIRST-ONE-HANDLES-THE-NUMBER-ONE": {
+   "plan": "ep_v5dm94d_p5",
+   "source": "v5dm94d.mp4",
+   "brand": "KT_HOW14",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THE-FIRST-ONE-HANDLES-THE-NUMBER-ONE_46s.mp4: [FAIL] 01_THE-FIRST-ONE-HANDLES-THE-NUMBER-ONE_46s.mp4        15 captions vs the sound  median +0.01s  worst-10% 0.73s  | words captioned 100%"
+   ],
+   "slug": "THE-FIRST-ONE-HANDLES-THE-NUMBER-ONE",
+   "in": 1677.36,
+   "out": 1723.36,
+   "start_words": "The first one handles the",
+   "end_words": "first one is so powerful.",
+   "hook": [
+    "The number one issue",
+    "stopping your money"
+   ]
+  },
+  "ep_v77l7um_p4/YOU-HAVE-TO-HAVE-THE-FEELING": {
+   "plan": "ep_v77l7um_p4",
+   "source": "v77l7um.mp4",
+   "brand": "KT_I3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-HAVE-TO-HAVE-THE-FEELING_91s.mp4: [FAIL] 01_YOU-HAVE-TO-HAVE-THE-FEELING_91s.mp4                10 captions vs the sound  median +0.01s  worst-10% 0.73s  | words captioned 100%"
+   ],
+   "slug": "YOU-HAVE-TO-HAVE-THE-FEELING",
+   "in": 4016.8,
+   "out": 4112.8,
+   "start_words": "you have to have the",
+   "end_words": "actually enjoy your McAllen, right?",
+   "hook": [
+    "The secret to making",
+    "the money come"
+   ]
+  },
+  "ep_vy625441f3_p2/YOU-HAVE-A-PROGRAM": {
+   "plan": "ep_vy625441f3_p2",
+   "source": "vy625441f3.mp4",
+   "brand": "KT_IS4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-HAVE-A-PROGRAM_101s.mp4` - opens mid-sentence on \"other people.\""
+   ],
+   "slug": "YOU-HAVE-A-PROGRAM",
+   "in": 487.8,
+   "out": 595.8,
+   "start_words": "You have a program that",
+   "end_words": "like, how did that happen?",
+   "hook": [
+    "The secret reason you",
+    "are pushing money away"
+   ]
   }
  },
  "attempts": {
@@ -19930,6 +19984,8 @@
   "ep_v6y4es4_p6": 2,
   "ep_v7j9ofw_p12": 2,
   "ep_v6s6277_p4": 2,
-  "ep_v6jjx1s_p3": 2
+  "ep_v6jjx1s_p3": 2,
+  "ep_v5ky1ig_p4": 1,
+  "ep_v6w8h8e_p5": 1
  }
 }
