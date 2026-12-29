@@ -1,0 +1,84 @@
+{
+ "page_key": {
+  "app_same_as_page_key": null,
+  "type": "PAGE",
+  "valid": true,
+  "scopes": [
+   "business_management",
+   "instagram_basic",
+   "instagram_content_publish",
+   "instagram_manage_comments",
+   "instagram_manage_insights",
+   "instagram_manage_messages",
+   "pages_manage_engagement",
+   "pages_manage_posts",
+   "pages_messaging",
+   "pages_read_engagement",
+   "pages_read_user_content",
+   "pages_show_list",
+   "public_profile"
+  ],
+  "expires": 0,
+  "data_access_expires": 1804458981
+ },
+ "ig_key": {
+  "app_same_as_page_key": null,
+  "type": "PAGE",
+  "valid": true,
+  "scopes": [
+   "business_management",
+   "instagram_basic",
+   "instagram_content_publish",
+   "instagram_manage_comments",
+   "instagram_manage_insights",
+   "instagram_manage_messages",
+   "pages_manage_engagement",
+   "pages_manage_posts",
+   "pages_messaging",
+   "pages_read_engagement",
+   "pages_read_user_content",
+   "pages_show_list",
+   "public_profile"
+  ],
+  "expires": 0,
+  "data_access_expires": 1804458981
+ },
+ "one_app": true,
+ "app_fields_known": {
+  "category": "Business",
+  "link": true,
+  "name": true,
+  "privacy_policy_url": true
+ },
+ "app_subscriptions": [
+  {
+   "object": "instagram",
+   "active": true,
+   "fields": [
+    "messages",
+    "messaging_postbacks",
+    "comments"
+   ]
+  }
+ ],
+ "app_roles_count": 2,
+ "app_permissions": [],
+ "18157657963551999": {
+  "count": 17,
+  "given": 1,
+  "hidden_true": 0,
+  "with_from": 1
+ },
+ "17947454064099107": {
+  "count": 455,
+  "given": 21,
+  "hidden_true": 0,
+  "with_from": 21
+ },
+ "18404328469167293": {
+  "count": 23,
+  "given": 1,
+  "hidden_true": 0,
+  "with_from": 1
+ }
+}
