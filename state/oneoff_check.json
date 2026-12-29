@@ -1,414 +1,167 @@
-{
- "kws": [
-  "MONEY",
-  "BRAIN",
-  "KT",
-  "WISH",
-  "GOLD",
-  "DREAM",
-  "SECRET",
-  "MIND",
-  "SUCCESS",
-  "FREEDOM",
-  "POWER",
-  "GOAL",
-  "FREE",
-  "YES"
- ],
- "posts": {
-  "17995461840087899": {
-   "asked": [
-    "GOLD",
-    "MONEY",
-    "WISH"
-   ],
-   "rows": [
-    {
-     "kw": "GOLD",
-     "h_ago": 44.6,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    }
-   ]
-  },
-  "18133603018862467": {
-   "asked": [
-    "DREAM",
-    "MONEY",
-    "WISH"
-   ],
-   "rows": [
-    {
-     "kw": "DREAM",
-     "h_ago": 22.3,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": false
-    }
-   ]
-  },
-  "17947454064099107": {
-   "asked": [
-    "MONEY",
-    "WISH"
-   ],
-   "rows": [
-    {
-     "kw": "WISH",
-     "h_ago": 1.8,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 6.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 7.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 10.3,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 10.5,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 41.7,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 42.4,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 9.8,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 13.0,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 13.8,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 13.8,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 14.8,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 15.0,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 16.8,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 20.6,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 23.3,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 25.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 26.3,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 28.1,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 29.5,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 30.3,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 32.3,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 32.5,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 33.8,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 35.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 36.4,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 37.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 37.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 38.5,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 38.6,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 38.8,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 38.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 40.7,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 40.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 41.7,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 41.8,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 42.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 43.3,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 43.7,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 43.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 43.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": false
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 44.1,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 45.6,
-     "post_ok": true,
-     "sent": true,
-     "seen": true,
-     "pub_reply": true
-    },
-    {
-     "kw": "WISH",
-     "h_ago": 46.9,
-     "post_ok": true,
-     "sent": true,
-     "seen": false,
-     "pub_reply": true
-    }
-   ]
-  }
+[
+ {
+  "id": "18227667814351928",
+  "at": "2026-12-29T01:11",
+  "type": "REELS",
+  "count": 1,
+  "first": "Kevin Trudeau explains that going through the mega memory co",
+  "ordered_comments": 1,
+  "ordered_comments_kw": 0,
+  "comments": 1,
+  "comments_kw": 0
+ },
+ {
+  "id": "18429881686154032",
+  "at": "2026-12-28T22:30",
+  "type": "REELS",
+  "count": 0,
+  "first": "Kevin Trudeau says a person who is truly successful is teach",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18037912784853121",
+  "at": "2026-12-28T20:50",
+  "type": "FEED",
+  "count": 0,
+  "first": "They burned it to start their fires. Swipe to see what \"it\" ",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18157657963551999",
+  "at": "2026-12-28T20:09",
+  "type": "REELS",
+  "count": 10,
+  "first": "Comment MIND and I\u2019ll send you the free recorded call plus t",
+  "ordered_comments": 1,
+  "ordered_comments_kw": 0,
+  "comments": 1,
+  "comments_kw": 0
+ },
+ {
+  "id": "18125520794079230",
+  "at": "2026-12-28T19:08",
+  "type": "REELS",
+  "count": 0,
+  "first": "Comment GOLD and I\u2019ll send you the free recorded call plus t",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18124943615083708",
+  "at": "2026-12-28T16:07",
+  "type": "REELS",
+  "count": 2,
+  "first": "Kevin Trudeau says most people think they have a high willin",
+  "ordered_comments": 1,
+  "ordered_comments_kw": 0,
+  "comments": 1,
+  "comments_kw": 0
+ },
+ {
+  "id": "18138383104702963",
+  "at": "2026-12-28T12:45",
+  "type": "REELS",
+  "count": 0,
+  "first": "Comment SUCCESS and I\u2019ll send you the free recorded call plu",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18141915271765583",
+  "at": "2026-12-28T05:21",
+  "type": "REELS",
+  "count": 0,
+  "first": "Kevin Trudeau shares the second major trait found in all sel",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18485468977188079",
+  "at": "2026-12-28T03:20",
+  "type": "REELS",
+  "count": 0,
+  "first": "Kevin Trudeau says: \"I never asked for the money. To me, it ",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18128384620965136",
+  "at": "2026-12-28T02:19",
+  "type": "REELS",
+  "count": 0,
+  "first": "Comment GOLD and I\u2019ll send you the free recorded call plus t",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18098812793195154",
+  "at": "2026-12-27T23:13",
+  "type": "REELS",
+  "count": 0,
+  "first": "Comment MIND and I\u2019ll send you the free recorded call plus t",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18207826636387967",
+  "at": "2026-12-27T19:55",
+  "type": "REELS",
+  "count": 0,
+  "first": "Comment SUCCESS and I\u2019ll send you the free recorded call plu",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18127378732938303",
+  "at": "2026-12-27T18:55",
+  "type": "REELS",
+  "count": 0,
+  "first": "Comment WISH and I\u2019ll send you the free recorded call plus t",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18112359479208918",
+  "at": "2026-12-27T16:54",
+  "type": "REELS",
+  "count": 0,
+  "first": "Kevin Trudeau explains that if you want more money, financia",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
+ },
+ {
+  "id": "18018564272763609",
+  "at": "2026-12-27T13:13",
+  "type": "REELS",
+  "count": 0,
+  "first": "Comment GOLD and I\u2019ll send you the free recorded call plus t",
+  "ordered_comments": 0,
+  "ordered_comments_kw": 0,
+  "comments": 0,
+  "comments_kw": 0
  }
-}
+]
