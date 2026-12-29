@@ -2386,8 +2386,18 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
     if os.environ.get("KT_COVER", "on") != "off" and _brand.startswith(("KT_", "MINDSET_")):
         try:
             import kt_cover
-            _c = kt_cover.make(src, t_in, t_out, [l for l in hook if l.strip()], os.path.splitext(dest)[0])
-            print(f"      cover: {os.path.basename(_c[0]) if _c and _c[0] else 'none (no frame)'}")
+            _stem = os.path.splitext(dest)[0]
+            _lines = [l for l in hook if l.strip()]
+            # 28 Dec 2026 cover test: half the KT clips on a professional Kevin photo (kt_cover.look_for)
+            _look = kt_cover.look_for(os.path.basename(dest)) if _brand.startswith("KT_") else "frame"
+            _c = kt_cover.pro(_lines, _stem, os.path.basename(dest)) if _look == "pro" else (None, None)
+            if not (_c and _c[0]):
+                _look, _c = "frame", kt_cover.make(src, t_in, t_out, _lines, _stem)
+            try:
+                open(_stem + "__cover_look.txt", "w").write(_look)
+            except OSError:
+                pass
+            print(f"      cover ({_look}): {os.path.basename(_c[0]) if _c and _c[0] else 'none (no frame)'}")
         except Exception as _e:
             print(f"      cover skipped: {type(_e).__name__}: {_e}")
 
