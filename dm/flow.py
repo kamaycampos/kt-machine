@@ -496,6 +496,15 @@ def run(dry=False):
             if YES.match((last.get("message") or "").strip()) and "call" in c["steps"]:
                 step = "_legacy"                                  # "Reply YES" to the plain DM text
         goto = "call" if step == "_legacy" else (tapped(last.get("message"), step) if step else None)
+        # AN ANSWER TO META'S RULE DM GOES TO THE START (29 Dec 2026, Kamay's own test: he typed "Yes" under Meta's
+        # plain DM and got the $25 card at once, because an old test left his "partner" step open). Whoever answers
+        # a message that says "Reply YES and I'll send you the rest" gets what "Yes, send me both" sends: the
+        # free call + Wish cards, then "One more thing" - the designed order, whatever was open before.
+        _ours = msgs[len(theirs)] if len(msgs) > len(theirs) else {}
+        if ((_ours.get("from") or {}).get("id") in (page, os.environ.get("IG_USER_ID", ""))
+                and "send you the rest" in (_ours.get("message") or "")
+                and not NO.match((last.get("message") or "").strip())):
+            goto = c["order"][0]
         if not goto and rid in d["people"]:
             goto = any_button(last.get("message"))
         if not goto and step and asked:
