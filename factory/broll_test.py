@@ -39,16 +39,19 @@ import kt_batch_build as B  # noqa: E402
 import kt_qc  # noqa: E402
 FF = os.path.join(K, "bin", "ffmpeg")
 report = []
-for look, head in (("archive", "box"), ("cinema", "")):
-    od = f"/tmp/brtest/{look}"
+# each look twice: with the moments, and the control without them (same machine, same words), so any
+# gate result can be told apart from the cutaways
+for look, head, br in (("archive", "box", "all"), ("archive", "box", "off"), ("cinema", "", "all"), ("cinema", "", "off")):
+    tag = look + ("" if br == "all" else "_control")
+    od = f"/tmp/brtest/{tag}"
     os.makedirs(od, exist_ok=True)
-    env = dict(os.environ, KT_LOOK=look, KT_HEAD=head, KT_BROLL="all", KT_OUT=od, NO_SIDE_CUTS="1")
+    env = dict(os.environ, KT_LOOK=look, KT_HEAD=head, KT_BROLL=br, KT_OUT=od, NO_SIDE_CUTS="1")
     r = subprocess.run([sys.executable, os.path.join(K, "kt_render.py"), "BROLLTEST", "--apply", "--only", slug],
                        cwd=K, env=env, capture_output=True, text=True)
     print(r.stdout[-3000:], r.stderr[-3000:])
     mp4 = [f for f in glob.glob(f"{od}/*.mp4") if "__" not in os.path.basename(f)]
     if not mp4:
-        report.append(f"{look}: NO CLIP")
+        report.append(f"{tag}: NO CLIP\n  " + (r.stderr[-1500:] + r.stdout[-800:]).replace("\n", "\n  "))
         continue
     mp4 = mp4[0]
     side = mp4[:-4] + "__broll.json"
@@ -56,8 +59,10 @@ for look, head in (("archive", "box"), ("cinema", "")):
     seen = B.speaker_in_frame(mp4)
     kv = B.kevin_share(mp4)
     v, why = kt_qc.check(mp4)
-    report.append(f"{look}: {len(cuts)} moment(s) {[(c['at'], c['shows']) for c in cuts]} | face gate {seen} | "
+    report.append(f"{tag}: {len(cuts)} moment(s) {[(c['at'], c['shows']) for c in cuts]} | face gate {seen} | "
                   f"Kevin share {kv} | kt_qc {v} {why[:3]}")
+    if br == "off":
+        continue
     shutil.copy(mp4, f"{OUT}/BROLL_TEST_{look}.mp4")
     if os.path.exists(side):
         shutil.copy(side, f"{OUT}/BROLL_TEST_{look}__broll.json")

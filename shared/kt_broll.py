@@ -44,7 +44,7 @@ LIB = [
     ("vtge9dc4241", 20.8, "Kevin at The Dolder Grand"),
     ("vtgc6426d27", 0.3, "private jet and luggage on the tarmac"),
     ("vtg05e28084", 11.6, "gold watch, Patek Philippe"),
-    ("vtge834b437", 8.3, "Kevin points to the standing crowd"),
+    ("vtge834b437", 7.8, "Kevin points to the standing crowd"),
     ("vtg69cd10b3", 5.0, "Kevin walks from the jet stairs"),
     ("vtg968062b8", 8.6, "Kevin at the jets on the tarmac"),
     ("vtgc6426d27", 13.0, "Kevin steps into his Escalade"),
