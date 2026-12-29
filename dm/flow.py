@@ -499,6 +499,13 @@ def run(dry=False):
             goto = any_button(last.get("message"))
         if not goto and step and asked:
             goto = c["order"][0]                     # mid-flow and sends the word again: the gift cards again
+        # "REPLY YES" TO META'S OWN RULE (29 Dec 2026): Meta's comment rule answers some keyword comments first,
+        # with a plain message this flow never sent, so the person is not in "people". A clear yes typed right
+        # after one of our account's messages gets the gift cards and the next offer, like the button.
+        if (not goto and rid not in d["people"] and len(msgs) > len(theirs)
+                and (msgs[len(theirs)].get("from") or {}).get("id") in (page, os.environ.get("IG_USER_ID", ""))
+                and says_yes((last.get("message") or "").strip(), "_strict")):
+            goto = c["order"][0]
         # A STORY REPLY OR A DM WITH THE WORD (25 Dec 2026, Kamay's daily free call stories): a reply to a story
         # arrives here as a DM. Someone who got the flow days ago and now sends the word again gets DM 1
         # again (their message opens the 24 h window); follow-ups already sent are not repeated.
