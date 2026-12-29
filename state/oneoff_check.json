@@ -1,137 +1,41 @@
-[
- {
-  "comment_at": "2026-12-29T12:14",
-  "skipped": true,
-  "err": null,
-  "own": 1,
-  "own_exact_meta": 0,
-  "own_just_sent": 0,
-  "own_at": 1,
-  "own_already": 1,
-  "own_len": [
-   62
-  ],
-  "own_designed": 0,
-  "own_has_name": 1
- },
- {
-  "comment_at": "2026-12-29T12:30",
-  "skipped": false,
-  "err": null,
-  "own": 1,
-  "own_exact_meta": 0,
-  "own_just_sent": 0,
-  "own_at": 0,
-  "own_already": 0,
-  "own_len": [
-   120
-  ],
-  "own_designed": 1,
-  "own_has_name": 1
- },
- {
-  "comment_at": "2026-12-29T13:39",
-  "skipped": false,
-  "err": null,
-  "own": 1,
-  "own_exact_meta": 0,
-  "own_just_sent": 0,
-  "own_at": 0,
-  "own_already": 0,
-  "own_len": [
-   99
-  ],
-  "own_designed": 1,
-  "own_has_name": 1
- },
- {
-  "comment_at": "2026-12-29T15:39",
-  "skipped": false,
-  "err": null,
-  "own": 1,
-  "own_exact_meta": 0,
-  "own_just_sent": 0,
-  "own_at": 0,
-  "own_already": 0,
-  "own_len": [
-   93
-  ],
-  "own_designed": 1,
-  "own_has_name": 1
- },
- {
-  "comment_at": "2026-12-29T17:07",
-  "skipped": true,
-  "err": null,
-  "own": 1,
-  "own_exact_meta": 0,
-  "own_just_sent": 0,
-  "own_at": 1,
-  "own_already": 0,
-  "own_len": [
-   114
-  ],
-  "own_designed": 1,
-  "own_has_name": 1
- },
- {
-  "comment_at": "2026-12-29T19:35",
-  "skipped": true,
-  "err": null,
-  "own": 1,
-  "own_exact_meta": 0,
-  "own_just_sent": 0,
-  "own_at": 0,
-  "own_already": 0,
-  "own_len": [
-   111
-  ],
-  "own_designed": 1,
-  "own_has_name": 1
- },
- {
-  "comment_at": "2026-12-29T22:13",
-  "skipped": true,
-  "err": null,
-  "own": 1,
-  "own_exact_meta": 0,
-  "own_just_sent": 0,
-  "own_at": 1,
-  "own_already": 0,
-  "own_len": [
-   104
-  ],
-  "own_designed": 1,
-  "own_has_name": 1
- },
- {
-  "comment_at": "2026-12-29T23",
-  "skipped": true,
-  "err": null,
-  "own": 1,
-  "own_exact_meta": 0,
-  "own_just_sent": 0,
-  "own_at": 0,
-  "own_already": 0,
-  "own_len": [
-   101
-  ],
-  "own_designed": 0,
-  "own_has_name": null
- },
- {
-  "comment_at": "2026-12-29T23",
-  "skipped": true,
-  "err": null,
-  "own": 1,
-  "own_exact_meta": 0,
-  "own_just_sent": 0,
-  "own_at": 1,
-  "own_already": 0,
-  "own_len": [
-   99
-  ],
-  "own_designed": 0,
-  "own_has_name": null
- }
-]
+{
+ "meta_dms_since_1655": 3,
+ "meta_dms_times": [
+  "23:40 name",
+  "22:51",
+  "23:00 name"
+ ],
+ "convs_read": 18,
+ "swap_comments": [
+  {
+   "comment_time": "21:54:57",
+   "swap_at": "23:18:52",
+   "is_kamay": false
+  },
+  {
+   "comment_time": "22:59:57",
+   "swap_at": "23:20:39",
+   "is_kamay": false
+  },
+  {
+   "comment_time": "19:35:33",
+   "swap_at": "23:20:39",
+   "is_kamay": false
+  },
+  {
+   "comment_time": "22:13:08",
+   "swap_at": "23:20:39",
+   "is_kamay": false
+  },
+  {
+   "comment_time": "17:07:13",
+   "swap_at": "23:20:39",
+   "is_kamay": false
+  },
+  {
+   "comment_time": "23:40:00",
+   "swap_at": "23:40:04",
+   "is_kamay": true
+  }
+ ]
+}
