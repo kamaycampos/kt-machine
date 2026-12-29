@@ -547,7 +547,7 @@ def used_ranges(v, blocks):
 
 
 # ---- plan file + check ----
-KEYS = ["slug", "in", "out", "start_words", "end_words", "hook", "send", "caption", "cta_kind", "compliance_review"]
+KEYS = ["slug", "in", "out", "start_words", "end_words", "hook", "hook_kind", "send", "caption", "cta_kind", "compliance_review"]
 
 
 def clean(c):
@@ -671,8 +671,9 @@ def _fits(line):
 def _lines(w):
     """HIS SENTENCE IN TWO LINES THAT FIT THE PHONE (25 Dec 2026). The 2nd judged run lost 6 of 8 kept moments to
     one width rule ("Be careful with corn fed beef" 834px). The break point is now chosen so both lines fit; when no
-    break fits, words come off the END only (still his words, still from the start of his sentence) down to 3.
-    [] when even that does not fit."""
+    break fits, [] (29 Dec 2026, Kamay: cutting words off the END down to 3 made "The rich are getting", "how to
+    use", "Your future is" - fragments a stranger scrolls past). Only dangling end words come off now, and
+    review_hooks() writes a hook on a proven opener when his clause does not fit.""" 
     w = list(w)
     while len(w) >= 3:
         while len(w) > 3 and re.sub(r"[^a-z']", "", w[-1].lower()) in STOP_END | DANGLE:
@@ -681,11 +682,13 @@ def _lines(w):
             return [" ".join(w).rstrip(",")]
         ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in STOP_END | WEAK_BREAK
               and _fits(" ".join(w[:k])) and _fits(" ".join(w[k:]))
-              and (len(w) >= 7 or min(k, len(w) - k) >= 3)]
+              and (len(w) >= 7 or min(k, len(w) - k) >= 2)]   # 29 Dec: a whole 5-6 word thought splits 2/3 or 3/3
+        if not ks and len(w) <= 6 and _fits(" ".join(w)):
+            return [" ".join(w).rstrip(",")]
         if ks:
             k = min(ks, key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))))
             return [" ".join(w[:k]).rstrip(","), " ".join(w[k:]).rstrip(",")]
-        w.pop()
+        return []
     return []
 
 
@@ -1147,9 +1150,76 @@ def judge_library(pool, titles, target):
     return total
 
 
+try:
+    import hook_whole      # A HOOK IS A WHOLE THOUGHT (29 Dec 2026)
+except Exception:
+    hook_whole = None
+HOOK_REVIEW = ("You write the on-screen hook for short clips of Kevin Trudeau. Kamay (29 Dec 2026): \"Don't be too "
+               "stiff... Always looking for the best... Make the rules so we win.\" A stranger scrolling must understand the "
+               "hook in ONE second and feel it answers a problem they already have. Our proven openers are your starting "
+               "guide, not a cage (our own Instagram numbers): " + "; ".join(f'"{n}" (median {v:,} views, e.g. "{e}")' for n, _, e, v in
+               (hook_whole.PATTERNS if hook_whole else [])) + ". Write the BEST, clearest hook for each clip: Kevin's own "
+               "strong whole sentence when he says one (kind \"spoken\"), otherwise a better plain headline that frames the "
+               "clip (kind \"headline\"), never presented as his quote. If the current hook is already a strong whole "
+               "thought, return it unchanged. Rules: 4-9 words, a complete thought (never ends on a, the, is, to, should, "
+               "if, that; never starts on and/but/so/because; no pronoun with nothing it points to), about the clip's REAL "
+               "topic from Kevin's words given. Money words are fine now and then; no health or earnings claims, no dollar "
+               "figures he does not say, no people's names. Reply JSON only: "
+               "{\"hooks\": [{\"id\": <id>, \"hook\": \"...\", \"kind\": \"spoken\"|\"headline\"}]}")
+
+
+def split_hook(h):
+    """A whole hook in one or two lines that fit the phone, never a word taken off (29 Dec 2026). [] = too wide."""
+    w = h.split()
+    if len(w) <= 6 and _fits(h):
+        return [h]
+    ks = [k for k in range(2, len(w) - 1) if re.sub(r"[^a-z']", "", w[k - 1].lower()) not in WEAK_BREAK
+          and _fits(" ".join(w[:k])) and _fits(" ".join(w[k:])) and min(k, len(w) - k) >= (2 if len(w) <= 5 else 3)]
+    if not ks:
+        return []
+    k = min(ks, key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))))
+    return [" ".join(w[:k]), " ".join(w[k:])]
+
+
+def review_hooks(cand, body_of):
+    """Every KT hook the best whole thought (29 Dec 2026, Kamay: "follow the pattern", then "Don't be too stiff...
+    Always looking for the best"). A fragment, or a hook on no proven opener, goes to the model with Kevin's opening
+    sentences and our proven openers as a guide; it keeps a strong hook or writes a better one. One still not whole
+    after that drops the clip (check_plan's gate would anyway)."""
+    if not KT or not hook_whole or not cand:
+        return cand
+    todo = [c for c in cand if hook_whole.problems(c.get("hook")) or not hook_whole.pattern(c.get("hook"))]
+    if todo and not out_of_models():
+        text = "\n\n".join(f"CLIP {n}: current hook \"{hook_whole.text(c.get('hook'))}\"\n  Kevin says: "
+                           + body_of.get(c["slug"], "")[:600] for n, c in enumerate(todo))
+        r = ask([{"role": "system", "content": HOOK_REVIEW}, {"role": "user", "content": text}]) or {}
+        for x in r.get("hooks") or []:
+            try:
+                c = todo[int(re.sub(r"\D", "", str(x.get("id"))))]
+            except (TypeError, ValueError, IndexError):
+                continue
+            h = re.sub(r"\s+", " ", str(x.get("hook") or "")).strip().strip('"').rstrip(".")
+            if not h or hook_whole.problems(h):
+                continue
+            hk = split_hook(h)
+            if not hk:
+                continue
+            print(f"    hook {hook_whole.text(c.get('hook'))!r} -> {' / '.join(hk)!r} ({x.get('kind')})")
+            c["hook"] = hk
+            if str(x.get("kind")) == "headline":
+                c["hook_kind"] = "headline"
+            else:
+                c.pop("hook_kind", None)
+    keep = [c for c in cand if not hook_whole.problems(c.get("hook"))]
+    for c in cand:
+        if c not in keep:
+            print(f"    dropped {c['slug']}: hook still not a whole thought ({'; '.join(hook_whole.problems(c.get('hook')))})")
+    return keep
+
+
 def build_plan(v, title, picks, need, seen):
     words = load_srt(v)
-    cand, hot_slugs, score_of = [], set(), {}
+    cand, hot_slugs, score_of, body_of = [], set(), {}, {}
     for w, e in picks:
         body = w["body"][:e + 1]
         quote = ""
@@ -1171,11 +1241,13 @@ def build_plan(v, title, picks, need, seen):
         if any(ci < float(o.get("out") or 0) and co > float(o.get("in") or 0) for o in cand):
             continue      # two windows of one plan may not share seconds: the later one waits for another run
         seen.add(c["slug"]); cand.append(clean(c)); score_of[cand[-1]["slug"]] = float(w.get("score", 7))
+        body_of[cand[-1]["slug"]] = " ".join(y[0] for y in body[:4])
         if w.get("hot"):
             hot_slugs.add(cand[-1]["slug"])
     # BEST FIRST (26 Dec 2026, Kamay's growth rules); hot topics before anything else ("Replicate what breaks out").
     cand.sort(key=lambda c: (c["slug"] not in hot_slugs, -score_of.get(c["slug"], 7)))
     cand = gate_words(cand, words)
+    cand = review_hooks(cand, body_of)
     if not cand:
         return 0
     name = free_name(v); path = os.path.join(PLANS, name + ".json")

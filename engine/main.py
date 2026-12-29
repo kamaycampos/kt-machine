@@ -183,6 +183,15 @@ def _last_post(man, who):
     return best
 
 
+def hook_problems(hook):
+    try:
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "factory", "pipeline"))
+        import hook_whole
+        return hook_whole.problems(hook)
+    except Exception:
+        return []
+
+
 def due_clips(man):
     """Which clips to post right now, and whether any were pushed later.
 
@@ -229,6 +238,15 @@ def due_clips(man):
             if (now - t).total_seconds() > STALE_AFTER:
                 c["stale"] = True
                 continue
+            # A HOOK IS A WHOLE THOUGHT (29 Dec 2026, Kamay: "Why are you posting those clips?"). The hook is burned
+            # into the video, so a KT clip whose hook is a cut-off fragment is retired at its slot instead of
+            # posting. It holds its slot until then, so a re-build with a whole hook (plan "replaces") takes it.
+            if c["file"].startswith("KT_") and not any((c.get("status") or {}).values()):
+                hw = hook_problems(c.get("hook"))
+                if hw:
+                    c["done"] = True; c["done_why"] = "hook is not a whole thought: " + "; ".join(hw)
+                    print(f"retired before posting (weak hook): {c['file']} - {'; '.join(hw)}")
+                    continue
             out.append(i)
 
     # A MOVIE CLIP GETS THE STAGE TO ITSELF (14 Nov 2026, Kamay: "whenever we post those movies

@@ -1,0 +1,25 @@
+{
+ "source": "v6h8ik7.mp4",
+ "brand": "KT_GOINGH",
+ "test": false,
+ "note": "29 Dec 2026 - hook re-build (Kamay on a call: \"some of the other hooks... sucks\"; \"follow the pattern\"). Same edges and words, a whole hook on a proven opener. From ep_v6h8ik7_p4.json.",
+ "replaces": {
+  "YOU-LOOK-AT-ALL-OF-THESE-PEOPLE": "KT_GOING/02_YOU-LOOK-AT-ALL-OF-THESE-PEOPLE_74s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "YOU-LOOK-AT-ALL-OF-THESE-PEOPLE",
+   "in": 716.54,
+   "out": 797.42,
+   "start_words": "You look at all of",
+   "end_words": "can't make a car anymore.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You look at all of these people, you start looking at anybody who is successful today and you look at their life, you look at a biography of their life, Andrew Carnegie back in the day, Henry Ford back in the day, all the great automakers, Walter Chrysler, the Dodge brothers, et cetera, et cetera. You go through everyone. How about Thomas Edison, inventor of the light bulb. How about Tesla? How about anyone? J.P. Morgan.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "The secret to living",
+    "like successful people"
+   ],
+   "hook_kind": "headline"
+  }
+ ]
+}

@@ -135,6 +135,18 @@ for plan, rs in sorted(by_plan.items()):
                 blocked.add(f)
                 report.append(f"- **NOT QUEUED** `{f}` - {'; '.join(why[:3])}")
                 print(f"  BLOCKED {f}: {'; '.join(why[:2])}", flush=True)
+    try:   # A HOOK IS A WHOLE THOUGHT (29 Dec 2026): the last gate before the posting queue
+        sys.path.insert(0, os.path.join(HERE, "pipeline")); import hook_whole
+        for c in passed:
+            hw = hook_whole.problems(c.get("hook")) if str(p.get("brand", "")).startswith("KT") else []
+            if hw:
+                for r in rs:
+                    for f in r["files"]:
+                        if f"_{c['slug']}_" in f and f.endswith(".mp4"):
+                            blocked.add(f)
+                report.append(f"- **NOT QUEUED** {c['slug']} - hook is not a whole thought: {'; '.join(hw)}")
+    except ImportError:
+        pass
     if blocked:
         keep = {c["slug"] for c in passed
                 if not any(f"_{c['slug']}_" in b for b in blocked)}

@@ -1,0 +1,40 @@
+{
+ "source": "v6epqd7.mp4",
+ "brand": "KT_SPIRITUAL3H",
+ "test": false,
+ "note": "29 Dec 2026 - hook re-build (Kamay on a call: \"some of the other hooks... sucks\"; \"follow the pattern\"). Same edges and words, a whole hook on a proven opener. From ep_v6epqd7_p6.json.",
+ "replaces": {
+  "YOU-CAN-BE-RICH": "KT_SPIRITUAL3/02_YOU-CAN-BE-RICH_60s.mp4",
+  "DO-NOT-DESERVE-MONEY": "KT_SPIRITUAL3/01_DO-NOT-DESERVE-MONEY_96s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "YOU-CAN-BE-RICH",
+   "in": 2522.0,
+   "out": 2583.0,
+   "start_words": "You can be rich and",
+   "end_words": "to understand, the word attachment.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You can be rich and you can be enlightened. You can be a wonderful, good person who is self realized, who is compassionate, who's full of love, who's highly spiritually evolved and live in a mansion, drive fancy cars, have expensive clothes and jewelry, fly first class, have your own private jet. You can be as wealthy as you want and be spiritually enlightened. They're not counter to each other. They're not mutually exclusive. It's one or the other.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "The secret to being",
+    "rich and enlightened"
+   ],
+   "hook_kind": "headline"
+  },
+  {
+   "slug": "DO-NOT-DESERVE-MONEY",
+   "in": 2360.0,
+   "out": 2456.0,
+   "start_words": "I do not deserve money.",
+   "end_words": "Does this make sense?",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"I do not deserve money. I'm not good enough. And therefore, that's the attractive frequency that you're putting out. Thus, that is what you're going to realize, what you're going to attract and what you're going to manifest in this life. So you could have a reversal. That needs to be corrected. Next, say, I am entitled to money. Does that resonate as true or false? Do you feel that that's actually reversed?\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "Never believe you",
+    "don't deserve money"
+   ],
+   "hook_kind": "headline"
+  }
+ ]
+}

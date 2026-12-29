@@ -1,0 +1,40 @@
+{
+ "source": "vye758bc70.mp4",
+ "brand": "KT_WHY4H",
+ "test": false,
+ "note": "29 Dec 2026 - hook re-build (Kamay on a call: \"some of the other hooks... sucks\"; \"follow the pattern\"). Same edges and words, a whole hook on a proven opener. From ep_vye758bc70_p2.json.",
+ "replaces": {
+  "YOU-FEEL-LIKE-YOURE-SWIMMING-UPSTREAM": "KT_WHY4/02_YOU-FEEL-LIKE-YOURE-SWIMMING-UPSTREAM_61s.mp4",
+  "YOUR-ANCESTORS-CAME-UP-WITH-A-POSTULATE": "KT_WHY4/02_YOUR-ANCESTORS-CAME-UP-WITH-A-POSTULATE_97s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "YOU-FEEL-LIKE-YOURE-SWIMMING-UPSTREAM",
+   "in": 723.0,
+   "out": 788.0,
+   "start_words": "you feel like you're swimming",
+   "end_words": "Well, this is absolutely true.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"you feel like you're swimming upstream when it comes to making money. It feels like you're walking up a mountain with this 150-pound pack on your back that's just weighing you down. It's like you're trying to move forward, but there's 100-mile-an-hour headwind. So you're trying to make money, and you're feeling like, \"I feel like something is pushing against me.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "How to stop swimming",
+    "upstream with money"
+   ],
+   "hook_kind": "headline"
+  },
+  {
+   "slug": "YOUR-ANCESTORS-CAME-UP-WITH-A-POSTULATE",
+   "in": 1005.0,
+   "out": 1100.0,
+   "start_words": "If somebody in your ancestors",
+   "end_words": "dimensions that work against you.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"If somebody in your ancestors came up with a postulate that it's hard to make money, you have that in your field. You have it in your DNA, which means for you, it's going to be hard to make money. If you have in your ancestries, one of your ancestors says, \"Money is the root of all evil that's in your DNA.\" How can you make money if in your DNA there's a belief, there's an energetic pattern, that money is the root of all evil?\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "The secret to breaking",
+    "old money beliefs"
+   ],
+   "hook_kind": "headline"
+  }
+ ]
+}

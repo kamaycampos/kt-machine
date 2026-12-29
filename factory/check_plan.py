@@ -175,6 +175,11 @@ try:
     import hook_spoken as _hs
 except Exception:
     _hs = None
+try:
+    sys.path.insert(0, os.path.join(HERE, "pipeline"))
+    import hook_whole as _whole
+except Exception:
+    _whole = None
 _SRT = {}
 
 
@@ -242,6 +247,11 @@ for path in sys.argv[1:]:
         if not re.fullmatch(r"[A-Z0-9]+(-[A-Z0-9]+)*", s): errs.append(f"{s}: slug must be UPPER-DASHED")
         if not MIN_LEN <= d <= MAX_LEN: errs.append(f"{s}: length {d:.0f}s outside {MIN_LEN:.0f}-{MAX_LEN:.0f}")
         for e in lint(c.get("hook") or [], b): errs.append(f"{s}: hook - {e}")
+        # A HOOK IS A WHOLE THOUGHT (29 Dec 2026, Kamay: "The point is every day you should" - "I'm just gonna
+        # scroll down because I don't get it"). Hard, for KT: factory/pipeline/hook_whole.py.
+        if fam == "KT" and _whole is not None:
+            for _e in _whole.problems(c.get("hook") or []):
+                errs.append(f"{s}: hook - not a whole thought: {_e}")
         if _sense:
             try:
                 for _e in _sense.problems(c.get("hook") or []):
@@ -285,15 +295,19 @@ for path in sys.argv[1:]:
         # things if you want to be wealthy", "How to manifest $50k/week". A written rule did not hold, so
         # this one is code: the hook speaks to YOU, or is a command, or a how-to. The planner gets an
         # error and rewrites; the merge job only warns (it deletes what fails).
+        # 29 Dec 2026, Kamay: "Don't be too stiff... Always looking for the best." The openers are a guide now, a
+        # warning only; the hard rule is the whole-thought gate above (factory/pipeline/hook_whole.py).
         if fam != "AR":
             _ht = " ".join(str(x) for x in (c.get("hook") or [])).strip()
-            if not PROVEN.search(_ht):
+            if not PROVEN.search(_ht) and fam != "KT":
                 _pm = ("does not open like the winners (PLANNING.md 'THE HOOK FORMULA'). Start with: \"The secret to ...\", "
                        "\"This is why you should ...\", \"All wealthy people ...\", \"Do these things if you want ...\", "
                        "\"How to ...\", \"Never ...\", \"3 books/habits/foods ...\", \"The rich ...\". One concrete thing. "
                        "No story teaser, no riddle, no name")
                 if STAKES_WARN: print(f"   ~ {s}: hook - {_pm}")
                 else: errs.append(f"{s}: hook - {_pm}")
+            elif not PROVEN.search(_ht):
+                print(f"   ~ {s}: hook - not on a proven opener (a guide, not a rule)")
         ns = no_stakes(c.get("hook") or [], b)
         if ns and (STAKES_WARN or fam == "AR"): print(f"   ~ {s}: hook - {ns}")
         elif ns: errs.append(f"{s}: hook - {ns}")
@@ -324,7 +338,9 @@ for path in sys.argv[1:]:
         # 63% showed a hook whose subject he never says in his first ~12 words; the top third passed
         # this 45% of the time, the bottom third 28% (FIRST_3_SECONDS.md rule 2). Checked whenever the
         # cues are in work/ (the planner's run); the merge job has no cues and skips it.
-        if fam == "KT" and _hs is not None:
+        # A HEADLINE HOOK (29 Dec 2026) frames the clip in plain words and is not shown as his quote, so it is
+        # not checked against his first words; it still has to be a whole thought on a proven opener.
+        if fam == "KT" and _hs is not None and c.get("hook_kind") != "headline":
             _fw = _first_words(p.get("source", ""), c)
             if _fw and not _hs.spoken(c.get("hook"), _fw):
                 errs.append(f"{s}: hook is not what he says - his first words are \"{_fw}\". Start the clip on the "
