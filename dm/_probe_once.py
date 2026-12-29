@@ -1,28 +1,22 @@
-import os,json,requests
-G="https://graph.facebook.com/v21.0"; out={}
-def get(u,**p):
-    try: return requests.get(u,params=p,timeout=30).json()
-    except Exception as e: return {"error":{"message":type(e).__name__}}
-ptok=os.environ.get("FB_ACCESS_TOKEN",""); itok=os.environ.get("IG_ACCESS_TOKEN",""); sec=os.environ.get("META_APP_SECRET","")
-apps=set()
-for n,t in (("page",ptok),("ig",itok)):
-    d=get(f"{G}/debug_token",input_token=t,access_token=t).get("data") or {}
-    apps.add(d.get("app_id")); out[n+"_key"]={"app_same_as_page_key":None,"type":d.get("type"),"valid":d.get("is_valid"),"scopes":sorted(d.get("scopes") or []),"expires":d.get("expires_at"),"data_access_expires":d.get("data_access_expires_at")}
-out["one_app"]=len(apps)==1
-for aid in apps:
-    if not aid: continue
-    at=f"{aid}|{sec}"
-    a=get(f"{G}/{aid}",fields="name,category,link,privacy_policy_url,restrictions",access_token=at)
-    out["app_fields_known"]={k:(bool(v) if k!="category" else v) for k,v in a.items() if k!="id"} if "error" not in a else a["error"].get("message","")[:150]
-    s=get(f"{G}/{aid}/subscriptions",access_token=at)
-    out["app_subscriptions"]=[{"object":x.get("object"),"active":x.get("active"),"fields":[f.get("name") for f in x.get("fields",[])]} for x in s.get("data",[])] if "data" in s else s.get("error",{}).get("message","")[:150]
-    r=get(f"{G}/{aid}/roles",access_token=at)
-    out["app_roles_count"]=len(r.get("data",[])) if "data" in r else r.get("error",{}).get("message","")[:150]
-    p=get(f"{G}/{aid}/permissions",access_token=at)
-    out["app_permissions"]=p.get("data") if "data" in p else p.get("error",{}).get("message","")[:150]
-# comment fields on the withheld reel and the viral reel
-for mid in ("18157657963551999","17947454064099107","18404328469167293"):
-    j=get(f"{G}/{mid}",fields="comments_count,comments.limit(50){id,hidden,from,like_count,replies.limit(1){id}}",access_token=ptok)
-    cs=(j.get("comments") or {}).get("data",[])
-    out[mid]={"count":j.get("comments_count"),"given":len(cs),"hidden_true":sum(1 for c in cs if c.get("hidden")),"with_from":sum(1 for c in cs if c.get("from"))} if "error" not in j else j["error"].get("message","")[:150]
+import os,sys,json
+sys.path.insert(0,'dm'); os.environ['DM_DIAG']='1'; os.environ.setdefault('DM_RECENT_POSTS','40')
+import dm_reply as r
+from datetime import datetime,timezone
+ig, tok = r.env("IG_USER_ID"), r.env("FB_ACCESS_TOKEN") or r.env("IG_ACCESS_TOKEN")
+me=r._get(f"{r.G}/{ig}",{"fields":"username","access_token":tok}).get("username","")
+d=r.load(); allk=["WISH","MONEY","MIND","GOLD","DREAM","BRAIN","POWER","SUCCESS","SECRET","FREEDOM","GOAL"]
+since="2026-12-29T16:55"
+G=r.G; out={"kw":0,"kw_bot_sent":0,"kw_account_reply_not_bot":0,"kw_no_reply":0,"posts_since":[]}
+j=r._get(f"{G}/{ig}/media",{"fields":"id,timestamp,comments_count","limit":40,"access_token":tok})
+for m in j.get("data",[]):
+    c=r._get(f"{G}/{m['id']}/comments",{"fields":"id,text,timestamp,username,replies{username,text}","limit":50,"access_token":tok})
+    data=c.get("data",[])
+    if m["timestamp"][:16]>=since: out["posts_since"].append({"count":m.get("comments_count"),"given":len(data)+sum(len((x.get('replies') or {}).get('data',[])) for x in data)})
+    for x in data:
+        if x["timestamp"][:16]<since or not r.matched(x.get("text"),allk,strict=True): continue
+        out["kw"]+=1
+        reps=[y for y in (x.get("replies") or {}).get("data",[]) if y.get("username")==me]
+        if x["id"] in d["sent"]: out["kw_bot_sent"]+=1
+        elif reps: out["kw_account_reply_not_bot"]+=1
+        else: out["kw_no_reply"]+=1
 json.dump(out,open('state/oneoff_check.json','w'),indent=1)

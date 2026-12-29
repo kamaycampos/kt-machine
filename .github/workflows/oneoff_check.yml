@@ -7,9 +7,11 @@ jobs:
   check:
     runs-on: ubuntu-latest
     env:
+      KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
       FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
-      META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
     steps:
       - uses: actions/checkout@v4
       - run: pip -q install requests && python dm/_probe_once.py
