@@ -27257,7 +27257,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-05T11:05",
+   "cta_keyword": "GOLD",
+   "cta_variant": 6,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_HOW14/02_WHY-IS-IT-95-OF-THE-PEOPLE_98s.mp4",
@@ -27268,7 +27272,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-29T20:00",
+   "cta_keyword": "GOLD",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_I3/01_WHAT-THEY-DO-IS-AS-YOU-KNOW_96s.mp4",
@@ -27279,7 +27287,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-04T20:48",
+   "cta_keyword": "GOLD",
+   "cta_variant": 4,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_I3/02_DONT-HAVE-TO-WORRY-ABOUT-MONEY_93s.mp4",
@@ -27290,7 +27302,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-31T07:50",
+   "cta_keyword": "GOLD",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_INSIDE4/01_THE-DIFFERENCE-BETWEEN-THE-ELITE-AND-SLAVE-CLASS_71s.mp4",
@@ -27301,7 +27317,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-05T00:42",
+   "cta_keyword": "MIND",
+   "cta_variant": 5,
+   "cta_kind": "question"
   },
   {
    "file": "KT_INSIDE4/02_HOW-TO-MANIFEST-YOUR-GOALS-DREAMS-AND-DESIRES_58s.mp4",
@@ -27312,7 +27332,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2026-12-29T23:51",
+   "cta_keyword": "WISH",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE24/01_HOW-TO-BECOME-SUCCESSFUL_85s.mp4",
@@ -27323,7 +27347,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-04T07:31",
+   "cta_keyword": "WISH",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
