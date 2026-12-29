@@ -552,15 +552,22 @@ def run(dry=False):
             dup = (not BRAND and author and any(
                 r.get("user") == author and r.get("platform") == platform and not str(r.get("message", "")).startswith("skipped")
                 and r.get("sent_at", "") >= (now - timedelta(days=7)).isoformat() for r in d["sent"].values()))
+            # ANSWERED BY META'S OWN RULE (29 Dec 2026, Muse's proof): with "KT keyword - links by DM" on for
+            # Instagram, Meta DMs and replies in public a few seconds BEFORE this bot. The bot rightly sent no
+            # second DM, but it still added "It's already in your DMs - tap the button": two public replies,
+            # and Meta's DM has no button. When someone else (Meta's rule, or Muse by hand) already wrote to
+            # them, the bot now stays silent: no DM, no public reply. One system answers each comment.
+            other = False
             if not dup and not BRAND and platform == "instagram" and already_messaged(page, tok, FROM.get(cid), now):
-                dup = True
+                dup = other = True
             if dry:
                 print(f"would {'skip (already messaged)' if dup else 'DM'} {platform} comment {cid} ({kw}, {when[:16]})")
                 continue
 
             try:
                 if dup:
-                    rec["message"] = "skipped: already sent to this person"
+                    rec["message"] = ("skipped: already answered by Meta's rule or by hand" if other
+                                      else "skipped: already sent to this person")
                 elif (flow_state is not None and platform == "instagram"
                         and (fc.get("mode") == "live" or kw == flow_test)):
                     try:
@@ -583,7 +590,7 @@ def run(dry=False):
                 # FACEBOOK TOO (6 Dec 2026, Kamay: "should it comment back to who ever comments a key
                 # word?"). On Facebook the answer is a comment under theirs (/{id}/comments), and the DM
                 # lands in Messenger's Message requests, so the reply says where to look.
-                if os.environ.get("DM_PUBLIC_REPLY", "on") != "off":
+                if os.environ.get("DM_PUBLIC_REPLY", "on") != "off" and not other:
                     fb = platform == "facebook"
                     try:
                         r = requests.post(f"{G}/{cid}/{'comments' if fb else 'replies'}", timeout=T, params={
