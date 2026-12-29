@@ -19714,6 +19714,24 @@
     "How to make millions",
     "of dollars fast"
    ]
+  },
+  "ep_v6jjx1s_p3/THIS-IS-WHY-YOUVE-GOT-TO-FEED": {
+   "plan": "ep_v6jjx1s_p3",
+   "source": "v6jjx1s.mp4",
+   "brand": "KT_MINDSET11",
+   "tries": 1,
+   "why": [
+    "FAIL 01_THIS-IS-WHY-YOUVE-GOT-TO-FEED_95s.mp4: [FAIL] 01_THIS-IS-WHY-YOUVE-GOT-TO-FEED_95s.mp4               28 captions vs the sound  median -0.01s  worst-10% 0.66s  | words captioned 100%"
+   ],
+   "slug": "THIS-IS-WHY-YOUVE-GOT-TO-FEED",
+   "in": 661.24,
+   "out": 755.56,
+   "start_words": "This is why you've got",
+   "end_words": "you'll succeed, and you'll win.",
+   "hook": [
+    "This is why you've",
+    "got to feed your mind"
+   ]
   }
  },
  "attempts": {
@@ -19912,6 +19930,6 @@
   "ep_v6y4es4_p6": 2,
   "ep_v7j9ofw_p12": 2,
   "ep_v6s6277_p4": 2,
-  "ep_v6jjx1s_p3": 1
+  "ep_v6jjx1s_p3": 2
  }
 }
