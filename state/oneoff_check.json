@@ -1,10 +1,11 @@
 {
- "comments": 5,
- "replies_total": 6,
- "own_replies": 5,
- "own_exact_meta": 0,
- "own_startswith_just_sent": 0,
- "own_has_check_your_messages": 0,
- "own_already_in_dms": 0,
- "replies_without_username": 0
+ "comments": 265,
+ "replies_total": 272,
+ "own_replies": 258,
+ "own_exact_meta": 55,
+ "own_startswith_just_sent": 97,
+ "own_has_check_your_messages": 97,
+ "own_already_in_dms": 6,
+ "replies_without_username": 0,
+ "own_starts_at": 116
 }
