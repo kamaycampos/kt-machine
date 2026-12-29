@@ -3282,6 +3282,17 @@
    "user": "jyamin_thompson",
    "message": "skipped: already sent to this person",
    "public_reply": "ok"
+  },
+  "17940151215147975": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-29T23:44:48+0000",
+   "sent_at": "2026-12-29T23:44:50.479709+00:00",
+   "user": "simonefiorillo",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTQwNzk3MzQ0MjkyNjUxODozMzE3ODA5MDgxNDU5MDc3NzA3NjU5Njk2MTU5NDgzNDk0NAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3595,7 +3606,8 @@
   "17890658724511357": "2026-12-29T22:13:12.386515+00:00",
   "17934863997440586": "2026-12-29T22:51:39.223410+00:00",
   "18035617253919388": "2026-12-29T23:00:02.200296+00:00",
-  "18501316024107429": "2026-12-29T23:40:04.096788+00:00"
+  "18501316024107429": "2026-12-29T23:40:04.096788+00:00",
+  "17940151215147975": "2026-12-29T23:44:50.479709+00:00"
  },
  "errors": [
   {
@@ -3977,7 +3989,7 @@
   },
   "17947454064099107": {
    "hidden": 12,
-   "counts": 466,
+   "counts": 467,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
