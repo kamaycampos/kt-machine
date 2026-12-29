@@ -26373,7 +26373,7 @@
     "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media4",
    "cover": true,
@@ -26390,9 +26390,11 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says that thanks to his supporters, he was able to write a check to the government for $725,000, effectively ending his legal case.\n\nHe explains how he will show a real life example of using the techniques from his audio program Your Wish is Your Command. He addresses critics who ask why he has to ask for money if manifesting really works.\n\nWhat would you do if you had to manifest a massive financial turnaround right now?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-29T09:17",
-   "tiktok_retry": true,
    "tiktok_resend": true,
-   "ig_retried": true
+   "ig_retried": true,
+   "tt_copy": "2026-12-29T17:42",
+   "tiktok_buffer_at": "2026-12-29T17:42",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_GIVING/01_THE-SECRET-TO-WEALTH-CREATION_65s.mp4",
@@ -26420,7 +26422,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not for TikTok - money claims (Kamay 25 Dec) (state/tiktok_avoid.json)"
    },
    "media_tag": "media4",
    "cover": true,
@@ -26438,8 +26440,8 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says back in 1979, he asked a multimillionaire at a Denny's what the secret to success was. The man told him he had to have confidence and walk into a room like he owned it. Kevin told him that was easy to say because he was rich.\n\nThe man told him that money is not going to give you the attitude. The attitude and confidence is what gives you the money.\n\nWhat would change if you stopped waiting for money to feel sure of yourself?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-29T12:21",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tiktok_tries": 1
   },
   {
    "file": "KT_I2/01_YOU-CAN-MAKE-MONEY-IN-ALL-THOSE_106s.mp4",
