@@ -3209,6 +3209,16 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTkwNjQ4MDk5OTA3NjY2MzozMzE3NzI5OTc2MDYxNDk1NDYyMjg5NzYxNjg4MDQwMjQzMgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18083046887442247": {
+   "platform": "instagram",
+   "post": "18658178758042837",
+   "keyword": "WISH",
+   "comment_at": "2026-12-29T12:14:08+0000",
+   "sent_at": "2026-12-29T12:14:09.112000+00:00",
+   "user": "meghana76564",
+   "message": "skipped: already sent to this person",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3507,7 +3517,8 @@
   "17954325075362355": "2026-12-29T08:15:40.469554+00:00",
   "18133019749903665": "2026-12-29T08:33:48.454958+00:00",
   "18164338006509544": "2026-12-29T11:25:23.653001+00:00",
-  "18116990267254491": "2026-12-29T11:50:18.780058+00:00"
+  "18116990267254491": "2026-12-29T11:50:18.780058+00:00",
+  "18083046887442247": "2026-12-29T12:14:09.112000+00:00"
  },
  "errors": [
   {
