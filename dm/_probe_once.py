@@ -3,23 +3,17 @@ G="https://graph.facebook.com/v21.0"
 ig=os.environ["IG_USER_ID"]; ptok=os.environ["FB_ACCESS_TOKEN"]
 cfg=json.load(open("state/dm_flow_config.json")); mt={t.strip() for t in cfg.get("meta_public_texts",[])}
 me=requests.get(f"{G}/{ig}",params={"fields":"username","access_token":ptok}).json().get("username")
-media=requests.get(f"{G}/{ig}/media",params={"fields":"id","limit":100,"access_token":ptok}).json().get("data",[])
-o={"comments":0,"replies_total":0,"own_replies":0,"own_exact_meta":0,"own_startswith_just_sent":0,"own_has_check_your_messages":0,"own_already_in_dms":0,"replies_without_username":0}
-for m in media:
-    by={}
-    for e in ("ordered_comments","comments"):
-        j=requests.get(f"{G}/{m['id']}/{e}",params={"fields":"id,text,replies{id,username,text}","limit":50,"access_token":ptok}).json()
-        for c in j.get("data",[]): by.setdefault(c["id"],c)
-    for c in by.values():
-        o["comments"]+=1
-        for r in (c.get("replies") or {}).get("data",[]):
-            o["replies_total"]+=1; t=(r.get("text") or "").strip()
-            if not r.get("username"): o["replies_without_username"]+=1
-            if r.get("username")==me:
-                o["own_replies"]+=1
-                o["own_exact_meta"]+=t in mt
-                o["own_startswith_just_sent"]+=t.lower().startswith("just sent it to you")
-                o["own_has_check_your_messages"]+="check your messages" in t.lower()
-                o["own_already_in_dms"]+="already in your DMs" in t
-                o["own_starts_at"]=o.get("own_starts_at",0)+t.startswith("@")
-json.dump(o,open("state/oneoff_check.json","w"),indent=1)
+d=json.load(open("state/dms.json"))
+rows=[]
+for cid,r in sorted(d["sent"].items(), key=lambda x:x[1].get("comment_at","")):
+    if r.get("platform")!="instagram" or r.get("comment_at","")<"2026-12-29T12": continue
+    j=requests.get(f"{G}/{cid}",params={"fields":"timestamp,replies{username,text,timestamp}","access_token":ptok}).json()
+    reps=(j.get("replies") or {}).get("data",[])
+    own=[x for x in reps if x.get("username")==me]
+    rows.append({"comment_at":r.get("comment_at","")[:16],"skipped":str(r.get("message","")).startswith("skipped"),
+      "err":(j.get("error") or {}).get("code"),"own":len(own),"own_exact_meta":sum((x.get("text") or "").strip() in mt for x in own),
+      "own_just_sent":sum((x.get("text") or "").lower().startswith("just sent") for x in own),
+      "own_at":sum((x.get("text") or "").startswith("@") for x in own),
+      "own_already":sum("already in your DMs" in (x.get("text") or "") for x in own),
+      "own_len":[len(x.get("text") or "") for x in own]})
+json.dump(rows,open("state/oneoff_check.json","w"),indent=1)
