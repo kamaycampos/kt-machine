@@ -27008,9 +27008,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-04T13:50",
-   "cta_keyword": "WISH",
+   "cta_keyword": "POWER",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_GOING/01_HOW-TO-OVERCOME_97s.mp4",
@@ -27025,7 +27026,8 @@
    "scheduled_at": "2027-01-05T00:42",
    "cta_keyword": "GOLD",
    "cta_variant": 8,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_GOING/02_YOU-LOOK-AT-ALL-OF-THESE-PEOPLE_74s.mp4",
@@ -27038,9 +27040,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-03T15:10",
-   "cta_keyword": "WISH",
+   "cta_keyword": "GOLD",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_HOW13/01_DONT-KNOW-IF_96s.mp4",
@@ -27055,7 +27058,8 @@
    "scheduled_at": "2027-01-04T20:48",
    "cta_keyword": "MIND",
    "cta_variant": 7,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_SPIRITUAL3/01_DO-NOT-DESERVE-MONEY_96s.mp4",
@@ -27068,9 +27072,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-04T18:09",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_variant": 6,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_SPIRITUAL3/02_YOU-CAN-BE-RICH_60s.mp4",
@@ -27083,9 +27088,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-03T21:03",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_THREE/01_THE-MONEY-DIDNT-GO-BACK-TO-ME_96s.mp4",
@@ -27098,9 +27104,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-04T07:31",
-   "cta_keyword": "WISH",
+   "cta_keyword": "MIND",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_TIPS3/02_WHAT-DO-YOU-HAVE-IN-YOUR-HOUSE_96s.mp4",
@@ -27115,7 +27122,8 @@
    "scheduled_at": "2027-01-04T11:07",
    "cta_keyword": "GOLD",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY5/01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_97s.mp4",
@@ -27128,9 +27136,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-05T08:20",
-   "cta_keyword": "MIND",
+   "cta_keyword": "DREAM",
    "cta_variant": 9,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY5/02_NEVER-BEEN-ON-TV_88s.mp4",
@@ -27143,9 +27152,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-03T17:03",
-   "cta_keyword": "MIND",
+   "cta_keyword": "DREAM",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   }
  ]
 }
