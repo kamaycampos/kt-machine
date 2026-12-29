@@ -72,6 +72,7 @@ WITHHELD = {}                        # media id -> what Instagram counted but di
 POST_KWS = {}                        # media id -> the words that post asked for (+ WISH, MONEY)
 FROM = {}                            # comment id -> the commenter's Instagram id (to look at their DM thread)
 META_REPLY = {}                      # comment id -> id of Meta's rule's plain public reply under it (29 Dec 2026)
+OLD_DUP = {}                         # comment id -> id of the bot's old "It's already in your DMs" line (before 29 Dec fix)
 
 
 # ONLY AN AUTOMATIC ANSWER COUNTS AS "ALREADY ANSWERED" (16 Nov 2026). A new viewer commented "Wish";
@@ -299,6 +300,8 @@ def instagram_comments(ig, tok):
             for r in reps:
                 if not BRAND and (r.get("text") or "").strip() in _meta_texts():
                     META_REPLY[c["id"]] = r.get("id")
+                if not BRAND and "It's already in your DMs 📩 Tap the button inside" in (r.get("text") or ""):
+                    OLD_DUP[c["id"]] = r.get("id")
             for r in reps:               # "wish" written as a reply under someone's comment is an ask too
                 if r.get("id") and r.get("timestamp"):
                     out.append((r["id"], r.get("text") or "", r["timestamp"], m["id"], r.get("username", ""), set()))
@@ -542,6 +545,8 @@ def run(dry=False):
                         if ok:
                             g = requests.delete(f"{G}/{META_REPLY[cid]}", timeout=T, params={"access_token": tok})
                             gone = bool(g.ok)
+                            if OLD_DUP.get(cid):          # the second line the bot added before this fix
+                                requests.delete(f"{G}/{OLD_DUP[cid]}", timeout=T, params={"access_token": tok})
                         sw[cid] = {"at": now.isoformat(), "posted": ok, "meta_line_deleted": gone}
                         tally["designed reply in place of Meta's line"] = tally.get("designed reply in place of Meta's line", 0) + ok
                         save(d)
