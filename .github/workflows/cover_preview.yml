@@ -1,0 +1,19 @@
+# COVER PREVIEW (28 Dec 2026): the professional-photo cover arm, one per photo, on a sheet in 'previews'.
+# Manual only. Never touches the queue or any clip.
+name: cover-preview
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q opencv-python-headless numpy pillow
+      - run: python factory/cover_preview.py

@@ -308,6 +308,65 @@ def from_image(image, lines, stem, label=None, tag=None):
     return c, t
 
 
+PRO_DIR = os.path.join(os.path.dirname(HERE), "factory", "assets", "kt_pro")
+
+
+def pro_photos():
+    try:
+        return sorted(os.path.join(PRO_DIR, f) for f in os.listdir(PRO_DIR) if f.lower().endswith(".jpg"))
+    except OSError:
+        return []
+
+
+def look_for(key):
+    """28 Dec 2026 cover test (Kamay's plan, his yes Dec 28): half the KT clips get a cover built
+    on a PROFESSIONAL Kevin photo, half keep the frame-from-the-clip cover. Which half is fixed by
+    the clip's file name, so the score can be worked out later from the posted list alone."""
+    import hashlib
+    if os.environ.get("KT_PRO_COVER", "on") == "off" or not pro_photos():
+        return "frame"
+    return "pro" if int(hashlib.sha1(key.encode()).hexdigest(), 16) % 2 else "frame"
+
+
+def pro(lines, stem, key):
+    """The 'pro' arm: a professional Kevin photo (jet, Alps, stage, gala; factory/assets/kt_pro),
+    full colour, the face found and placed like the frame covers, the same red rule and the
+    clip's own hook as the headline. 28 Dec 2026, Kamay: video stills "look so improvised"."""
+    import hashlib
+    import cv2
+    import numpy as np
+    photos = pro_photos()
+    if not photos:
+        return None, None
+    path = photos[int(hashlib.sha1(("photo" + key).encode()).hexdigest(), 16) % len(photos)]
+    im = cv2.imread(path)
+    if im is None:
+        return None, None
+    face, det = None, _detector()
+    if det is not None:
+        h, w = im.shape[:2]; sc = 640.0 / w
+        sm = cv2.resize(im, (640, int(h * sc)))
+        det.setInputSize((sm.shape[1], sm.shape[0]))
+        _, faces = det.detect(sm)
+        if faces is not None and len(faces):
+            f = max(faces, key=lambda f: f[2] * f[3])
+            face = [v / sc for v in f[:4]]
+    f = im.astype(np.float32) / 255.0
+    f = np.clip((f - 0.5) * 1.08 + 0.5, 0, 1)
+    f[..., 0] *= 0.95; f[..., 2] *= 1.03
+    im = (np.clip(f, 0, 1) * 255).astype(np.uint8)
+    big, small = split_two(lines, 10)
+    tall = _shade(_place(im, face, 1080, 1920, 540, 640, 330), "tall")
+    tall = _compose(tall, big, small, (170, 1470, 790), 26)
+    big, small = split_two(lines, 11)
+    wide = _shade(_place(im, face, 1280, 720, 960, 300, 260), "wide")
+    wide = _compose(wide, big, small, (128, 610, 600), 18)
+    c, t = stem + "__cover.jpg", stem + "__thumb.jpg"
+    cv2.imwrite(c, tall, [cv2.IMWRITE_JPEG_QUALITY, 93])
+    cv2.imwrite(t, wide, [cv2.IMWRITE_JPEG_QUALITY, 93])
+    return c, t
+
+
 if __name__ == "__main__":
     a = sys.argv
     print(make(a[1], float(a[2]), float(a[3]), a[4].split("|"), a[5]))
