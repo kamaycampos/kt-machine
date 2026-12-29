@@ -162,5 +162,25 @@
   "until": "2026-12-31",
   "text": "{hey}a quick heads-up 🙏\n\nKevin's free recorded call comes down after December 31 at 11:59 PM Central, and GIN's joining fee goes up January 1st.\n\nIf you haven't watched it yet, the card is right above 👆"
  },
- "_why_last_call": "28 Dec 2026: built for Kamay's OK; his 'Yes, send it' 29 Dec 00:00 UTC -> live. Once per person, Dec 30-31 (Chicago date), only inside Instagram's 24 h window after their last tap. Turns off by itself after Dec 31."
+ "_why_last_call": "28 Dec 2026: built for Kamay's OK; his 'Yes, send it' 29 Dec 00:00 UTC -> live. Once per person, Dec 30-31 (Chicago date), only inside Instagram's 24 h window after their last tap. Turns off by itself after Dec 31.",
+ "meta_public_texts": [
+  "Just sent it to you 📩 Check your messages (or Message requests)",
+  "Just sent it to you - check your messages"
+ ],
+ "public_replies_meta": [
+  "@{user} Just sent it to your DMs 📩 Your free audio + ebook and Kevin's recorded call are inside ⭐",
+  "Check your DMs @{user} 🎧 It's all there. Kevin's free recorded call comes down after Dec 31 ⏳",
+  "@{user} Sent! 📩 Open your messages (check Requests too) ✨ The recording is only up until Dec 31",
+  "Just DM'd you @{user} ⭐ Your Wish Is Your Command is waiting, and the free recording is only up until Dec 31",
+  "@{user} It's in your inbox 📬 Watch Kevin's free recorded call today, it's gone after Dec 31 🔥",
+  "Done @{user} ✅ Check your DMs (or Requests). Reply YES there and I'll send you the rest 🙌"
+ ],
+ "public_replies_meta_late": [
+  "@{user} Just sent it to your DMs 📩 Your free audio + ebook are inside 🎧",
+  "Check your DMs @{user} ⭐ Your Wish Is Your Command is waiting for you",
+  "@{user} Sent! 📩 Open your messages (check Requests too) ✨",
+  "It's in your inbox @{user} 🎧 Reply YES there and I'll send you the rest",
+  "Done @{user} ✅ Check your DMs, your free gift is there 🎁"
+ ],
+ "_why_meta_swap": "29 Dec 2026, Kamay: every commenter gets the designed reply (@name, varied lines, emojis). Meta's rule answers first with one fixed line (meta_public_texts); the bot posts a public_replies_meta line with @name, then deletes Meta's line. These lines never say 'tap the button' because Meta's DM has none. DM_SWAP=off stops it."
 }

@@ -71,6 +71,7 @@ PAGE_CAP = int(os.environ.get("DM_PAGE_CAP") or 40)      # pages of 50 comments 
 WITHHELD = {}                        # media id -> what Instagram counted but did not hand over (or None)
 POST_KWS = {}                        # media id -> the words that post asked for (+ WISH, MONEY)
 FROM = {}                            # comment id -> the commenter's Instagram id (to look at their DM thread)
+META_REPLY = {}                      # comment id -> id of Meta's rule's plain public reply under it (29 Dec 2026)
 
 
 # ONLY AN AUTOMATIC ANSWER COUNTS AS "ALREADY ANSWERED" (16 Nov 2026). A new viewer commented "Wish";
@@ -79,6 +80,14 @@ FROM = {}                            # comment id -> the commenter's Instagram i
 # only when it reads like the automatic one (Meta's rule or ours). Awakened Rise keeps the old
 # behaviour (any reply) until her rule's reply text is added to AR_DM_ANSWERED_RE.
 _ANSWERED_KT = r"sent it|check your (messages|dm|inbox)|te envi|revisa tus mensajes"
+
+
+def _meta_texts():
+    """The fixed public lines of Meta's own comment rule (state/dm_flow_config.json "meta_public_texts")."""
+    try:
+        return {t.strip() for t in json.load(open(os.path.join(os.path.dirname(STATE), "dm_flow_config.json"))).get("meta_public_texts", [])}
+    except Exception:
+        return set()
 
 
 def _is_auto_reply(text):
@@ -285,6 +294,11 @@ def instagram_comments(ig, tok):
             out.append((c["id"], c.get("text") or "", c["timestamp"], m["id"], c.get("username", ""),
                         {r.get("username", "") for r in reps if _is_auto_reply(r.get("text"))}))
             FROM[c["id"]] = (c.get("from") or {}).get("id")
+            # META'S PLAIN LINE (29 Dec 2026, Kamay: replies "the way we designed last ... with emojis and their name").
+            # Meta's rule answers first, with one fixed line. Its exact text marks it, so a hand reply is never touched.
+            for r in reps:
+                if not BRAND and (r.get("text") or "").strip() in _meta_texts():
+                    META_REPLY[c["id"]] = r.get("id")
             for r in reps:               # "wish" written as a reply under someone's comment is an ask too
                 if r.get("id") and r.get("timestamp"):
                     out.append((r["id"], r.get("text") or "", r["timestamp"], m["id"], r.get("username", ""), set()))
@@ -512,6 +526,27 @@ def run(dry=False):
                         except Exception:
                             pass
                 continue
+            # SWAP META'S PLAIN LINE FOR THE DESIGNED ONE (29 Dec 2026, Kamay: every commenter gets the reply "the way
+            # we designed last", with their @name, varied lines and emojis). Meta's rule answers in about 1 second with
+            # one fixed sentence; the bot posts its own designed @name reply under the same comment, then deletes
+            # Meta's line, so each comment keeps one reply. Comments Instagram hides from the bot keep Meta's line.
+            if (platform == "instagram" and not BRAND and cid in META_REPLY and author
+                    and os.environ.get("DM_PUBLIC_REPLY", "on") != "off" and os.environ.get("DM_SWAP", "on") != "off"):
+                sw = d.setdefault("swapped", {})
+                if cid not in sw and not dry and now - _ts(when) < timedelta(days=2):
+                    try:
+                        line = (_flow and _flow.public_reply(cid, author, kind="meta")) or f"@{author} Just sent it to your DMs 📩"
+                        r = requests.post(f"{G}/{cid}/replies", timeout=T, params={"message": line, "access_token": tok})
+                        ok = r.ok and "id" in (r.json() or {})
+                        gone = False
+                        if ok:
+                            g = requests.delete(f"{G}/{META_REPLY[cid]}", timeout=T, params={"access_token": tok})
+                            gone = bool(g.ok)
+                        sw[cid] = {"at": now.isoformat(), "posted": ok, "meta_line_deleted": gone}
+                        tally["designed reply in place of Meta's line"] = tally.get("designed reply in place of Meta's line", 0) + ok
+                        save(d)
+                    except Exception as e:
+                        sw[cid] = {"at": now.isoformat(), "error": type(e).__name__}
             if cid in d["sent"] or cid in d["seen"] or author in me:
                 continue
             # ALREADY ANSWERED BY THE ACCOUNT ITSELF (14 Oct 2026). Meta's own comment

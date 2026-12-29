@@ -401,13 +401,14 @@ def keyword_dm(text):
     return len(words) == 1 and (words[0].upper() in allowed or words[0].upper().rstrip("S") in allowed)
 
 
-def public_reply(cid, user):
+def public_reply(cid, user, kind=""):
     """The public answer under a keyword comment, a little different each time so it reads like a
     person (22 Dec 2026, Kamay: emojis, a call to action, urgency, "every comment slightly different")."""
     c = cfg()
-    lines = c.get("public_replies") or []
+    k = "public_replies" + (f"_{kind}" if kind else "")      # "meta": Meta's rule sent a plain DM, no button
+    lines = c.get(k) or c.get("public_replies") or []
     if c.get("public_replies_until") and today() > c["public_replies_until"]:
-        lines = c.get("public_replies_late") or lines
+        lines = c.get(k + "_late") or c.get("public_replies_late") or lines
     if not lines:
         return None
     import hashlib
