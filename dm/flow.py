@@ -505,7 +505,12 @@ def run(dry=False):
         # after one of our account's messages gets the gift cards and the next offer, like the button.
         if (not goto and rid not in d["people"] and len(msgs) > len(theirs)
                 and (msgs[len(theirs)].get("from") or {}).get("id") in (page, os.environ.get("IG_USER_ID", ""))
-                and says_yes((last.get("message") or "").strip(), "_strict")):
+                and (says_yes((last.get("message") or "").strip(), "_strict")
+                     # 29 Dec 2026, Kamay: commenters must get the designed DM with buttons. Meta's rule DM ends
+                     # "Reply YES and I'll send you the rest": ANY answer to it that is not a no ("thank you!",
+                     # "got it", a heart) gets the button cards now, since their reply opened Instagram's window.
+                     or ("send you the rest" in (msgs[len(theirs)].get("message") or "")
+                         and not NO.match((last.get("message") or "").strip())))):
             goto = c["order"][0]
         # A STORY REPLY OR A DM WITH THE WORD (25 Dec 2026, Kamay's daily free call stories): a reply to a story
         # arrives here as a DM. Someone who got the flow days ago and now sends the word again gets DM 1
