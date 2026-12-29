@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T20:20",
+ "at": "2026-12-29T20:27",
  "account": "what_do_you_wan7t",
  "profile": {
+  "likes_count": 16710,
+  "video_count": 270,
   "follower_count": 742,
-  "following_count": 2,
-  "likes_count": 16709,
-  "video_count": 270
+  "following_count": 2
  },
  "videos": {
   "KT_LETGO/01_HER-400-MILLION-DOLLAR-CASTLE-BURNED_76s.mp4": {
@@ -310,7 +310,7 @@
   },
   "KT_ADVERSITYR2R2/01_THE-BOOK-THAT-SOLD-50-MILLION-COPIES_62s.mp4": {
    "id": "7703549510210850079",
-   "view_count": 4539,
+   "view_count": 4540,
    "like_count": 378,
    "comment_count": 4,
    "share_count": 74,
@@ -350,8 +350,8 @@
   },
   "KT_SEVENTYR2R2R2/01_MANIFEST-MONEY-LIKE-AN-AMAZON-ORDER_67s.mp4": {
    "id": "7704047751100779806",
-   "view_count": 297731,
-   "like_count": 5740,
+   "view_count": 297753,
+   "like_count": 5741,
    "comment_count": 308,
    "share_count": 253,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7704047751100779806?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2560,7 +2560,7 @@
   },
   "KT_HOW3/01_THE-BRAIN-IS-A-MUSCLE_55s.mp4": {
    "id": "7723716726633942286",
-   "view_count": 909,
+   "view_count": 910,
    "like_count": 89,
    "comment_count": 2,
    "share_count": 2,
@@ -2590,7 +2590,7 @@
   },
   "KT_TEACHABILITY/01_FOLLOW-A-PROVEN-PATTERN-FOR-SUCCESS_48s.mp4": {
    "id": "7723918478436093197",
-   "view_count": 401,
+   "view_count": 404,
    "like_count": 14,
    "comment_count": 0,
    "share_count": 1,
@@ -2600,7 +2600,7 @@
   },
   "KT_TEACHABILITY2/01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s.mp4": {
    "id": "7724033502357818638",
-   "view_count": 470,
+   "view_count": 473,
    "like_count": 31,
    "comment_count": 4,
    "share_count": 3,
