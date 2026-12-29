@@ -22,10 +22,10 @@
    "posted": "2026-12-26T14:55:21+0000"
   },
   "score": {
-   "read_at": "2026-12-29T17:01:09+00:00",
+   "read_at": "2026-12-29T18:02:34+00:00",
    "likes": 20,
    "comments": 6,
-   "views": 990,
+   "views": 991,
    "reach": 459,
    "saved": 11,
    "shares": 3,
@@ -105,7 +105,12 @@
   "caption": "",
   "images": [
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day29_2_quote.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "18025922435956000",
+   "posted": "2026-12-29T18:02:47+00:00"
+  }
  },
  {
   "name": "story-dec29-3_wish",
