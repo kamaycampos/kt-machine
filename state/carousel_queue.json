@@ -83,6 +83,22 @@
   "result": {
    "media_id": "17898138612621677",
    "posted": "2026-12-29T14:13:58+00:00"
+  },
+  "score": {
+   "read_at": "2026-12-29T14:18:13+00:00",
+   "likes": 0,
+   "comments": 0,
+   "reach": null,
+   "refused": [
+    "reach",
+    "replies",
+    "views",
+    "navigation"
+   ],
+   "replies": null,
+   "views": null,
+   "navigation": null,
+   "dms": 0
   }
  },
  {
