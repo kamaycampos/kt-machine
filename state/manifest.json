@@ -26355,9 +26355,10 @@
    "bytes": 16101178,
    "done": false,
    "status": {
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out",
+    "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
-    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
    },
    "media_tag": "media4",
    "cover": true,
@@ -26369,16 +26370,14 @@
    "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
    "posting": false,
    "links": {
-    "youtube": "https://youtube.com/shorts/D5HPyWG2GJU"
+    "youtube": "https://youtube.com/shorts/D5HPyWG2GJU",
+    "instagram": "https://www.instagram.com/reel/Dhi9U4oJWcg/"
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says the secret to all living, the secret to success, and the single most important ingredient in wealth creation is giving.\n\nHe notes that the wealthiest people on the planet give a higher percentage of their income and net worth than average income earners.\n\nWhat would change in your life if you adopted the money habits of the ultra-wealthy today?\n\n#kevintrudeau #wealthmindset #successhabits #giving #manifestation #wish",
-   "posted_at": "2026-12-29T14:43",
+   "posted_at": "2026-12-29T15:41",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "ig_retried": true,
-   "retry_only": [
-    "instagram"
-   ]
+   "ig_retried": true
   },
   {
    "file": "KT_GIVING/02_ATTITUDE-GIVES-YOU-THE-MONEY_51s.mp4",
@@ -26860,7 +26859,8 @@
    "scheduled_at": "2027-01-04T13:50",
    "cta_keyword": "POWER",
    "cta_kind": "question",
-   "cta_variant": 5
+   "cta_variant": 5,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_GOINGH/01_YOU-LOOK-AT-ALL-OF-THESE-PEOPLE_74s.mp4",
@@ -26875,7 +26875,8 @@
    "scheduled_at": "2027-01-03T15:10",
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_HOW10H/01_YOU-PUT-IT-UP_99s.mp4",
@@ -26888,9 +26889,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-31T13:53",
-   "cta_keyword": "BRAIN",
+   "cta_keyword": "GOLD",
    "cta_kind": "offer",
-   "cta_variant": 3
+   "cta_variant": 3,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_HOW11H/01_A-BROKE-PERSON-THINKS_101s.mp4",
@@ -26905,7 +26907,8 @@
    "scheduled_at": "2027-01-02T00:00",
    "cta_keyword": "MIND",
    "cta_kind": "offer",
-   "cta_variant": 4
+   "cta_variant": 4,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_HOW12H/01_HOW-TO-TALK_93s.mp4",
@@ -26920,7 +26923,8 @@
    "scheduled_at": "2027-01-02T07:39",
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_IFH/01_DONT-TELL-ANYONE_100s.mp4",
@@ -26935,7 +26939,8 @@
    "scheduled_at": "2026-12-30T22:41",
    "cta_keyword": "WISH",
    "cta_kind": "offer",
-   "cta_variant": 4
+   "cta_variant": 4,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_KEVIN2H/01_THE-HIPPOCAMPUS-AND-WEALTH_62s.mp4",
@@ -26950,7 +26955,8 @@
    "scheduled_at": "2027-01-02T20:24",
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_KEVIN3H/01_THE-RICH-ARE-GETTING_86s.mp4",
@@ -26965,7 +26971,8 @@
    "scheduled_at": "2026-12-29T17:47",
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_KEVIN8H/01_A-MASTERMIND-IS-TWO_101s.mp4",
@@ -26980,7 +26987,8 @@
    "scheduled_at": "2027-01-01T14:06",
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_SPIRITUAL2H/01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4",
@@ -26995,7 +27003,8 @@
    "scheduled_at": "2026-12-31T00:17",
    "cta_keyword": "POWER",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_SPIRITUAL2H/02_THE-FACT-IS_45s.mp4",
@@ -27008,9 +27017,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-31T11:53",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "MIND",
    "cta_kind": "question",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_SPIRITUAL3H/01_DO-NOT-DESERVE-MONEY_96s.mp4",
@@ -27023,9 +27033,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-04T18:09",
-   "cta_keyword": "WISH",
+   "cta_keyword": "MIND",
    "cta_kind": "offer",
-   "cta_variant": 6
+   "cta_variant": 6,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_SPIRITUAL3H/02_YOU-CAN-BE-RICH_60s.mp4",
@@ -27040,7 +27051,8 @@
    "scheduled_at": "2027-01-03T21:03",
    "cta_keyword": "WISH",
    "cta_kind": "question",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_THE17H/01_YOUR-FUTURE-IS_100s.mp4",
@@ -27055,7 +27067,8 @@
    "scheduled_at": "2027-01-01T17:09",
    "cta_keyword": "WISH",
    "cta_kind": "question",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_THE21H/01_HOW-TO-HAVE-POWER_96s.mp4",
@@ -27070,7 +27083,8 @@
    "scheduled_at": "2027-01-02T11:24",
    "cta_keyword": "POWER",
    "cta_kind": "offer",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_THE22H/01_YOU-HAVE-A-BUCKET-OF-THE-COMMON_94s.mp4",
@@ -27085,7 +27099,8 @@
    "scheduled_at": "2027-01-02T17:37",
    "cta_keyword": "MIND",
    "cta_kind": "offer",
-   "cta_variant": 3
+   "cta_variant": 3,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WEALTH19H/01_THE-SECRET-DIFFERENCE-BETWEEN-WEALTHY-PEOPLE_81s.mp4",
@@ -27098,9 +27113,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-01T08:19",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "MIND",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY2H/01_THE-FIRST-GROUP-ARE-THE-PEOPLE_92s.mp4",
@@ -27113,9 +27129,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2026-12-30T10:56",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_kind": "question",
-   "cta_variant": 5
+   "cta_variant": 5,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY3H/01_YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST_79s.mp4",
@@ -27130,7 +27147,8 @@
    "scheduled_at": "2027-01-03T08:13",
    "cta_keyword": "WISH",
    "cta_kind": "offer",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY4H/01_YOU-FEEL-LIKE-YOURE-SWIMMING-UPSTREAM_61s.mp4",
@@ -27143,9 +27161,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-03T00:25",
-   "cta_keyword": "POWER",
+   "cta_keyword": "DREAM",
    "cta_kind": "offer",
-   "cta_variant": 0
+   "cta_variant": 0,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY4H/02_YOUR-ANCESTORS-CAME-UP-WITH-A-POSTULATE_97s.mp4",
@@ -27160,7 +27179,8 @@
    "scheduled_at": "2027-01-03T11:28",
    "cta_keyword": "MIND",
    "cta_kind": "question",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY5H/01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_97s.mp4",
@@ -27173,9 +27193,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-05T08:20",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "WISH",
    "cta_kind": "offer",
-   "cta_variant": 9
+   "cta_variant": 9,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY5H/02_NEVER-BEEN-ON-TV_88s.mp4",
@@ -27188,9 +27209,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-03T17:03",
-   "cta_keyword": "DREAM",
+   "cta_keyword": "BRAIN",
    "cta_kind": "offer",
-   "cta_variant": 1
+   "cta_variant": 1,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHYH/01_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s.mp4",
@@ -27205,7 +27227,8 @@
    "scheduled_at": "2026-12-31T22:28",
    "cta_keyword": "WISH",
    "cta_kind": "offer",
-   "cta_variant": 3
+   "cta_variant": 3,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_YOUR2H/01_HOW-TO-USE_99s.mp4",
@@ -27220,7 +27243,8 @@
    "scheduled_at": "2027-01-02T14:15",
    "cta_keyword": "WISH",
    "cta_kind": "question",
-   "cta_variant": 2
+   "cta_variant": 2,
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   }
  ]
 }
