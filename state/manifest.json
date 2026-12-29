@@ -26008,7 +26008,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "not for TikTok - money claims (Kamay 25 Dec) (state/tiktok_avoid.json)",
+    "tiktok": "winner (2,933 Instagram views) - next TikTok slot is its",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out",
     "instagram_story": "winner story: story: timed out waiting for Instagram"
    },
@@ -26027,8 +26027,9 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says it is easier today to make money than ever before in history because you do not need startup cash or specialized skills. Everything you need is available online.\n\nHe points to an example of someone who made over $26,000 a month working roughly 10 hours a week from anywhere in the world.\n\nWhat would you do with an extra stream of income like that?\n\n#kevintrudeau #money #sidehustle #wealthmindset #financialfreedom #wish",
    "posted_at": "2026-12-28T15:09",
-   "tiktok_resend": true,
-   "tiktok_tries": 1
+   "tiktok_tries": 0,
+   "tiktok_winner": 2933,
+   "tiktok_retry": true
   },
   {
    "file": "KT_MEMORY3/02_THE-5000-PERCENT-MEMORY-BOOST_63s.mp4",
