@@ -85,20 +85,15 @@
    "posted": "2026-12-29T14:13:58+00:00"
   },
   "score": {
-   "read_at": "2026-12-29T14:18:13+00:00",
+   "read_at": "2026-12-29T15:20:28+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": null,
-   "refused": [
-    "reach",
-    "replies",
-    "views",
-    "navigation"
-   ],
-   "replies": null,
-   "views": null,
-   "navigation": null,
-   "dms": 0
+   "reach": 9,
+   "replies": 0,
+   "views": 12,
+   "navigation": 10,
+   "dms": 0,
+   "dms_per_1000_views": 0.0
   }
  },
  {
@@ -210,6 +205,18 @@
    "media_id": "18140623003708204",
    "permalink": "https://www.instagram.com/p/DhiYRIBt0bz/",
    "posted": "2026-12-29T15:17:00+0000"
+  },
+  "score": {
+   "read_at": "2026-12-29T15:20:28+00:00",
+   "likes": 0,
+   "comments": 0,
+   "views": 1,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "dms": 0,
+   "dms_per_1000_views": 0.0
   }
  },
  {
