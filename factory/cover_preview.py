@@ -8,10 +8,7 @@ from PIL import Image
 out = "/tmp/coverprev"; os.makedirs(out, exist_ok=True)
 tiles = []
 for i, p in enumerate(kt_cover.pro_photos()):
-    k = next(f"probe{j}" for j in range(5000)
-             if kt_cover.pro_photos()[__import__('hashlib').sha1(("photo" + f"probe{j}").encode()).hexdigest().__hash__() % 1 or 0] or
-             int(__import__('hashlib').sha1(("photo" + f"probe{j}").encode()).hexdigest(), 16) % len(kt_cover.pro_photos()) == i)
-    c, t = kt_cover.pro(["THE SECRET TO", "attracting wealth"], f"{out}/p{i}", k)
+    c, t = kt_cover.pro(["THE SECRET TO", "attracting wealth"], f"{out}/p{i}", "preview", photo=p)
     if c:
         tiles.append(Image.open(c).resize((270, 480)))
 sheet = Image.new("RGB", (7 * 270, 2 * 480), "white")

@@ -328,7 +328,7 @@ def look_for(key):
     return "pro" if int(hashlib.sha1(key.encode()).hexdigest(), 16) % 2 else "frame"
 
 
-def pro(lines, stem, key):
+def pro(lines, stem, key, photo=None):
     """The 'pro' arm: a professional Kevin photo (jet, Alps, stage, gala; factory/assets/kt_pro),
     full colour, the face found and placed like the frame covers, the same red rule and the
     clip's own hook as the headline. 28 Dec 2026, Kamay: video stills "look so improvised"."""
@@ -338,7 +338,7 @@ def pro(lines, stem, key):
     photos = pro_photos()
     if not photos:
         return None, None
-    path = photos[int(hashlib.sha1(("photo" + key).encode()).hexdigest(), 16) % len(photos)]
+    path = photo or photos[int(hashlib.sha1(("photo" + key).encode()).hexdigest(), 16) % len(photos)]
     im = cv2.imread(path)
     if im is None:
         return None, None
