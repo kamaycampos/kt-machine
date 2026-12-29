@@ -26370,7 +26370,6 @@
    "bytes": 11735495,
    "done": false,
    "status": {
-    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
     "youtube": "posted",
     "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
     "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
@@ -26378,7 +26377,7 @@
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-29T08:15",
+   "scheduled_at": "2026-12-29T09:04",
    "cta_keyword": "GOLD",
    "cta_variant": 1,
    "cta_kind": "offer",
@@ -26390,7 +26389,11 @@
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says that thanks to his supporters, he was able to write a check to the government for $725,000, effectively ending his legal case.\n\nHe explains how he will show a real life example of using the techniques from his audio program Your Wish is Your Command. He addresses critics who ask why he has to ask for money if manifesting really works.\n\nWhat would you do if you had to manifest a massive financial turnaround right now?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-29T08:19",
    "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "ig_retried": true,
+   "retry_only": [
+    "instagram"
+   ]
   },
   {
    "file": "KT_GIVING/01_THE-SECRET-TO-WEALTH-CREATION_65s.mp4",
