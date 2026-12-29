@@ -1,167 +1,36 @@
-[
- {
-  "id": "18227667814351928",
-  "at": "2026-12-29T01:11",
-  "type": "REELS",
-  "count": 1,
-  "first": "Kevin Trudeau explains that going through the mega memory co",
-  "ordered_comments": 1,
-  "ordered_comments_kw": 0,
-  "comments": 1,
-  "comments_kw": 0
- },
- {
-  "id": "18429881686154032",
-  "at": "2026-12-28T22:30",
-  "type": "REELS",
-  "count": 0,
-  "first": "Kevin Trudeau says a person who is truly successful is teach",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18037912784853121",
-  "at": "2026-12-28T20:50",
-  "type": "FEED",
-  "count": 0,
-  "first": "They burned it to start their fires. Swipe to see what \"it\" ",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
+{
+ "FB graph.facebook.com v21.0 comments {}": 1,
+ "FB graph.facebook.com v21.0 ordered_comments {}": 1,
+ "FB graph.facebook.com v21.0 comments {'filter': 'stream'}": 1,
+ "FB graph.instagram.com v21.0 comments {}": "ERR Invalid OAuth access token - Cannot parse access token",
+ "FB graph.instagram.com v21.0 ordered_comments {}": "ERR Invalid OAuth access token - Cannot parse access token",
+ "FB graph.instagram.com v21.0 comments {'filter': 'stream'}": "ERR Invalid OAuth access token - Cannot parse access token",
+ "FB graph.facebook.com v23.0 comments {}": 1,
+ "FB graph.facebook.com v23.0 ordered_comments {}": 1,
+ "FB graph.facebook.com v23.0 comments {'filter': 'stream'}": 1,
+ "FB_ACCESS_TOKEN media": {
   "id": "18157657963551999",
-  "at": "2026-12-28T20:09",
-  "type": "REELS",
-  "count": 10,
-  "first": "Comment MIND and I\u2019ll send you the free recorded call plus t",
-  "ordered_comments": 1,
-  "ordered_comments_kw": 0,
-  "comments": 1,
-  "comments_kw": 0
+  "comments_count": 10,
+  "is_comment_enabled": true,
+  "boost_eligibility_info": {
+   "eligible_to_boost": true
+  }
  },
- {
-  "id": "18125520794079230",
-  "at": "2026-12-28T19:08",
-  "type": "REELS",
-  "count": 0,
-  "first": "Comment GOLD and I\u2019ll send you the free recorded call plus t",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18124943615083708",
-  "at": "2026-12-28T16:07",
-  "type": "REELS",
-  "count": 2,
-  "first": "Kevin Trudeau says most people think they have a high willin",
-  "ordered_comments": 1,
-  "ordered_comments_kw": 0,
-  "comments": 1,
-  "comments_kw": 0
- },
- {
-  "id": "18138383104702963",
-  "at": "2026-12-28T12:45",
-  "type": "REELS",
-  "count": 0,
-  "first": "Comment SUCCESS and I\u2019ll send you the free recorded call plu",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18141915271765583",
-  "at": "2026-12-28T05:21",
-  "type": "REELS",
-  "count": 0,
-  "first": "Kevin Trudeau shares the second major trait found in all sel",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18485468977188079",
-  "at": "2026-12-28T03:20",
-  "type": "REELS",
-  "count": 0,
-  "first": "Kevin Trudeau says: \"I never asked for the money. To me, it ",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18128384620965136",
-  "at": "2026-12-28T02:19",
-  "type": "REELS",
-  "count": 0,
-  "first": "Comment GOLD and I\u2019ll send you the free recorded call plus t",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18098812793195154",
-  "at": "2026-12-27T23:13",
-  "type": "REELS",
-  "count": 0,
-  "first": "Comment MIND and I\u2019ll send you the free recorded call plus t",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18207826636387967",
-  "at": "2026-12-27T19:55",
-  "type": "REELS",
-  "count": 0,
-  "first": "Comment SUCCESS and I\u2019ll send you the free recorded call plu",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18127378732938303",
-  "at": "2026-12-27T18:55",
-  "type": "REELS",
-  "count": 0,
-  "first": "Comment WISH and I\u2019ll send you the free recorded call plus t",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18112359479208918",
-  "at": "2026-12-27T16:54",
-  "type": "REELS",
-  "count": 0,
-  "first": "Kevin Trudeau explains that if you want more money, financia",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
- },
- {
-  "id": "18018564272763609",
-  "at": "2026-12-27T13:13",
-  "type": "REELS",
-  "count": 0,
-  "first": "Comment GOLD and I\u2019ll send you the free recorded call plus t",
-  "ordered_comments": 0,
-  "ordered_comments_kw": 0,
-  "comments": 0,
-  "comments_kw": 0
+ "IG graph.facebook.com v21.0 comments {}": 1,
+ "IG graph.facebook.com v21.0 ordered_comments {}": 1,
+ "IG graph.facebook.com v21.0 comments {'filter': 'stream'}": 1,
+ "IG graph.instagram.com v21.0 comments {}": "ERR Invalid OAuth access token - Cannot parse access token",
+ "IG graph.instagram.com v21.0 ordered_comments {}": "ERR Invalid OAuth access token - Cannot parse access token",
+ "IG graph.instagram.com v21.0 comments {'filter': 'stream'}": "ERR Invalid OAuth access token - Cannot parse access token",
+ "IG graph.facebook.com v23.0 comments {}": 1,
+ "IG graph.facebook.com v23.0 ordered_comments {}": 1,
+ "IG graph.facebook.com v23.0 comments {'filter': 'stream'}": 1,
+ "IG_ACCESS_TOKEN media": {
+  "id": "18157657963551999",
+  "comments_count": 10,
+  "is_comment_enabled": true,
+  "boost_eligibility_info": {
+   "eligible_to_boost": true
+  }
  }
-]
+}
