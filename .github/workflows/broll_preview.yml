@@ -1,17 +1,25 @@
-# WEALTH MOMENTS PREVIEW (29 Dec 2026): contact sheets of the Telegram gold videos, and later a test
-# render with cutaways. Manual only. Never touches the queue; files go to the 'previews' release.
+# WEALTH MOMENTS PREVIEW (29 Dec 2026): contact sheets of the Telegram gold videos (ids), or a test render
+# of one real clip with cutaways (vid/t_in/t_out). Manual only. Never touches the queue; files go to the
+# 'previews' release.
 name: broll-preview
 on:
   workflow_dispatch:
     inputs:
       ids: {required: false, default: "", description: "space-separated gold video ids for contact sheets"}
+      vid: {required: false, default: "", description: "test render: source episode id"}
+      t_in: {required: false, default: ""}
+      t_out: {required: false, default: ""}
+      hook: {required: false, default: "", description: "line 1|line 2"}
+      slug: {required: false, default: "BROLL-TEST"}
 permissions:
   contents: write
 env:
   FACTORY_KEY: ${{ secrets.FACTORY_KEY }}
+  TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
   GH_TOKEN: ${{ github.token }}
 jobs:
   sheets:
+    if: ${{ inputs.ids != '' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -22,4 +30,26 @@ jobs:
       - env: { IDS: "${{ inputs.ids }}" }
         run: python factory/broll_preview.py sheets $IDS
       - name: Publish to the previews release
+        run: find /tmp/previews -maxdepth 1 -type f | xargs -r gh release upload previews --clobber
+  test:
+    if: ${{ inputs.vid != '' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: ~/wcache, key: whisper-2ca53bb-small-en-v2-portable }
+      - run: bash factory/setup.sh
+      - name: Render with wealth moments and run the gates
+        env:
+          VID: ${{ inputs.vid }}
+          T_IN: ${{ inputs.t_in }}
+          T_OUT: ${{ inputs.t_out }}
+          HOOK: ${{ inputs.hook }}
+          SLUG: ${{ inputs.slug }}
+        run: python factory/broll_test.py "$VID" "$T_IN" "$T_OUT" "$HOOK" "$SLUG"
+      - name: Publish to the previews release
+        if: ${{ always() }}
         run: find /tmp/previews -maxdepth 1 -type f | xargs -r gh release upload previews --clobber
