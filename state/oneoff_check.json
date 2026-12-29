@@ -1,12 +1,6 @@
 {
- "kw": 2,
- "kw_bot_sent": 2,
- "kw_account_reply_not_bot": 0,
- "kw_no_reply": 0,
- "posts_since": [
-  {
-   "count": 0,
-   "given": 0
-  }
- ]
+ "convs_updated": 8,
+ "page_link_text_msgs": 0,
+ "people_with_link_text_msg": 0,
+ "people_with_2plus": 0
 }
