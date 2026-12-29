@@ -1,20 +1,18 @@
-import os,sys,json
-sys.path.insert(0,'dm'); os.environ['DM_DIAG']='1'
+import os,sys,json,requests
+sys.path.insert(0,'dm')
 import dm_reply as r
-from datetime import datetime,timezone,timedelta
-ig, tok = r.env("IG_USER_ID"), r.env("FB_ACCESS_TOKEN") or r.env("IG_ACCESS_TOKEN")
-G=r.G; now=datetime.now(timezone.utc); out=[]
-j=r._get(f"{G}/{ig}/media",{"fields":"id,timestamp,comments_count,permalink,caption,media_product_type","limit":25,"access_token":tok})
-allk=["WISH","MONEY","MIND","GOLD","DREAM","BRAIN","POWER","SUCCESS","SECRET","FREEDOM","GOAL"]
-for m in j.get("data",[]):
-    if r._ts(m["timestamp"])<now-timedelta(hours=40): continue
-    row={"id":m["id"],"at":m["timestamp"][:16],"type":m.get("media_product_type"),"count":m.get("comments_count"),
-         "first":(m.get("caption") or "")[:60]}
-    for edge in ("ordered_comments","comments"):
-        try:
-            c=r._get(f"{G}/{m['id']}/{edge}",{"fields":"id,text,timestamp","limit":50,"access_token":tok})
-            data=c.get("data",[]); row[edge]=len(data); row[edge+"_kw"]=sum(1 for x in data if r.matched(x.get("text"),allk,strict=True))
-        except Exception as e:
-            row[edge]="ERR "+r._safe(e)[:120]
-    out.append(row)
+M="18157657963551999"; out={}
+for tn in ("FB_ACCESS_TOKEN","IG_ACCESS_TOKEN"):
+    tok=os.environ.get(tn,"")
+    for host in ("https://graph.facebook.com/v21.0","https://graph.instagram.com/v21.0","https://graph.facebook.com/v23.0"):
+        for edge,extra in (("comments",{}),("ordered_comments",{}),("comments",{"filter":"stream"})):
+            try:
+                j=requests.get(f"{host}/{M}/{edge}",params=dict({"fields":"id,timestamp,hidden","limit":50,"access_token":tok},**extra),timeout=30).json()
+                v=len(j["data"]) if "data" in j else "ERR "+str((j.get("error") or {}).get("message",""))[:90]
+            except Exception as e: v="EXC "+type(e).__name__
+            out[f"{tn[:2]} {host.split('/')[2]} {host[-5:]} {edge} {extra}"]=v
+    try:
+        j=requests.get(f"https://graph.facebook.com/v21.0/{M}",params={"fields":"comments_count,is_comment_enabled,boost_eligibility_info","access_token":tok},timeout=30).json()
+        out[tn+" media"]=j if "error" not in j else str(j["error"].get("message"))[:120]
+    except Exception as e: out[tn+" media"]=type(e).__name__
 json.dump(out,open('state/oneoff_check.json','w'),indent=1)
