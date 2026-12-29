@@ -26036,7 +26036,12 @@
    "hook": "You can go through as many lessons",
    "bytes": 18533055,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -26044,7 +26049,16 @@
    "cta_keyword": "WISH",
    "cta_variant": 2,
    "cta_kind": "question",
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dhg3eUKAifn/",
+    "youtube": "https://youtube.com/shorts/HIuEWNvELPY"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains that going through the mega memory course takes just a few short hours of mental exercises, with lessons only twenty to thirty minutes each.\n\nHe notes that students can go from remembering a handful of items to recalling hundreds of things forwards and backwards, and even walking into a room of forty strangers and remembering every name.\n\nWhat would you remember if your memory was five thousand percent sharper?\n\n#kevintrudeau #memory #mindset #successhabits #learning #wish",
+   "posted_at": "2026-12-28T20:12",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_TEACHABILITY4/01_HOW-TO-BE-TEACHABLE-AND-SUCCEED_103s.mp4",
