@@ -11,6 +11,7 @@ on:
       t_out: {required: false, default: ""}
       hook: {required: false, default: "", description: "line 1|line 2"}
       slug: {required: false, default: "BROLL-TEST"}
+      looks: {required: false, default: "archive,cinema"}
 permissions:
   contents: write
 env:
@@ -49,6 +50,7 @@ jobs:
           T_OUT: ${{ inputs.t_out }}
           HOOK: ${{ inputs.hook }}
           SLUG: ${{ inputs.slug }}
+          BROLL_TEST_LOOKS: ${{ inputs.looks }}
         run: python factory/broll_test.py "$VID" "$T_IN" "$T_OUT" "$HOOK" "$SLUG"
       - name: Publish to the previews release
         if: ${{ always() }}

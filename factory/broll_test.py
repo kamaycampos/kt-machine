@@ -41,12 +41,15 @@ FF = os.path.join(K, "bin", "ffmpeg")
 report = []
 # each look twice: with the moments, and the control without them (same machine, same words), so any
 # gate result can be told apart from the cutaways
-for look, head, br in (("archive", "box", "all"), ("archive", "box", "off"), ("cinema", "", "all"), ("cinema", "", "off")):
+LOOKS = (os.environ.get("BROLL_TEST_LOOKS") or "archive,cinema").split(",")
+for look, head, br in [x for x in (("archive", "box", "all"), ("archive", "box", "off"), ("cinema", "", "all"),
+                                   ("cinema", "", "off")) if x[0] in LOOKS]:
     tag = look + ("" if br == "all" else "_control")
     od = f"/tmp/brtest/{tag}"
     os.makedirs(od, exist_ok=True)
     env = dict(os.environ, KT_LOOK=look, KT_HEAD=head, KT_BROLL=br, KT_OUT=od, NO_SIDE_CUTS="1")
-    r = subprocess.run([sys.executable, os.path.join(K, "kt_render.py"), "BROLLTEST", "--apply", "--only", slug],
+    r = subprocess.run([sys.executable, os.path.join(K, "kt_render.py"), "BROLLTEST", "--apply", "--only", slug]
+                       + (["--no-lint"] if look == "cinema" else []),   # a test: the hook lint is not what is tested
                        cwd=K, env=env, capture_output=True, text=True)
     print(r.stdout[-3000:], r.stderr[-3000:])
     mp4 = [f for f in glob.glob(f"{od}/*.mp4") if "__" not in os.path.basename(f)]
