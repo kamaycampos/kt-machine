@@ -1,0 +1,25 @@
+# WEALTH MOMENTS PREVIEW (29 Dec 2026): contact sheets of the Telegram gold videos, and later a test
+# render with cutaways. Manual only. Never touches the queue; files go to the 'previews' release.
+name: broll-preview
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {required: false, default: "", description: "space-separated gold video ids for contact sheets"}
+permissions:
+  contents: write
+env:
+  FACTORY_KEY: ${{ secrets.FACTORY_KEY }}
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  sheets:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null && pip install -q pillow
+      - env: { IDS: "${{ inputs.ids }}" }
+        run: python factory/broll_preview.py sheets $IDS
+      - name: Publish to the previews release
+        run: find /tmp/previews -maxdepth 1 -type f | xargs -r gh release upload previews --clobber
