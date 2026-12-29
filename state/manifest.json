@@ -26403,7 +26403,6 @@
    "bytes": 16101178,
    "done": false,
    "status": {
-    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
     "youtube": "posted",
     "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
@@ -26411,7 +26410,7 @@
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2026-12-29T14:37",
+   "scheduled_at": "2026-12-29T15:28",
    "cta_keyword": "MIND",
    "cta_variant": 1,
    "cta_kind": "offer",
@@ -26423,7 +26422,11 @@
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says the secret to all living, the secret to success, and the single most important ingredient in wealth creation is giving.\n\nHe notes that the wealthiest people on the planet give a higher percentage of their income and net worth than average income earners.\n\nWhat would change in your life if you adopted the money habits of the ultra-wealthy today?\n\n#kevintrudeau #wealthmindset #successhabits #giving #manifestation #wish",
    "posted_at": "2026-12-29T14:43",
    "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "ig_retried": true,
+   "retry_only": [
+    "instagram"
+   ]
   },
   {
    "file": "KT_GIVING/02_ATTITUDE-GIVES-YOU-THE-MONEY_51s.mp4",
