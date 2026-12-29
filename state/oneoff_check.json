@@ -1,11 +1,95 @@
-{
- "comments": 265,
- "replies_total": 272,
- "own_replies": 258,
- "own_exact_meta": 55,
- "own_startswith_just_sent": 97,
- "own_has_check_your_messages": 97,
- "own_already_in_dms": 6,
- "replies_without_username": 0,
- "own_starts_at": 116
-}
+[
+ {
+  "comment_at": "2026-12-29T12:14",
+  "skipped": true,
+  "err": null,
+  "own": 1,
+  "own_exact_meta": 0,
+  "own_just_sent": 0,
+  "own_at": 1,
+  "own_already": 1,
+  "own_len": [
+   62
+  ]
+ },
+ {
+  "comment_at": "2026-12-29T12:30",
+  "skipped": false,
+  "err": null,
+  "own": 1,
+  "own_exact_meta": 0,
+  "own_just_sent": 0,
+  "own_at": 0,
+  "own_already": 0,
+  "own_len": [
+   120
+  ]
+ },
+ {
+  "comment_at": "2026-12-29T13:39",
+  "skipped": false,
+  "err": null,
+  "own": 1,
+  "own_exact_meta": 0,
+  "own_just_sent": 0,
+  "own_at": 0,
+  "own_already": 0,
+  "own_len": [
+   99
+  ]
+ },
+ {
+  "comment_at": "2026-12-29T15:39",
+  "skipped": false,
+  "err": null,
+  "own": 1,
+  "own_exact_meta": 0,
+  "own_just_sent": 0,
+  "own_at": 0,
+  "own_already": 0,
+  "own_len": [
+   93
+  ]
+ },
+ {
+  "comment_at": "2026-12-29T17:07",
+  "skipped": true,
+  "err": null,
+  "own": 2,
+  "own_exact_meta": 1,
+  "own_just_sent": 1,
+  "own_at": 1,
+  "own_already": 1,
+  "own_len": [
+   41,
+   73
+  ]
+ },
+ {
+  "comment_at": "2026-12-29T19:35",
+  "skipped": true,
+  "err": null,
+  "own": 1,
+  "own_exact_meta": 0,
+  "own_just_sent": 0,
+  "own_at": 0,
+  "own_already": 0,
+  "own_len": [
+   111
+  ]
+ },
+ {
+  "comment_at": "2026-12-29T22:13",
+  "skipped": true,
+  "err": null,
+  "own": 2,
+  "own_exact_meta": 1,
+  "own_just_sent": 1,
+  "own_at": 1,
+  "own_already": 1,
+  "own_len": [
+   41,
+   65
+  ]
+ }
+]
