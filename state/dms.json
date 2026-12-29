@@ -4060,5 +4060,12 @@
   "18018868931763915": 1
  },
  "waiting": {},
- "reread": "2026-12-27 link asks"
+ "reread": "2026-12-27 link asks",
+ "swapped": {
+  "17986698627131825": {
+   "at": "2026-12-29T23:18:52.983351+00:00",
+   "posted": true,
+   "meta_line_deleted": true
+  }
+ }
 }
