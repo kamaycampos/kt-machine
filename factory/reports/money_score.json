@@ -1,9 +1,9 @@
 {
- "made_at": "2026-12-30T20:34Z",
+ "made_at": "2026-12-30T23:40Z",
  "days": 30,
- "clips": 172,
+ "clips": 173,
  "dms": 287,
- "dms_per_clip": 1.67,
+ "dms_per_clip": 1.66,
  "clips_with_dms": 31,
  "keywords": {
   "WISH": 238,
@@ -83,12 +83,12 @@
    },
    {
     "group": "other",
-    "clips": 54,
+    "clips": 55,
     "dms": 10,
-    "dms_per_clip": 0.19,
+    "dms_per_clip": 0.18,
     "clips_with_dms": 5,
     "dms_per_1k_views": 0.25,
-    "median_ig_views": 385
+    "median_ig_views": 378
    },
    {
     "group": "famous person story",
@@ -166,12 +166,12 @@
    },
    {
     "group": "other",
-    "clips": 58,
+    "clips": 59,
     "dms": 19,
-    "dms_per_clip": 0.33,
+    "dms_per_clip": 0.32,
     "clips_with_dms": 10,
     "dms_per_1k_views": 0.47,
-    "median_ig_views": 368
+    "median_ig_views": 362
    },
    {
     "group": "rich people",
@@ -222,12 +222,12 @@
    },
    {
     "group": "90 s and up",
-    "clips": 47,
+    "clips": 48,
     "dms": 57,
-    "dms_per_clip": 1.21,
+    "dms_per_clip": 1.19,
     "clips_with_dms": 10,
     "dms_per_1k_views": 0.59,
-    "median_ig_views": 527
+    "median_ig_views": 499
    },
    {
     "group": "60-89 s",
@@ -275,6 +275,15 @@
     "clips_with_dms": 21,
     "dms_per_1k_views": 0.52,
     "median_ig_views": 443
+   },
+   {
+    "group": "unknown",
+    "clips": 1,
+    "dms": 0,
+    "dms_per_clip": 0.0,
+    "clips_with_dms": 0,
+    "dms_per_1k_views": 0.0,
+    "median_ig_views": 0
    }
   ]
  },
@@ -282,10 +291,10 @@
   "instagram": 830265,
   "youtube": 60480,
   "facebook": 8374,
-  "tiktok": 32831
+  "tiktok": 32878
  },
  "last_7_days": {
-  "clips": 50,
+  "clips": 51,
   "dms": 182
  },
  "winners": [

@@ -1,6 +1,6 @@
-# Money score (kt-machine) - 2026-12-30T20:34Z
+# Money score (kt-machine) - 2026-12-30T23:40Z
 
-Last 30 days: 172 clips, 287 link DMs (1.67 a clip), 31 clips brought any DM. Views by platform: instagram 830,265, youtube 60,480, facebook 8,374, tiktok 32,831. Keywords: WISH 238, MONEY 42, BRAIN 24, GOLD 7, MIND 3, POWER 2, KT 1
+Last 30 days: 173 clips, 287 link DMs (1.66 a clip), 31 clips brought any DM. Views by platform: instagram 830,265, youtube 60,480, facebook 8,374, tiktok 32,878. Keywords: WISH 238, MONEY 42, BRAIN 24, GOLD 7, MIND 3, POWER 2, KT 1
 
 ## Winners (link DMs first)
 - 169 DMs (0.3 per 1,000 IG views), 490,717 IG views, skip 67.7%, 53 s, words and thoughts: "How to shut off your mind"
@@ -28,7 +28,7 @@ Last 30 days: 172 clips, 287 link DMs (1.67 a clip), 31 clips brought any DM. Vi
 | money system (banks, credit, taxes) | 10 | 9 | 0.9 | 1.18 | 448 |
 | secrets | 14 | 11 | 0.79 | 0.37 | 1,541 |
 | rich people habits | 20 | 15 | 0.75 | 0.13 | 367 |
-| other | 54 | 10 | 0.19 | 0.25 | 385 |
+| other | 55 | 10 | 0.18 | 0.25 | 378 |
 | famous person story | 9 | 1 | 0.11 | 0.1 | 448 |
 
 ## Hook opener
@@ -41,7 +41,7 @@ Last 30 days: 172 clips, 287 link DMs (1.67 a clip), 31 clips brought any DM. Vi
 | what | 2 | 1 | 0.5 | 2.63 | 190 |
 | this is why | 15 | 6 | 0.4 | 0.45 | 351 |
 | never | 26 | 10 | 0.38 | 0.26 | 576 |
-| other | 58 | 19 | 0.33 | 0.47 | 368 |
+| other | 59 | 19 | 0.32 | 0.47 | 362 |
 | rich people | 7 | 1 | 0.14 | 0.02 | 1,824 |
 | stop | 9 | 0 | 0.0 | 0.0 | 577 |
 | why | 5 | 0 | 0.0 | 0.0 | 255 |
@@ -51,7 +51,7 @@ Last 30 days: 172 clips, 287 link DMs (1.67 a clip), 31 clips brought any DM. Vi
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
 | 45-59 s | 52 | 200 | 3.85 | 0.31 | 731 |
-| 90 s and up | 47 | 57 | 1.21 | 0.59 | 527 |
+| 90 s and up | 48 | 57 | 1.19 | 0.59 | 499 |
 | 60-89 s | 51 | 26 | 0.51 | 0.38 | 410 |
 | under 45 s | 22 | 4 | 0.18 | 0.24 | 352 |
 
@@ -61,6 +61,7 @@ Last 30 days: 172 clips, 287 link DMs (1.67 a clip), 31 clips brought any DM. Vi
 | skip over 60% | 44 | 175 | 3.98 | 0.34 | 355 |
 | skip under 40% | 14 | 13 | 0.93 | 0.11 | 2,152 |
 | skip 40-60% | 114 | 99 | 0.87 | 0.52 | 443 |
+| unknown | 1 | 0 | 0.0 | 0.0 | 0 |
 
 DO MORE: topics ['words and thoughts']; openers ['how to', 'the secret to']; length 45-59 s.
 DO LESS: topics ['secrets', 'rich people habits', 'famous person story']; openers ['this is why', 'never', 'rich people', 'stop', 'why'].
