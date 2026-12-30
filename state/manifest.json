@@ -26389,7 +26389,8 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "not for TikTok - money claims (Kamay 25 Dec) (state/tiktok_avoid.json)"
+    "tiktok": "not for TikTok - money claims (Kamay 25 Dec) (state/tiktok_avoid.json)",
+    "instagram_story": "winner story: story: timed out waiting for Instagram"
    },
    "media_tag": "media4",
    "cover": true,
