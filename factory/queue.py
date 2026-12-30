@@ -66,6 +66,9 @@ def note_failures(plan, p, kept, text):
             "why": [w[:300] for w in why[:3]] or ["no clip came out of the render"],
             **{k: c[k] for k in ("slug", "in", "out", "start_words", "end_words", "hook") if k in c}}
 for plan, rs in sorted(by_plan.items()):
+    if not os.path.exists(os.path.join(HERE, "plans", f"{plan}.json")):
+        print(f"{plan}: plan was pulled while it was building - its clips are not queued, the others go on")
+        continue
     p = json.load(open(os.path.join(HERE, "plans", f"{plan}.json")))
     passed = [c for r in sorted(rs, key=lambda r: r["shard"]) for c in r["clips"]]
     report.append(f"## {plan}: {len(passed)} of {len(p['clips'])} clip(s) passed every gate"
