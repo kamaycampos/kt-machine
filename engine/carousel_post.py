@@ -107,13 +107,73 @@ def score(c, ig, tok, now):
     return True
 
 
+# NEVER EMPTY AGAIN (30 Dec 2026, Kamay: "carousels, story links ... make sure ... all of this is fixed"). The queue was
+# filled by hand and ended on 31 Dec, and every last slide sold a call that comes down that day. From 1 Jan the job
+# refills itself with the same art, the deadline taken off (docs/stories/evergreen, docs/carousel/evergreen):
+#   * three stories a day at the hours he approved: his book photo, a Kevin line, "Reply WISH" (dm/flow.py answers it).
+#     Instagram gives a program no link sticker, so the reply is the link.
+#   * one carousel every CAROUSEL_EVERY days, best first by keyword DMs + saves, never the same one inside 35 days.
+RAW = "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/"
+DAILY = [("1_book", 14, "stories/dec29-31/day{d}_1_book.jpg"), ("2_quote", 18, "stories/dec29-31/day{d}_2_quote.jpg"),
+         ("3_wish", 24, "stories/evergreen/wish_{d}.jpg")]          # UTC hours: 9 am, 1 pm, 7 pm New York
+CAROUSEL_EVERY, SAME_AGAIN = 3, 35
+
+
+def evergreen_caption(text):
+    keep = []
+    for p in text.split("\n\n"):
+        if p.startswith("Comment ") and "I" in p:
+            p = f"Comment {p.split()[1]} and I'll send you the free Your Wish Is Your Command full audio and ebook."
+        elif "January 1st" in p or "comes down" in p or "recorded call" in p:
+            continue
+        keep.append(p)
+    return "\n\n".join(keep)
+
+
+def refill(q, now):
+    """Adds today's evergreen stories and, when one is due, a carousel. True when something was added."""
+    from datetime import timedelta
+    from zoneinfo import ZoneInfo
+    day = now.astimezone(ZoneInfo("America/New_York")).date()
+    if day.isoformat() < "2027-01-01":
+        return False
+    names, n0 = {c["name"] for c in q}, len(q)
+    d = 29 + day.toordinal() % 3
+    for tag, hour, path in DAILY:
+        name, at = f"story-{day}-{tag}", datetime(day.year, day.month, day.day, tzinfo=timezone.utc) + timedelta(hours=hour)
+        if name not in names and now < at + timedelta(hours=3):      # a late story is skipped, never sent in a bunch
+            q.append({"name": name, "account": "KT", "kind": "story", "at": at.isoformat(), "images": [RAW + path.format(d=d)]})
+    cars = [c for c in q if c.get("kind") != "story" and (c.get("result") or {}).get("posted")]
+    when = lambda c: datetime.fromisoformat(c["result"]["posted"].replace("Z", "+00:00").replace("+0000", "+00:00"))
+    waiting = [c for c in q if c.get("kind") != "story" and not c.get("result") and not c.get("off") and c.get("tries", 0) < 3]
+    if cars and not waiting and now - max(map(when, cars)) > timedelta(days=CAROUSEL_EVERY):
+        last, best = {}, {}
+        for c in cars:
+            b = c.get("of", c["name"]); s_ = c.get("score") or {}
+            last[b] = max(last.get(b, when(c)), when(c))
+            best[b] = max(best.get(b, 0), 10 * (s_.get("dms") or 0) + (s_.get("saved") or 0))
+        base = {c["name"]: c for c in q if c.get("kind") != "story" and not c.get("of")}
+        ready = [b for b in last if b in base and now - last[b] > timedelta(days=SAME_AGAIN)
+                 and os.path.exists(os.path.join(ROOT, "docs/carousel/evergreen", b, "slide_8.jpg"))]
+        if ready:
+            b = max(ready, key=lambda x: best[x])
+            imgs = [RAW + (f"carousel/evergreen/{b}/slide_{k}.jpg" if os.path.exists(os.path.join(ROOT, "docs/carousel/evergreen", b, f"slide_{k}.jpg"))
+                           else f"carousel/{b}/slide_{k}.jpg") for k in range(1, len(base[b]["images"]) + 1)]
+            at = now.replace(hour=15, minute=0, second=0, microsecond=0)
+            q.append({"name": f"{b}-{day}", "of": b, "account": "KT", "at": (at if at > now else at + timedelta(days=1)).isoformat(),
+                      "images": imgs, "caption": evergreen_caption(base[b]["caption"])})
+    old = (now - timedelta(days=30)).isoformat()
+    q[:] = [c for c in q if not (c.get("kind") == "story" and str(c.get("at")) < old)]
+    return len(q) != n0
+
+
 def main():
     try:
         q = json.load(open(Q))
     except (OSError, ValueError):
         return 0
     now = datetime.now(timezone.utc)
-    changed = False
+    changed = refill(q, now)
     ig, tok = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
     for c in q:
         if c.get("result") and ig and tok:
@@ -128,7 +188,7 @@ def main():
             continue
         ig, tok = os.environ.get("IG_USER_ID"), os.environ.get("IG_ACCESS_TOKEN")
         if not ig or not tok:
-            print("carousel: no Instagram key here"); return 0
+            print("carousel: no Instagram key here"); break
         tries = c.get("tries", 0)
         if tries >= 3:
             continue
