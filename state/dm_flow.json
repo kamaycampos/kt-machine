@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2026-12-30 19:42",
+  "updated_utc": "2026-12-30 19:43",
   "per_day_utc": {
    "2026-12-24": {
     "follow-up 2": 3,
@@ -81,7 +81,7 @@
   },
   "last_call_sent_total": 17,
   "last_call_people_who_wrote_or_tapped_after": 0,
-  "errors_last_24h": 13,
+  "errors_last_24h": 14,
   "people_with_an_offer_open": 181
  },
  "people": {
@@ -1468,11 +1468,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-26T13:22:03.056075+00:00",
-   "read": "conversations",
-   "error": "'NoneType' object is not subscriptable"
-  },
-  {
    "at": "2026-12-27T09:22:49.584812+00:00",
    "followup": "0207",
    "error": "(#10) Este mensaje se envi\u00f3 fuera del per\u00edodo permitido."
@@ -1616,6 +1611,11 @@
    "at": "2026-12-30T18:03:28.887062+00:00",
    "read": "conversations",
    "error": "Please reduce the amount of data you're asking for, then retry your request"
+  },
+  {
+   "at": "2026-12-30T19:42:50.547493+00:00",
+   "read": "conversations",
+   "error": "HTTPSConnectionPool(host='graph.facebook.com', port=443): Read timed out. (read timeout=30)"
   }
  ],
  "answered": {
@@ -1662,7 +1662,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTQxMjM4MDA0MDE5NDM1OTM2Nzc5NjAxNTQ5NzIxNgZDZD": "2026-12-30T19:39:09.766624+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTQxNDI0MDQ3NjU2OTc3ODA1NjY3MzY3MDIwMTM0NAZDZD": "2026-12-30T19:40:53.374579+00:00"
  },
- "read_until": "2026-12-30T19:40:19",
- "read_ok_at": "2026-12-30T19:42:19.639449+00:00",
+ "read_until": "2026-12-30T19:40:41",
+ "read_ok_at": "2026-12-30T19:42:41.691895+00:00",
  "swept": "2026-12-28 typed yes"
 }
