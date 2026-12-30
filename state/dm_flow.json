@@ -1340,11 +1340,6 @@
  },
  "errors": [
   {
-   "at": "2026-12-26T13:19:57.384076+00:00",
-   "read": "conversations",
-   "error": "'NoneType' object is not subscriptable"
-  },
-  {
    "at": "2026-12-26T13:20:38.442931+00:00",
    "read": "conversations",
    "error": "'NoneType' object is not subscriptable"
@@ -1488,6 +1483,11 @@
    "at": "2026-12-30T10:25:33.438388+00:00",
    "read": "conversations",
    "error": "Please reduce the amount of data you're asking for, then retry your request"
+  },
+  {
+   "at": "2026-12-30T11:34:53.705939+00:00",
+   "read": "conversations",
+   "error": "Please reduce the amount of data you're asking for, then retry your request"
   }
  ],
  "answered": {
@@ -1533,7 +1533,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg5NjM5NTMyMzM3NTM5MjozMzE3ODU0Njc5MTI0Nzg2NzM5Mzk4Mzk4MzcyMjE2ODMyMAZDZD": "2026-12-30T06:37:08.494366+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM1MTI5ODI0ODg3OTI2MDozMzE3ODYwMDY0NDQwNzkzNDUzMTM5OTc1NTM3Mzc0MDAzMgZDZD": "2026-12-30T07:25:43.559134+00:00"
  },
- "read_until": "2026-12-30T11:32:42",
- "read_ok_at": "2026-12-30T11:34:42.483242+00:00",
+ "read_until": "2026-12-30T11:33:20",
+ "read_ok_at": "2026-12-30T11:35:20.783901+00:00",
  "swept": "2026-12-28 typed yes"
 }
