@@ -22,7 +22,7 @@
    "posted": "2026-12-26T14:55:21+0000"
   },
   "score": {
-   "read_at": "2026-12-30T17:14:17+00:00",
+   "read_at": "2026-12-30T18:14:31+00:00",
    "likes": 20,
    "comments": 6,
    "views": 1020,
@@ -166,13 +166,13 @@
    "posted": "2026-12-30T14:09:58+00:00"
   },
   "score": {
-   "read_at": "2026-12-30T17:14:17+00:00",
+   "read_at": "2026-12-30T18:14:31+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 27,
+   "reach": 33,
    "replies": 2,
-   "views": 35,
-   "navigation": 32,
+   "views": 40,
+   "navigation": 37,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -191,6 +191,22 @@
   "result": {
    "media_id": "18109628027373102",
    "posted": "2026-12-30T18:10:38+00:00"
+  },
+  "score": {
+   "read_at": "2026-12-30T18:14:31+00:00",
+   "likes": 0,
+   "comments": 0,
+   "reach": null,
+   "refused": [
+    "reach",
+    "replies",
+    "views",
+    "navigation"
+   ],
+   "replies": null,
+   "views": null,
+   "navigation": null,
+   "dms": 0
   }
  },
  {
