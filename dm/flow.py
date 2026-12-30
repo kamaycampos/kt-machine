@@ -57,6 +57,31 @@ def save(d):
     d["errors"] = d["errors"][-30:]
     cut = (datetime.now(timezone.utc) - timedelta(days=30)).isoformat()
     d["people"] = {k: v for k, v in d["people"].items() if v.get("at", "") >= cut}
+    # A SUMMARY ANY CHECK CAN READ (30 Dec 2026). Scheduled checks could not open the repo, so the numbers they
+    # need sit at the top of this public file: raw.githubusercontent.com/kamaycampos/kt-machine/main/state/dm_flow.json
+    # Counts only - no names, no message text.
+    try:
+        now_ = datetime.now(timezone.utc)
+        days = sorted(d.get("counts", {}))[-7:]
+        lc = [v for v in d["people"].values() if v.get("last_call")]
+        sm = {"updated_utc": now_.strftime("%Y-%m-%d %H:%M"), "per_day_utc": {k: d["counts"][k] for k in days},
+              "last_call_sent_total": len(lc),
+              "last_call_people_who_wrote_or_tapped_after": sum(1 for v in lc if v.get("at", "") > v["last_call"]),
+              "errors_last_24h": sum(1 for e in d.get("errors", []) if e.get("at", "") >= (now_ - timedelta(days=1)).isoformat()),
+              "people_with_an_offer_open": sum(1 for v in d["people"].values() if v.get("open"))}
+        try:
+            dm = json.load(open(os.path.join(os.path.dirname(STATE), "dms.json")))
+            for k in days:
+                ig = [r for r in dm.get("sent", {}).values() if r.get("platform") == "instagram" and r.get("sent_at", "")[:10] == k]
+                sm["per_day_utc"][k] = {**sm["per_day_utc"][k],
+                    "keyword comments answered by bot": sum(1 for r in ig if not str(r.get("message", "")).startswith("skipped")),
+                    "keyword comments already answered (Meta rule or by hand)": sum(1 for r in ig if str(r.get("message", "")).startswith("skipped")),
+                    "designed reply swapped in": sum(1 for v in dm.get("swapped", {}).values() if v.get("at", "")[:10] == k and v.get("posted"))}
+        except Exception:
+            pass
+        d = {"summary": sm, **{k: v for k, v in d.items() if k != "summary"}}
+    except Exception:
+        pass
     # written whole or not at all (26 Dec 2026): a timeout mid-write must never leave half a file
     with open(STATE + ".tmp", "w") as _f:
         json.dump(d, _f, indent=1)
