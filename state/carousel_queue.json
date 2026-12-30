@@ -57,11 +57,11 @@
    "posted": "2026-12-28T20:50:46+0000"
   },
   "score": {
-   "read_at": "2026-12-30T01:18:58+00:00",
+   "read_at": "2026-12-30T02:22:37+00:00",
    "likes": 6,
    "comments": 0,
-   "views": 585,
-   "reach": 262,
+   "views": 590,
+   "reach": 264,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6,
@@ -85,13 +85,13 @@
    "posted": "2026-12-29T14:13:58+00:00"
   },
   "score": {
-   "read_at": "2026-12-30T01:23:16+00:00",
+   "read_at": "2026-12-30T02:22:37+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 45,
+   "reach": 47,
    "replies": 0,
-   "views": 58,
-   "navigation": 49,
+   "views": 62,
+   "navigation": 51,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -112,13 +112,13 @@
    "posted": "2026-12-29T18:02:47+00:00"
   },
   "score": {
-   "read_at": "2026-12-30T01:18:58+00:00",
+   "read_at": "2026-12-30T02:22:37+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 23,
+   "reach": 28,
    "replies": 1,
-   "views": 31,
-   "navigation": 28,
+   "views": 34,
+   "navigation": 29,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -139,13 +139,13 @@
    "posted": "2026-12-30T00:02:58+00:00"
   },
   "score": {
-   "read_at": "2026-12-30T01:18:58+00:00",
+   "read_at": "2026-12-30T02:22:37+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 10,
+   "reach": 13,
    "replies": 1,
-   "views": 16,
-   "navigation": 11,
+   "views": 19,
+   "navigation": 14,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -239,14 +239,14 @@
    "posted": "2026-12-29T15:17:00+0000"
   },
   "score": {
-   "read_at": "2026-12-30T01:23:16+00:00",
-   "likes": 3,
+   "read_at": "2026-12-30T02:22:37+00:00",
+   "likes": 4,
    "comments": 0,
-   "views": 232,
+   "views": 234,
    "reach": 96,
    "saved": 0,
    "shares": 0,
-   "total_interactions": 3,
+   "total_interactions": 4,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -274,16 +274,16 @@
    "posted": "2026-12-29T21:20:09+0000"
   },
   "score": {
-   "read_at": "2026-12-30T01:23:16+00:00",
+   "read_at": "2026-12-30T02:22:37+00:00",
    "likes": 5,
    "comments": 2,
-   "views": 223,
-   "reach": 99,
+   "views": 261,
+   "reach": 119,
    "saved": 4,
    "shares": 2,
-   "total_interactions": 13,
+   "total_interactions": 14,
    "dms": 1,
-   "dms_per_1000_views": 4.48
+   "dms_per_1000_views": 3.83
   }
  },
  {
