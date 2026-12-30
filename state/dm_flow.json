@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2026-12-30 17:54",
+  "updated_utc": "2026-12-30 17:55",
   "per_day_utc": {
    "2026-12-24": {
     "follow-up 2": 3,
@@ -76,7 +76,7 @@
     "tap more": 1,
     "keyword comments answered by bot": 2,
     "keyword comments already answered (Meta rule or by hand)": 2,
-    "designed reply swapped in": 11
+    "designed reply swapped in": 12
    }
   },
   "last_call_sent_total": 17,
@@ -1655,7 +1655,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY4NjIzMjE4MTM2MDYwNjozMzE3OTE5Njk5MTk4MDI0OTE4MTQxMDgzNDM1NjYzMzYwMAZDZD": "2026-12-30T16:24:35.057973+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTIxMDYwMzQyMjAyMTMwODM3NTk3NjA1NTQwNjU5MgZDZD": "2026-12-30T16:36:52.940895+00:00"
  },
- "read_until": "2026-12-30T17:52:20",
- "read_ok_at": "2026-12-30T17:54:20.020703+00:00",
+ "read_until": "2026-12-30T17:53:12",
+ "read_ok_at": "2026-12-30T17:55:12.338120+00:00",
  "swept": "2026-12-28 typed yes"
 }
