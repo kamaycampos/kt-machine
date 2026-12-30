@@ -1141,7 +1141,9 @@ def instagram(path, caption, public_url, clip=None, trial=False):
         return f"container failed {r.status_code}:{why} {str(d)[:200]}"
     cid = d["id"]
     # Instagram downloads the file itself; publishing early returns a 400.
-    for _ in range(36):
+    # A RETRY WAITS LONGER (30 Dec 2026): KT_HOW14/02 timed out at 3 min twice in a row. A clip on its
+    # Instagram retry (run_once.py sets ig_retried) now waits up to 8 min for Instagram to fetch it.
+    for _ in range(96 if (clip or {}).get("ig_retried") else 36):
         time.sleep(5)
         s = _j(requests.get(f"https://graph.facebook.com/v21.0/{cid}", timeout=T,
                             params={"fields": "status_code,status",

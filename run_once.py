@@ -483,16 +483,16 @@ def main():
     _now = engine.now_local()
     for c in man["clips"]:
         _ig = str((c.get("status") or {}).get("instagram", ""))
-        if c.get("ig_retried") or c.get("posting") or c.get("retry_only") or not c.get("posted_at") or not (
+        if int(c.get("ig_retried") or 0) >= 3 or c.get("posting") or c.get("retry_only") or not c.get("posted_at") or not (
                 _ig.startswith("timed out waiting for Instagram") or _ig.startswith("could not fetch the video")):
             continue
         try:
             _age = (_now - _dt_ig.strptime(c["posted_at"][:16], "%Y-%m-%dT%H:%M")).total_seconds()
         except ValueError:
             continue
-        if not 1800 <= _age <= 2 * 86400:
-            continue
-        c["ig_retried"] = True
+        if not 1800 * (int(c.get("ig_retried") or 0) + 1) <= _age <= 2 * 86400:
+            continue                      # 30 min before the 1st retry, 60 before the 2nd, 90 before the 3rd
+        c["ig_retried"] = int(c.get("ig_retried") or 0) + 1   # up to 3 retries (True from before counts as 1)
         c["retry_only"] = ["instagram"]
         c["done"] = False
         c["status"].pop("instagram", None)
