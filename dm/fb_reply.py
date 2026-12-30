@@ -15,7 +15,7 @@ that always works: send the word in Messenger - which this file answers too.
 Words, texts and Meta's lines: state/fb_reply_config.json. Memory: state/fb_replies.json (ids only, no names).
     python dm/fb_reply.py [--dry]
 """
-import json, os, re, sys
+import json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 
 import requests
@@ -28,6 +28,7 @@ G, T = "https://graph.facebook.com/v21.0", 30
 CFG = os.path.join(ROOT, "state", "fb_reply_config.json")
 STATE = os.path.join(ROOT, "state", "fb_replies.json")
 COUNTS = "/tmp/fb_reply_counts.json"
+WAIT = "/tmp/fb_reply_wait"
 MARK = "1\ufe0f\u20e3"          # the "1" key sign: only our designed reply carries it
 
 
@@ -111,7 +112,7 @@ def comments_pass(c, d, page, tok, kws, now, dry):
             if dry:
                 print("would answer", cid, kw, "DM sent" if dm else "no DM"); continue
             try:
-                rid = reply(cid, who, lambda nm: answer(c, nm, kw, dm), tok, meta[0]["id"] if meta else None)
+                rid = reply(cid, who, lambda nm: answer(c, nm, kw, dm), tok, meta[0]["id"] if meta and c.get("rewrite", True) else None)
             except RuntimeError as e:
                 d["tries"][cid] = d["tries"].get(cid, 0) + 1
                 waiting = d["tries"][cid] < 3
@@ -130,9 +131,8 @@ def comments_pass(c, d, page, tok, kws, now, dry):
 
 def messenger_pass(c, d, page, tok, kws, now, dry):
     """Step 6 of the reply is a promise: whoever writes the word in Messenger gets the link."""
-    text = D.drop_free_call(os.environ.get("DM_TEXT", "") if c.get("dm_text") == "env" else c.get("dm_text", ""))
-    text = text.replace("{link}", os.environ.get("OFFER_URL", ""))
-    if not text:
+    texts = c.get("dm_text") or ""
+    if not texts:
         return 0
     n = 0
     for conv in _call("GET", f"{page}/conversations", tok, platform="messenger", limit=25,
@@ -143,6 +143,11 @@ def messenger_pass(c, d, page, tok, kws, now, dry):
             continue
         kw = word(m.get("message"), kws)
         if not kw:
+            continue
+        text = texts.get(kw, "") if isinstance(texts, dict) else texts      # a brand with two words has two links
+        text = getattr(D, "drop_free_call", lambda t: t)(os.environ.get("DM_TEXT", "") if text == "env" else text)
+        text = text.replace("{link}", os.environ.get("OFFER_URL", ""))
+        if not text:
             continue
         if dry:
             print("would DM the code word", kw); continue
@@ -175,6 +180,8 @@ def main(dry=False):
         print("facebook replies: off"); return
     if not (page and tok):
         print("facebook replies: no Page key"); return
+    if not dry and os.path.exists(WAIT) and time.time() - os.path.getmtime(WAIT) < 1800:
+        return                                  # the Page key has no comment permission yet: look again in 30 min
     d = _load(STATE, {})
     for k in ("done", "dms", "tries"):
         d.setdefault(k, {})
@@ -185,6 +192,8 @@ def main(dry=False):
             n.append(f(c, d, page, tok, kws, now, dry))
         except (RuntimeError, requests.RequestException, KeyError) as e:
             print(f"{f.__name__}: {D._safe(e)}"); n.append(0)
+            if re.search(r"\(#(10|200)\)|permission", str(e), re.I):
+                open(WAIT, "w").close()
     if not dry and json.dumps(d, sort_keys=True) != before:
         save(d)
     print(f"facebook replies: {n[0]} comment(s), {n[1]} Messenger answer(s)")

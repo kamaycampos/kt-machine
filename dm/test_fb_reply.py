@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fb_reply as F
 now = datetime.now(timezone.utc); iso = lambda **k: (now - timedelta(**k)).strftime("%Y-%m-%dT%H:%M:%S+0000")
 tmp = tempfile.mkdtemp(); log = []
-F.STATE, F.COUNTS, F.D.STATE = (os.path.join(tmp, x) for x in ("s.json", "c.json", "dms.json"))
+F.STATE, F.COUNTS, F.WAIT, F.D.STATE = (os.path.join(tmp, x) for x in ("s.json", "c.json", "w", "dms.json"))
 json.dump({"sent": {"C2": {"platform": "facebook", "message": "mid.1"}}}, open(F.D.STATE, "w"))
 os.environ.update(FB_PAGE_ID="PAGE", FB_ACCESS_TOKEN="tok", DM_TEXT="LINK TEXT", OFFER_URL="https://x")
 META = {"id": "ML", "from": {"id": "PAGE"}, "message": "Just sent it to you 📩 Check your messages (or Message requests)"}

@@ -31,6 +31,14 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GROQ_KEY: ${{ secrets.GROQ_KEY }}
+      GHP_URL: ${{ secrets.GHP_URL }}
+      GHP_KEY: ${{ secrets.GHP_KEY }}
+      GHP_KEY2: ${{ secrets.GHP_KEY2 }}
+      GHP_MODELS: ${{ vars.GHP_MODELS }}
       # COMMENT -> DM IN 2-3 MINUTES (14 Oct 2026, Kamay: "answer in 2-3 minutes
       # instead of ~20"). The DM pass moved here from post.yml: it runs every 150 s
       # between post dispatches. This job is the ONLY writer of state/dms.json, so two
@@ -130,6 +138,16 @@ jobs:
               git rebase --abort 2>/dev/null || true; sleep 3
             done
           }
+          yt_pass() {     # YouTube: every comment answered, free AI, every ~8 min (30 Dec 2026)
+            timeout 200 python dm/yt_reply.py || true
+            git add state/yt_replies.json 2>/dev/null || true
+            git diff --staged --quiet && return 0
+            git commit -q -m "yt replies: $(date -u +%FT%TZ)"
+            for k in 1 2 3; do
+              git pull -q --rebase --autostash && git push -q && return 0
+              git rebase --abort 2>/dev/null || true; sleep 3
+            done
+          }
           for i in $(seq 1 17); do
             start=$SECONDS
             gh workflow run post.yml -f dry_run=false || echo "dispatch $i failed - next one in 20 min"
@@ -169,6 +187,7 @@ jobs:
               if [ $((n % 25)) -eq 0 ]; then dm_pass 6; else dm_fast; fi
               if [ $((n % 6)) -eq 3 ]; then flow_pass; fi
               fb_pass
+              if [ $((n % 40)) -eq 5 ]; then yt_pass; fi
             done
             left=$((1200 - (SECONDS - start)))
             if [ $left -gt 0 ]; then sleep $left; fi   # never a failing last line under bash -e
