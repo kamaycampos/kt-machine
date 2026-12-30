@@ -19786,6 +19786,78 @@
     "The secret reason you",
     "are pushing money away"
    ]
+  },
+  "ep_v5ky1ig_p4/YOU-COULD-CALL-IT-THE-ART-OF": {
+   "plan": "ep_v5ky1ig_p4",
+   "source": "v5ky1ig.mp4",
+   "brand": "KT_HOW15",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-COULD-CALL-IT-THE-ART-OF_99s.mp4: ends off the planned words: plan ends 'can make presentations without notes.', clip ends 'notes i can make presentations w'"
+   ],
+   "slug": "YOU-COULD-CALL-IT-THE-ART-OF",
+   "in": 846.0,
+   "out": 946.48,
+   "start_words": "You could call it the",
+   "end_words": "can make presentations without notes.",
+   "hook": [
+    "You could call",
+    "it the art of selling"
+   ]
+  },
+  "ep_v6w8h8e_p5/YOU-CAN-CALL-IT-A-SUCCESS-FORMULA": {
+   "plan": "ep_v6w8h8e_p5",
+   "source": "v6w8h8e.mp4",
+   "brand": "KT_WHY6",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CAN-CALL-IT-A-SUCCESS-FORMULA_36s.mp4: not Kevin - his face in only 1 of 8 frames with a face"
+   ],
+   "slug": "YOU-CAN-CALL-IT-A-SUCCESS-FORMULA",
+   "in": 1288.64,
+   "out": 1329.84,
+   "start_words": "You can call it a",
+   "end_words": "as if you would feel",
+   "hook": [
+    "How to manifest",
+    "anything you want"
+   ]
+  },
+  "ep_vyc8afdc2d_p2/YOU-PROBABLY-HEARD-ABOUT-THE-MONEY-PROCESSES": {
+   "plan": "ep_vyc8afdc2d_p2",
+   "source": "vyc8afdc2d.mp4",
+   "brand": "KT_TRUE",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-PROBABLY-HEARD-ABOUT-THE-MONEY-PROCESSES_82s.mp4` - opens mid-sentence on \"you've probably heard\""
+   ],
+   "slug": "YOU-PROBABLY-HEARD-ABOUT-THE-MONEY-PROCESSES",
+   "in": 324.64,
+   "out": 408.16,
+   "start_words": "you probably heard about the",
+   "end_words": "a massive counter intention there.",
+   "hook": [
+    "Do this if you",
+    "want to make money"
+   ]
+  },
+  "ep_vyd5bcd6ba_p2/NEGOTIATION-WORDS-TO-USE": {
+   "plan": "ep_vyd5bcd6ba_p2",
+   "source": "vyd5bcd6ba.mp4",
+   "brand": "KT_INFOMERCIALS",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_NEGOTIATION-WORDS-TO-USE_48s.mp4` - word repeated after one: \"W-H-A pronounced wha?\""
+   ],
+   "slug": "NEGOTIATION-WORDS-TO-USE",
+   "in": 696.0,
+   "out": 744.0,
+   "start_words": "The first word is spelled",
+   "end_words": "you know, names, faces.",
+   "hook": [
+    "The first word",
+    "is spelled H-U-H"
+   ]
   }
  },
  "attempts": {
@@ -19985,7 +20057,7 @@
   "ep_v7j9ofw_p12": 2,
   "ep_v6s6277_p4": 2,
   "ep_v6jjx1s_p3": 2,
-  "ep_v5ky1ig_p4": 1,
-  "ep_v6w8h8e_p5": 1
+  "ep_v5ky1ig_p4": 2,
+  "ep_v6w8h8e_p5": 2
  }
 }
