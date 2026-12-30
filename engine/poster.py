@@ -1592,10 +1592,12 @@ def buffer_settle(clips):
                 c.setdefault("links", {})["tiktok"] = n["externalLink"]
                 print(f"  buffer settle: {c['file']} is live on TikTok", flush=True)
             elif n and n.get("status") == "error":
+                # NOT SENT AGAIN (30 Dec 2026): Buffer's late "error" can come after the video is already live
+                # (WB KT_THE28/01 went up twice). A missed TikTok costs one post; a double costs a strike.
                 msg = ((n.get("error") or {}).get("message") or "")[:100]
-                c["status"]["tiktok"] = f"Buffer refused it later ({msg}) - sending again"
-                c["tiktok_retry"] = True
-                print(f"  buffer settle: {c['file']} refused by Buffer - {msg}", flush=True)
+                c["status"]["tiktok"] = f"Buffer reported a problem after sending ({msg}) - not sent again, so it can never post twice"
+                c.pop("tiktok_retry", None)
+                print(f"  buffer settle: {c['file']} - Buffer reported '{msg}' after sending; not re-sent", flush=True)
             elif c["buffer_checks"] >= 6:
                 c["status"]["tiktok"] = c["status"]["tiktok"].replace(
                     "not confirmed live after 4 min", "Buffer never confirmed it live (checked 6 times)")
@@ -1663,6 +1665,11 @@ def tiktok_via_buffer(path, caption, clip=None):
                 if n.get("status") == "sent" and need in (n.get("text") or "").lower():
                     print("  buffer: already on TikTok - not posting it twice", flush=True)
                     return "posted", n.get("externalLink") or ""
+                # A POST BUFFER CALLS "ERROR" MAY STILL BE LIVE (30 Dec 2026, WB KT_THE28/01 went up twice):
+                # any earlier Buffer post of this caption, whatever Buffer says about it, means never again.
+                if need in (n.get("text") or "").lower():
+                    print(f"  buffer: this clip was already handed to TikTok once (Buffer says {n.get('status')}) - never twice", flush=True)
+                    return f"not sent again - TikTok already got this clip once through Buffer ({n.get('status')}); never twice"
         asset = _buffer_upload(key, org, path)
         r = _buffer_gql(key, """mutation($t:String!,$c:ChannelId!,$a:AssetId!){ createPost(input:{ text:$t channelId:$c
               schedulingType:automatic mode:shareNow assets:[{ video:{ id:$a metadata:{ thumbnailOffset:__OFF__ } } }] }) {
@@ -1701,6 +1708,11 @@ def tiktok(path, caption, public_url, clip=None):
         return "not for TikTok - the end card could not be cut off (copy failed)"
     # 5 Dec 2026: KT TikTok connected in Buffer (publishes by itself). ONLY Kamay's own brands: the Buffer
     # channel is KT's TikTok, and an AR clip sent there would land on Kevin's account (see _cfg, 30 Aug).
+    # NEVER TWICE THROUGH BUFFER (30 Dec 2026): a clip that already reached Buffer is never handed over again.
+    _prev = str(((clip or {}).get("status") or {}).get("tiktok", ""))
+    if _buffer_on(clip) and ("Buffer post " in _prev or "after sending" in _prev or "Buffer refused it later" in _prev
+                             or "Buffer never confirmed" in _prev or ((clip or {}).get("links") or {}).get("tiktok")):
+        return "not sent again - TikTok already got this clip once through Buffer; never twice"
     _bf = tiktok_via_buffer(path, caption, clip)
     if _bf:
         return _bf
