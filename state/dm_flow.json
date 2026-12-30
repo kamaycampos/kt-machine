@@ -76,7 +76,7 @@
     "tap more": 1,
     "keyword comments answered by bot": 2,
     "keyword comments already answered (Meta rule or by hand)": 2,
-    "designed reply swapped in": 8
+    "designed reply swapped in": 9
    }
   },
   "last_call_sent_total": 14,
@@ -1625,7 +1625,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM2NTIzMDA5NzM3NDk5MjozMzE3OTAwNDA5NjI0NDc2MDUxNjIzNDkwODkxNjUxNDgxNgZDZD": "2026-12-30T13:32:52.824990+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY4NjIzMjE4MTM2MDYwNjozMzE3OTA0OTEwMjAxMDcxMjk0NzM4NDUwNjUzMzI4MTc5MgZDZD": "2026-12-30T14:10:57.409399+00:00"
  },
- "read_until": "2026-12-30T14:17:07",
- "read_ok_at": "2026-12-30T14:19:07.242640+00:00",
+ "read_until": "2026-12-30T14:17:41",
+ "read_ok_at": "2026-12-30T14:19:41.334047+00:00",
  "swept": "2026-12-28 typed yes"
 }
