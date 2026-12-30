@@ -3302,6 +3302,17 @@
    "sent_at": "2026-12-30T00:04:39.467889+00:00",
    "user": "caryboehm12",
    "message": "skipped: already answered by Meta's rule or by hand"
+  },
+  "18668297770036098": {
+   "platform": "instagram",
+   "post": "18118742066176734",
+   "keyword": "WISH",
+   "comment_at": "2026-12-30T01:10:44+0000",
+   "sent_at": "2026-12-30T01:10:51.491859+00:00",
+   "user": "cristina_uche",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM2MjM0OTg1NDExNjg3NTozMzE3ODE4NTc5NTM0MTUwMTc1NDU2MjYyOTYxODEwNjM2OAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3618,7 +3629,8 @@
   "18501316024107429": "2026-12-29T23:40:04.096788+00:00",
   "17940151215147975": "2026-12-29T23:44:50.479709+00:00",
   "17949354954381298": "2026-12-30T00:04:39.467889+00:00",
-  "17980006769949256": "2026-12-30T00:59:09.679314+00:00"
+  "17980006769949256": "2026-12-30T00:59:09.679314+00:00",
+  "18668297770036098": "2026-12-30T01:10:51.491859+00:00"
  },
  "errors": [
   {
