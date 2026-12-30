@@ -3313,6 +3313,15 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM2MjM0OTg1NDExNjg3NTozMzE3ODE4NTc5NTM0MTUwMTc1NDU2MjYyOTYxODEwNjM2OAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18120096964863551": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-30T02:39:07+0000",
+   "sent_at": "2026-12-30T02:39:10.407564+00:00",
+   "user": "mayaz8378",
+   "message": "skipped: already answered by Meta's rule or by hand"
   }
  },
  "seen": {
@@ -3630,7 +3639,8 @@
   "17940151215147975": "2026-12-29T23:44:50.479709+00:00",
   "17949354954381298": "2026-12-30T00:04:39.467889+00:00",
   "17980006769949256": "2026-12-30T00:59:09.679314+00:00",
-  "18668297770036098": "2026-12-30T01:10:51.491859+00:00"
+  "18668297770036098": "2026-12-30T01:10:51.491859+00:00",
+  "18120096964863551": "2026-12-30T02:39:10.407564+00:00"
  },
  "errors": [
   {
@@ -4012,7 +4022,7 @@
   },
   "17947454064099107": {
    "hidden": 12,
-   "counts": 472,
+   "counts": 473,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
