@@ -26071,7 +26071,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media4",
    "cover": true,
@@ -26089,7 +26089,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau explains why you can read all the positive thinking books, buy the courses, and follow every success system, yet still fail while others make a fortune effortlessly.\n\nHe points out that a small group of people in every country manage to prosper easily, while the majority struggle no matter how hard they try.\n\nWhy do you think some people attract money so easily while others swim upstream?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish",
    "posted_at": "2026-12-29T00:58",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
