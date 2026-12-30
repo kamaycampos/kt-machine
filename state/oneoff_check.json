@@ -1,41 +1,19 @@
 {
- "meta_dms_since_1655": 3,
- "meta_dms_times": [
-  "23:40 name",
-  "22:51",
-  "23:00 name"
- ],
- "convs_read": 18,
- "swap_comments": [
-  {
-   "comment_time": "21:54:57",
-   "swap_at": "23:18:52",
-   "is_kamay": false
+ "pages": 13,
+ "convs": 260,
+ "errors": [],
+ "groups": {
+  "meta_plain 2026-12-29": {
+   "sent": 2,
+   "answered_or_tapped": 1,
+   "comment_seen_by_bot": 1,
+   "comment_hidden_from_bot": 1
   },
-  {
-   "comment_time": "22:59:57",
-   "swap_at": "23:20:39",
-   "is_kamay": false
-  },
-  {
-   "comment_time": "19:35:33",
-   "swap_at": "23:20:39",
-   "is_kamay": false
-  },
-  {
-   "comment_time": "22:13:08",
-   "swap_at": "23:20:39",
-   "is_kamay": false
-  },
-  {
-   "comment_time": "17:07:13",
-   "swap_at": "23:20:39",
-   "is_kamay": false
-  },
-  {
-   "comment_time": "23:40:00",
-   "swap_at": "23:40:04",
-   "is_kamay": true
+  "meta_plain 2026-12-30": {
+   "sent": 14,
+   "comment_hidden_from_bot": 12,
+   "answered_or_tapped": 3,
+   "comment_seen_by_bot": 2
   }
- ]
+ }
 }
