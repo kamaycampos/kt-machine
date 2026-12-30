@@ -322,7 +322,13 @@
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/jumpy/slide_6.jpg",
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/jumpy/slide_7.jpg",
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/jumpy/slide_8.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "18072531758794636",
+   "permalink": "https://www.instagram.com/p/Dhk4HscPXfd/",
+   "posted": "2026-12-30T14:36:27+0000"
+  }
  },
  {
   "name": "energy",
