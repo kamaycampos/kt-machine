@@ -27429,7 +27429,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-05T13:54",
+   "cta_keyword": "WISH",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MANIFEST2/01_SUCCESSFUL-PEOPLE-ALWAYS-DO-THIS_41s.mp4",
@@ -27440,7 +27444,11 @@
    "status": {},
    "media_tag": "media4",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-05T20:31",
+   "cta_keyword": "WISH",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_MONEY/01_MONEY-PROCESS-AVALANCHE_42s.mp4",
@@ -27451,7 +27459,11 @@
    "status": {},
    "media_tag": "media5",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-05T17:59",
+   "cta_keyword": "GOLD",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_WEALTH21/01_HOW-TO-GROW-YOUR-HIPPOCAMPUS_106s.mp4",
@@ -27462,7 +27474,11 @@
    "status": {},
    "media_tag": "media5",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-06T00:50",
+   "cta_keyword": "MIND",
+   "cta_variant": 3,
+   "cta_kind": "offer"
   }
  ]
 }
