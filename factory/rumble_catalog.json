@@ -88,7 +88,7 @@
   "date": "2026-07-08",
   "height": 2160,
   "short": false,
-  "page": 1,
+  "page": 2,
   "hls": "https://rumble.com/hls-vod/OaEc_oEFpc0/playlist.m3u8"
  },
  "https://rumble.com/v7c2880-the-reason-youre-stuck-has-nothing-to-do-with-your-circumstances.html": {
@@ -304,7 +304,7 @@
   "date": "2026-01-14",
   "height": 2160,
   "short": false,
-  "page": 2,
+  "page": 3,
   "hls": "https://rumble.com/hls-vod/iDt79Gll9DA/playlist.m3u8"
  },
  "https://rumble.com/v73yyiw-the-missing-pieces-of-manifesting-no-one-teaches-this.html": {
@@ -520,7 +520,7 @@
   "date": "2025-08-27",
   "height": 1080,
   "short": false,
-  "page": 3,
+  "page": 4,
   "hls": "https://rumble.com/hls-vod/sE0uWaFf2m4/playlist.m3u8"
  },
  "https://rumble.com/v6xt8s2-inside-the-global-information-network-the-private-success-club-changing-liv.html": {
@@ -6557,5 +6557,14 @@
   "page": 1,
   "hls": "https://rumble.com/hls-vod/wO3QmsHO6EM/playlist.m3u8",
   "embed": "v7i874q"
+ },
+ "https://rumble.com/v7kufnk-one-ride-with-the-millionaire-maker-the-second-ride-trailer.html": {
+  "title": "One Ride With The Millionaire Maker: The Second Ride Trailer",
+  "dur": 80,
+  "date": "2026-12-30",
+  "height": 2160,
+  "short": false,
+  "page": 1,
+  "hls": "https://hugh.cdn.rumble.cloud/video/fwe2/91/s8/2/a/R/l/u/aRluB.jaa.mp4"
  }
 }
