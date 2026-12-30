@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2026-12-30 19:54",
+  "updated_utc": "2026-12-30 19:56",
   "per_day_utc": {
    "2026-12-24": {
     "follow-up 2": 3,
@@ -1666,7 +1666,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTQxMjM4MDA0MDE5NDM1OTM2Nzc5NjAxNTQ5NzIxNgZDZD": "2026-12-30T19:39:09.766624+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTQxNDI0MDQ3NjU2OTc3ODA1NjY3MzY3MDIwMTM0NAZDZD": "2026-12-30T19:40:53.374579+00:00"
  },
- "read_until": "2026-12-30T19:52:09",
- "read_ok_at": "2026-12-30T19:54:09.981564+00:00",
+ "read_until": "2026-12-30T19:54:33",
+ "read_ok_at": "2026-12-30T19:56:33.688626+00:00",
  "swept": "2026-12-28 typed yes"
 }
