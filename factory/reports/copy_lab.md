@@ -1,4 +1,4 @@
-# Copy Lab - what the words did (29 Dec 2026, last 45 days, 246 KT clips with Instagram numbers)
+# Copy Lab - what the words did (30 Dec 2026, last 45 days, 243 KT clips with Instagram numbers)
 
 Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before writing a hook or a caption: lean toward the shapes on top, test the others less.
 
@@ -6,33 +6,33 @@ Per 1,000 Instagram views. A shape needs 4 clips to be scored. Read this before 
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| number in the hook | 68 | 270 | 2.3 | 13.8 | 33.3 | **49.4** |
-| plain claim hook | 178 | 389 | 1.6 | 10.7 | 27.5 | **39.8** |
+| number in the hook | 66 | 270 | 2.3 | 13.8 | 33.5 | **49.6** |
+| plain claim hook | 177 | 395 | 1.6 | 10.6 | 27.5 | **39.8** |
 
 ## Caption first line
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| 'Kevin Trudeau says' first | 105 | 282 | 3.2 | 13.0 | 30.0 | **46.2** |
-| story first | 22 | 266 | 2.8 | 13.8 | 24.2 | **40.9** |
-| keyword first | 116 | 404 | 1.5 | 10.6 | 27.9 | **39.9** |
+| 'Kevin Trudeau says' first | 102 | 292 | 3.2 | 13.1 | 30.2 | **46.4** |
+| story first | 20 | 266 | 2.7 | 14.2 | 24.1 | **40.9** |
+| keyword first | 118 | 404 | 1.5 | 10.6 | 27.8 | **39.8** |
 
 ## Keyword
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| WISH | 57 | 326 | 3.2 | 15.7 | 41.0 | **60.0** |
-| MIND | 5 | 412 | 5.1 | 17.8 | 29.4 | **52.3** |
-| BRAIN | 66 | 388 | 1.2 | 9.7 | 29.5 | **40.4** |
+| WISH | 55 | 338 | 3.2 | 15.7 | 40.9 | **59.7** |
+| MIND | 6 | 414 | 4.7 | 17.1 | 29.3 | **51.1** |
+| BRAIN | 66 | 389 | 1.2 | 9.7 | 29.4 | **40.3** |
+| DREAM | 7 | 418 | 1.4 | 8.2 | 25.5 | **35.1** |
 | - | 11 | 203 | 3.9 | 11.5 | 19.7 | **35.1** |
-| DREAM | 7 | 416 | 1.4 | 8.2 | 25.4 | **35.1** |
-| MONEY | 83 | 352 | 2.3 | 12.1 | 17.2 | **31.6** |
-| GOLD | 11 | 405 | 2.7 | 8.7 | 12.3 | **23.6** |
+| MONEY | 80 | 370 | 2.3 | 12.2 | 17.3 | **31.7** |
+| GOLD | 12 | 404 | 2.9 | 8.2 | 12.3 | **23.4** |
 
 ## Length
 
 | shape | clips | median views | comments | shares | saves | all actions |
 |---|---|---|---|---|---|---|
-| over 90 s | 63 | 485 | 3.0 | 13.7 | 34.0 | **50.7** |
-| 90 s or less | 183 | 338 | 1.5 | 10.6 | 27.2 | **39.2** |
+| over 90 s | 62 | 506 | 3.0 | 13.7 | 34.0 | **50.8** |
+| 90 s or less | 181 | 354 | 1.5 | 10.5 | 27.1 | **39.2** |
 
