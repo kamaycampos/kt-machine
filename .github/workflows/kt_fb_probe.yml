@@ -20,3 +20,7 @@ jobs:
           DM_TEXT: ${{ vars.DM_TEXT }}
           OFFER_URL: ${{ secrets.OFFER_URL }}
         run: python dm/fb_reply.py --dry
+      - name: who sent the Instagram offers (counts only)
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: python dm/push_proof.py
