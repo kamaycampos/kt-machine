@@ -1,19 +1,14 @@
 {
- "pages": 13,
- "convs": 260,
- "errors": [],
- "groups": {
-  "meta_plain 2026-12-29": {
-   "sent": 2,
-   "answered_or_tapped": 1,
-   "comment_seen_by_bot": 1,
-   "comment_hidden_from_bot": 1
-  },
-  "meta_plain 2026-12-30": {
-   "sent": 14,
-   "comment_hidden_from_bot": 12,
-   "answered_or_tapped": 3,
-   "comment_seen_by_bot": 2
-  }
- }
+ "what": "plain Meta DM since rule went on for Instagram",
+ "visible_commenters_read": 211,
+ "visible": {
+  "sent": 14,
+  "answered": 4
+ },
+ "hidden": {
+  "sent": 2,
+  "answered": 0
+ },
+ "no_name": 0,
+ "errors": []
 }
