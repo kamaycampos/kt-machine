@@ -23,6 +23,8 @@ variable DM_AUTO = on, which the member's Claude sets during `post`.
     python3 dm/dm_reply.py --dry      # show what it would send, send nothing
     DM_BRAND=AR_ python3 dm/dm_reply.py   # Awakened Rise: AR_* keys, state/dms_ar.json
 """
+import hashlib
+import hmac
 import json
 import os
 import re
@@ -166,6 +168,16 @@ def matched(text, kws, strict=False):
     return None
 
 
+def _who(name):
+    """NO CUSTOMER NAMES IN A PUBLIC FILE (30 Dec 2026). The repository is public and state/dms.json held 206
+    Instagram usernames. The name was only ever compared (one person, one DM in 7 days), so a keyed code does
+    the same job. Already-coded values pass through."""
+    if not name or str(name).startswith("h:"):
+        return name
+    return "h:" + hmac.new((os.environ.get("DM_HASH_KEY") or "kt").encode(), str(name).lower().encode(),
+                           hashlib.sha256).hexdigest()[:20]
+
+
 def load():
     try:
         d = json.load(open(STATE))
@@ -182,6 +194,9 @@ def load():
             d["sent"].setdefault(k, v)
     except (OSError, ValueError):
         pass
+    for v in list(d["sent"].values()) + list(d["waiting"].values()):   # names written before 30 Dec 2026
+        if isinstance(v, dict) and v.get("user"):
+            v["user"] = _who(v["user"])
     return d
 
 
@@ -516,7 +531,7 @@ def run(dry=False):
                 kw_b = matched(body, (sorted(POST_KWS[post]) if not BRAND else [k for k in kws if k in POST_KWS[post]]) if (platform == "instagram" and post in POST_KWS) else kws, strict=not BRAND)
                 if kw_b and cid not in d["sent"] and cid not in d["seen"] and author not in me and not repliers & me:
                     tally["waiting for permission"] += 1
-                    d["waiting"].setdefault(cid, {"since": when, "post": post, "user": author, "kw": kw_b})
+                    d["waiting"].setdefault(cid, {"since": when, "post": post, "user": _who(author), "kw": kw_b})
                     # STILL WAITING AFTER 15 MINUTES (26 Dec 2026, Kamay): tell them in public how to get it now.
                     # A DM from them opens a normal conversation (dm/flow.py answers the word at once); the queued
                     # private reply is then skipped, because their DM thread already holds our message.
@@ -583,14 +598,14 @@ def run(dry=False):
                 continue
             if sent >= MAX_PER_RUN:
                 d["seen"].pop(cid, None)          # next run picks it up
-                d["waiting"].setdefault(cid, {"since": when, "post": post, "user": author, "kw": kw})
+                d["waiting"].setdefault(cid, {"since": when, "post": post, "user": _who(author), "kw": kw})
                 continue
             rec = {"platform": platform, "post": post, "keyword": kw,
-                   "comment_at": when, "sent_at": now.isoformat(), **({"user": author} if author else {})}
+                   "comment_at": when, "sent_at": now.isoformat(), **({"user": _who(author)} if author else {})}
             # ONE PERSON, ONE DM FLOW (23 Dec 2026, Muse's audit): someone who already got it in the last
             # 7 days gets a public "it's already in your DMs", not a second DM.
             dup = (not BRAND and author and any(
-                r.get("user") == author and r.get("platform") == platform and not str(r.get("message", "")).startswith("skipped")
+                r.get("user") == _who(author) and r.get("platform") == platform and not str(r.get("message", "")).startswith("skipped")
                 and r.get("sent_at", "") >= (now - timedelta(days=7)).isoformat() for r in d["sent"].values()))
             # ANSWERED BY META'S OWN RULE (29 Dec 2026, Muse's proof): with "KT keyword - links by DM" on for
             # Instagram, Meta DMs and replies in public a few seconds BEFORE this bot. The bot rightly sent no
@@ -666,7 +681,7 @@ def run(dry=False):
                 if any(k in _es for k in ("rate limit", "too many", "limit reached", "(#4)", "(#17)", "(#32)", "(#613)",
                                           "80002", "80006", "reduce the amount")):
                     d["seen"].pop(cid, None)
-                    d["waiting"].setdefault(cid, {"since": when, "post": post, "user": author, "kw": kw})
+                    d["waiting"].setdefault(cid, {"since": when, "post": post, "user": _who(author), "kw": kw})
                     d.setdefault("limit_hits", []).append({"at": now.isoformat(), "error": _safe(e)[:160]})
                     d["limit_hits"] = d["limit_hits"][-50:]
                     tally["waiting for Meta's limit"] = tally.get("waiting for Meta's limit", 0) + 1

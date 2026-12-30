@@ -81,6 +81,7 @@ def post(url, params=None, json=None, timeout=None):
 
 m.requests.get, m.requests.post = get, post
 m.STATE = os.path.join(tempfile.mkdtemp(), "dms.json")
+m.COUNTS = os.path.join(tempfile.mkdtemp(), "counts.json")   # never the real /tmp counters
 # the real flow config and state stay untouched: test with the flow off, in a temp folder
 _tmp = tempfile.mkdtemp()
 import flow as _fl
@@ -151,4 +152,27 @@ assert sorted(c for c, _ in sent) == ["c4", "f1"], sent
 m.WAIT = timedelta(0)
 os.environ["AR_CTA_KEYWORDS"] = ""
 assert m.keywords() == [], "her account must never fall back to Kevin's words"
+# 30 Dec 2026: no username may reach the public state file, and the same person is still recognised
+os.environ["AR_CTA_KEYWORDS"] = "MONEY"
+sent.clear()
+m.STATE = os.path.join(tempfile.mkdtemp(), "dms_ar.json")
+m.run()
+raw_ = open(m.STATE).read()
+assert sent and not any(f'"{n}"' in raw_ for n in ("ann", "cy", "mel", "dee")), "a username was written"
+assert m._who("Ann") == m._who("ann") and m._who(m._who("ann")) == m._who("ann") and m._who("ann") != m._who("bob")
+
+# 30 Dec 2026: Meta refuses a big read -> the same page is asked again smaller, in the same pass
+calls = []
+
+
+def small_get(url, params=None, timeout=None):
+    calls.append(dict(params or {}))
+    if params.get("limit") == 25:
+        return R({"error": {"message": "Please reduce the amount of data you're asking for, then retry your request"}})
+    return R({"data": [{"id": "c"}]})
+
+
+_fl.requests.get = small_get
+assert _fl.read_page("u", {"limit": 25, "fields": "messages.limit(8){id}"}) == {"data": [{"id": "c"}]}
+assert calls[1]["limit"] == 10 and "limit(5)" in calls[1]["fields"], calls
 print("comment -> DM: all checks pass")

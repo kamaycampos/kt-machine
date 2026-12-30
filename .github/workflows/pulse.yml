@@ -38,6 +38,7 @@ jobs:
       DM_AUTO: ${{ vars.DM_AUTO }}
       DM_TEXT: ${{ vars.DM_TEXT }}
       DM_DIAG: ${{ vars.DM_DIAG }}
+      DM_HASH_KEY: ${{ secrets.FACTORY_KEY }}   # codes commenters' names in the public state files (30 Dec 2026)
       OFFER_URL: ${{ secrets.OFFER_URL }}
       KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}

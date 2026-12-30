@@ -348,6 +348,23 @@ def _late(x):
     return dict(x, **(x.get("late") or {})) if x.get("until") and today() > x["until"] else x
 
 
+def read_page(url, params):
+    """One page of conversations. When Meta says "reduce the amount of data" or times out (about 12 passes a day,
+    30 Dec 2026), the same page is asked again at once in a smaller size, instead of leaving every tap
+    unread until the next pass."""
+    try:
+        j = requests.get(url, timeout=12 if params else T, params=params).json()
+        if "reduce the amount" not in str((j.get("error") or {}).get("message", "")):
+            return j
+    except requests.exceptions.RequestException:
+        if not params:
+            raise
+    if not params:
+        return j
+    small = dict(params, limit=10, fields=params["fields"].replace("limit(8)", "limit(5)"))
+    return requests.get(url, timeout=T, params=small).json()
+
+
 def limit_hit(e, d, now):
     """A daily or hourly limit message from Meta pauses follow-ups for 2 hours (new leads keep priority)."""
     es = str(e).lower()
@@ -474,7 +491,7 @@ def run(dry=False):
         if sweep and d.get("swept") != sweep:
             floor = min(floor, (now - DAY).strftime("%Y-%m-%dT%H:%M:%S"))
         for _ in range(8):
-            j = requests.get(url, timeout=T, params=params).json()
+            j = read_page(url, params)
             if "error" in j:
                 if convs["data"]:
                     break                          # keep what was read; the rest waits for the next pass
