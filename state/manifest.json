@@ -27283,7 +27283,12 @@
    "hook": "Why 95% of success courses never work",
    "bytes": 23552249,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -27291,7 +27296,15 @@
    "cta_keyword": "WISH",
    "cta_variant": 0,
    "cta_kind": "offer",
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "youtube": "https://youtube.com/shorts/e93sKYGtKxI"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"why is it 95% of the people that pay money and go through these success courses never achieve success? Why is that? I ask everyone that. And here are the general answers. Well, they just don't do what I tell them to do. All right, so you're saying they don't follow the recipe. Yeah, they don't follow the recipe. Okay. But let's be honest, there's a lot of people that are very diligent, and they are following the recipe. How come they're not seeing success?\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-29T20:16",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_I3/01_WHAT-THEY-DO-IS-AS-YOU-KNOW_96s.mp4",
