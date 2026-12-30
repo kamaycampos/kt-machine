@@ -3333,6 +3333,17 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM2NTIzMDA5NzM3NDk5MjozMzE3OTAwMzQwMjkzMjA5MzMwNjk3NDIxMjE3OTYyMzkzNgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18110605541379524": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-30T19:43:15+0000",
+   "sent_at": "2026-12-30T19:43:27.680047+00:00",
+   "user": "daniel.edgar.771",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTYxMDkyODA0MjM3MTM3NjozMzE3OTQxNzM3ODQ5NzYwMTU5Mzk1Mzg5ODI3NDQ4ODMyMAZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3664,7 +3675,8 @@
   "18238770841323008": "2026-12-30T15:03:20.548459+00:00",
   "18383691403208367": "2026-12-30T16:31:32.018051+00:00",
   "18427782280083922": "2026-12-30T17:54:50.496307+00:00",
-  "18107182604062214": "2026-12-30T18:36:34.942005+00:00"
+  "18107182604062214": "2026-12-30T18:36:34.942005+00:00",
+  "18110605541379524": "2026-12-30T19:43:27.680047+00:00"
  },
  "errors": [
   {
@@ -4046,7 +4058,7 @@
   },
   "17947454064099107": {
    "hidden": 9,
-   "counts": 492,
+   "counts": 494,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
