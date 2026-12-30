@@ -130,7 +130,7 @@ def comments_pass(c, d, page, tok, kws, now, dry):
 
 def messenger_pass(c, d, page, tok, kws, now, dry):
     """Step 6 of the reply is a promise: whoever writes the word in Messenger gets the link."""
-    text = D.drop_free_call(os.environ.get("DM_TEXT", "")) if c.get("dm_text") == "env" else c.get("dm_text", "")
+    text = D.drop_free_call(os.environ.get("DM_TEXT", "") if c.get("dm_text") == "env" else c.get("dm_text", ""))
     text = text.replace("{link}", os.environ.get("OFFER_URL", ""))
     if not text:
         return 0
