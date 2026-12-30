@@ -1,12 +1,12 @@
 {
- "made_at": "2026-12-30T01:50Z",
+ "made_at": "2026-12-30T05:07Z",
  "days": 30,
- "clips": 166,
- "dms": 283,
- "dms_per_clip": 1.7,
+ "clips": 168,
+ "dms": 284,
+ "dms_per_clip": 1.69,
  "clips_with_dms": 31,
  "keywords": {
-  "WISH": 235,
+  "WISH": 236,
   "MONEY": 42,
   "BRAIN": 24,
   "GOLD": 7,
@@ -39,29 +39,29 @@
    {
     "group": "words and thoughts",
     "clips": 27,
-    "dms": 179,
-    "dms_per_clip": 6.63,
+    "dms": 180,
+    "dms_per_clip": 6.67,
     "clips_with_dms": 7,
     "dms_per_1k_views": 0.35,
     "median_ig_views": 545
    },
    {
     "group": "goals, asking, wishes",
-    "clips": 36,
+    "clips": 37,
     "dms": 58,
-    "dms_per_clip": 1.61,
+    "dms_per_clip": 1.57,
     "clips_with_dms": 7,
     "dms_per_1k_views": 0.61,
-    "median_ig_views": 565
+    "median_ig_views": 539
    },
    {
     "group": "money system (banks, credit, taxes)",
-    "clips": 9,
+    "clips": 10,
     "dms": 9,
-    "dms_per_clip": 1.0,
+    "dms_per_clip": 0.9,
     "clips_with_dms": 3,
     "dms_per_1k_views": 1.24,
-    "median_ig_views": 526
+    "median_ig_views": 444
    },
    {
     "group": "secrets",
@@ -103,12 +103,12 @@
   "opener": [
    {
     "group": "how to",
-    "clips": 20,
-    "dms": 189,
-    "dms_per_clip": 9.45,
+    "clips": 21,
+    "dms": 190,
+    "dms_per_clip": 9.05,
     "clips_with_dms": 6,
     "dms_per_1k_views": 0.36,
-    "median_ig_views": 1715
+    "median_ig_views": 1707
    },
    {
     "group": "the secret to",
@@ -166,12 +166,12 @@
    },
    {
     "group": "other",
-    "clips": 55,
+    "clips": 56,
     "dms": 19,
-    "dms_per_clip": 0.35,
+    "dms_per_clip": 0.34,
     "clips_with_dms": 10,
     "dms_per_1k_views": 0.49,
-    "median_ig_views": 363
+    "median_ig_views": 361
    },
    {
     "group": "rich people",
@@ -213,21 +213,21 @@
   "len_b": [
    {
     "group": "45-59 s",
-    "clips": 51,
-    "dms": 196,
-    "dms_per_clip": 3.84,
+    "clips": 52,
+    "dms": 197,
+    "dms_per_clip": 3.79,
     "clips_with_dms": 11,
-    "dms_per_1k_views": 0.31,
-    "median_ig_views": 672
+    "dms_per_1k_views": 0.32,
+    "median_ig_views": 652
    },
    {
     "group": "90 s and up",
-    "clips": 43,
+    "clips": 44,
     "dms": 57,
-    "dms_per_clip": 1.33,
+    "dms_per_clip": 1.3,
     "clips_with_dms": 10,
     "dms_per_1k_views": 0.6,
-    "median_ig_views": 539
+    "median_ig_views": 532
    },
    {
     "group": "60-89 s",
@@ -252,8 +252,8 @@
    {
     "group": "skip over 60%",
     "clips": 40,
-    "dms": 171,
-    "dms_per_clip": 4.28,
+    "dms": 172,
+    "dms_per_clip": 4.3,
     "clips_with_dms": 6,
     "dms_per_1k_views": 0.35,
     "median_ig_views": 350
@@ -278,7 +278,7 @@
    },
    {
     "group": "unknown",
-    "clips": 1,
+    "clips": 3,
     "dms": 0,
     "dms_per_clip": 0.0,
     "clips_with_dms": 0,
@@ -291,17 +291,17 @@
   "instagram": 801925,
   "youtube": 58247,
   "facebook": 8226,
-  "tiktok": 31077
+  "tiktok": 31670
  },
  "last_7_days": {
-  "clips": 49,
-  "dms": 181
+  "clips": 51,
+  "dms": 182
  },
  "winners": [
   {
    "file": "KT_INSIDE/01_HOW-TO-SHUT-OFF-YOUR-MIND_53s.mp4",
    "hook": "How to shut off your mind",
-   "dms": 165,
+   "dms": 166,
    "ig_views": 468771,
    "skip": 67.7,
    "len": 53,
