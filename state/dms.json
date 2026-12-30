@@ -3293,6 +3293,15 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTQwNzk3MzQ0MjkyNjUxODozMzE3ODA5MDgxNDU5MDc3NzA3NjU5Njk2MTU5NDgzNDk0NAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "17949354954381298": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-30T00:04:37+0000",
+   "sent_at": "2026-12-30T00:04:39.467889+00:00",
+   "user": "caryboehm12",
+   "message": "skipped: already answered by Meta's rule or by hand"
   }
  },
  "seen": {
@@ -3607,7 +3616,8 @@
   "17934863997440586": "2026-12-29T22:51:39.223410+00:00",
   "18035617253919388": "2026-12-29T23:00:02.200296+00:00",
   "18501316024107429": "2026-12-29T23:40:04.096788+00:00",
-  "17940151215147975": "2026-12-29T23:44:50.479709+00:00"
+  "17940151215147975": "2026-12-29T23:44:50.479709+00:00",
+  "17949354954381298": "2026-12-30T00:04:39.467889+00:00"
  },
  "errors": [
   {
@@ -3989,7 +3999,7 @@
   },
   "17947454064099107": {
    "hidden": 12,
-   "counts": 468,
+   "counts": 470,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
@@ -4102,6 +4112,11 @@
   },
   "18501316024107429": {
    "at": "2026-12-29T23:40:04.096788+00:00",
+   "posted": true,
+   "meta_line_deleted": true
+  },
+  "17949354954381298": {
+   "at": "2026-12-30T00:04:56.368745+00:00",
    "posted": true,
    "meta_line_deleted": true
   }
