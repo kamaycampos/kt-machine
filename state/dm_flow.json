@@ -1,4 +1,89 @@
 {
+ "summary": {
+  "updated_utc": "2026-12-30 14:03",
+  "per_day_utc": {
+   "2026-12-24": {
+    "follow-up 2": 3,
+    "dm1 with button": 5,
+    "follow-up 3": 3,
+    "tap wish": 1,
+    "follow-up 1": 1,
+    "keyword comments answered by bot": 5,
+    "keyword comments already answered (Meta rule or by hand)": 0,
+    "designed reply swapped in": 0
+   },
+   "2026-12-25": {
+    "dm1 with button": 3,
+    "follow-up 3": 1,
+    "keyword comments answered by bot": 3,
+    "keyword comments already answered (Meta rule or by hand)": 0,
+    "designed reply swapped in": 0
+   },
+   "2026-12-26": {
+    "dm1 with button": 102,
+    "tap wish": 40,
+    "dm keyword": 2,
+    "follow-up 1": 35,
+    "tap partner": 4,
+    "follow-up 2": 15,
+    "keyword comments answered by bot": 102,
+    "keyword comments already answered (Meta rule or by hand)": 12,
+    "designed reply swapped in": 0
+   },
+   "2026-12-27": {
+    "follow-up 1": 29,
+    "follow-up 2": 46,
+    "dm1 with button": 40,
+    "tap wish": 27,
+    "tap partner": 5,
+    "tap more": 2,
+    "follow-up 3": 42,
+    "dm keyword": 1,
+    "keyword comments answered by bot": 40,
+    "keyword comments already answered (Meta rule or by hand)": 2,
+    "designed reply swapped in": 0
+   },
+   "2026-12-28": {
+    "dm1 with button": 19,
+    "tap wish": 6,
+    "follow-up 3": 23,
+    "follow-up 1": 8,
+    "follow-up 2": 9,
+    "tap partner": 2,
+    "keyword comments answered by bot": 19,
+    "keyword comments already answered (Meta rule or by hand)": 0,
+    "designed reply swapped in": 0
+   },
+   "2026-12-29": {
+    "dm1 with button": 11,
+    "tap wish": 10,
+    "follow-up 2": 8,
+    "follow-up 1": 8,
+    "follow-up 3": 6,
+    "tap partner": 4,
+    "keyword comments answered by bot": 11,
+    "keyword comments already answered (Meta rule or by hand)": 5,
+    "designed reply swapped in": 6
+   },
+   "2026-12-30": {
+    "tap wish": 4,
+    "dm keyword": 2,
+    "dm1 with button": 2,
+    "follow-up 1": 5,
+    "follow-up 2": 6,
+    "follow-up 3": 5,
+    "last call": 14,
+    "tap more": 1,
+    "keyword comments answered by bot": 2,
+    "keyword comments already answered (Meta rule or by hand)": 2,
+    "designed reply swapped in": 8
+   }
+  },
+  "last_call_sent_total": 14,
+  "last_call_people_who_wrote_or_tapped_after": 0,
+  "errors_last_24h": 12,
+  "people_with_an_offer_open": 178
+ },
  "people": {
   "1039068795749858": {
    "open": null,
@@ -1535,7 +1620,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM1MTI5ODI0ODg3OTI2MDozMzE3ODYwMDY0NDQwNzkzNDUzMTM5OTc1NTM3Mzc0MDAzMgZDZD": "2026-12-30T07:25:43.559134+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM2NTIzMDA5NzM3NDk5MjozMzE3OTAwNDA5NjI0NDc2MDUxNjIzNDkwODkxNjUxNDgxNgZDZD": "2026-12-30T13:32:52.824990+00:00"
  },
- "read_until": "2026-12-30T14:01:16",
- "read_ok_at": "2026-12-30T14:03:16.343987+00:00",
+ "read_until": "2026-12-30T14:01:49",
+ "read_ok_at": "2026-12-30T14:03:49.973578+00:00",
  "swept": "2026-12-28 typed yes"
 }
