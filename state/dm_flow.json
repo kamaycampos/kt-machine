@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2026-12-30 20:01",
+  "updated_utc": "2026-12-30 20:02",
   "per_day_utc": {
    "2026-12-24": {
     "follow-up 2": 3,
@@ -67,7 +67,7 @@
    },
    "2026-12-30": {
     "tap wish": 9,
-    "dm keyword": 4,
+    "dm keyword": 5,
     "dm1 with button": 3,
     "follow-up 1": 8,
     "follow-up 2": 7,
@@ -82,7 +82,7 @@
   "last_call_sent_total": 17,
   "last_call_people_who_wrote_or_tapped_after": 0,
   "errors_last_24h": 14,
-  "people_with_an_offer_open": 182
+  "people_with_an_offer_open": 183
  },
  "people": {
   "1039068795749858": {
@@ -1400,6 +1400,10 @@
   "30010104778619442": {
    "open": "wish",
    "at": "2026-12-30T19:43:40.665602+00:00"
+  },
+  "29706718862326788": {
+   "open": "wish",
+   "at": "2026-12-30T20:01:34.793037+00:00"
   }
  },
  "counts": {
@@ -1461,7 +1465,7 @@
   },
   "2026-12-30": {
    "tap wish": 9,
-   "dm keyword": 4,
+   "dm keyword": 5,
    "dm1 with button": 3,
    "follow-up 1": 8,
    "follow-up 2": 7,
@@ -1664,9 +1668,10 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTIxMDYwMzQyMjAyMTMwODM3NTk3NjA1NTQwNjU5MgZDZD": "2026-12-30T16:36:52.940895+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY4NjIzMjE4MTM2MDYwNjozMzE3OTMwOTI3MTgxNDgxMjYyNjMyMDEzODQzNDUxMDg0OAZDZD": "2026-12-30T18:06:00.371079+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTQxMjM4MDA0MDE5NDM1OTM2Nzc5NjAxNTQ5NzIxNgZDZD": "2026-12-30T19:39:09.766624+00:00",
-  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTQxNDI0MDQ3NjU2OTc3ODA1NjY3MzY3MDIwMTM0NAZDZD": "2026-12-30T19:40:53.374579+00:00"
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTQxNDI0MDQ3NjU2OTc3ODA1NjY3MzY3MDIwMTM0NAZDZD": "2026-12-30T19:40:53.374579+00:00",
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDEzMzAzODAwNTY0MzA5MzozMzE3OTQzNzEzMTEyNTkwNjA1OTMwNTM3OTY3Nzg2MzkzNgZDZD": "2026-12-30T20:01:34.793037+00:00"
  },
- "read_until": "2026-12-30T19:59:22",
- "read_ok_at": "2026-12-30T20:01:22.353815+00:00",
+ "read_until": "2026-12-30T19:59:59",
+ "read_ok_at": "2026-12-30T20:01:59.970311+00:00",
  "swept": "2026-12-28 typed yes"
 }
