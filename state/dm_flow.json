@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2026-12-30 20:02",
+  "updated_utc": "2026-12-30 20:03",
   "per_day_utc": {
    "2026-12-24": {
     "follow-up 2": 3,
@@ -66,7 +66,7 @@
     "designed reply swapped in": 6
    },
    "2026-12-30": {
-    "tap wish": 9,
+    "tap wish": 10,
     "dm keyword": 5,
     "dm1 with button": 3,
     "follow-up 1": 8,
@@ -1402,8 +1402,11 @@
    "at": "2026-12-30T19:43:40.665602+00:00"
   },
   "29706718862326788": {
-   "open": "wish",
-   "at": "2026-12-30T20:01:34.793037+00:00"
+   "open": "partner",
+   "at": "2026-12-30T20:02:59.594544+00:00",
+   "got": [
+    "wish"
+   ]
   }
  },
  "counts": {
@@ -1464,7 +1467,7 @@
    "tap partner": 4
   },
   "2026-12-30": {
-   "tap wish": 9,
+   "tap wish": 10,
    "dm keyword": 5,
    "dm1 with button": 3,
    "follow-up 1": 8,
@@ -1669,9 +1672,10 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY4NjIzMjE4MTM2MDYwNjozMzE3OTMwOTI3MTgxNDgxMjYyNjMyMDEzODQzNDUxMDg0OAZDZD": "2026-12-30T18:06:00.371079+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTQxMjM4MDA0MDE5NDM1OTM2Nzc5NjAxNTQ5NzIxNgZDZD": "2026-12-30T19:39:09.766624+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgyOTc1NzgzODc1MTkzMjozMzE3OTQxNDI0MDQ3NjU2OTc3ODA1NjY3MzY3MDIwMTM0NAZDZD": "2026-12-30T19:40:53.374579+00:00",
-  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDEzMzAzODAwNTY0MzA5MzozMzE3OTQzNzEzMTEyNTkwNjA1OTMwNTM3OTY3Nzg2MzkzNgZDZD": "2026-12-30T20:01:34.793037+00:00"
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDEzMzAzODAwNTY0MzA5MzozMzE3OTQzNzEzMTEyNTkwNjA1OTMwNTM3OTY3Nzg2MzkzNgZDZD": "2026-12-30T20:01:34.793037+00:00",
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDEzMzAzODAwNTY0MzA5MzozMzE3OTQzODUxMzY5MDI0NTExMDIzMTgzNjQ5MjAzODE0NAZDZD": "2026-12-30T20:02:52.724191+00:00"
  },
- "read_until": "2026-12-30T20:00:40",
- "read_ok_at": "2026-12-30T20:02:40.245824+00:00",
+ "read_until": "2026-12-30T20:01:16",
+ "read_ok_at": "2026-12-30T20:03:16.221207+00:00",
  "swept": "2026-12-28 typed yes"
 }
