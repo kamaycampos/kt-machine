@@ -14,3 +14,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q requests && python dm/kt_fb_probe.py
+      - name: designed Facebook replies, dry (shows what would be answered, sends nothing)
+        env:
+          KT_CTA_KEYWORDS: ${{ secrets.KT_CTA_KEYWORDS }}
+          DM_TEXT: ${{ vars.DM_TEXT }}
+          OFFER_URL: ${{ secrets.OFFER_URL }}
+        run: python dm/fb_reply.py --dry

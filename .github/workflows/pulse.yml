@@ -119,6 +119,17 @@ jobs:
               git rebase --abort 2>/dev/null || true; sleep 3
             done
           }
+          fb_pass() {     # Facebook: the designed reply under keyword comments + the code word in Messenger (30 Dec 2026)
+            timeout 60 python dm/fb_reply.py > /tmp/fbr.log 2>&1 || true
+            grep -vE "^facebook replies: 0 comment.*0 Messenger" /tmp/fbr.log || true
+            git add state/fb_replies.json 2>/dev/null || true
+            git diff --staged --quiet && return 0
+            git commit -q -m "fb replies: $(date -u +%FT%TZ)"
+            for k in 1 2 3; do
+              git pull -q --rebase --autostash && git push -q && return 0
+              git rebase --abort 2>/dev/null || true; sleep 3
+            done
+          }
           for i in $(seq 1 17); do
             start=$SECONDS
             gh workflow run post.yml -f dry_run=false || echo "dispatch $i failed - next one in 20 min"
@@ -157,6 +168,7 @@ jobs:
               # own comment rule answers there; this is as close as a bot that has to look can get.
               if [ $((n % 25)) -eq 0 ]; then dm_pass 6; else dm_fast; fi
               if [ $((n % 6)) -eq 3 ]; then flow_pass; fi
+              fb_pass
             done
             left=$((1200 - (SECONDS - start)))
             if [ $left -gt 0 ]; then sleep $left; fi   # never a failing last line under bash -e
