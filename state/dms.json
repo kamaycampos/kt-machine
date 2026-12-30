@@ -3322,6 +3322,17 @@
    "sent_at": "2026-12-30T02:39:10.407564+00:00",
    "user": "mayaz8378",
    "message": "skipped: already answered by Meta's rule or by hand"
+  },
+  "18382544536215990": {
+   "platform": "instagram",
+   "post": "17947454064099107",
+   "keyword": "WISH",
+   "comment_at": "2026-12-30T13:28:21+0000",
+   "sent_at": "2026-12-30T13:29:25.818382+00:00",
+   "user": "drd3.054",
+   "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM2NTIzMDA5NzM3NDk5MjozMzE3OTAwMzQwMjkzMjA5MzMwNjk3NDIxMjE3OTYyMzkzNgZDZD",
+   "flow": true,
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -3645,7 +3656,8 @@
   "18142434319731224": "2026-12-30T06:08:28.025457+00:00",
   "18138159001742895": "2026-12-30T06:36:41.700073+00:00",
   "17984609268172678": "2026-12-30T07:29:18.248736+00:00",
-  "18358273654267479": "2026-12-30T11:44:15.335139+00:00"
+  "18358273654267479": "2026-12-30T11:44:15.335139+00:00",
+  "18382544536215990": "2026-12-30T13:29:25.818382+00:00"
  },
  "errors": [
   {
@@ -4027,7 +4039,7 @@
   },
   "17947454064099107": {
    "hidden": 9,
-   "counts": 480,
+   "counts": 482,
    "link": "https://www.instagram.com/reel/DhYoTUjiHt6/",
    "posted": "2026-12-25T20:25",
    "noticed": "2026-12-25T21:31"
