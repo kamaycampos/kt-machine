@@ -57,10 +57,10 @@
    "posted": "2026-12-28T20:50:46+0000"
   },
   "score": {
-   "read_at": "2026-12-30T02:22:37+00:00",
+   "read_at": "2026-12-30T03:21:57+00:00",
    "likes": 6,
    "comments": 0,
-   "views": 590,
+   "views": 597,
    "reach": 264,
    "saved": 0,
    "shares": 0,
@@ -85,13 +85,13 @@
    "posted": "2026-12-29T14:13:58+00:00"
   },
   "score": {
-   "read_at": "2026-12-30T02:22:37+00:00",
+   "read_at": "2026-12-30T03:21:57+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 47,
+   "reach": 51,
    "replies": 0,
-   "views": 62,
-   "navigation": 51,
+   "views": 66,
+   "navigation": 55,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -112,13 +112,13 @@
    "posted": "2026-12-29T18:02:47+00:00"
   },
   "score": {
-   "read_at": "2026-12-30T02:22:37+00:00",
+   "read_at": "2026-12-30T03:21:57+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 28,
+   "reach": 29,
    "replies": 1,
-   "views": 34,
-   "navigation": 29,
+   "views": 35,
+   "navigation": 32,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -139,13 +139,13 @@
    "posted": "2026-12-30T00:02:58+00:00"
   },
   "score": {
-   "read_at": "2026-12-30T02:22:37+00:00",
+   "read_at": "2026-12-30T03:21:57+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 13,
+   "reach": 16,
    "replies": 1,
    "views": 19,
-   "navigation": 14,
+   "navigation": 17,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -239,11 +239,11 @@
    "posted": "2026-12-29T15:17:00+0000"
   },
   "score": {
-   "read_at": "2026-12-30T02:22:37+00:00",
+   "read_at": "2026-12-30T03:21:57+00:00",
    "likes": 4,
    "comments": 0,
-   "views": 234,
-   "reach": 96,
+   "views": 235,
+   "reach": 97,
    "saved": 0,
    "shares": 0,
    "total_interactions": 4,
@@ -274,16 +274,16 @@
    "posted": "2026-12-29T21:20:09+0000"
   },
   "score": {
-   "read_at": "2026-12-30T02:22:37+00:00",
+   "read_at": "2026-12-30T03:21:57+00:00",
    "likes": 5,
    "comments": 2,
-   "views": 261,
-   "reach": 119,
+   "views": 287,
+   "reach": 132,
    "saved": 4,
    "shares": 2,
    "total_interactions": 14,
    "dms": 1,
-   "dms_per_1000_views": 3.83
+   "dms_per_1000_views": 3.48
   }
  },
  {
