@@ -1,0 +1,18 @@
+name: oneoff_check
+on:
+  push:
+    paths: [".github/workflows/oneoff_check.yml"]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && python dm/_probe_once.py
+      - run: |
+          git config user.name kt-machine; git config user.email noreply@github.com
+          git add state/oneoff_check.json; git commit -qm "oneoff check"; for i in 1 2 3 4; do git pull -q --rebase && git push -q && break; sleep 3; done
