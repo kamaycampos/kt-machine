@@ -28,6 +28,7 @@ jobs:
       GHP_URL: ${{ secrets.GHP_URL }}
       GHP_KEY: ${{ secrets.GHP_KEY }}
       GROQ_KEY: ${{ secrets.GROQ_KEY }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
     steps:
       - name: Which accounts do the keys reach?
         shell: python
@@ -52,6 +53,10 @@ jobs:
               want = ["pages_manage_posts", "pages_read_engagement", "pages_messaging", "pages_read_user_content", "pages_manage_engagement", "instagram_manage_comments", "instagram_manage_messages", "instagram_content_publish"]
               print("Facebook key permissions:", "all present" if all(w in sc for w in want) else "MISSING " + ", ".join(w for w in want if w not in sc))
               print("Facebook key expires:", "never" if not d.get("expires_at") else d.get("expires_at"))
+              da = d.get("data_access_expires_at")   # 30 Dec 2026: Meta stops the data 90 days after the last sign-in
+              if da:
+                  import datetime
+                  print("Meta access until:", datetime.datetime.fromtimestamp(da, datetime.timezone.utc).date())
           if e.get("FB_POST_PAGE_ID"):
               r = get(f"{G}/{e['FB_POST_PAGE_ID']}?fields=name&access_token={e['FB_POST_ACCESS_TOKEN']}")
               print("Facebook (posts go here):", r.get("name") or f"FAILED {r}"); ok &= "name" in r
@@ -92,6 +97,12 @@ jobs:
                   r = get(url, {"Authorization": "Bearer " + key, **UA})
                   n = len(r.get("data") or [])
                   print(name + ":", f"works ({n} models)" if n else "FAILED (key refused)"); ok &= bool(n)
+          if e.get("BUFFER_API_KEY"):          # 30 Dec 2026: both TikToks publish through it
+              r = json.load(urllib.request.urlopen(urllib.request.Request("https://api.buffer.com", headers={
+                  "Authorization": "Bearer " + e["BUFFER_API_KEY"], "Content-Type": "application/json"},
+                  data=json.dumps({"query": 'query { channels(input:{organizationId:"6b135b1d421c870c4a6fe3f0"}) { id } }'}).encode()), timeout=30))
+              n = len((r.get("data") or {}).get("channels") or [])
+              print("Buffer (TikTok):", f"works ({n} channels)" if n else f"FAILED {str(r)[:120]}"); ok &= bool(n)
           if not ok:
               raise SystemExit("A key does not work - see FAILED above")
       - name: Alarm - a key is dead

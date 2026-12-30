@@ -192,6 +192,18 @@ try:
 except Exception as e:
     amber.append(("kit-version", f"kit version check failed ({type(e).__name__})"))
 
+# 8. KEYS THAT DIE ON A DATE (30 Dec 2026: one Buffer key fed both TikToks and expired 3 Jan, known by nobody but a note)
+try:
+    for k in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "keys.json")))["keys"]:
+        left = (dt.date.fromisoformat(k["expires"]) - now.date()).days
+        line = f"{k['name']}: {'EXPIRED' if left < 0 else f'{left} days left'} ({k['expires']})"
+        if left <= k["alarm_days"]:
+            red.append((f"key-{k['name'].split()[0]}-{k['expires']}", f"{line} - {k['fix']}"))
+        else:
+            green.append(line)
+except Exception as e:
+    amber.append(("keys", f"key dates could not be read ({type(e).__name__})"))
+
 report = "\n".join([f"Cloud watchdog {now:%a %d %b %H:%M} UTC: {len(red)} red, {len(amber)} amber", "",
                     "RED"] + [f"- {s}" for _, s in red] + ["", "AMBER"] + [f"- {s}" for _, s in amber]
                    + ["", "GREEN"] + [f"- {s}" for s in green])
