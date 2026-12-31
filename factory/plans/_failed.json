@@ -19965,6 +19965,42 @@
     "How to stop feeding",
     "your mind negativity"
    ]
+  },
+  "ep_v759ffq_p3/THE-UNIVERSE-IS-SAYING": {
+   "plan": "ep_v759ffq_p3",
+   "source": "v759ffq.mp4",
+   "brand": "KT_WHY8",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-UNIVERSE-IS-SAYING_94s.mp4` - opens mid-sentence on \"money the\"; ends mid-thought on \"all [BLANK_AUDIO]\"; phrase scrambled around \"how do you how\""
+   ],
+   "slug": "THE-UNIVERSE-IS-SAYING",
+   "in": 226.8,
+   "out": 327.12,
+   "start_words": "The universe is saying, good",
+   "end_words": "with your own very eyes.",
+   "hook": [
+    "How to stop attracting",
+    "a feeling of lack"
+   ]
+  },
+  "ep_vyc8afdc2d_p3/ONE-OF-THE-THINGS": {
+   "plan": "ep_vyc8afdc2d_p3",
+   "source": "vyc8afdc2d.mp4",
+   "brand": "KT_TRUE2",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_ONE-OF-THE-THINGS_99s.mp4` - phrase scrambled around \"I'm going to I'm\""
+   ],
+   "slug": "ONE-OF-THE-THINGS",
+   "in": 462.88,
+   "out": 562.16,
+   "start_words": "One of the things that",
+   "end_words": "Money is good, I think.",
+   "hook": [
+    "The lie you were",
+    "taught about money"
+   ]
   }
  },
  "attempts": {
@@ -20167,6 +20203,11 @@
   "ep_v5ky1ig_p4": 2,
   "ep_v6w8h8e_p5": 2,
   "ep_v4y99ab_p6": 2,
-  "ep_v4y99ab_p7": 2
+  "ep_v4y99ab_p7": 2,
+  "ep_v6y4es4_p7": 1,
+  "ep_v79sijs_p2": 1,
+  "ep_v7htumc_p3": 1,
+  "ep_vy25c347d7": 1,
+  "ep_vyc71a87b2_p4": 1
  }
 }
