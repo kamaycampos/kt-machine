@@ -27027,7 +27027,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -27045,7 +27045,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"The rich are getting richer, the rich are getting richer, the rich are getting richer and everybody else is just taking it in the shorts. And so there is something in cryptocurrency right now and people have to understand. In 1999, I was with President Gorbachev and the richest guy in Australia, Kerry Packer. We were in Australia together, we were traveling and Gorbachev was a friend of mine said, you know, remember 1983 DigiCash started with David Chun.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-29T18:02",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
@@ -27620,9 +27619,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-07T19:50",
-   "cta_keyword": "MIND",
+   "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_MANIFEST2T/01_SUCCESSFUL-PEOPLE-ALWAYS-DO-THIS_41s.mp4",
