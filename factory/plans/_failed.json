@@ -19893,6 +19893,60 @@
     "How to make",
     "money in business"
    ]
+  },
+  "ep_v4y99ab_p6/HOW-TO-DRAMATICALLY-INCREASE-GOALS": {
+   "plan": "ep_v4y99ab_p6",
+   "source": "v4y99ab.mp4",
+   "brand": "KT_IMPROVING2",
+   "tries": 1,
+   "why": [
+    "FAIL 01_HOW-TO-DRAMATICALLY-INCREASE-GOALS_49s.mp4: not Kevin - his face in only 4 of 8 frames with a face"
+   ],
+   "slug": "HOW-TO-DRAMATICALLY-INCREASE-GOALS",
+   "in": 3820.4,
+   "out": 3879.68,
+   "start_words": "I want you to dramatically",
+   "end_words": "to watch you burn.",
+   "hook": [
+    "How to dramatically",
+    "increase your goals"
+   ]
+  },
+  "ep_v66j311_p5/HOW-TO-IMPROVE-YOUR-MEMORY": {
+   "plan": "ep_v66j311_p5",
+   "source": "v66j311.mp4",
+   "brand": "KT_YOUR4",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-IMPROVE-YOUR-MEMORY_91s.mp4: [FAIL] 02_HOW-TO-IMPROVE-YOUR-MEMORY_91s.mp4                  33 captions vs the sound  median +0.14s  worst-10% 0.68s  | words captioned 100%  UNCAPTIONED SPEECH [(58.1, 60.0)]"
+   ],
+   "slug": "HOW-TO-IMPROVE-YOUR-MEMORY",
+   "in": 2640.12,
+   "out": 2740.96,
+   "start_words": "I was selling memory training",
+   "end_words": "most of their time there.",
+   "hook": [
+    "How to improve",
+    "your memory instantly"
+   ]
+  },
+  "ep_vyaa94faa9_p2/HOW-TO-USE-YOUR-MIND-TO-MANIPULATE": {
+   "plan": "ep_vyaa94faa9_p2",
+   "source": "vyaa94faa9.mp4",
+   "brand": "KT_FROM",
+   "tries": 1,
+   "why": [
+    "FAIL 02_HOW-TO-USE-YOUR-MIND-TO-MANIPULATE_85s.mp4: [FAIL] 02_HOW-TO-USE-YOUR-MIND-TO-MANIPULATE_85s.mp4          28 captions vs the sound  median +0.00s  worst-10% 0.77s  | words captioned 100%"
+   ],
+   "slug": "HOW-TO-USE-YOUR-MIND-TO-MANIPULATE",
+   "in": 116.64,
+   "out": 203.48,
+   "start_words": "I learned how to use",
+   "end_words": "I manifested my dreams.",
+   "hook": [
+    "How to use",
+    "your mind to manifest"
+   ]
   }
  },
  "attempts": {
@@ -20094,6 +20148,7 @@
   "ep_v6jjx1s_p3": 2,
   "ep_v5ky1ig_p4": 2,
   "ep_v6w8h8e_p5": 2,
-  "ep_v4y99ab_p6": 1
+  "ep_v4y99ab_p6": 2,
+  "ep_v4y99ab_p7": 1
  }
 }
