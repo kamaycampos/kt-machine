@@ -79,7 +79,7 @@
  ],
  "instagram": {
   "always": [],
-  "_note": "3 Dec 2026: KT bio has NO links (links.fans flagged by Instagram for recommendations; he removed both). Add a line here only when a link is back in the bio.",
-  "bio_has_link": false
+  "_note": "31 Dec 2026: KT bio has links again (recorded call first, Wish audio + ebook second); from Jan 1 the recorded-call link comes off and the Wish link stays, so captions after the switch end 'Or tap the link in my bio'. 3 Dec 2026 (old): links.fans was flagged by Instagram and removed. Set false if the bio loses its link.",
+  "bio_has_link": true
  }
 }
