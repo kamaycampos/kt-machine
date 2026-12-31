@@ -128,7 +128,7 @@ jobs:
             done
           }
           fb_pass() {     # Facebook: the designed reply under keyword comments + the code word in Messenger (30 Dec 2026)
-            timeout 60 python dm/fb_reply.py > /tmp/fbr.log 2>&1 || true
+            timeout 200 python dm/fb_reply.py > /tmp/fbr.log 2>&1 || true
             grep -vE "^facebook replies: 0 comment.*0 Messenger" /tmp/fbr.log || true
             git add state/fb_replies.json 2>/dev/null || true
             git diff --staged --quiet && return 0

@@ -10,6 +10,8 @@ that always works: send the word in Messenger - which this file answers too.
   * Meta's plain fixed line is rewritten into ours, so there is one reply per comment and nothing is deleted.
     When Facebook refuses the rewrite, ours is posted next to it.
   * Messenger: a new message that is a code word gets the link at once (inside Meta's 24 h window, once per message).
+  * Any other comment gets a short friendly answer from the free AI, the same voice and claim filter as YouTube
+    (dm/yt_reply.py + state/yt_reply_config.json), at most `talk_per_day` a day; only spam stays unanswered.
   * One cheap call lists the reels with their comment counts; a reel is read only when its count moved.
 
 Words, texts and Meta's lines: state/fb_reply_config.json. Memory: state/fb_replies.json (ids only, no names).
@@ -23,6 +25,7 @@ import requests
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import dm_reply as D
+import yt_reply as Y
 
 G, T = "https://graph.facebook.com/v21.0", 30
 CFG = os.path.join(ROOT, "state", "fb_reply_config.json")
@@ -84,8 +87,8 @@ def reply(cid, who, text_for, tok, over=None):
 def comments_pass(c, d, page, tok, kws, now, dry):
     sent = _load(D.STATE, {}).get("sent", {})
     seen = _load(COUNTS, {})
-    reels = _call("GET", f"{page}/video_reels", tok, fields="id,comments.limit(0).summary(true)", limit=50).get("data", [])
-    n = 0
+    reels = _call("GET", f"{page}/video_reels", tok, fields="id,description,comments.limit(0).summary(true)", limit=50).get("data", [])
+    n, talk = 0, []
     for v in reels:
         count = ((v.get("comments") or {}).get("summary") or {}).get("total_count")
         if count == 0 or (count is not None and seen.get(v["id"]) == count):
@@ -99,11 +102,17 @@ def comments_pass(c, d, page, tok, kws, now, dry):
         for x in cs:
             cid, who, age = x["id"], x.get("from") or {}, now - D._ts(x["created_time"])
             kw = word(x.get("message"), kws)
-            if not kw or cid in d["done"] or who.get("id") == page or age > timedelta(days=2):
+            if cid in d["done"] or who.get("id") == page or age > timedelta(days=2):
                 continue
             ours = [r for r in (x.get("comments") or {}).get("data", []) if (r.get("from") or {}).get("id") == page]
             if any(MARK in (r.get("message") or "") for r in ours):
                 d["done"][cid] = now.isoformat(); continue
+            if not kw:
+                if ours:
+                    d["done"][cid] = now.isoformat(); continue
+                if (x.get("message") or "").strip():                  # a photo or sticker alone needs no words
+                    talk.append({"id": cid, "text": x["message"].strip(), "video": v.get("description") or "", "who": who, "reel": v["id"]})
+                continue
             meta = [r for r in ours if any(m in (r.get("message") or "") for m in c["meta_lines"])]
             rec = sent.get(cid) or {}
             dm = bool(meta) or bool(rec and not str(rec.get("message", "")).startswith("skipped"))
@@ -124,8 +133,56 @@ def comments_pass(c, d, page, tok, kws, now, dry):
             print(f"facebook: designed reply {rid} under {cid} ({kw}, {'DM sent' if dm else 'asked to write'})")
         if not waiting:
             seen[v["id"]] = count
+    n += talk_pass(c, d, tok, talk, seen, now, dry)
     if not dry:
         json.dump(seen, open(COUNTS, "w"))
+    return n
+
+
+def talk_pass(c, d, tok, talk, seen, now, dry):
+    """A normal comment gets a normal answer. A reel whose comment is still waiting is read again next pass."""
+    y = _load(Y.CFG, {})
+    if not talk or not y or c.get("talk", "on") != "on":
+        return 0
+    today = sum(1 for k, v in d["done"].items() if k in d["talk"] and v[:10] == now.date().isoformat())
+    out, ai, n = {}, [], 0
+    now_do = talk[:max(0, min(5, c.get("talk_per_day", 40) - today))]
+    for x in now_do:
+        if Y.MEDICAL.search(x["text"]):
+            out[x["id"]] = y["medical_line"]
+        elif not re.search(r"\w", x["text"]):
+            out[x["id"]] = y["thanks_line"]
+        else:
+            ai.append(x)
+    got = Y.ask_ai(dict(y, voice=y["voice"].replace("YouTube", "Facebook")), ai) if ai else {}
+    for x in ai if got is not None else []:
+        a = got.get(x["id"]) or {}
+        if a.get("act") == "spam":
+            d["done"][x["id"]] = "spam"; continue
+        bad = Y.safe(a.get("text"))
+        if not bad:
+            out[x["id"]] = a["text"].strip(); continue
+        d["tries"][x["id"]] = d["tries"].get(x["id"], 0) + 1
+        print(f"facebook answer refused ({bad})")
+        if d["tries"][x["id"]] >= 2:
+            out[x["id"]] = y["thanks_line"]
+    for x in now_do:
+        if x["id"] not in out:
+            continue
+        if dry:
+            print("WOULD ANSWER", repr(x["text"][:120]), "->", out[x["id"]]); continue
+        try:
+            _call("POST", f"{x['id']}/comments", tok, message=out[x["id"]])
+        except RuntimeError as e:
+            d["tries"][x["id"]] = d["tries"].get(x["id"], 0) + 1
+            if d["tries"][x["id"]] >= 3:
+                d["done"][x["id"]] = "failed: " + str(e)[:120]
+            print(f"facebook answer {x['id']}: {e}"); continue
+        d["done"][x["id"]] = now.isoformat(); d["talk"][x["id"]] = now.isoformat(); n += 1
+        save(d)
+    for x in talk:
+        if x["id"] not in d["done"]:
+            seen.pop(x["reel"], None)
     return n
 
 
@@ -165,7 +222,7 @@ def messenger_pass(c, d, page, tok, kws, now, dry):
 
 def save(d):
     cut = (datetime.now(timezone.utc) - timedelta(days=10)).isoformat()
-    for k in ("done", "dms"):
+    for k in ("done", "dms", "talk"):
         d[k] = {i: v for i, v in d[k].items() if not v[:1].isdigit() or v > cut}
     d["tries"] = {i: v for i, v in d["tries"].items() if i not in d["done"] and i not in d["dms"]}
     with open(STATE + ".tmp", "w") as f:
@@ -183,7 +240,7 @@ def main(dry=False):
     if not dry and os.path.exists(WAIT) and time.time() - os.path.getmtime(WAIT) < 1800:
         return                                  # the Page key has no comment permission yet: look again in 30 min
     d = _load(STATE, {})
-    for k in ("done", "dms", "tries"):
+    for k in ("done", "dms", "tries", "talk"):
         d.setdefault(k, {})
     before = json.dumps(d, sort_keys=True)
     kws, now, n = [k.upper() for k in c.get("keywords") or D.keywords()], datetime.now(timezone.utc), []

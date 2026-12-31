@@ -31,12 +31,24 @@ def request(method, url, params=None, timeout=None):
     log.append((method, p, (params or {}).get("message", ""))); return R({"id": "R-" + p.split("/")[0]})
 def post(url, params=None, json=None, timeout=None): log.append(("DM", json["recipient"]["id"], json["message"]["text"])); return R({"message_id": "1"})
 F.requests.request, F.requests.post = request, post
-F.main()
+json.dump({"voice": "v YouTube", "medical_line": "MED LINE", "thanks_line": "THANKS LINE"}, open(os.path.join(tmp, "y.json"), "w"))
+F.Y.CFG = os.path.join(tmp, "y.json")
+COMMENTS += [C("T1", "Kevin changed how I see money", minutes=5), C("T2", "does this help my diabetes?", minutes=5), C("T3", "\U0001F525\U0001F525", minutes=5),
+             C("T4", "buy followers cheap www.x.com", minutes=5), C("T5", "so true", [HAND], minutes=5)]
+AI = {"C5": "What a beautiful picture to hold on to!", "T1": "Buy it and you will earn a million", "T4": None}
+F.Y.ask_ai = lambda c, todo: None if AI is None else {x["id"]: {"act": "spam" if AI[x["id"]] is None else "reply", "text": AI[x["id"]]} for x in todo}
+SAVED, AI = AI, None
+F.main()                                             # the AI is down: fixed lines go, the others wait
+assert {p.split("/")[0] for a, p, m in log if p.startswith(("T", "C5"))} == {"T2", "T3"}
+AI = SAVED; F.main()                                 # it is back; a money claim is refused
+assert not [x for x in log if x[1].startswith("T1")]
+F.main()                                             # refused twice: the thank-you line
 by = {p.split("/")[0]: m for a, p, m in log if a == "POST"}
-assert set(by) == {"ML", "C2", "R-C2", "C4", "C8"}, by.keys()
+assert set(by) == {"ML", "C2", "R-C2", "C4", "C8", "C5", "T1", "T2", "T3"}, by.keys()
 assert "Check your DMs" in by["ML"] and by["ML"].startswith("@[U]") and "word GOLD" in by["ML"]
 assert by["R-C2"].startswith("Ann "), "a tag Facebook ignored becomes the first name"
 assert "Check your DMs" not in by["C4"] and "Send me the word GOLD" in by["C4"], "no DM went out: never says it did"
+assert (by["T1"], by["T2"], by["T3"]) == ("THANKS LINE", "MED LINE", "THANKS LINE") and "beautiful" in by["C5"]
 assert by["C8"].startswith("📩")
 assert not [x for x in log if x[0] == "DELETE"], "nothing is ever deleted"
 assert [x[:2] for x in log if x[0] == "DM"] == [("DM", "U9")]
