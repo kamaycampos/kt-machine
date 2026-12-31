@@ -9,6 +9,14 @@ on:
         description: "1 = plan + check only, commit nothing (test)"
         required: false
         default: ""
+      force:
+        description: "1 = plan even when the queue is full (this run only)"
+        required: false
+        default: ""
+      target:
+        description: "clips to plan in this run"
+        required: false
+        default: "12"
   schedule:   # back ON 19 Dec 2026: repairs pass real clips (dry tests KT 6, WB 3); 09:00 UTC = just after Gemini's free quota resets; the queue gate skips when full
     - cron: "7 9,21 * * *"
 permissions:
@@ -36,7 +44,8 @@ jobs:
           VAULT: ${{ vars.VAULT }}
           GH_TOKEN: ${{ github.token }}
           TRANSCRIPT_KEY: ${{ secrets.TRANSCRIPT_KEY }}
-          GHP_FORCE: ${{ vars.GHP_FORCE }}
+          GHP_FORCE: ${{ inputs.force || vars.GHP_FORCE }}
+          GHP_TARGET: ${{ inputs.target || '12' }}
           GHP_DRY: ${{ inputs.dry }}
         run: |
           git config user.name "gh-planner"; git config user.email "actions@github.com"

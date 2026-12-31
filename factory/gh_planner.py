@@ -1189,6 +1189,12 @@ def judge_library(pool, titles, target):
         allw.sort(key=lambda w: -w["hot"])          # stable: pool order kept inside each heat level
         if HOT_ONLY[0]:
             allw = [w for w in allw if w["hot"] > 0]
+    nold = 0
+    if VAULT_IDS and not HOT_ONLY[0]:
+        # A PLACE FOR HIS OLD SHOWS IN EVERY RUN (31 Dec 2026, Kamay wants the black and white look): they were last in line,
+        # and a run was full before it reached them (159 unread, 96 judged, 1 of them old).
+        first = [w for w in allw if w["v"] in VAULT_IDS][:16]; nold = len(first); ids = {id(w) for w in first}
+        allw = first + [w for w in allw if id(w) not in ids]
     print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before)"
           + (f", {sum(1 for w in allw if w.get('hot'))} on hot topics" if HOT["topics"] else ""))
     print(f"library: {len(cached)} moment(s) rated 7+ earlier and still unused")
@@ -1196,7 +1202,7 @@ def judge_library(pool, titles, target):
     for w in sorted(cached, key=lambda w: -judged[w["key"]]):
         picks.setdefault(w["v"], []).append((w, len(w["body"]) - 1)); nkept += 1
     for k in range(0, len(allw), 8):
-        if out_of_models() or calls >= MAX_CALLS * 0.75 or nkept >= target * 3:
+        if out_of_models() or calls >= MAX_CALLS * 0.75 or (nkept >= target * 3 and k >= nold):
             break
         batch = allw[k:k + 8]
         text = "\n\n".join(f"WINDOW {k + n} (episode '{titles.get(w['v'], w['v'])[:70]}'):\n"
@@ -1229,7 +1235,8 @@ def judge_library(pool, titles, target):
     LIB.update(at=dt.datetime.utcnow().isoformat(timespec="minutes"), episodes=len(pool), vault=len(VAULT_IDS),
                unread=sum(w["key"] not in judged for w in unread_all), good=len(cached))
     total = 0
-    for v, pk in picks.items():
+    olds = [v for v in picks if v in VAULT_IDS][:3]      # up to 3 old shows a run go first, the rest keep their order
+    for v, pk in [(v, picks[v]) for v in olds] + [(v, pk) for v, pk in picks.items() if v not in olds]:
         if total >= target:
             break
         try:
