@@ -71,7 +71,7 @@
    "2026-12-31": {
     "dm1 with button": 12,
     "tap wish": 5,
-    "last call": 5,
+    "last call": 6,
     "follow-up 2": 7,
     "follow-up 1": 4,
     "follow-up 3": 6,
@@ -81,7 +81,7 @@
     "designed reply swapped in": 0
    }
   },
-  "last_call_sent_total": 24,
+  "last_call_sent_total": 25,
   "last_call_people_who_wrote_or_tapped_after": 0,
   "errors_last_24h": 2,
   "people_with_an_offer_open": 195
@@ -1498,7 +1498,8 @@
    "at": "2026-12-31T15:25:42.664618+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "last_call": "2026-12-31T15:55:43.062804+00:00"
   },
   "3125153084489422": {
    "open": "wish",
@@ -1575,7 +1576,7 @@
   "2026-12-31": {
    "dm1 with button": 12,
    "tap wish": 5,
-   "last call": 5,
+   "last call": 6,
    "follow-up 2": 7,
    "follow-up 1": 4,
    "follow-up 3": 6,
@@ -1776,7 +1777,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg4MTc2MzA5Nzk0MjYzNzozMzE4MDMzMjc3NDc0MTU1NTU5NjE2NDM3MDI5MzMyNTgyNAZDZD": "2026-12-31T09:30:44.668178+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTUxMTU0ODUwNjk3MjY1MTozMzE4MDcyNTU1NDc1OTAzNDk0MDkyOTkwMDEwNTY5NTIzMgZDZD": "2026-12-31T15:25:32.972633+00:00"
  },
- "read_until": "2026-12-31T15:53:06",
- "read_ok_at": "2026-12-31T15:55:06.077865+00:00",
+ "read_until": "2026-12-31T15:53:43",
+ "read_ok_at": "2026-12-31T15:55:43.062804+00:00",
  "swept": "2026-12-28 typed yes"
 }
