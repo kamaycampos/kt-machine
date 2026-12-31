@@ -241,7 +241,12 @@
   "caption": "",
   "images": [
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_1_book.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "18120379574613582",
+   "posted": "2026-12-31T18:05:37+00:00"
+  }
  },
  {
   "name": "story-dec31-2_quote",
