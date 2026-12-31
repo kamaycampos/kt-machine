@@ -82,7 +82,10 @@ def main():
         titles |= {norm(e["title"]) for e in _cat}
     # THE SAME VIDEO UNDER ANOTHER TITLE (Kevin retitles between Rumble and YouTube: "Want to Get Rich? Read
     # These 10 Books First" = "Why Millionaires Read These 10 Books"). Same length within 3 s = same video.
-    durs = ([] if WB else [int(e.get("dur") or 0) for e in _cat if not e.get("short")]) + [int(e.get("duration") or 0) for e in idx.values()]
+    # 31 Dec 2026: length alone threw out new videos (700 shows cover most lengths): the title must share a real word too.
+    words = lambda t: {w for w in re.findall(r"[a-z0-9]{4,}", (t or "").lower())} - {"kevin", "trudeau", "show", "live", "limitless", "with", "this", "that", "your", "what", "from"}
+    durs = ([] if WB else [(int(e.get("dur") or 0), words(e["title"])) for e in _cat if not e.get("short")]) + \
+           [(int(e.get("duration") or 0), words(e.get("title"))) for e in idx.values()]
     if not WB:
         titles |= {norm(s.get("source", "").replace("_", " ")) for s in json.load(open(os.path.join(HERE, "kt_series.json"))).values()}
     if sh(GH, "release", "view", "inbox", "-R", REPO).returncode:
@@ -91,13 +94,15 @@ def main():
     waiting = {a.split(".")[0] for a in sh(GH, "release", "view", "inbox", "-R", REPO, "--json", "assets",
                                             "-q", ".assets[].name").stdout.split()}
     rows = []
-    for line in sh(YTDLP, *PROXY, "--flat-playlist", "--print", "%(id)s|%(duration)s|%(view_count)s|%(title)s", CHANNEL).stdout.splitlines():
+    lines = [l for tab in (CHANNEL, CHANNEL.replace("/videos", "/streams"))      # his livestreams tab: 84 more shows, never read before
+             for l in sh(YTDLP, *PROXY, "--flat-playlist", "--print", "%(id)s|%(duration)s|%(view_count)s|%(title)s", tab).stdout.splitlines()]
+    for line in lines:
         p = line.split("|", 3)
         if len(p) == 4 and p[1] not in ("NA", ""):
             rows.append((p[0], int(float(p[1])), int(p[2]) if p[2].isdigit() else 0, p[3]))
     pick = [r for r in rows if r[1] >= (480 if WB else 600) and (not WB or WB_LANE.search(r[3])) and r[0] not in have_yt and vid_of(r[0]) not in idx
             and vid_of(r[0]) not in waiting and norm(r[3]) not in titles
-            and not any(abs(r[1] - d) <= 3 for d in durs)]
+            and not any(abs(r[1] - d) <= 3 and (w & words(r[3]) or not w) for d, w in durs)]
     if not NEWEST:                          # rows are in channel order = newest first
         pick.sort(key=lambda r: -r[2])
     global MAX
