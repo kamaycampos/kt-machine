@@ -536,17 +536,53 @@ def trim(clip, words, msgs):
     return True
 
 
+_POSTED = {}
+try:
+    for _m in json.load(open(os.path.join(ROOT, "state", "manifest.json"))).get("clips", []):
+        _sl = re.sub(r"^\d+_|_\d+s\.mp4$", "", os.path.basename(str(_m.get("file", ""))))
+        if _sl:
+            _POSTED[_sl] = _m.get("posted_at") or ""
+except Exception:
+    pass
+RECUT_DAYS, RECUT_SHIFT = 28, 20.0   # same numbers as check_plan.fresh_recut (KT too since 30 Dec 2026)
+try:
+    _FAILED = set(json.load(open(os.path.join(PLANS, "_failed.json"))).get("clips", {}).keys())
+except Exception:
+    _FAILED = set()
+
+
+def _recut_free(slug):
+    """A clip posted RECUT_DAYS or more ago: its minutes may be cut again as a new, different clip (27 Dec 2026)."""
+    at = _POSTED.get(str(slug)) or ""
+    try:
+        return bool(at) and (dt.datetime.now() - dt.datetime.fromisoformat(at[:16])).days >= RECUT_DAYS
+    except ValueError:
+        return False
+
+
 NOT_HIS, VAULT_IDS, LIB = {}, set(), {}
 
 
 def used_ranges(v, blocks):
+    """Minutes a new clip may not use. A clip posted 45+ days ago no longer locks its minutes - only a 20 s zone
+    around its start, so a fresh cut there has another start and another hook (27 Dec 2026, Kamay: "cut with
+    differences and improvements the same videos"). Prep's USED lines carry no slug, so plan files decide here."""
     r = [(float(a), float(b)) for a, b in NOT_HIS.get(v, [])]      # vault shows: a guest is talking (factory/vault.py)
-    r += [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", "\n".join(blocks))]
+    planned = False
     for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")):
         try:
-            r += [(float(c["in"]), float(c["out"])) for c in json.load(open(f)).get("clips", []) if "in" in c and "out" in c]
+            for c in json.load(open(f)).get("clips", []):
+                if "in" not in c or "out" not in c:
+                    continue
+                planned = True
+                a, b = float(c["in"]), float(c["out"])
+                if f"{os.path.basename(f)[:-5]}/{c.get('slug')}" in _FAILED and not _POSTED.get(str(c.get("slug"))):
+                    continue                     # retired after failed builds, never posted: its minutes are free
+                r.append((a - RECUT_SHIFT, a + RECUT_SHIFT) if _recut_free(c.get("slug")) else (a, b))
         except (OSError, ValueError, KeyError, TypeError):
             pass
+    if not planned:
+        r += [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", "\n".join(blocks))]
     return sorted(set((round(a), round(b)) for a, b in r))
 
 

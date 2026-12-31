@@ -199,6 +199,46 @@ def _first_words(source, c):
         return None
 
 
+# A FRESH CUT OF OLD FOOTAGE (27 Dec 2026, Kamay: "cut with differences and improvements the same videos ...
+# to almost infinite clips"). Minutes of a clip POSTED at least RECUT_DAYS ago may be cut again as a NEW clip
+# when it is really different: another start (RECUT_SHIFT s or more away), another hook. The posted clip itself is
+# never touched; a queued, built or recent clip's minutes stay locked.
+RECUT_DAYS = 28   # KT 30 Dec 2026, Kamay: "add the 28-day re-cut to KT too"
+RECUT_SHIFT = 20.0
+_POSTED = {}
+try:
+    import datetime as _dt
+    for _m in json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                          "state", "manifest.json"))).get("clips", []):
+        _sl = re.sub(r"^\d+_|_\d+s\.mp4$", "", os.path.basename(str(_m.get("file", ""))))
+        if _sl:
+            _POSTED[_sl] = (_m.get("posted_at") or "", str(_m.get("hook") or "").lower())
+except Exception:
+    pass
+
+
+try:   # clips the factory retired after failed builds: never posted, so their minutes are free again
+    _FAILED = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "plans", "_failed.json")))
+                  .get("clips", {}).keys())
+except Exception:
+    _FAILED = set()
+
+
+def fresh_recut(c, d, plan=""):
+    if f"{plan}/{d.get('slug')}" in _FAILED and not (_POSTED.get(str(d.get("slug"))) or ("",))[0]:
+        return c.get("slug") != d.get("slug")
+    old = _POSTED.get(str(d.get("slug")))
+    if not old or not old[0]:
+        return False                       # never posted (queued, built, failed): its minutes stay locked
+    try:
+        age = (_dt.datetime.now() - _dt.datetime.fromisoformat(old[0][:16])).days
+    except ValueError:
+        return False
+    hook = " ".join(str(x) for x in (c.get("hook") or [])).lower()
+    return age >= RECUT_DAYS and abs(float(c["in"]) - float(d["in"])) >= RECUT_SHIFT \
+        and hook != old[1] and c.get("slug") != d.get("slug")
+
+
 OVERLAP_MAX = 10.0     # seconds two clips of one source may share (a border sentence)
 others = {}
 for f in os.listdir(os.path.join(HERE, "plans")):
@@ -236,6 +276,8 @@ for path in sys.argv[1:]:
                     continue
                 for d in o.get("clips", []):
                     if d.get("slug") in same or str(d.get("retry_of") or "").split("/")[-1] == c.get("slug"):
+                        continue
+                    if fam == "KT" and fresh_recut(c, d, f[:-5]):
                         continue
                     ov = min(z, float(d["out"])) - max(a, float(d["in"]))
                     if ov > OVERLAP_MAX:
