@@ -112,8 +112,51 @@ def second_opinion(mp4, bursts, graded, kt_align):
                 r = None
             if r and r[mark] and r[mark][2] >= 0.5:
                 d = a + LEAD_IN - r[mark][0]
+            if abs(d) > 0.35 and heard_there(x, a + LEAD_IN, a + LEAD_IN - d, bursts[i][2].split()[0], kt_align):
+                d = 0.0
         out.append((a, d))
     return out
+
+
+def heard_there(x, shown, graded, word, kt_align):
+    """True = the caption is right after all. Listens freely, without being told what he says (31 Dec 2026).
+
+    Both grades above are TOLD the words and must put them somewhere; a stutter or a misheard name pushes a word to the
+    wrong place. On 74 waiting clips 43 captions looked off and about 4 in 10 of them were right. Moving a right
+    caption is how the late captions were made, so a caption only counts as off when this third listener does not hear
+    its word where it is shown."""
+    import difflib
+    import torch
+    t0 = max(0.0, min(shown, graded) - 1.2)
+    seg = x[int(t0 * 16000):int((max(shown, graded) + 1.8) * 16000)]
+    try:
+        model, labels = kt_align._model()
+        with torch.inference_mode():
+            em, _ = model(torch.tensor(seg)[None])
+    except Exception:
+        return False
+    ids = em[0].argmax(-1).tolist()
+    per, words, cur, st0, prev = len(seg) / 16000 / max(1, len(ids)), [], "", 0, 0
+    for k, c in enumerate(ids):
+        if c != prev and c != 0:
+            if labels[c] == "|":
+                if cur:
+                    words.append((t0 + st0 * per, cur.lower()))
+                cur = ""
+            else:
+                st0 = st0 if cur else k
+                cur += labels[c]
+        prev = c
+    if cur:
+        words.append((t0 + st0 * per, cur.lower()))
+    w = re.sub(r"[^a-z]", "", word.lower())
+    same = lambda t: any(abs(h - t) <= 0.22 and difflib.SequenceMatcher(a=w, b=re.sub(r"[^a-z]", "", v)).ratio() >= 0.55
+                         for h, v in words)
+    if w and same(shown):
+        return True
+    if w and same(graded):
+        return False
+    return any(abs(h - shown) <= 0.15 for h, _v in words)      # misheard, but a word does start right there
 
 
 def check(mp4):
