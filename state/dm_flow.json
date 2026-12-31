@@ -71,12 +71,13 @@
    "2026-12-31": {
     "dm1 with button": 1,
     "tap wish": 1,
+    "last call": 1,
     "keyword comments answered by bot": 1,
     "keyword comments already answered (Meta rule or by hand)": 0,
     "designed reply swapped in": 0
    }
   },
-  "last_call_sent_total": 20,
+  "last_call_sent_total": 21,
   "last_call_people_who_wrote_or_tapped_after": 0,
   "errors_last_24h": 10,
   "people_with_an_offer_open": 185
@@ -1428,7 +1429,8 @@
    "at": "2026-12-31T00:26:23.105819+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "last_call": "2026-12-31T00:56:28.807780+00:00"
   }
  },
  "counts": {
@@ -1500,7 +1502,8 @@
   },
   "2026-12-31": {
    "dm1 with button": 1,
-   "tap wish": 1
+   "tap wish": 1,
+   "last call": 1
   }
  },
  "errors": [
@@ -1697,7 +1700,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg5NjM0NzgxNzExOTkxMTozMzE3OTQ1MjE4NDM0MjYxNjE3MjY2Mjg1NTE5MjAxODk0NAZDZD": "2026-12-30T20:15:16.700688+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI4ODQxMDU4MTQ5NjQ3MTgzNDozMzE3OTczMDAzMTg1MjU1OTI3NTYwMDk4OTQwMzQ4MDA2NAZDZD": "2026-12-31T00:26:15.348698+00:00"
  },
- "read_until": "2026-12-31T00:54:07",
- "read_ok_at": "2026-12-31T00:56:07.460765+00:00",
+ "read_until": "2026-12-31T00:54:47",
+ "read_ok_at": "2026-12-31T00:56:47.172806+00:00",
  "swept": "2026-12-28 typed yes"
 }
