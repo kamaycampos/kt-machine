@@ -27807,7 +27807,12 @@
    "hook": "The secret to thinking like the wealthy",
    "bytes": 24427664,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
+   },
    "media_tag": "media5",
    "cover": true,
    "look": "archive",
@@ -27815,7 +27820,16 @@
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
    "cta_variant": 0,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhntGqVhh5J/",
+    "youtube": "https://youtube.com/shorts/L5KauubKsZk"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"What were their habits? How did they respond to people? How did they treat people? Did they talk about dreams and goals? You actually watched how they dressed. You watched how they ate. But that was back in the 20s and 30s when we actually spent time with our friends. If we take it to today, your income is going to be the average of the five people you spend the most time listening to and watching. And in today's world, who is that?\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-31T11:56",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   }
  ]
 }
