@@ -17,6 +17,9 @@ from datetime import datetime, timedelta, timezone
 
 import requests
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import critics
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = os.path.join(ROOT, "state", "yt_reply_config.json")
 STATE = os.path.join(ROOT, "state", "yt_replies.json")
@@ -44,7 +47,7 @@ def _ts(s):
 def safe(text):
     """'' when the answer may go out, else why not."""
     t = (text or "").strip()
-    if not 8 <= len(t) <= 220:
+    if not 3 <= len(t) <= 120:
         return "length"
     if re.search(r"https?:|www\.|\.com|@|#|\d|\$|%|—", t):
         return "link, number or dash"
@@ -122,6 +125,15 @@ def main(dry=False):
         v = requests.get(f"{Y}/videos", timeout=T, headers=H, params={"part": "snippet", "id": ",".join({x["vid"] for x in todo})}).json()
         titles = {i["id"]: i["snippet"]["title"] for i in v.get("items", [])}
     out, ai = {}, []
+    bad = critics.judge(todo)
+    if bad is None:
+        print("youtube replies: no free AI answered, next pass"); return
+    for x in [x for x in todo if x["id"] in bad]:
+        if dry:
+            print("WOULD REMOVE + BAN", repr(x["text"][:120])); continue
+        if critics.youtube(x["id"], H):
+            d["done"][x["id"]] = "critic"
+    todo = [x for x in todo if x["id"] not in bad]           # a critic never gets an answer
     for x in todo:
         x["video"] = titles.get(x["vid"], "")
         words = re.findall(r"[A-Za-z0-9]+", x["text"])

@@ -147,6 +147,17 @@ def talk_pass(c, d, tok, talk, seen, now, dry):
     today = sum(1 for k, v in d["done"].items() if k in d["talk"] and v[:10] == now.date().isoformat())
     out, ai, n = {}, [], 0
     now_do = talk[:max(0, min(5, c.get("talk_per_day", 40) - today))]
+    crit = Y.critics.judge(now_do)
+    if crit is None:                         # no AI now: every reel is read again next pass
+        for x in talk:
+            seen.pop(x["reel"], None)
+        return 0
+    for x in [x for x in now_do if x["id"] in crit]:
+        if dry:
+            print("WOULD HIDE + BLOCK", repr(x["text"][:120])); continue
+        if Y.critics.facebook(x["id"], x["who"].get("id"), os.environ["FB_PAGE_ID"], tok):
+            d["done"][x["id"]] = "critic"
+    now_do = [x for x in now_do if x["id"] not in crit]
     for x in now_do:
         if Y.MEDICAL.search(x["text"]):
             out[x["id"]] = y["medical_line"]

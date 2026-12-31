@@ -27,7 +27,10 @@ def post(u, **k):
                  {"id": "g", "act": "spam", "text": ""}, {"id": "h", "act": "reply", "text": "You will be rich in 30 days, guaranteed"}]})}}]})
     s = k["json"]["snippet"]; assert s["parentId"] not in sent; sent[s["parentId"]] = s["textOriginal"]; return R({"id": "r"})
 Y.requests.get, Y.requests.post = get, post
-C = Y._load(Y.CFG, {}); C["per_pass"] = 9; real = Y._load; Y._load = lambda p, d: C if p == Y.CFG else real(p, d)
+removed = []; TH.append(th("k", "what a scam, this man is a liar"))
+Y.critics.judge = lambda todo: {x["id"] for x in todo if x["id"] == "k"}
+Y.critics.youtube = lambda cid, h: removed.append(cid) or True
+C = Y._load(Y.CFG, {}); C["per_pass"] = 12; real = Y._load; Y._load = lambda p, d: C if p == Y.CFG else real(p, d)
 for k in ("keyword_line", "medical_line", "thanks_line"): assert C[k] and "http" not in C[k]
 Y.main(); assert not sent, "no permission = nothing"
 SCOPE.append("https://www.googleapis.com/auth/youtube.force-ssl")
@@ -35,4 +38,5 @@ Y.main(); assert set(sent) == {"a", "b", "c", "i"}, sent
 assert sent["c"] == C["medical_line"] and sent["a"] == C["keyword_line"]
 Y.main(); assert sent["h"] == C["thanks_line"] and "g" not in sent, "a refused claim becomes the plain thank you"
 n = len(sent); Y.main(); assert len(sent) == n and aic[0] == 2
+assert removed == ["k"] and "k" not in sent, "a critic is removed once and never answered"
 print("ALL PASS")
