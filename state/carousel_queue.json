@@ -441,7 +441,13 @@
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/999/slide_6.jpg",
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/999/slide_7.jpg",
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/999/slide_8.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "18113727782211603",
+   "permalink": "https://www.instagram.com/p/DhngrAJtBDt/",
+   "posted": "2026-12-31T15:06:37+0000"
+  }
  },
  {
   "name": "cant",
