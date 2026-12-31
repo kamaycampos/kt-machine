@@ -20001,6 +20001,96 @@
     "The lie you were",
     "taught about money"
    ]
+  },
+  "ep_v6y4es4_p7/YOU-CAN-HELP-ME-MAKE-MORE-MONEY": {
+   "plan": "ep_v6y4es4_p7",
+   "source": "v6y4es4.mp4",
+   "brand": "KT_KEVIN10",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-CAN-HELP-ME-MAKE-MORE-MONEY_97s.mp4: not Kevin - his face in only 0 of 8 frames with a face"
+   ],
+   "slug": "YOU-CAN-HELP-ME-MAKE-MORE-MONEY",
+   "in": 1982.64,
+   "out": 2085.12,
+   "start_words": "I'm on the call so",
+   "end_words": "on and go to 830.",
+   "hook": [
+    "How to stay motivated",
+    "and finish projects"
+   ]
+  },
+  "ep_v79sijs_p2/WHAT-IS-YOUR-CREDIT-LIMIT": {
+   "plan": "ep_v79sijs_p2",
+   "source": "v79sijs.mp4",
+   "brand": "KT_CREDIT",
+   "tries": 1,
+   "why": [
+    "FAIL 01_WHAT-IS-YOUR-CREDIT-LIMIT_94s.mp4: [FAIL] 01_WHAT-IS-YOUR-CREDIT-LIMIT_94s.mp4                   41 captions vs the sound [every caption: 98, worst-10% 0.06s, 1 over 0.5s]  median +0.04s  worst-10% 0.06s  | words captioned 100%"
+   ],
+   "slug": "WHAT-IS-YOUR-CREDIT-LIMIT",
+   "in": 1138.88,
+   "out": 1231.44,
+   "start_words": "What is your credit limit?",
+   "end_words": "probably be taken down immediately.",
+   "hook": [
+    "Never max out",
+    "your credit cards"
+   ]
+  },
+  "ep_v7htumc_p3/YOUR-MIND-BY-LEARNING-SOMETHING-NEW": {
+   "plan": "ep_v7htumc_p3",
+   "source": "v7htumc.mp4",
+   "brand": "KT_WANT",
+   "tries": 1,
+   "why": [
+    "drop KT_WANT/YOUR-MIND-BY-LEARNING-SOMETHING-NEW: runs into the channel outro at 1353s - dropped"
+   ],
+   "slug": "YOUR-MIND-BY-LEARNING-SOMETHING-NEW",
+   "in": 1253.28,
+   "out": 1353.04,
+   "start_words": "that one thing that you",
+   "end_words": "see you at the top.",
+   "hook": [
+    "How to feed",
+    "your mind every day"
+   ]
+  },
+  "ep_vy25c347d7/ONE-OF-THOSE-TECHNIQUES": {
+   "plan": "ep_vy25c347d7",
+   "source": "vy25c347d7.mp4",
+   "brand": "KT_THE30",
+   "tries": 1,
+   "why": [
+    "FAIL 01_ONE-OF-THOSE-TECHNIQUES_99s.mp4: ends off the planned words: plan ends 'That's proven. It's', clip ends 'a receiver of frequency that proven'"
+   ],
+   "slug": "ONE-OF-THOSE-TECHNIQUES",
+   "in": 561.92,
+   "out": 668.48,
+   "start_words": "One of those techniques, which",
+   "end_words": "That's proven. It's",
+   "hook": [
+    "The secret to activating",
+    "the law of attraction"
+   ]
+  },
+  "ep_vyc71a87b2_p4/YOU-NEED-TO-MAKE-MORE-MONEY": {
+   "plan": "ep_vyc71a87b2_p4",
+   "source": "vyc71a87b2.mp4",
+   "brand": "KT_THE27",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-NEED-TO-MAKE-MORE-MONEY_86s.mp4: [FAIL] 01_YOU-NEED-TO-MAKE-MORE-MONEY_86s.mp4                 31 captions vs the sound [every caption: 89, worst-10% 0.05s, 1 over 0.5s]  median +0.05s  worst-10% 0.05s  | words captioned 102%"
+   ],
+   "slug": "YOU-NEED-TO-MAKE-MORE-MONEY",
+   "in": 278.8,
+   "out": 367.92,
+   "start_words": "It doesn't mean you need",
+   "end_words": "type of interest or dividend.",
+   "hook": [
+    "The secret to how rich",
+    "people handle money"
+   ]
   }
  },
  "attempts": {
@@ -20204,10 +20294,10 @@
   "ep_v6w8h8e_p5": 2,
   "ep_v4y99ab_p6": 2,
   "ep_v4y99ab_p7": 2,
-  "ep_v6y4es4_p7": 1,
-  "ep_v79sijs_p2": 1,
-  "ep_v7htumc_p3": 1,
-  "ep_vy25c347d7": 1,
-  "ep_vyc71a87b2_p4": 1
+  "ep_v6y4es4_p7": 2,
+  "ep_v79sijs_p2": 2,
+  "ep_v7htumc_p3": 2,
+  "ep_vy25c347d7": 2,
+  "ep_vyc71a87b2_p4": 2
  }
 }
