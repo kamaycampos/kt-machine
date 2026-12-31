@@ -1,12 +1,12 @@
 {
- "made_at": "2026-12-30T23:40Z",
+ "made_at": "2026-12-31T01:38Z",
  "days": 30,
  "clips": 173,
- "dms": 287,
+ "dms": 288,
  "dms_per_clip": 1.66,
  "clips_with_dms": 31,
  "keywords": {
-  "WISH": 238,
+  "WISH": 239,
   "MONEY": 42,
   "BRAIN": 24,
   "GOLD": 7,
@@ -39,10 +39,10 @@
    {
     "group": "words and thoughts",
     "clips": 27,
-    "dms": 183,
-    "dms_per_clip": 6.78,
+    "dms": 184,
+    "dms_per_clip": 6.81,
     "clips_with_dms": 7,
-    "dms_per_1k_views": 0.34,
+    "dms_per_1k_views": 0.35,
     "median_ig_views": 545
    },
    {
@@ -104,8 +104,8 @@
    {
     "group": "how to",
     "clips": 21,
-    "dms": 193,
-    "dms_per_clip": 9.19,
+    "dms": 194,
+    "dms_per_clip": 9.24,
     "clips_with_dms": 6,
     "dms_per_1k_views": 0.35,
     "median_ig_views": 1708
@@ -214,8 +214,8 @@
    {
     "group": "45-59 s",
     "clips": 52,
-    "dms": 200,
-    "dms_per_clip": 3.85,
+    "dms": 201,
+    "dms_per_clip": 3.87,
     "clips_with_dms": 11,
     "dms_per_1k_views": 0.31,
     "median_ig_views": 731
@@ -252,8 +252,8 @@
    {
     "group": "skip over 60%",
     "clips": 44,
-    "dms": 175,
-    "dms_per_clip": 3.98,
+    "dms": 176,
+    "dms_per_clip": 4.0,
     "clips_with_dms": 6,
     "dms_per_1k_views": 0.34,
     "median_ig_views": 355
@@ -291,17 +291,17 @@
   "instagram": 830265,
   "youtube": 60480,
   "facebook": 8374,
-  "tiktok": 32878
+  "tiktok": 33348
  },
  "last_7_days": {
-  "clips": 51,
-  "dms": 182
+  "clips": 50,
+  "dms": 183
  },
  "winners": [
   {
    "file": "KT_INSIDE/01_HOW-TO-SHUT-OFF-YOUR-MIND_53s.mp4",
    "hook": "How to shut off your mind",
-   "dms": 169,
+   "dms": 170,
    "ig_views": 490717,
    "skip": 67.7,
    "len": 53,
