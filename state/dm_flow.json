@@ -74,7 +74,7 @@
     "last call": 8,
     "follow-up 2": 9,
     "follow-up 1": 6,
-    "follow-up 3": 9,
+    "follow-up 3": 10,
     "tap partner": 2,
     "keyword comments answered by bot": 20,
     "keyword comments already answered (Meta rule or by hand)": 0,
@@ -1163,8 +1163,8 @@
     "wish"
    ],
    "last_call": "2026-12-31T04:09:42.742158+00:00",
-   "fu": 2,
-   "followed": "2026-12-31T11:39:39.274219+00:00"
+   "fu": 3,
+   "followed": "2026-12-31T23:39:41.119610+00:00"
   },
   "2397325310828712": {
    "open": "wish",
@@ -1627,7 +1627,7 @@
    "last call": 8,
    "follow-up 2": 9,
    "follow-up 1": 6,
-   "follow-up 3": 9,
+   "follow-up 3": 10,
    "tap partner": 2
   }
  },
@@ -1827,7 +1827,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgxMTE5OTc4Mzk2NjU1ODozMzE4MTI1NTc2NzY4MTg1MzcxMTM3MTM2Mjk2OTMyMTQ3MgZDZD": "2026-12-31T23:24:43.578251+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgxMTE5OTc4Mzk2NjU1ODozMzE4MTI1NjQ4NzQyODEzMzMyOTE5MTU2MjE3NTg0MDI1NgZDZD": "2026-12-31T23:25:20.058063+00:00"
  },
- "read_until": "2026-12-31T23:37:08",
- "read_ok_at": "2026-12-31T23:39:08.645617+00:00",
+ "read_until": "2026-12-31T23:37:41",
+ "read_ok_at": "2026-12-31T23:39:41.119610+00:00",
  "swept": "2026-12-28 typed yes"
 }
