@@ -19858,6 +19858,23 @@
     "The first word",
     "is spelled H-U-H"
    ]
+  },
+  "ep_v56da5e_p5/THE-RICH-WRITE-IT-DOWN": {
+   "plan": "ep_v56da5e_p5",
+   "source": "v56da5e.mp4",
+   "brand": "KT_THE25",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_THE-RICH-WRITE-IT-DOWN_50s.mp4` - two subjects together: \"you they\""
+   ],
+   "slug": "THE-RICH-WRITE-IT-DOWN",
+   "in": 3016.88,
+   "out": 3074.6,
+   "start_words": "I wrote this down and",
+   "end_words": "the person you're with.",
+   "hook": [
+    "You have to write this down"
+   ]
   }
  },
  "attempts": {
