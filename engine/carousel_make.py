@@ -83,34 +83,34 @@ def closing(name, n, last):
 
 
 SETS = {
- "bruce": {"src": "v7k00rg 8:50-10:15", "share": "Save this. Send it to someone with a big goal.", "book": "decision", "slides": [
-  dict(photo=("kt_pro_28.jpg", .72, .5, 1.0), pill="BRUCE LEE, 1969", big=[("“HE WROTE THAT", 0), ("WHEN HE WAS", 0), ("WASHING DISHES.”", 1)], size=118, foot="WHAT DID HE WRITE? →"),
-  dict(big=[("“I WILL HAVE", 0), ("IN MY POSSESSION", 0), ("$10 MILLION.”", 1)]),
-  dict(photo=("kt_pro_31.jpg", .7, .42, 1.0), pill="THE PART MOST PEOPLE SKIP", big=[("“HERE'S WHAT I'M", 0), ("WILLING TO GIVE.”", 1)], size=112),
-  dict(big=[("“THE MOST", 0), ("EXCITING", 1), ("PERFORMANCES.”", 1)], sub="“...and render the best of quality in the capacity of an actor.”"),
-  dict(photo=("kt_pro_16.jpg", .55, .3, 1.0), pill="KEVIN'S POINT", big=[("“HE KNEW EXACTLY", 0), ("WHAT HE WANTED.”", 1)], size=112, sub="“He put a time date on it.”"),
-  dict(big=[("“HE SIGNED IT", 0), ("AND DATED IT.”", 1)], sub="“It's not very long, but it's very specific.”")]},
- "mind": {"src": "v6xt8s2 23:30-24:10 (the 490,717-view clip)", "share": "Save this. Send it to someone who can't switch off.", "book": "energy", "slides": [
-  dict(photo=("kt_pro_18.jpg", .42, .33, 1.0), pill="YOU KNOW THIS ONE", big=[("“THAT LITTLE", 0), ("VOICE IN", 0), ("YOUR HEAD...”", 1)], size=124, foot="IT NEVER STOPS →"),
-  dict(big=[("“HOW DO YOU", 0), ("SHUT THAT", 1), ("OFF?”", 1)], sub="“Most people have no idea.”"),
-  dict(photo=("kt_pro_25.jpg", .4, .4, 1.0), pill="THE USUAL ADVICE", big=[("“QUIET THE MIND.”", 0)], size=128, sub="“Great. How do I quiet the mind?”"),
-  dict(big=[("“THEY DON'T", 0), ("KNOW HOW.”", 1)]),
-  dict(photo=("kt_pro_24.jpg", .58, .4, 1.0), pill="START HERE", big=[("“HAVE AN IMAGE", 0), ("OF YOURSELF...”", 1)], size=112),
-  dict(big=[("“...IN ALIGNMENT", 0), ("WITH WHO YOU", 0), ("WANT TO BECOME.”", 1)])]},
- "buttons": {"src": "v6xt8s2 26:05-28:00", "share": "Save this. Send it to someone who gets under your skin.", "book": "decision", "slides": [
-  dict(photo=("kt_pro_25.jpg", .4, .4, 1.0), pill="EVER SAID THIS?", big=[("“HE REALLY", 0), ("PUSHES MY", 0), ("BUTTONS.”", 1)], size=128, foot="HERE'S WHAT IT MEANS →"),
-  dict(big=[("“SOMEBODY ELSE", 0), ("HAS COMPLETE", 0), ("CONTROL", 1), ("OVER YOU.”", 1)]),
-  dict(photo=("kt_pro_28.jpg", .72, .5, 1.0), big=[("“YOU'RE LIKE", 0), ("A PUPPET", 1), ("ON A STRING.”", 1)], size=118),
-  dict(big=[("“IT'S A", 0), ("MEMORY.”", 1)], sub="“...where there's emotion attached.”"),
-  dict(photo=("kt_pro_31.jpg", .7, .42, 1.0), pill="CAN YOU GET RID OF IT?", big=[("“YOU CAN.”", 1)], size=170),
-  dict(big=[("“THE MEMORY IS", 0), ("STILL THERE.", 0), ("BUT IT DOESN'T HAVE", 1), ("A REACTION.”", 1)])]},
- "attitude": {"src": "v7h6jyi 9:30-14:20", "share": "Save this. Send it to someone stuck on the facts.", "book": "energy", "slides": [
-  dict(photo=("kt_pro_13.jpg", .55, .5, 1.0), pill="HIS MENTOR GAVE HIM ONE PHRASE", big=[("“HUGE MONEY.”", 1), ("FOR ONE LINE.", 0)], size=124, foot="THE LINE →"),
-  dict(big=[("“WHEN YOUR", 0), ("ATTITUDE'S RIGHT,", 1), ("THE FACTS", 0), ("DON'T COUNT.”", 1)]),
-  dict(photo=("kt_pro_18.jpg", .42, .33, 1.0), pill="HIS FIRST THOUGHT", big=[("“THAT'S A STUPID", 0), ("STATEMENT.”", 1)], size=112),
-  dict(big=[("“HOW CAN", 0), ("FACTS NOT", 1), ("COUNT?”", 1)]),
-  dict(photo=("kt_pro_16.jpg", .55, .3, 1.0), pill="WHY HE LISTENED", big=[("“THEY HAVE", 0), ("WHAT I WANT.”", 1)], size=128, sub="“And they've been where I am.”"),
-  dict(big=[("“THEY JUST", 0), ("GAVE ME A", 0), ("GOLD MINE.”", 1)])]},
+ "god": {"src": "v64x4f4 (Kevin on enlightenment)", "share": "Save this. Send it to someone who is still searching.", "book": "energy", "slides": [
+  dict(photo=("kt_pro_18.jpg", .42, .33, 1.0), pill="SOMEBODY ASKED KEVIN", big=[("“SHOW ME", 0), ("WHERE", 0), ("GOD IS.”", 1)], size=140, foot="HIS ANSWER →"),
+  dict(big=[("“SHOW ME", 0), ("WHERE GOD", 0), ("IS NOT.”", 1)], size=170),
+  dict(photo=("kt_pro_24.jpg", .58, .4, 1.0), pill="WHO YOU REALLY ARE", big=[("“A SPIRITUAL", 0), ("ESSENCE.”", 1)], size=128, sub="“...an expression and extension of God.”"),
+  dict(big=[("“THE WORLD", 0), ("WE LIVE IN", 0), ("IS SIMPLY AN", 0), ("ILLUSION.”", 1)]),
+  dict(photo=("kt_pro_31.jpg", .7, .42, 1.0), big=[("“WE'RE LIVING IN", 0), ("THE MATRIX.”", 1)], size=112),
+  dict(big=[("“IT'S NOT REAL,", 0), ("BUT YOU CAN", 0), ("STILL ENJOY IT.”", 1)], sub="“You can still play the game.”")]},
+ "play": {"src": "v76xweu (Kevin on the Brotherhood)", "share": "Save this. Send it to someone going through a hard time.", "book": "decision", "slides": [
+  dict(photo=("kt_pro_25.jpg", .4, .4, 1.0), pill="READ THIS ON YOUR WORST DAY", big=[("“LIFE HAS NO", 0), ("ADVERSITY.”", 1)], size=128, foot="WHAT IS IT, THEN? →"),
+  dict(big=[("“LIFE IS", 0), ("SIMPLY", 0), ("A PLAY.”", 1)], size=170),
+  dict(photo=("kt_pro_28.jpg", .72, .5, 1.0), pill="IMAGINE THIS IS YOUR ROLE", big=[("“I GET STABBED,", 0), ("I GET ROBBED.”", 1)], size=112, sub="“...tragedy after tragedy after tragedy.”"),
+  dict(big=[("“I'M DOING A", 0), ("GREAT JOB", 1), ("PLAYING A ROLE", 0), ("IN THIS PLAY.”", 0)]),
+  dict(photo=("kt_pro_16.jpg", .55, .3, 1.0), pill="AND WHEN IT ENDS", big=[("“I'M GOING TO", 0), ("TAKE THE", 0), ("COSTUME OFF.”", 1)], size=112),
+  dict(big=[("“MOST PEOPLE", 0), ("DON'T UNDERSTAND", 0), ("THAT THEY'RE", 0), ("PLAYING A ROLE.”", 1)])]},
+ "wanting": {"src": "v5183x3 (Kevin on manifesting)", "share": "Save this. Send it to someone who has been wanting for years.", "book": "decision", "slides": [
+  dict(photo=("kt_pro_28.jpg", .72, .5, 1.0), pill="WHY YOU STILL DON'T HAVE IT", big=[("“YOU CAN'T", 0), ("WANT", 1), ("SOMETHING.”", 1)], size=128, foot="WHY NOT? →"),
+  dict(big=[("“THAT'S PUTTING", 0), ("OUT THE FEELING", 0), ("OF LACK.”", 1)]),
+  dict(photo=("kt_pro_24.jpg", .58, .4, 1.0), pill="SO THE UNIVERSE KEEPS YOU", big=[("“ALWAYS WANTING", 0), ("BUT NEVER", 1), ("HAVING.”", 1)], size=112),
+  dict(big=[("“SEE YOURSELF", 0), ("IN POSSESSION", 1), ("OF IT.”", 1)], sub="“And then you feel now as if you were actually in attainment of it.”"),
+  dict(photo=("kt_pro_18.jpg", .42, .33, 1.0), pill="THEN LET GO", big=[("“AND IT'S OKAY", 0), ("IF IT NEVER", 0), ("HAPPENS.”", 1)], size=116),
+  dict(big=[("“THAT'S WHEN", 0), ("THE WINDOWS", 0), ("OF HEAVEN", 1), ("OPEN.”", 1)])]},
+ "enemies": {"src": "v6r8c9a (Kevin on prayer)", "share": "Save this. Send it to someone you need to forgive.", "book": "energy", "slides": [
+  dict(photo=("kt_pro_31.jpg", .7, .42, 1.0), pill="WHY YOUR PRAYERS GO UNANSWERED", big=[("“IF YOU DON'T", 0), ("FORGIVE,", 1), ("PRAYERS DON'T WORK.”", 0)], size=112, foot="WHO TO PRAY FOR →"),
+  dict(big=[("“INCLUDE", 0), ("YOUR", 0), ("ENEMIES.”", 1)], size=170),
+  dict(photo=("kt_pro_16.jpg", .55, .3, 1.0), pill="YES, EVEN THEM", big=[("“THE LOVER THAT", 0), ("CHEATED ON YOU.”", 1)], size=112, sub="“...the guy who's suing you.”"),
+  dict(big=[("“OPEN YOUR HEART", 0), ("AND ASK GOD TO", 0), ("BLESS THEM.”", 1)]),
+  dict(photo=("kt_pro_25.jpg", .4, .4, 1.0), pill="WHY?", big=[("“THE SAME DIVINITY", 0), ("THAT'S IN YOU.”", 1)], size=112),
+  dict(big=[("“GOD DWELLS", 0), ("WITHIN YOU", 0), ("AS YOU.”", 1)], size=165)]},
 }
 
 if __name__ == "__main__":
