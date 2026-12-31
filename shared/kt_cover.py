@@ -63,7 +63,10 @@ def _grab(src, t):
                         "-f", "image2pipe", "-vcodec", "png", "-"], capture_output=True)
     if not r.stdout:
         return None
-    return cv2.imdecode(np.frombuffer(r.stdout, np.uint8), cv2.IMREAD_COLOR)
+    im = cv2.imdecode(np.frombuffer(r.stdout, np.uint8), cv2.IMREAD_COLOR)
+    if im is not None and os.environ.get("KT_BW") == "1":      # the cover matches a black and white clip (30 Dec 2026)
+        im = cv2.cvtColor(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), cv2.COLOR_GRAY2BGR)
+    return im
 
 
 def best_frame(src, t_in, t_out, n=14):

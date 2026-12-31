@@ -142,6 +142,11 @@ CINEMA_SERIF = os.path.join(_ASSETS, "cinema_serif_semibold.ttf")
 CINEMA_SANS = os.path.join(_ASSETS, "cinema_sans_medium.ttf")
 CINEMA_GRADE = ("eq=contrast=1.07:saturation=0.88:brightness=-0.015,"
                 "colorbalance=rs=0.03:gs=0.0:bs=-0.04,vignette=PI/5,noise=alls=3:allf=t")
+# BLACK AND WHITE for Kevin's 2009-2012 shows (Kamay, 30 Dec 2026). Set per clip by factory/vault.py in his own two
+# factories, never by a setting: deep contrast, soft vignette. No film grain: it made files 4x bigger (93 MB a minute). Captions and hook keep their colours.
+BW = "hue=s=0,eq=contrast=1.14:gamma=1.12:brightness=-0.02,vignette=PI/6" if os.environ.get("KT_BW") == "1" else ""
+if BW:
+    CINEMA_GRADE = "null"      # its warm tint would colour the black and white
 CINEMA_LABEL_Y = 250          # the label sits high, over the background, never on the mouth
 CINEMA_CAP_Y = 1500           # captions in the lower third, clear of the face
 CINEMA_CAP_SIZE = 64            # 2 Dec 2026: 50 read as a whisper on a phone (Kamay: YouTube hook/words too weak)
@@ -312,6 +317,8 @@ ARCH_BOX_FONT = os.path.join(_ASSETS, "proven_serif_bold.ttf")           # Sourc
 ARCH_CANVAS = "black" if PROVEN else "0x0D0D0F"
 ARCH_IVORY, ARCH_GOLD = (243, 236, 221), (185, 151, 91)
 ARCH_GRADE = "null" if PROVEN else "eq=contrast=1.06:saturation=0.9:brightness=-0.01,colorbalance=rs=0.025:bs=-0.035"
+if BW:
+    ARCH_GRADE = BW
 ARCH_NOISE = "null" if PROVEN else "noise=alls=5:allf=t"
 ARCH_TAIL = f"pad={W}:{H}:0:(oh-ih)/2:color={ARCH_CANVAS},{ARCH_NOISE},setsar=1,fps=30"
 ARCH_SAFE_W = 850             # a tall phone crops ~10% off each side of a Short
@@ -647,6 +654,8 @@ def archive_caption_chain(ps, y):
 # EXACCCTTTT MOMENT". Captions run from his first word; the hook never owns the opening
 # (the first sample did, and the first 3 seconds had no captions at all).
 WORD_GRADE = "eq=contrast=1.10:saturation=1.12,unsharp=5:5:0.5"
+if BW:
+    WORD_GRADE = "null"
 WORD_CAP_Y = 1560
 WORD_HOOK_SIZE = 88
 _YEL, _GOLD = "&H003BE7FF&", "&H0042C5F5&"
@@ -2312,6 +2321,8 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
     dur = t_out - t_in
     fs = min(FADE_OUT, max(0.35, dur * 0.12))
     room = room_filter(src, t_in, t_out) if apply else ""
+    if BW and not ARCHIVE:             # archive carries it in ARCH_GRADE, inside its window
+        geo = f"{geo},{BW}"
     pre = ",".join([geo] + ([CINEMA_GRADE] if CINEMA else [WORD_GRADE] if WORD else []) + caps)
     # WEALTH MOMENTS (kt_broll.py, 29 Dec 2026): ~1.6 s of Kevin's real life (jet, Bentley, Dolder Grand,
     # Patek, ovations) over his running voice, under the hook card and captions. KT_ brands, half the
@@ -2454,6 +2465,8 @@ def render(src, dest, t_in, t_out, hook, cues, cx, apply, zoom=1.0,
                 ysp = [(max(0.0, a - off), min(ye - ys, b - off)) for a, b in tspans
                        if b - off > 0 and a - off < ye - ys]
                 ygeo = kt_textsafe.with_fit(ygeo, [x for x in ysp if x[1] - x[0] > 0.2])
+            if BW and not ARCHIVE:
+                ygeo = f"{ygeo},{BW}"
             # The window is often a DIFFERENT teaching from the full clip, so
             # the full clip's hook can promise something this cut never
             # delivers. hook_yt in kt_series.json overrides it where they differ.

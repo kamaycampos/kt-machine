@@ -16,7 +16,10 @@ SWITCH. Repository variable VAULT: "on" = clips are planned from them; anything 
 import json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-ON = os.environ.get("VAULT", "") == "on"
+# KAMAY'S OWN TWO FACTORIES ONLY (30 Dec 2026: "make it only for my own factory, not all affiliates factory"). The kit never
+# ships this file; if a copy ever carries it, everything here stays shut. kit_test.py refuses a kit that contains it.
+MINE = os.environ.get("GITHUB_REPOSITORY", "") in ("", "kamaycampos/kt-machine", "kamaycampos/wb-factory")
+ON = MINE and os.environ.get("VAULT", "") == "on"
 STEP, KEVIN = 8, .79
 LANE = re.compile(r"health|natural|cure|food|eat|diet|weight|water|vitamin|drug|pharma|fda|doctor|disease|organic|sleep|"
                   r"supplement|remed|sugar|corn|syrup|beef|milk|vinegar|aspartame|mcdonald|tomato|salt|magnesium|allerg|"
@@ -42,6 +45,8 @@ def shelf(cat, idx):
 
 def need(idx):
     """How many shows to bring in now: early, long before anything is short."""
+    if not MINE:
+        return 0
     here = [e for e in idx.values() if e.get("vault") and e.get("status") == "stocked"]
     if not ON:
         return 0
@@ -86,3 +91,23 @@ def prepare(mp4):
         for f in (wav, new):
             if os.path.exists(f):
                 os.remove(f)
+
+
+# BLACK AND WHITE (Kamay, 30 Dec 2026: "Every clip from the 2009-2012 shows goes black and white"). The look itself is BW in
+# shared/kt_render.py; it is drawn on the picture before the captions, so captions and hook keep their colours.
+def black_white(vid, idx=None):
+    """Clips of a vault show come out black and white. Any other show is left alone. True = black and white."""
+    if not MINE:
+        return False
+    if idx is None:
+        subprocess.run(["gh", "release", "download", "sources", "-R", os.environ.get("GITHUB_REPOSITORY", ""), "-p",
+                        "sources_index.json", "-D", "/tmp", "--clobber"], capture_output=True)
+        try:
+            idx = json.load(open("/tmp/sources_index.json"))
+        except (OSError, ValueError):
+            raise SystemExit("vault: the show list could not be read - this build is tried again on the next run")
+    if not (idx.get(vid) or {}).get("vault"):
+        return False
+    os.environ["KT_BW"] = "1"
+    print(f"vault: {vid} is one of Kevin's old shows - black and white")
+    return True

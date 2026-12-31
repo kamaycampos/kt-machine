@@ -52,6 +52,9 @@ json.dump(sub, open(os.path.join(R.PLANS, f"{key}.json"), "w"), indent=1, ensure
 
 vid = p["source"][:-4]
 mp4 = R.fetch_source(vid)
+if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "vault.py")):   # a member's copy has none
+    import vault
+    vault.black_white(vid)                         # Kevin's 2009-2012 shows only (Kamay, 30 Dec 2026)
 # The renderer reads the episode's transcript from disk, and the lock has to be
 # up to date or it refuses to render at all (19 Sept: both stopped every clip).
 srt = os.path.join(R.K, "transcripts", f"{vid}.srt")

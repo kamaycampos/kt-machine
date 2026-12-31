@@ -1156,7 +1156,7 @@ def judge_library(pool, titles, target):
         judged = json.load(open(JUDGED))
     except (OSError, ValueError):
         judged = {}
-    seen, allw = _plan_slugs(), []
+    seen, allw, cached = _plan_slugs(), [], []
     for v in pool:
         if not os.path.exists(os.path.join(WORK, f"{v}.srt")):
             continue
@@ -1167,6 +1167,8 @@ def judge_library(pool, titles, target):
             slug = "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"])).upper().split()[:7])
             if key not in judged and slug not in seen:
                 w.update(v=v, key=key); allw.append(w)
+            elif isinstance(judged.get(key), int) and judged[key] >= 7 and slug not in seen:
+                w.update(v=v, key=key); cached.append(w)      # rated 7+ before, never planned: used now, no new call
     told, n0 = told_before(pool), len(allw)
 
     def fresh(w):
@@ -1176,7 +1178,7 @@ def judge_library(pool, titles, target):
         for x in g:
             told.setdefault(x, w["v"])
         return True
-    allw = [w for w in allw if fresh(w)]
+    cached = [w for w in cached if fresh(w)]; allw = [w for w in allw if fresh(w)]
     print(f"library: {n0 - len(allw)} moment(s) left out: the same talk is already used from another video")
     unread_all = list(allw)
     if HOT["topics"]:   # REPLICATE WHAT BREAKS OUT (26 Dec 2026): his moments on a topic that broke out are judged first
@@ -1189,7 +1191,10 @@ def judge_library(pool, titles, target):
             allw = [w for w in allw if w["hot"] > 0]
     print(f"library: {len(allw)} code windows no run has judged yet ({len(judged)} judged before)"
           + (f", {sum(1 for w in allw if w.get('hot'))} on hot topics" if HOT["topics"] else ""))
+    print(f"library: {len(cached)} moment(s) rated 7+ earlier and still unused")
     picks, nkept = {}, 0
+    for w in sorted(cached, key=lambda w: -judged[w["key"]]):
+        picks.setdefault(w["v"], []).append((w, len(w["body"]) - 1)); nkept += 1
     for k in range(0, len(allw), 8):
         if out_of_models() or calls >= MAX_CALLS * 0.75 or nkept >= target * 3:
             break
@@ -1222,7 +1227,7 @@ def judge_library(pool, titles, target):
     print(f"library: {nkept} windows scored 7+ in {len(picks)} episodes")
     # THE LIBRARY'S COUNT (31 Dec 2026, factory/library.py): what is left decides when more shows come in
     LIB.update(at=dt.datetime.utcnow().isoformat(timespec="minutes"), episodes=len(pool), vault=len(VAULT_IDS),
-               unread=sum(w["key"] not in judged for w in unread_all), good=0)
+               unread=sum(w["key"] not in judged for w in unread_all), good=len(cached))
     total = 0
     for v, pk in picks.items():
         if total >= target:
@@ -1231,6 +1236,9 @@ def judge_library(pool, titles, target):
             total += build_plan(v, titles.get(v, v), pk, min(6, target - total), seen)
         except Exception as x:
             print(f"  {v} plan skipped ({type(x).__name__}: {x})")
+        for w, _ in pk:      # tried in a plan: planned or refused by a check - not offered again
+            judged[w["key"]] = -1
+    json.dump(judged, open(JUDGED, "w"), indent=0, sort_keys=True)
     return total
 
 
