@@ -69,14 +69,14 @@
     "designed reply swapped in": 13
    },
    "2026-12-31": {
-    "dm1 with button": 19,
-    "tap wish": 7,
+    "dm1 with button": 20,
+    "tap wish": 8,
     "last call": 8,
     "follow-up 2": 8,
     "follow-up 1": 6,
     "follow-up 3": 9,
     "tap partner": 1,
-    "keyword comments answered by bot": 19,
+    "keyword comments answered by bot": 20,
     "keyword comments already answered (Meta rule or by hand)": 0,
     "designed reply swapped in": 0
    }
@@ -84,7 +84,7 @@
   "last_call_sent_total": 27,
   "last_call_people_who_wrote_or_tapped_after": 0,
   "errors_last_24h": 0,
-  "people_with_an_offer_open": 202
+  "people_with_an_offer_open": 203
  },
  "people": {
   "1039068795749858": {
@@ -1544,6 +1544,13 @@
   "1798127778338082": {
    "open": "wish",
    "at": "2026-12-31T22:59:24.447090+00:00"
+  },
+  "2028130694841817": {
+   "open": "partner",
+   "at": "2026-12-31T23:24:52.535228+00:00",
+   "got": [
+    "wish"
+   ]
   }
  },
  "counts": {
@@ -1614,8 +1621,8 @@
    "tap more": 2
   },
   "2026-12-31": {
-   "dm1 with button": 19,
-   "tap wish": 7,
+   "dm1 with button": 20,
+   "tap wish": 8,
    "last call": 8,
    "follow-up 2": 8,
    "follow-up 1": 6,
@@ -1815,9 +1822,10 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg4MTc2MzA5Nzk0MjYzNzozMzE4MDMzMjc3NDc0MTU1NTU5NjE2NDM3MDI5MzMyNTgyNAZDZD": "2026-12-31T09:30:44.668178+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTUxMTU0ODUwNjk3MjY1MTozMzE4MDcyNTU1NDc1OTAzNDk0MDkyOTkwMDEwNTY5NTIzMgZDZD": "2026-12-31T15:25:32.972633+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTk2ODc4NzE0NTQ3NzE4MjozMzE4MDkxNTM1MTYzNjE4NzcxMzExMTAxMDk1NjAxNzY2NAZDZD": "2026-12-31T18:17:11.353217+00:00",
-  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDU4MTM3Nzk5MDM1MjU5MTozMzE4MTE4OTYyODE0MDg5MDA0NjAwODQwNjE3NjY5NDI3MgZDZD": "2026-12-31T22:24:57.294709+00:00"
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDU4MTM3Nzk5MDM1MjU5MTozMzE4MTE4OTYyODE0MDg5MDA0NjAwODQwNjE3NjY5NDI3MgZDZD": "2026-12-31T22:24:57.294709+00:00",
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDgxMTE5OTc4Mzk2NjU1ODozMzE4MTI1NTc2NzY4MTg1MzcxMTM3MTM2Mjk2OTMyMTQ3MgZDZD": "2026-12-31T23:24:43.578251+00:00"
  },
- "read_until": "2026-12-31T23:22:01",
- "read_ok_at": "2026-12-31T23:24:01.093719+00:00",
+ "read_until": "2026-12-31T23:22:43",
+ "read_ok_at": "2026-12-31T23:24:43.578251+00:00",
  "swept": "2026-12-28 typed yes"
 }
