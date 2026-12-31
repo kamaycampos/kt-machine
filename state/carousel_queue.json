@@ -219,6 +219,22 @@
   "result": {
    "media_id": "17975420036963674",
    "posted": "2026-12-31T00:06:25+00:00"
+  },
+  "score": {
+   "read_at": "2026-12-31T00:25:13+00:00",
+   "likes": 0,
+   "comments": 0,
+   "reach": null,
+   "refused": [
+    "reach",
+    "replies",
+    "views",
+    "navigation"
+   ],
+   "replies": null,
+   "views": null,
+   "navigation": null,
+   "dms": 0
   }
  },
  {
@@ -380,6 +396,18 @@
    "media_id": "18130974983034783",
    "permalink": "https://www.instagram.com/p/Dhl5t6SvCE6/",
    "posted": "2026-12-31T00:07:00+0000"
+  },
+  "score": {
+   "read_at": "2026-12-31T00:25:13+00:00",
+   "likes": 0,
+   "comments": 0,
+   "views": 32,
+   "reach": 0,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 0,
+   "dms": 0,
+   "dms_per_1000_views": 0.0
   }
  },
  {
