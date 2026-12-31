@@ -22,10 +22,10 @@
    "posted": "2026-12-26T14:55:21+0000"
   },
   "score": {
-   "read_at": "2026-12-30T23:35:27+00:00",
+   "read_at": "2026-12-31T00:42:08+00:00",
    "likes": 20,
    "comments": 6,
-   "views": 1035,
+   "views": 1037,
    "reach": 489,
    "saved": 12,
    "shares": 3,
@@ -57,11 +57,11 @@
    "posted": "2026-12-28T20:50:46+0000"
   },
   "score": {
-   "read_at": "2026-12-30T23:35:27+00:00",
+   "read_at": "2026-12-31T00:42:08+00:00",
    "likes": 6,
    "comments": 0,
-   "views": 635,
-   "reach": 278,
+   "views": 638,
+   "reach": 280,
    "saved": 0,
    "shares": 0,
    "total_interactions": 6,
@@ -166,13 +166,13 @@
    "posted": "2026-12-30T14:09:58+00:00"
   },
   "score": {
-   "read_at": "2026-12-30T23:35:27+00:00",
+   "read_at": "2026-12-31T00:42:08+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 53,
+   "reach": 58,
    "replies": 2,
-   "views": 66,
-   "navigation": 60,
+   "views": 71,
+   "navigation": 63,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -193,13 +193,13 @@
    "posted": "2026-12-30T18:10:38+00:00"
   },
   "score": {
-   "read_at": "2026-12-30T23:35:27+00:00",
+   "read_at": "2026-12-31T00:42:08+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 28,
+   "reach": 31,
    "replies": 0,
-   "views": 37,
-   "navigation": 33,
+   "views": 42,
+   "navigation": 35,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -293,11 +293,11 @@
    "posted": "2026-12-29T15:17:00+0000"
   },
   "score": {
-   "read_at": "2026-12-30T23:35:27+00:00",
+   "read_at": "2026-12-31T00:42:08+00:00",
    "likes": 4,
    "comments": 0,
-   "views": 277,
-   "reach": 113,
+   "views": 280,
+   "reach": 114,
    "saved": 0,
    "shares": 0,
    "total_interactions": 4,
@@ -328,11 +328,11 @@
    "posted": "2026-12-29T21:20:09+0000"
   },
   "score": {
-   "read_at": "2026-12-30T23:35:27+00:00",
+   "read_at": "2026-12-31T00:42:08+00:00",
    "likes": 10,
    "comments": 2,
    "views": 484,
-   "reach": 221,
+   "reach": 222,
    "saved": 8,
    "shares": 2,
    "total_interactions": 23,
