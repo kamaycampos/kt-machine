@@ -27182,7 +27182,12 @@
    "hook": "The secret to turning a ban into a gift",
    "bytes": 17790864,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -27190,7 +27195,16 @@
    "cta_keyword": "WISH",
    "cta_kind": "offer",
    "cta_variant": 1,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dhn-18UPaVa/",
+    "youtube": "https://youtube.com/shorts/mUtrvJaXK7s"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You can only sell informational First Amendment protected publications. And this looked like I was out of the TV infomercial business and was going to retire. It looks like a bad thing happened. I got sued by the federal government and effectively banned from television. Kevin, that's a bad thing. How did you manifest that if you're a manifesting expert? You don't know what I was asking the universe for before that happened.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-31T14:31",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_WHY4H/01_YOU-FEEL-LIKE-YOURE-SWIMMING-UPSTREAM_61s.mp4",
