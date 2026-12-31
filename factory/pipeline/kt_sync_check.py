@@ -48,6 +48,39 @@ def norm(w):
     return re.sub(r"[^a-z0-9]", "", w.lower())
 
 
+EVERY_P90, EVERY_FAR, EVERY_SHARE = 0.40, 0.50, 0.08     # see every_caption()
+
+
+def every_caption(mp4, bursts):
+    """How far EVERY caption is from the moment its first word is said. [(caption start, seconds off)] or None.
+
+    31 Dec 2026, Kamay on the first black and white clip: "why are the captions timing ... so bad delayed". The check
+    below passed it: it grades only captions that open right after a pause (21 on that clip) and looks no further than
+    0.6 s, so captions drifting inside his sentences were never seen. The aligner (kt_align) knows where each word
+    sounds, so every caption is graded. None = no aligner here, or the sound refused its answer."""
+    try:
+        import torch  # noqa: F401
+        import kt_align
+    except ImportError:
+        return None
+    words, first = [], []
+    for k, (a, b, text) in enumerate(bursts):
+        ws = text.split()
+        step = max(b - a, 0.05) / max(1, len(ws))
+        for n, w in enumerate(ws):
+            if n == 0:
+                first.append((len(words), a))
+            words.append((round(a + n * step, 3), round(a + (n + 1) * step, 3), w))
+    try:
+        got = kt_align.align(mp4, 0.0, max(b for _a, b, _t in bursts) + 1.0, words, quiet=True, fill=False)
+    except Exception as e:
+        print(f"every-caption check skipped: {type(e).__name__}: {e}")
+        return None
+    if got is words or [w[0] for w in got] == [w[0] for w in words]:
+        return None
+    return [(a, a + LEAD_IN - got[i][0]) for i, a in first if i < len(got)]
+
+
 def check(mp4):
     """Grade each caption against the WAVEFORM, not against another transcription.
 
@@ -172,6 +205,20 @@ def check(mp4):
     med = st.median(err)
     p90 = sorted(abs(d) for d in err)[max(0, int(len(err) * 0.9) - 1)]
     ok = abs(med) <= med_max and p90 <= p90_max
+    every = every_caption(mp4, bursts)
+    if every:
+        off = sorted(abs(d) for _a, d in every)
+        e90, far = off[int(len(off) * 0.9)] if len(off) > 9 else off[-1], sum(d > EVERY_FAR for d in off)
+        how += f" [every caption: {len(off)}, worst-10% {e90:.2f}s, {far} over {EVERY_FAR:.1f}s]"
+        # THIS GRADE DECIDES (31 Dec 2026). The pause grade is whisper's guess of which word follows a pause; when it
+        # was wrong, a clip pinned to 0.04 s was "re-timed" by that guess and came out worse than before.
+        ok = e90 <= EVERY_P90 and far <= max(2, EVERY_SHARE * len(off))
+        if not ok:
+            if os.environ.get("SYNC_ANCHORS"):        # the re-time moves each caption by its own measured error
+                try:
+                    json.dump(sorted(every), open(os.environ["SYNC_ANCHORS"], "w"))
+                except OSError:
+                    pass
     # AND NOTHING SPOKEN GOES UNCAPTIONED. 16 Sept 2026: a rule meant to drop a
     # half-syllable deleted five whole seconds of captions from the YWIYC
     # flagship ("...New York City at the Carnegie Deli") and the timing check
