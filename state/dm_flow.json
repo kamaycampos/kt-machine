@@ -72,7 +72,7 @@
     "dm1 with button": 10,
     "tap wish": 4,
     "last call": 5,
-    "follow-up 2": 6,
+    "follow-up 2": 7,
     "follow-up 1": 4,
     "follow-up 3": 4,
     "tap partner": 1,
@@ -411,8 +411,8 @@
     "partner"
    ],
    "last_call": "2026-12-31T05:09:22.518070+00:00",
-   "fu": 1,
-   "followed": "2026-12-31T06:39:14.873618+00:00"
+   "fu": 2,
+   "followed": "2026-12-31T12:39:16.588064+00:00"
   },
   "2463787151093867": {
    "open": "partner",
@@ -1565,7 +1565,7 @@
    "dm1 with button": 10,
    "tap wish": 4,
    "last call": 5,
-   "follow-up 2": 6,
+   "follow-up 2": 7,
    "follow-up 1": 4,
    "follow-up 3": 4,
    "tap partner": 1
@@ -1766,7 +1766,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTcxNDg5NjEzNTA3NjQzODozMzE4MDAxMDAwNDIwMjAxODkwNDA0MjgxMjc2Njk0NTI4MAZDZD": "2026-12-31T04:39:06.501785+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg4MTc2MzA5Nzk0MjYzNzozMzE4MDMzMjc3NDc0MTU1NTU5NjE2NDM3MDI5MzMyNTgyNAZDZD": "2026-12-31T09:30:44.668178+00:00"
  },
- "read_until": "2026-12-31T12:37:03",
- "read_ok_at": "2026-12-31T12:39:03.225190+00:00",
+ "read_until": "2026-12-31T12:37:39",
+ "read_ok_at": "2026-12-31T12:39:39.655830+00:00",
  "swept": "2026-12-28 typed yes"
 }
