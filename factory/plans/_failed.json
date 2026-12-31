@@ -19947,6 +19947,24 @@
     "How to use",
     "your mind to manifest"
    ]
+  },
+  "ep_v4y99ab_p7/YOUR-MIND-ON-A-REGULAR-BASIS": {
+   "plan": "ep_v4y99ab_p7",
+   "source": "v4y99ab.mp4",
+   "brand": "KT_IMPROVING3",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOUR-MIND-ON-A-REGULAR-BASIS_73s.mp4: ends off the planned words: plan ends 'theta or gamma of bliss.', clip ends 'into alpha or theta or gamma'"
+   ],
+   "slug": "YOUR-MIND-ON-A-REGULAR-BASIS",
+   "in": 1600.28,
+   "out": 1681.28,
+   "start_words": "listening, feeding your mind on",
+   "end_words": "theta or gamma of bliss.",
+   "hook": [
+    "How to stop feeding",
+    "your mind negativity"
+   ]
   }
  },
  "attempts": {
@@ -20149,6 +20167,6 @@
   "ep_v5ky1ig_p4": 2,
   "ep_v6w8h8e_p5": 2,
   "ep_v4y99ab_p6": 2,
-  "ep_v4y99ab_p7": 1
+  "ep_v4y99ab_p7": 2
  }
 }
