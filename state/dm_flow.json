@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2026-12-31 04:02",
+  "updated_utc": "2026-12-31 04:03",
   "per_day_utc": {
    "2026-12-25": {
     "dm1 with button": 3,
@@ -69,13 +69,13 @@
     "designed reply swapped in": 13
    },
    "2026-12-31": {
-    "dm1 with button": 3,
+    "dm1 with button": 4,
     "tap wish": 3,
     "last call": 2,
-    "follow-up 2": 2,
+    "follow-up 2": 3,
     "follow-up 1": 1,
     "follow-up 3": 1,
-    "keyword comments answered by bot": 3,
+    "keyword comments answered by bot": 4,
     "keyword comments already answered (Meta rule or by hand)": 0,
     "designed reply swapped in": 0
    }
@@ -83,7 +83,7 @@
   "last_call_sent_total": 22,
   "last_call_people_who_wrote_or_tapped_after": 0,
   "errors_last_24h": 8,
-  "people_with_an_offer_open": 187
+  "people_with_an_offer_open": 188
  },
  "people": {
   "1039068795749858": {
@@ -1421,8 +1421,8 @@
     "wish"
    ],
    "last_call": "2026-12-30T20:33:34.372601+00:00",
-   "fu": 1,
-   "followed": "2026-12-30T22:03:02.650740+00:00"
+   "fu": 2,
+   "followed": "2026-12-31T04:03:27.972634+00:00"
   },
   "1675000790778632": {
    "open": "partner",
@@ -1451,6 +1451,10 @@
   "1588146983368982": {
    "open": "wish",
    "at": "2026-12-31T03:23:20.967524+00:00"
+  },
+  "1070767829403079": {
+   "open": "wish",
+   "at": "2026-12-31T04:03:01.450199+00:00"
   }
  },
  "counts": {
@@ -1521,10 +1525,10 @@
    "tap more": 2
   },
   "2026-12-31": {
-   "dm1 with button": 3,
+   "dm1 with button": 4,
    "tap wish": 3,
    "last call": 2,
-   "follow-up 2": 2,
+   "follow-up 2": 3,
    "follow-up 1": 1,
    "follow-up 3": 1
   }
@@ -1725,7 +1729,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTcxNDg5NjEzNTA3NjQzODozMzE3OTkxNzcxMzg4MzE0NzI3NTE0NDI3NTY5MzY2NjMwNAZDZD": "2026-12-31T03:15:51.924200+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY3MjA2MjYwNjMzMjk0NDozMzE3OTk0Mzg5NDgwNzczODk3NDg2MDA1OTI1MDUyNDE2MAZDZD": "2026-12-31T03:39:21.921577+00:00"
  },
- "read_until": "2026-12-31T03:59:56",
- "read_ok_at": "2026-12-31T04:01:56.284173+00:00",
+ "read_until": "2026-12-31T04:01:27",
+ "read_ok_at": "2026-12-31T04:03:27.972634+00:00",
  "swept": "2026-12-28 typed yes"
 }
