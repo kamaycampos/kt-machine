@@ -1,9 +1,29 @@
 # KT library - Kevin's short videos (never posted)
 
-43 videos: 43 YouTube, 0 TikTok. Built by `factory/library_hunt.py` (every 3 h, Mac job ktweekly). Encrypted with FACTORY_KEY in releases `library`, `library2`...; full record in `library_index.json` (release `library`). Plus 37 Telegram videos: TELEGRAM_GOLD.md.
+63 videos: 63 YouTube, 0 TikTok. Built by `factory/library_hunt.py` (every 3 h, Mac job ktweekly). Encrypted with FACTORY_KEY in releases `library`, `library2`...; full record in `library_index.json` (release `library`). Plus 37 Telegram videos: TELEGRAM_GOLD.md.
 
 | id | from | length | size | Kevin's title |
 |---|---|---|---|---|
+| liby6b050cd4 | youtube | 0:39 | 1080x1920 | Successful people don't avoid adversity. They learn how to overcome it. |
+| libya0422dbf | youtube | 0:24 | 1080x1920 | Surround yourself with people who expand your belief in what's possible. |
+| liby8bfcbcdc | youtube | 0:36 | 1080x1920 | Not everyone needs to know what you're working toward. Protect your dreams. |
+| liby926b4316 | youtube | 0:26 | 1080x1920 | ONE RIDE WITH THE MILLIONAIRE MAKER |
+| liby03de8cf7 | youtube | 0:31 | 1080x1920 | If you want to change your financial situation, start by changing who you surround yourself with. |
+| liby724ec205 | youtube | 0:25 | 1080x1920 | Knowledge means nothing if you don't apply it. |
+| liby784339f1 | youtube | 0:51 | 1080x1920 | Success begins with the ability to see potential where others don't. |
+| liby8c959b93 | youtube | 0:29 | 1080x1920 | Four appearances. A million-dollar speaking fee. Five million dollars in course sales. |
+| liby4e58251d | youtube | 0:44 | 1080x1920 | How can you run a successful business if people don't honor their agreements? |
+| libyed6e5900 | youtube | 0:37 | 1080x1920 | Sometimes you need to see what's possible before you can believe it's possible for you. |
+| libyabe11f3f | youtube | 0:33 | 1080x1920 | Iman Made Millions |
+| liby7c0d5c7b | youtube | 0:45 | 1080x1920 | You can't create the life you want by simply thinking about it. Action is required. |
+| libyf7db556e | youtube | 0:27 | 1080x1920 | Were You Taught NOT To Dream? |
+| liby37034099 | youtube | 0:45 | 1080x1920 | Don't wait for your circumstances to change to feel joy. Choose gratitude now. |
+| liby05364621 | youtube | 0:41 | 1080x1920 | Be grateful for everything you've achieved, but never lose your ambition to achieve more. |
+| liby4e213c70 | youtube | 0:41 | 1080x1920 | Too smart to get rich? |
+| libybb9d5eb5 | youtube | 0:36 | 1080x1920 | Why You Need to Write Your Goals Down / Kevin Trudeau |
+| libye092bcd3 | youtube | 0:30 | 1080x1920 | What Does Freedom Actually Mean to You? / Kevin Trudeau |
+| liby35085854 | youtube | 0:42 | 1080x1920 | From a Stutter to a Million Before 18 / Kevin Trudeau |
+| liby1d4a4fae | youtube | 0:40 | 1080x1920 | You Don't Need the Whole Plan / Kevin Trudeau |
 | liby97dc8d56 | youtube | 0:48 | 1080x1920 | 15 Random Words, Recalled Forward and Backward / Kevin Trudeau |
 | liby6e74a56c | youtube | 0:58 | 1080x1920 | Why Wealthy People Get Fed Up First / Kevin Trudeau |
 | liby1b7a2399 | youtube | 0:38 | 1080x1920 | Every Affirmation Book Starts Here, and It's Wrong / Kevin Trudeau |
