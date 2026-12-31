@@ -1,9 +1,9 @@
-# Money score (kt-machine) - 2026-12-31T14:30Z
+# Money score (kt-machine) - 2026-12-31T15:14Z
 
-Last 30 days: 173 clips, 297 link DMs (1.72 a clip), 31 clips brought any DM. Views by platform: instagram 843,882, youtube 58,749, facebook 8,599, tiktok 32,544. Keywords: WISH 248, MONEY 42, BRAIN 24, GOLD 7, MIND 3, POWER 2
+Last 30 days: 173 clips, 298 link DMs (1.72 a clip), 31 clips brought any DM. Views by platform: instagram 843,882, youtube 58,749, facebook 8,599, tiktok 32,700. Keywords: WISH 249, MONEY 42, BRAIN 24, GOLD 7, MIND 3, POWER 2
 
 ## Winners (link DMs first)
-- 179 DMs (0.4 per 1,000 IG views), 502,718 IG views, skip 67.6%, 53 s, words and thoughts: "How to shut off your mind"
+- 180 DMs (0.4 per 1,000 IG views), 502,718 IG views, skip 67.6%, 53 s, words and thoughts: "How to shut off your mind"
 - 32 DMs (1.1 per 1,000 IG views), 28,950 IG views, skip 48.2%, 142 s, goals, asking, wishes: "The secret to getting what you ask for"
 - 16 DMs (0.5 per 1,000 IG views), 29,951 IG views, skip 41.6%, 79 s, goals, asking, wishes: "How to write a goal like Bruce Lee's $10M"
 - 9 DMs (0.2 per 1,000 IG views), 53,668 IG views, skip 35.3%, 55 s, rich people habits: "The rich get in before you"
@@ -23,7 +23,7 @@ Last 30 days: 173 clips, 297 link DMs (1.72 a clip), 31 clips brought any DM. Vi
 ## Topic
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
-| words and thoughts | 27 | 193 | 7.15 | 0.35 | 976 |
+| words and thoughts | 27 | 194 | 7.19 | 0.36 | 976 |
 | goals, asking, wishes | 39 | 58 | 1.49 | 0.59 | 574 |
 | money system (banks, credit, taxes) | 10 | 9 | 0.9 | 1.17 | 465 |
 | secrets | 14 | 11 | 0.79 | 0.36 | 1,541 |
@@ -34,7 +34,7 @@ Last 30 days: 173 clips, 297 link DMs (1.72 a clip), 31 clips brought any DM. Vi
 ## Hook opener
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
-| how to | 22 | 203 | 9.23 | 0.36 | 1,701 |
+| how to | 22 | 204 | 9.27 | 0.36 | 1,701 |
 | the secret to | 16 | 43 | 2.69 | 0.72 | 1,507 |
 | the rich | 8 | 10 | 1.25 | 0.16 | 490 |
 | be careful | 4 | 4 | 1.0 | 0.66 | 365 |
@@ -50,7 +50,7 @@ Last 30 days: 173 clips, 297 link DMs (1.72 a clip), 31 clips brought any DM. Vi
 ## Length
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
-| 45-59 s | 51 | 210 | 4.12 | 0.32 | 789 |
+| 45-59 s | 51 | 211 | 4.14 | 0.32 | 789 |
 | 90 s and up | 49 | 57 | 1.16 | 0.59 | 395 |
 | 60-89 s | 51 | 26 | 0.51 | 0.38 | 419 |
 | under 45 s | 22 | 4 | 0.18 | 0.23 | 384 |
@@ -58,7 +58,7 @@ Last 30 days: 173 clips, 297 link DMs (1.72 a clip), 31 clips brought any DM. Vi
 ## Skip at start
 | group | clips | DMs | DMs a clip | DMs per 1,000 IG views | median IG views |
 |---|---|---|---|---|---|
-| skip over 60% | 44 | 185 | 4.2 | 0.35 | 356 |
+| skip over 60% | 44 | 186 | 4.23 | 0.35 | 356 |
 | skip under 40% | 13 | 13 | 1.0 | 0.11 | 2,188 |
 | skip 40-60% | 115 | 99 | 0.86 | 0.52 | 424 |
 | unknown | 1 | 0 | 0.0 | 0.0 | 0 |
