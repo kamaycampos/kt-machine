@@ -221,13 +221,13 @@
    "posted": "2026-12-31T00:06:25+00:00"
   },
   "score": {
-   "read_at": "2026-12-31T08:26:12+00:00",
+   "read_at": "2026-12-31T09:26:39+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 13,
+   "reach": 15,
    "replies": 0,
-   "views": 15,
-   "navigation": 14,
+   "views": 19,
+   "navigation": 19,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -393,14 +393,14 @@
    "posted": "2026-12-31T00:07:00+0000"
   },
   "score": {
-   "read_at": "2026-12-31T08:26:12+00:00",
-   "likes": 5,
+   "read_at": "2026-12-31T09:26:39+00:00",
+   "likes": 7,
    "comments": 0,
-   "views": 188,
-   "reach": 87,
+   "views": 208,
+   "reach": 96,
    "saved": 2,
    "shares": 1,
-   "total_interactions": 8,
+   "total_interactions": 10,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
