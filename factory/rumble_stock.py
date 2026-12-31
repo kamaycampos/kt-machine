@@ -77,6 +77,12 @@ ROOM = 170                                # minutes; a show that cannot finish i
 fits = lambda e: (time.time() - T0) / 60 + 5 + (e.get("dur") or 0) / 60 * .5 <= ROOM
 
 
+def clips_waiting():
+    """True when another factory run is in line behind this one. Old shows are for later; its clips are for now."""
+    r = sh("gh", "run", "list", "-R", REPO, "--workflow", "factory.yml", "--status", "pending", "--json", "databaseId", "-q", "length")
+    return r.returncode == 0 and (r.stdout or "0").strip() not in ("", "0")
+
+
 def save(idx, start):
     # MERGE, NEVER OVERWRITE (12 Dec 2026). This run read the index at its start and may have worked for
     # hours; the Mac's source sync and the inbox import write it too. Uploading the old copy wiped their
@@ -216,6 +222,9 @@ def main():
         v_ = url in is_old
         if v_:
             if vdone >= vneed or vtried >= vneed * 2:
+                break
+            if clips_waiting():
+                print("vault: clips are waiting to be built - the other shows come in the next run", flush=True)
                 break
             if not fits(e):
                 continue
