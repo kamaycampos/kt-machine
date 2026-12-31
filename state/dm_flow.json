@@ -83,7 +83,7 @@
   },
   "last_call_sent_total": 25,
   "last_call_people_who_wrote_or_tapped_after": 0,
-  "errors_last_24h": 2,
+  "errors_last_24h": 1,
   "people_with_an_offer_open": 197
  },
  "people": {
@@ -1787,7 +1787,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg4MTc2MzA5Nzk0MjYzNzozMzE4MDMzMjc3NDc0MTU1NTU5NjE2NDM3MDI5MzMyNTgyNAZDZD": "2026-12-31T09:30:44.668178+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTUxMTU0ODUwNjk3MjY1MTozMzE4MDcyNTU1NDc1OTAzNDk0MDkyOTkwMDEwNTY5NTIzMgZDZD": "2026-12-31T15:25:32.972633+00:00"
  },
- "read_until": "2026-12-31T18:01:19",
- "read_ok_at": "2026-12-31T18:03:19.621862+00:00",
+ "read_until": "2026-12-31T18:01:24",
+ "read_ok_at": "2026-12-31T18:03:24.548686+00:00",
  "swept": "2026-12-28 typed yes"
 }
