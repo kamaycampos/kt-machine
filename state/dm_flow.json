@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2026-12-31 14:05",
+  "updated_utc": "2026-12-31 14:06",
   "per_day_utc": {
    "2026-12-25": {
     "dm1 with button": 3,
@@ -74,7 +74,7 @@
     "last call": 5,
     "follow-up 2": 7,
     "follow-up 1": 4,
-    "follow-up 3": 4,
+    "follow-up 3": 5,
     "tap partner": 1,
     "keyword comments answered by bot": 10,
     "keyword comments already answered (Meta rule or by hand)": 0,
@@ -1393,8 +1393,8 @@
     "more"
    ],
    "last_call": "2026-12-30T18:36:16.505870+00:00",
-   "fu": 2,
-   "followed": "2026-12-31T02:06:17.034527+00:00"
+   "fu": 3,
+   "followed": "2026-12-31T14:06:10.615933+00:00"
   },
   "2133770147324235": {
    "open": "partner",
@@ -1567,7 +1567,7 @@
    "last call": 5,
    "follow-up 2": 7,
    "follow-up 1": 4,
-   "follow-up 3": 4,
+   "follow-up 3": 5,
    "tap partner": 1
   }
  },
@@ -1766,7 +1766,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTcxNDg5NjEzNTA3NjQzODozMzE4MDAxMDAwNDIwMjAxODkwNDA0MjgxMjc2Njk0NTI4MAZDZD": "2026-12-31T04:39:06.501785+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg4MTc2MzA5Nzk0MjYzNzozMzE4MDMzMjc3NDc0MTU1NTU5NjE2NDM3MDI5MzMyNTgyNAZDZD": "2026-12-31T09:30:44.668178+00:00"
  },
- "read_until": "2026-12-31T14:03:36",
- "read_ok_at": "2026-12-31T14:05:36.613383+00:00",
+ "read_until": "2026-12-31T14:04:26",
+ "read_ok_at": "2026-12-31T14:06:26.938566+00:00",
  "swept": "2026-12-28 typed yes"
 }
