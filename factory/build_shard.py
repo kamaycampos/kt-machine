@@ -127,6 +127,18 @@ else:
         hits = [f for f in glob.glob(os.path.join(bdir, f"*_{c['slug']}_*s.mp4")) if "__" not in os.path.basename(f)]
         if not hits:
             continue                                # failed a gate (moved to _failed) or dropped
+        # IS IT KEVIN WHO IS TALKING? (Kamay's yes, 31 Dec 2026; kt_kevin.py, first made by Yaren) A guest's own story must never
+        # go out as "Kevin says". Here and not in kt_batch_build.py: the kit copies that file whole and adds its own lines to it.
+        # The face check in kt_batch_build.py stays: a clip must pass both. A check that cannot run stops this build, and the
+        # next run tries it again, so no clip is lost and none goes out unheard. Yaren's brand is hers.
+        if not p["brand"].startswith("AR_"):
+            import kt_kevin
+            _kok, _kwhy = kt_kevin.check(hits[0], old_show=os.environ.get("KT_BW") == "1")
+            print(f"  voice {c['slug']}: {_kwhy}")
+            if not _kok:
+                with open(os.path.join(R.K, "work", "proposals", "BATCH_REPORT.md"), "a") as _fh:
+                    _fh.write(f"\n  FAIL {os.path.basename(hits[0])}: {_kwhy}\n")
+                continue
         result["clips"].append(c)
         # YOUTUBE GETS THE FULL-SCREEN CUT (19 Nov 2026). YouTube Studio, read clip by clip: our
         # Oct/early-Nov hits (Kevin's face filling the phone) kept 90-92% of Shorts viewers ("stayed

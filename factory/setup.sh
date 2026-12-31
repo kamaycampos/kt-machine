@@ -31,6 +31,18 @@ cp factory/assets/mont_black.ttf factory/assets/yunet.onnx factory/assets/voice_
 cp factory/assets/sface.onnx factory/assets/kevin_face_refs.npy "$K/bin/" 2>/dev/null || true
 cp factory/assets/cinema_*.ttf "$K/bin/" 2>/dev/null || true   # the cinema look (kt_render, 1 Nov 2026)
 cp factory/assets/proven_*.ttf "$K/bin/"                      # the proven look's bold headline (KT_HEAD=box, 27 Nov 2026) - no fallback: a missing font must fail here
+# IT MUST BE KEVIN (31 Dec 2026): his voice and face references live here; the two models come from the affiliate kit's "models"
+# release (checked by fingerprint, only where clips are built), so every checkout stays light. One missing = nothing is built,
+# the next run tries again.
+cp factory/assets/kevin_voice_ref.npy factory/assets/kevin_face_refs.npy "$K/bin/"
+if [ "${GITHUB_JOB:-}" = build ] || [ "${KEVIN_TOOLS:-}" = 1 ]; then
+  for m in "sface.onnx 0ba9fbfa01b5270c96627c4ef784da859931e02f04419c829e83484087c34e79" "kevin_spk.onnx 00eddc01af58afef93d870df1138e41711619b4b7c1c505b48106ee003daa833"; do
+    set -- $m
+    [ -s "$K/bin/$1" ] || curl -sfL --retry 5 --retry-delay 5 --max-time 180 -o "$K/bin/$1" "https://github.com/kamaycampos/affiliate-factory/releases/download/models/$1" || true
+    echo "$2  $K/bin/$1" | sha256sum -c --quiet || { echo "KEVIN CHECK: $1 did not arrive whole - nothing is built, the next run tries again"; exit 1; }
+  done
+  pip install -q --retries 8 sherpa-onnx
+fi
 # Liberation Sans is metrically identical to Arial and free to ship; Apple's
 # Arial file is not ours to publish in a public repository.
 ln -sf /usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf "$K/bin/arial_bold.ttf"

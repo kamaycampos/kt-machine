@@ -208,7 +208,26 @@ def fix_edges(key):
             print(f"  {c['slug']}: cut {c['in']}-{c['out']} -> {a}-{b}")
         c["in"], c["out"] = a, b
         keep.append(c)
-    p["clips"] = keep
+    # HAS HE FINISHED? (Kamay's yes, 31 Dec 2026; kt_ending.py, first made by Yaren) Settled here, before anything reads the
+    # plan, so the clip, its YouTube cut and its trial versions all end on the same finished sentence. Yaren's brand is hers.
+    done = []
+    for c in ([] if p["brand"].startswith("AR_") else keep):
+        try:
+            import kt_ending
+            out = (kt_payoff.snap_end(src, float(c["out"]), c["end_words"]) if c.get("end_words") else None) or float(c["out"])
+            fin, words, note = kt_ending.settle(src, out, c.get("end_words"))
+        except Exception as x:                                  # this check may never stop a build
+            print(f"  {c['slug']}: finished-thought check could not run ({type(x).__name__}: {x})")
+            done.append(c)
+            continue
+        if fin is None:
+            print(f"  {c['slug']}: he has not finished - {note} - dropped")
+            continue
+        if note:
+            print(f"  {c['slug']}: {note} ({float(c['out']):.2f} -> {fin:.2f})")
+            c["out"], c["end_words"] = fin, words
+        done.append(c)
+    p["clips"] = keep if p["brand"].startswith("AR_") else done
     json.dump(p, open(path, "w"), indent=1, ensure_ascii=False)
 
 
