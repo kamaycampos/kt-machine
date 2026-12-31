@@ -213,7 +213,9 @@
   "caption": "",
   "images": [
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day30_3_wish.jpg"
-  ]
+  ],
+  "tries": 1,
+  "last_error": "publish: The requested resource does not exist"
  },
  {
   "name": "story-dec31-1_book",
@@ -341,11 +343,11 @@
    "posted": "2026-12-30T14:36:27+0000"
   },
   "score": {
-   "read_at": "2026-12-30T22:59:46+00:00",
+   "read_at": "2026-12-31T00:00:28+00:00",
    "likes": 7,
    "comments": 0,
-   "views": 417,
-   "reach": 185,
+   "views": 430,
+   "reach": 194,
    "saved": 4,
    "shares": 0,
    "total_interactions": 11,
