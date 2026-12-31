@@ -27650,9 +27650,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-06T14:10",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_FROM/01_NEVER-GAVE-A-SPEECH-ON-HOW-TO_89s.mp4",
@@ -27665,9 +27666,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-07T07:53",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_HOW16/01_DONT-WANT-A-NEW-HOUSE_103s.mp4",
@@ -27682,7 +27684,8 @@
    "scheduled_at": "2027-01-06T17:25",
    "cta_keyword": "MIND",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_HOW17/01_IF-YOU-GO-TO-KTLEGALFUND_93s.mp4",
@@ -27695,9 +27698,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-07T13:56",
-   "cta_keyword": "MIND",
+   "cta_keyword": "POWER",
    "cta_variant": 6,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_HOW18/01_YOU-LOOK-AT-PEOPLE_99s.mp4",
@@ -27710,9 +27714,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-06T20:16",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "DREAM",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_RICH2/01_DONT-HAVE-COUNTER-INTENTIONS_101s.mp4",
@@ -27727,7 +27732,8 @@
    "scheduled_at": "2027-01-07T17:06",
    "cta_keyword": "GOLD",
    "cta_variant": 7,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY7/01_WHAT-IS-THEIR-MINDSET_99s.mp4",
@@ -27740,9 +27746,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-07T00:35",
-   "cta_keyword": "MIND",
+   "cta_keyword": "GOLD",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_YOUR4/01_WHERE-DID-HE-MAKE-HIS-MONEY_62s.mp4",
@@ -27755,9 +27762,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-07T11:13",
-   "cta_keyword": "WISH",
+   "cta_keyword": "MIND",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   }
  ]
 }
