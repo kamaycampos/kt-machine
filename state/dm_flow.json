@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2026-12-31 03:38",
+  "updated_utc": "2026-12-31 03:39",
   "per_day_utc": {
    "2026-12-25": {
     "dm1 with button": 3,
@@ -70,7 +70,7 @@
    },
    "2026-12-31": {
     "dm1 with button": 3,
-    "tap wish": 2,
+    "tap wish": 3,
     "last call": 1,
     "follow-up 2": 1,
     "follow-up 1": 1,
@@ -1152,8 +1152,11 @@
    "at": "2026-12-28T03:32:12.367468+00:00"
   },
   "1709879554167861": {
-   "open": "wish",
-   "at": "2026-12-28T04:37:24.605262+00:00"
+   "open": "partner",
+   "at": "2026-12-31T03:39:32.867352+00:00",
+   "got": [
+    "wish"
+   ]
   },
   "2397325310828712": {
    "open": "wish",
@@ -1518,7 +1521,7 @@
   },
   "2026-12-31": {
    "dm1 with button": 3,
-   "tap wish": 2,
+   "tap wish": 3,
    "last call": 1,
    "follow-up 2": 1,
    "follow-up 1": 1,
@@ -1718,9 +1721,10 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDEzMzAzODAwNTY0MzA5MzozMzE3OTQzODUxMzY5MDI0NTExMDIzMTgzNjQ5MjAzODE0NAZDZD": "2026-12-30T20:02:52.724191+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg5NjM0NzgxNzExOTkxMTozMzE3OTQ1MjE4NDM0MjYxNjE3MjY2Mjg1NTE5MjAxODk0NAZDZD": "2026-12-30T20:15:16.700688+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI4ODQxMDU4MTQ5NjQ3MTgzNDozMzE3OTczMDAzMTg1MjU1OTI3NTYwMDk4OTQwMzQ4MDA2NAZDZD": "2026-12-31T00:26:15.348698+00:00",
-  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTcxNDg5NjEzNTA3NjQzODozMzE3OTkxNzcxMzg4MzE0NzI3NTE0NDI3NTY5MzY2NjMwNAZDZD": "2026-12-31T03:15:51.924200+00:00"
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTcxNDg5NjEzNTA3NjQzODozMzE3OTkxNzcxMzg4MzE0NzI3NTE0NDI3NTY5MzY2NjMwNAZDZD": "2026-12-31T03:15:51.924200+00:00",
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY3MjA2MjYwNjMzMjk0NDozMzE3OTk0Mzg5NDgwNzczODk3NDg2MDA1OTI1MDUyNDE2MAZDZD": "2026-12-31T03:39:21.921577+00:00"
  },
- "read_until": "2026-12-31T03:36:43",
- "read_ok_at": "2026-12-31T03:38:43.605399+00:00",
+ "read_until": "2026-12-31T03:37:21",
+ "read_ok_at": "2026-12-31T03:39:21.921577+00:00",
  "swept": "2026-12-28 typed yes"
 }
