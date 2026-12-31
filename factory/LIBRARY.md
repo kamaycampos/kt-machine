@@ -1,9 +1,29 @@
 # KT library - Kevin's short videos (never posted)
 
-23 videos: 23 YouTube, 0 TikTok. Built by `factory/library_hunt.py` (every 3 h, Mac job ktweekly). Encrypted with FACTORY_KEY in releases `library`, `library2`...; full record in `library_index.json` (release `library`). Plus 37 Telegram videos: TELEGRAM_GOLD.md.
+43 videos: 43 YouTube, 0 TikTok. Built by `factory/library_hunt.py` (every 3 h, Mac job ktweekly). Encrypted with FACTORY_KEY in releases `library`, `library2`...; full record in `library_index.json` (release `library`). Plus 37 Telegram videos: TELEGRAM_GOLD.md.
 
 | id | from | length | size | Kevin's title |
 |---|---|---|---|---|
+| liby97dc8d56 | youtube | 0:48 | 1080x1920 | 15 Random Words, Recalled Forward and Backward / Kevin Trudeau |
+| liby6e74a56c | youtube | 0:58 | 1080x1920 | Why Wealthy People Get Fed Up First / Kevin Trudeau |
+| liby1b7a2399 | youtube | 0:38 | 1080x1920 | Every Affirmation Book Starts Here, and It's Wrong / Kevin Trudeau |
+| libya06b8d96 | youtube | 0:40 | 1080x1920 | Why He Kept His Rolls-Royce Dream to Himself / Kevin Trudeau |
+| liby8ad3bcf1 | youtube | 0:52 | 1080x1920 | Why Negativity Spreads Faster Than Good News / Kevin Trudeau |
+| liby275526ec | youtube | 0:55 | 1080x1920 | Why You Fall Apart When Someone's Watching / Kevin Trudeau |
+| libyec7b25e3 | youtube | 0:31 | 1080x1920 | Too Smart To Get Rich? |
+| libydca826ec | youtube | 0:30 | 1080x1920 | Losers Are Good at One Thing / Kevin Trudeau |
+| liby5f854256 | youtube | 1:20 | 1080x1920 | You Can Only Create What You Believe Is Possible / Kevin Trudeau |
+| liby11cec8ba | youtube | 0:41 | 1080x1920 | You're Broadcasting Lack / Kevin Trudeau |
+| liby0343f1a6 | youtube | 0:53 | 1080x1920 | I Was Never Focused on Making Money / Kevin Trudeau |
+| libye68a4293 | youtube | 0:37 | 1080x1920 | Bruce Lee's Secret Masterclass! |
+| liby1cb930e8 | youtube | 0:52 | 1080x1920 | The Richest Man Alive Took a Busboy Job / Kevin Trudeau |
+| liby95b19cea | youtube | 0:59 | 1080x1920 | Never Ask Me This While I'm Eating / Kevin Trudeau |
+| liby91e26731 | youtube | 0:56 | 1080x1920 | Your Affirmations Keep You Stuck / Kevin Trudeau |
+| liby142d28e0 | youtube | 0:24 | 1080x1920 | The Attitude Comes Before the Money / Kevin Trudeau |
+| liby07399b7f | youtube | 0:46 | 1080x1920 | Stop Telling Your Story / Kevin Trudeau |
+| liby91ca019c | youtube | 0:45 | 1080x1920 | You Can't Wait to Get Out of Bed / Kevin Trudeau |
+| liby68829902 | youtube | 0:38 | 1080x1920 | You can't answer this! |
+| libyfa03c9a5 | youtube | 0:52 | 1080x1920 | Why Once Is Never Enough / Kevin Trudeau |
 | liby19e5de2d | youtube | 1:06 | 1080x1920 | Shop for It Before You Have the Money / Kevin Trudeau |
 | libya3ec07bf | youtube | 0:46 | 1080x1920 | The Way You Do Anything / Kevin Trudeau |
 | libyc17636ad | youtube | 0:47 | 1080x1920 | One Word Killed Every Deal / Kevin Trudeau |
