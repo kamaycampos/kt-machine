@@ -214,8 +214,12 @@
   "images": [
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day30_3_wish.jpg"
   ],
-  "tries": 1,
-  "last_error": "publish: The requested resource does not exist"
+  "tries": 2,
+  "last_error": "publish: The requested resource does not exist",
+  "result": {
+   "media_id": "17975420036963674",
+   "posted": "2026-12-31T00:06:25+00:00"
+  }
  },
  {
   "name": "story-dec31-1_book",
@@ -370,7 +374,13 @@
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/energy/slide_6.jpg",
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/energy/slide_7.jpg",
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/energy/slide_8.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "18130974983034783",
+   "permalink": "https://www.instagram.com/p/Dhl5t6SvCE6/",
+   "posted": "2026-12-31T00:07:00+0000"
+  }
  },
  {
   "name": "999",
