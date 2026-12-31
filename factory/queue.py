@@ -32,6 +32,7 @@ brands, kinds, report, looks = set(), {}, [], {}
 # file takes the old one's slot and the old entry leaves the queue. If it does not pass, nothing
 # changes. A posted or half-posted clip is never touched.
 replaces = {}
+FILE_KEYS = {"file", "bytes", "media_tag", "cover", "look", "done", "status", "posted_at", "posting", "built_look"}
 same_clip = set()                                 # rebuilds that keep the waiting clip's own text
 # SECOND CHANCES. 6 Oct 2026: 205 clips planned, 103 queued - and every clip that
 # failed a gate was simply gone, because a plan that yields one clip is "built".
