@@ -27519,9 +27519,10 @@
    "bytes": 9320443,
    "done": false,
    "status": {
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out",
+    "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
-    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
    },
    "media_tag": "media5",
    "cover": true,
@@ -27533,16 +27534,14 @@
    "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
    "posting": false,
    "links": {
-    "youtube": "https://youtube.com/shorts/cFlEx8OWs7U"
+    "youtube": "https://youtube.com/shorts/cFlEx8OWs7U",
+    "instagram": "https://www.instagram.com/reel/DhoYS3kOfrE/"
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"How do you turn adversity into success? What's the mindset you have to have? Well, let's look at Michael Jordan. Let's look at some successful people. Michael Jordan said obstacles don't have to stop you. If you run into a wall, don't turn around and give up. Figure out how to climb it, go through it, or walk around it. Does that sound very similar to the possibility Thinkers Creed? Of course, it does. He knew the possibility Thinkers Creed.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
-   "posted_at": "2026-12-31T17:15",
+   "posted_at": "2026-12-31T18:13",
    "tiktok_retry": true,
    "tiktok_resend": true,
-   "ig_retried": 1,
-   "retry_only": [
-    "instagram"
-   ]
+   "ig_retried": 1
   },
   {
    "file": "KT_THE15T/01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_94s.mp4",
