@@ -1,13 +1,13 @@
 {
- "median_views": 282,
+ "median_views": 282.0,
  "hot_x": 5.0,
  "topics": [
   {
    "hook": "How to shut off your mind",
    "file": "KT_INSIDE/01_HOW-TO-SHUT-OFF-YOUR-MIND_53s.mp4",
-   "views": 497657,
-   "dms": 173,
-   "x_median": 1764.7,
+   "views": 502718,
+   "dms": 179,
+   "x_median": 1782.7,
    "terms": [
     "quiet",
     "shut",
@@ -19,9 +19,9 @@
   {
    "hook": "The rich get in before you",
    "file": "KT_CURTAIN/01_THEY-GET-IN-BEFORE-YOU-EVER-HEAR_55s.mp4",
-   "views": 53627,
+   "views": 53668,
    "dms": 9,
-   "x_median": 190.2,
+   "x_median": 190.3,
    "terms": [
     "quiet",
     "hears",
@@ -34,9 +34,9 @@
   {
    "hook": "Rich people never live within their means",
    "file": "KT_BABYLON/02_LIVING-WITHIN-YOUR-MEANS-IS-A-LIE_45s.mp4",
-   "views": 40399,
+   "views": 40485,
    "dms": 1,
-   "x_median": 143.3,
+   "x_median": 143.6,
    "terms": [
     "means",
     "subscription",
@@ -49,9 +49,9 @@
   {
    "hook": "How to write a goal like Bruce Lee's $10M",
    "file": "KT_CHIEFAIM/02_BRUCE-LEES-10-MILLION-DOLLAR-PROMISE_79s.mp4",
-   "views": 29924,
+   "views": 29951,
    "dms": 16,
-   "x_median": 106.1,
+   "x_median": 106.2,
    "terms": [
     "return",
     "bruce",
@@ -64,9 +64,9 @@
   {
    "hook": "The secret to getting what you ask for",
    "file": "KT_CHIEFAIM/01_THE-CRIMINAL-EXCHANGE-WITH-THE-UNIVERSE_142s.mp4",
-   "views": 28886,
+   "views": 28950,
    "dms": 32,
-   "x_median": 102.4,
+   "x_median": 102.7,
    "terms": [
     "exchange",
     "burger",
@@ -79,9 +79,9 @@
   {
    "hook": "Never curse the person who hurt you",
    "file": "KT_BLESSWORDS/01_CURSING-THEM-HURTS-YOU-100-TIMES-MORE_115s.mp4",
-   "views": 13773,
+   "views": 13799,
    "dms": 7,
-   "x_median": 48.8,
+   "x_median": 48.9,
    "terms": [
     "curse",
     "regardless",
@@ -94,9 +94,9 @@
   {
    "hook": "The secret to money fits in one small book",
    "file": "KT_QUICKREAD/01_THE-LITTLE-RED-BOOK-THAT-WORKS_52s.mp4",
-   "views": 9257,
+   "views": 9276,
    "dms": 8,
-   "x_median": 32.8,
+   "x_median": 32.9,
    "terms": [
     "fits",
     "simplest",
@@ -109,16 +109,16 @@
   {
    "hook": "The secret to Andrew Carnegie's mastermind circle",
    "file": "KT_MASTERMIND/02_THE-700-BILLION-DOLLAR-MASTERMIND_105s.mp4",
-   "views": 6413,
+   "views": 6435,
    "dms": 0,
-   "x_median": 22.7,
+   "x_median": 22.8,
    "terms": [
     "mastermind",
     "hill",
+    "carnegie",
     "introduce",
     "belonged",
-    "harmony",
-    "andrew"
+    "harmony"
    ]
   }
  ],
