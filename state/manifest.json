@@ -27197,8 +27197,13 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"you feel like you're swimming upstream when it comes to making money. It feels like you're walking up a mountain with this 150-pound pack on your back that's just weighing you down. It's like you're trying to move forward, but there's 100-mile-an-hour headwind. So you're trying to make money, and you're feeling like, \"I feel like something is pushing against me.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "hook": "How to stop swimming upstream with money",
    "bytes": 13558385,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -27206,7 +27211,17 @@
    "cta_keyword": "DREAM",
    "cta_kind": "offer",
    "cta_variant": 0,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1052833753854167/",
+    "instagram": "https://www.instagram.com/reel/Dhn37ZvBJS2/",
+    "youtube": "https://youtube.com/shorts/A8kb1J20cfA"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"you feel like you're swimming upstream when it comes to making money. It feels like you're walking up a mountain with this 150-pound pack on your back that's just weighing you down. It's like you're trying to move forward, but there's 100-mile-an-hour headwind. So you're trying to make money, and you're feeling like, \"I feel like something is pushing against me.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-31T13:30",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_WHYH/01_THIS-IS-WHY-YOU-SHOULD-TAKE-ACTION-NOW_84s.mp4",
