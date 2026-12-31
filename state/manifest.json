@@ -26611,7 +26611,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -26629,8 +26629,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"The very first step is not in any book, the very first step that's in your Wishes Your Command, as part of the formula, that first step is not in any book on how to manifest goals, dreams, and desires, and without it, it doesn't work.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-30T20:44",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-31T12:31",
+   "tiktok_buffer_at": "2026-12-31T12:31",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_INSIDE2/01_YOU-HAVE-A-WEALTH_98s.mp4",
