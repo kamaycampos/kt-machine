@@ -27024,7 +27024,12 @@
    "hook": "Never tell anyone your big goal",
    "bytes": 53191006,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -27032,7 +27037,16 @@
    "cta_keyword": "WISH",
    "cta_kind": "offer",
    "cta_variant": 4,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhmSW7HxxKU/",
+    "youtube": "https://youtube.com/shorts/b1WVNWU_GBY"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"Don't tell anyone your goal. Don't tell anyone your dream or your desire. Don't tell anyone what you're trying to attain. Because the moment you open your mouth and share it with somebody else, that's the moment that dream begins to die. Every single person subconsciously or consciously will try to steal that dream because they want you to fail.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-30T22:43",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_KEVIN2H/01_THE-HIPPOCAMPUS-AND-WEALTH_62s.mp4",
