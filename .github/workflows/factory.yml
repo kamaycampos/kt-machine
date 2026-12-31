@@ -38,6 +38,7 @@ jobs:
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }      # the newest code, also after hours in line (31 Dec 2026)
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - uses: actions/cache@v4
@@ -71,6 +72,7 @@ jobs:
       count: ${{ steps.l.outputs.count }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }      # the newest code, also after hours in line (31 Dec 2026)
       - id: l
         run: python factory/transcripts_index.py list
 
@@ -86,6 +88,7 @@ jobs:
         vid: ${{ fromJSON(needs.tlist.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }      # the newest code, also after hours in line (31 Dec 2026)
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - uses: actions/cache@v4
@@ -100,6 +103,7 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }      # the newest code, also after hours in line (31 Dec 2026)
       - name: Record every finished transcript (single writer)
         run: python factory/transcripts_index.py mark
       - name: Transcripts readable by the planning agent
