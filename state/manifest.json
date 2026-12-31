@@ -27729,9 +27729,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-08T19:52",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "DREAM",
    "cta_variant": 4,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_IF2/01_YOU-BOTH-HAVE-THE-SAME-GOAL_100s.mp4",
@@ -27744,9 +27745,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-08T10:53",
-   "cta_keyword": "WISH",
+   "cta_keyword": "GOLD",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_READINGX/01_RICH-PEOPLE-SPEND-TIME-INVESTING_85s.mp4",
@@ -27823,9 +27825,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-09T07:47",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_variant": 6,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_THE29/01_YOU-CANT-DO-SOMETHING-YOU-LOVE_85s.mp4",
@@ -27838,9 +27841,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-08T13:54",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_THIS/01_WHAT-TYPE-OF-BUSINESS-DO-YOU-OWN_60s.mp4",
@@ -27853,9 +27857,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-09T12:01",
-   "cta_keyword": "WISH",
+   "cta_keyword": "MIND",
    "cta_variant": 7,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_THIS/02_YOU-CAN-LIST-A-HUNDRED-FAILURE-HABITS_51s.mp4",
@@ -27868,9 +27873,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-08T07:50",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "DREAM",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_TIPS3X/01_WHAT-DO-YOU-HAVE-IN-YOUR-HOUSE_96s.mp4",
@@ -27917,7 +27923,8 @@
    "scheduled_at": "2027-01-08T17:05",
    "cta_keyword": "MIND",
    "cta_variant": 3,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY5HTX/01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_97s.mp4",
@@ -27978,9 +27985,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-09T00:07",
-   "cta_keyword": "WISH",
+   "cta_keyword": "GOLD",
    "cta_variant": 5,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   }
  ]
 }
