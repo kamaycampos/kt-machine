@@ -67,6 +67,7 @@ if not os.path.exists(srt):
             break
     print("transcript:", os.path.exists(srt), srt)
 import kt_lock
+import kt_sync_check as _sync
 print("locked now published:", kt_lock.sync())
 h = R.height(mp4)
 out = "/tmp/shard_out"
@@ -139,9 +140,13 @@ else:
                 import subprocess as _sp2
                 _yd = f"/tmp/ytfull/{c['slug']}"
                 os.makedirs(_yd, exist_ok=True)
-                _sp2.run([sys.executable, os.path.join(R.K, "kt_render.py"), key, "--apply", "--only", c["slug"]],
-                         cwd=R.K, env=dict(os.environ, KT_LOOK=_yl, KT_OUT=_yd), timeout=3600)
+                _ycopy = lambda env: _sp2.run([sys.executable, os.path.join(R.K, "kt_render.py"), key, "--apply", "--only", c["slug"]],
+                                              cwd=R.K, env=dict(env, KT_LOOK=_yl, KT_OUT=_yd), timeout=3600)
+                _ycopy(os.environ)
                 _main = [f for f in glob.glob(os.path.join(_yd, "*.mp4")) if "__" not in os.path.basename(f)]
+                if _main and not _sync.prove(_main[0], _ycopy):      # its captions are graded too (31 Dec 2026)
+                    print(f"youtube full-screen cut of {c['slug']} refused: its captions are not on his voice")
+                    _main = []
                 # 22 Nov 2026: THE WHOLE CLIP, UNDER ITS OWN NAME. This copy used to be saved as
                 # "__yt59" (and cut to 59 s when the clip was longer). The cloud poster never
                 # downloaded a "__yt59" file, so every Short from 20-22 Nov still went up in the wide
@@ -181,9 +186,11 @@ if h >= GATE and not p.get("test") and vshard:
             hk = hk if isinstance(hk, list) else [hk]
             vdir = f"/tmp/variants/{c['slug']}/V{i}"
             os.makedirs(vdir, exist_ok=True)
-            _sp.run([sys.executable, os.path.join(R.K, "kt_render.py"), key, "--apply", "--only", c["slug"]],
-                    cwd=R.K, env=dict(os.environ, HOOK_OVERRIDE="|".join(hk), KT_OUT=vdir, NO_SIDE_CUTS="1"))
+            _vcopy = lambda env: _sp.run([sys.executable, os.path.join(R.K, "kt_render.py"), key, "--apply", "--only", c["slug"]],
+                                         cwd=R.K, env=dict(env, HOOK_OVERRIDE="|".join(hk), KT_OUT=vdir, NO_SIDE_CUTS="1"))
+            _vcopy(os.environ)
             got = [f for f in glob.glob(os.path.join(vdir, "*.mp4")) if "__" not in os.path.basename(f)]
+            got = [f for f in got if _sync.prove(f, _vcopy)]         # its captions are graded too (31 Dec 2026)
             if got:
                 name = f"VAR__{p['brand']}__{c['slug']}__V{i}.mp4"
                 shutil.copy(got[0], os.path.join(out, name))

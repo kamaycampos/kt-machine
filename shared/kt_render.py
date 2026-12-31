@@ -1986,7 +1986,30 @@ def warp_words(words, path):
     if not words or not path:
         return words
     try:
-        pts = sorted((float(a), float(e)) for a, e in json.load(open(path)))
+        raw = json.load(open(path))
+        if isinstance(raw, dict):
+            # ONLY THE CAPTIONS THAT ARE OFF (31 Dec 2026): each one's first word goes to the moment it is heard; every
+            # other word stays exactly where it was.
+            out, n = [list(w) for w in words], 0
+            bare = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
+            for a, e, first in raw.get("exact") or []:
+                t = float(a) + 0.10                      # a caption opens 0.10 s before its word
+                near = [k for k, w in enumerate(out) if abs(w[0] - t) <= 0.30 and bare(w[2]) == bare(first)]
+                if not near:
+                    continue
+                k = min(near, key=lambda j: abs(out[j][0] - t)); new = max(0.0, out[k][0] - float(e)); n += 1
+                out[k][0] = new; out[k][1] = max(out[k][1] if e < 0 else new + 0.05, new + 0.05)
+                for j in range(k + 1, len(out)):         # late words behind it never come before it
+                    if out[j][0] >= out[j - 1][0]:
+                        break
+                    out[j][0] = out[j - 1][0] + 0.02; out[j][1] = max(out[j][1], out[j][0] + 0.05)
+                for j in range(k - 1, -1, -1):           # and the words before it never after it
+                    if out[j][0] <= out[j + 1][0]:
+                        break
+                    out[j][0] = max(0.0, out[j + 1][0] - 0.02); out[j][1] = out[j + 1][0]
+            print(f"      captions re-timed word by word: {n} caption(s) moved to their word, the rest untouched")
+            return [tuple(w) for w in out]
+        pts = sorted((float(a), float(e)) for a, e in raw)
     except (OSError, ValueError, TypeError):
         return words
     if len(pts) < 5:

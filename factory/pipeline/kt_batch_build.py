@@ -170,7 +170,7 @@ def main():
             s = subprocess.run([sys.executable, os.path.join(HOME, "kt_sync_check.py"), mp4],
                                capture_output=True, text=True, cwd=HOME, env=senv)
             off = constant_offset(s.stdout) if s.returncode else None
-            shift = None
+            shift, warped = None, False
             if off is not None:
                 # every caption late (or early) by the same amount: move them by the
                 # measured amount, render this clip once more, and judge it again
@@ -188,6 +188,7 @@ def main():
             # Once per clip, only for timing - speech with no caption is a different fault.
             if (s.returncode and "captions vs the sound" in s.stdout and "UNCAPTIONED" not in s.stdout
                     and os.path.exists(anchors)):
+                warped = True
                 log(f"  WARP {f}: {s.stdout.strip()[-120:]} - re-timing each caption once")
                 wenv = dict(os.environ, CAPTION_WARP=anchors) | ({"CAPTION_SHIFT": shift} if shift else {})
                 rr = subprocess.run([sys.executable, os.path.join(HOME, "kt_render.py"), key, "--apply",
@@ -196,9 +197,9 @@ def main():
                     log(f"  WARP render did not apply: {(rr.stdout + rr.stderr)[-300:]}")
                 s = subprocess.run([sys.executable, os.path.join(HOME, "kt_sync_check.py"), mp4],
                                    capture_output=True, text=True, cwd=HOME)
-            if os.path.exists(anchors):
-                os.remove(anchors)
             if s.returncode:
+                if os.path.exists(anchors):
+                    os.remove(anchors)
                 log(f"  FAIL {f}: {s.stdout.strip()[-220:]}")
                 for side in glob.glob(os.path.splitext(mp4)[0] + "*"):
                     shutil.move(side, os.path.join(FAILED, os.path.basename(side)))
@@ -209,10 +210,22 @@ def main():
                 cxs = source_face_cx(os.path.join(SRC_DIR, p["source"]), float(plan_c["in"]), float(plan_c["out"]))
                 if cxs is not None:
                     log(f"  REAIM {f}: {seen[1]} - crop moved to the speaker at x={cxs:.2f}, rendering once more")
-                    renv = dict(os.environ, CROP_CX=f"{cxs:.3f}") | ({"CAPTION_SHIFT": shift} if shift else {})
+                    renv = dict(os.environ, CROP_CX=f"{cxs:.3f}") | ({"CAPTION_SHIFT": shift} if shift else {}) \
+                        | ({"CAPTION_WARP": anchors} if warped else {})
                     subprocess.run([sys.executable, os.path.join(HOME, "kt_render.py"), key, "--apply",
                                     "--only", m.group(1)], capture_output=True, text=True, cwd=HOME, env=renv)
                     seen = speaker_in_frame(mp4, opener=bool(plan_c.get("opener")))
+                    # THE FILE THAT SHIPS IS THE FILE THAT IS GRADED (31 Dec 2026): this render used to drop the re-time
+                    # and nothing looked at its captions again.
+                    s = subprocess.run([sys.executable, os.path.join(HOME, "kt_sync_check.py"), mp4],
+                                       capture_output=True, text=True, cwd=HOME)
+            if os.path.exists(anchors):
+                os.remove(anchors)
+            if s.returncode:
+                log(f"  FAIL {f}: {s.stdout.strip()[-220:]}")
+                for side in glob.glob(os.path.splitext(mp4)[0] + "*"):
+                    shutil.move(side, os.path.join(FAILED, os.path.basename(side)))
+                continue
             if seen and not seen[0]:
                 log(f"  FAIL {f}: speaker not in the posted frame ({seen[1]})")
                 for side in glob.glob(os.path.splitext(mp4)[0] + "*"):

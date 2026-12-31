@@ -52,7 +52,9 @@ for c in clips:
 # before the designed covers (13 Nov) posts with a random frame as its cover. Only re-post clips that have one.
 pick = [c for f, c in first.items() if not AR(f) and c.get("cover") and views.get(f, 0) >= med and age(c["posted_at"]) >= AGE_D
         and last_encore.get(f, 999) >= GAP_D and f not in {q["file"] for q in queue}]
-pick.sort(key=lambda c: -views[c["file"]])
+# CAPTIONS ON HIS VOICE FIRST (31 Dec 2026): every clip posted from 1 Jan 2027 on had each caption graded; older ones never
+# did, so they come back only when there is nothing else.
+pick.sort(key=lambda c: (c["posted_at"] < "2027-01-01", -views[c["file"]]))
 added = []
 for c in pick[:ADD]:
     n = {k: v for k, v in c.items() if k in ("file", "caption", "hook", "cta_keyword", "cta_kind", "links", "bytes",

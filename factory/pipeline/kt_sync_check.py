@@ -48,7 +48,7 @@ def norm(w):
     return re.sub(r"[^a-z0-9]", "", w.lower())
 
 
-EVERY_P90, EVERY_FAR, EVERY_SHARE = 0.40, 0.50, 0.08     # see every_caption()
+EVERY_P90, EVERY_FAR = 0.40, 0.50     # see every_caption()
 
 
 def every_caption(mp4, bursts):
@@ -78,7 +78,42 @@ def every_caption(mp4, bursts):
         return None
     if got is words or [w[0] for w in got] == [w[0] for w in words]:
         return None
-    return [(a, a + LEAD_IN - got[i][0]) for i, a in first if i < len(got)]
+    out = [(a, a + LEAD_IN - got[i][0]) for i, a in first if i < len(got)]
+    return second_opinion(mp4, bursts, out, kt_align)
+
+
+def second_opinion(mp4, bursts, graded, kt_align):
+    """A caption that looks far off is measured again on its own few seconds of sound (31 Dec 2026).
+
+    13 clips, 13 captions over 0.35 s: 8 were false (said "0.8-1.0 s late", really 0.03-0.05 s: the long pass had put a word
+    on the wrong side of a pause) and 3 were real, on screen 0.4-1.0 s EARLY. One grade cannot tell them apart; the
+    short piece can. A clear answer (score 0.5+) replaces the first; an unclear one is left as it was."""
+    if all(abs(d) <= 0.35 for _a, d in graded):
+        return graded
+    import numpy as np
+    raw = subprocess.run([FF, "-loglevel", "error", "-i", mp4, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True).stdout
+    x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+    at = {round(b[0], 3): i for i, b in enumerate(bursts)}
+    out = []
+    for a, d in graded:
+        i = at.get(round(a, 3))
+        if abs(d) > 0.35 and i is not None:
+            lo, hi = max(0, i - 3), min(len(bursts), i + 4)
+            t0, t1 = max(0.0, bursts[lo][0] - 0.8), bursts[hi - 1][1] + 0.8
+            ws, mark = [], 0
+            for k in range(lo, hi):
+                if k == i:
+                    mark = len(ws)
+                ws += [(bursts[k][0], bursts[k][1], w) for w in bursts[k][2].split()]
+            try:
+                r = kt_align._align_chunk(x[int(t0 * 16000):int(t1 * 16000)], ws, t0)
+            except Exception:
+                r = None
+            if r and r[mark] and r[mark][2] >= 0.5:
+                d = a + LEAD_IN - r[mark][0]
+        out.append((a, d))
+    return out
 
 
 def check(mp4):
@@ -209,16 +244,25 @@ def check(mp4):
     if every:
         off = sorted(abs(d) for _a, d in every)
         e90, far = off[int(len(off) * 0.9)] if len(off) > 9 else off[-1], sum(d > EVERY_FAR for d in off)
+        med, p90 = st.median(d for _a, d in every), e90      # the re-time reads these: never whisper's guess again
         how += f" [every caption: {len(off)}, worst-10% {e90:.2f}s, {far} over {EVERY_FAR:.1f}s]"
         # THIS GRADE DECIDES (31 Dec 2026). The pause grade is whisper's guess of which word follows a pause; when it
         # was wrong, a clip pinned to 0.04 s was "re-timed" by that guess and came out worse than before.
-        ok = e90 <= EVERY_P90 and far <= max(2, EVERY_SHARE * len(off))
+        # NOT ONE CAPTION OVER HALF A SECOND OFF (31 Dec 2026, Kamay: "never happen again"). The old allowance (2, or 8%)
+        # was there for the false alarms the second opinion now clears.
+        ok = e90 <= EVERY_P90 and far == 0
         if not ok:
             if os.environ.get("SYNC_ANCHORS"):        # the re-time moves each caption by its own measured error
                 try:
-                    json.dump(sorted(every), open(os.environ["SYNC_ANCHORS"], "w"))
+                    starts = {round(b[0], 3): b[2].split()[0] for b in bursts if b[2].split()}
+                    json.dump({"exact": [[a, d, starts.get(round(a, 3), "")] for a, d in sorted(every) if abs(d) > 0.35]}
+                              if e90 <= EVERY_P90 else sorted(every), open(os.environ["SYNC_ANCHORS"], "w"))
                 except OSError:
                     pass
+    else:
+        # NOT GRADED = NOT SHIPPED (31 Dec 2026). With no aligner, or a sound it refused, the whisper grade above used to
+        # decide alone: the very grade that let the late captions out. The clip is refused and built again instead.
+        return False, "TIMING NOT PROVEN - the captions could not be graded against his voice, so the clip is not used"
     # AND NOTHING SPOKEN GOES UNCAPTIONED. 16 Sept 2026: a rule meant to drop a
     # half-syllable deleted five whole seconds of captions from the YWIYC
     # flagship ("...New York City at the Carnegie Deli") and the timing check
@@ -287,6 +331,24 @@ def check(mp4):
         ok = False
     return ok, (f"{len(err)} captions vs the sound{how}  median {med:+.2f}s  worst-10% {p90:.2f}s  "
                 f"| words captioned {cover:.0%}" + (f"  UNCAPTIONED SPEECH {holes}" if holes else ""))
+
+
+def prove(mp4, rerender):
+    """For a copy made by its own render (the YouTube cut, a trial hook): graded like the clip itself, 31 Dec 2026.
+
+    These copies were never graded. rerender(env) renders the copy again with that environment. True = on his voice."""
+    anchors = os.path.splitext(mp4)[0] + "__anchors.json"
+    me = [sys.executable, os.path.abspath(__file__), mp4]
+    try:
+        s = subprocess.run(me, capture_output=True, text=True, env=dict(os.environ, SYNC_ANCHORS=anchors))
+        if s.returncode and os.path.exists(anchors) and "UNCAPTIONED" not in s.stdout and "NOT PROVEN" not in s.stdout:
+            rerender(dict(os.environ, CAPTION_WARP=anchors))
+            s = subprocess.run(me, capture_output=True, text=True)
+    finally:
+        if os.path.exists(anchors):
+            os.remove(anchors)
+    print(f"copy timing: {(s.stdout.strip() or s.stderr.strip())[-260:]}")
+    return s.returncode == 0
 
 
 def main():
