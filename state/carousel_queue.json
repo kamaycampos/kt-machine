@@ -263,7 +263,12 @@
   "caption": "",
   "images": [
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_3_wish.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "18145168849554189",
+   "posted": "2026-12-31T14:05:53+00:00"
+  }
  },
  {
   "name": "momentum",
