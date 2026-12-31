@@ -501,6 +501,19 @@ def free_call_link():
     return ""
 
 
+def kt_offer_line(kw, platform="instagram"):
+    """THE KT ASK ALWAYS NAMES THE GIFT (31 Dec 2026, Kamay via Muse: the 5:09 AM MIND reel said only "Comment
+    MIND to get access" - 1,162 plays, 0 comments; "EVERY caption CTA must name exactly what they get and the
+    deadline while it lasts. No vague 'get access' CTAs"). One line for every KT ask, offer and question posts
+    alike. Never names Kevin (the Sep 25 public-figure takedown)."""
+    if free_call_link():
+        return (f"Comment {kw} and I\u2019ll send you the free recorded call plus the Your Wish Is Your Command full "
+                f"audio and ebook. The recording comes down after Dec 31.")
+    # after the recording comes down: his own wording (31 Dec 2026)
+    bio = " Or tap the link in my bio \u2b50" if platform == "instagram" and _bio_has_link() else ""
+    return f"Comment {kw} and I\u2019ll DM you Your Wish Is Your Command, the full audio and ebook, free \U0001F3A7{bio}"
+
+
 def _is_kt(brand):
     """Kevin's own account (not WB, not Yaren's AR)."""
     return cred_prefix(brand) in FALLBACK_BRANDS or not brand
@@ -655,7 +668,11 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
                 and not (platform == "facebook" and _fb_no_dm(brand))
                 and ((platform == "instagram") == (v % 2 == 0)
                      or (platform == "instagram" and _fb_no_dm(brand)))):
-            cta = f"{cta}\n\nComment {kw} to get access."
+            # KT: the ask names the gift (31 Dec 2026); on Instagram it leads the caption (below), so not twice
+            if _is_kt(brand) and platform in ("instagram", "facebook"):
+                cta = cta if platform == "instagram" else f"{cta}\n\n{kt_offer_line(kw, platform)}"
+            else:
+                cta = f"{cta}\n\nComment {kw} to get access."
     elif cred_prefix(brand) == "AR":
         cta = ar_ask("\n".join(body), kw, url, platform, variant)
     elif platform in ("instagram", "facebook"):
@@ -680,8 +697,8 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
         # the keyword ask to Facebook: read on Instagram itself, CATALYST (v1) and BELLAGIO (v3)
         # went out as "offer" posts with no "Comment ..." line anywhere. Half of KT's offer posts
         # asked nobody for anything.
-        if platform == "instagram" and _fb_no_dm(brand):
-            mine = True
+        if platform == "instagram" and (_fb_no_dm(brand) or _is_kt(brand)):
+            mine = True        # 31 Dec 2026: every KT Instagram caption asks and names the gift (Kamay via Muse)
         if platform == "facebook" and _fb_no_dm(brand):
             mine = False       # no dead "Comment X" where nothing answers (5 Dec 2026)
         if not mine:
@@ -695,7 +712,9 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
             # page. Yaren's bio has no link at all; she delivers by DM.
             # 3 Dec 2026: KT's bio has NO link (Instagram flagged links.fans; he removed both).
             # state/extra_links.json instagram.bio_has_link says whether the bio holds one.
-            if url and platform == "instagram" and _bio_has_link():
+            if _is_kt(brand):
+                cta = kt_offer_line(kw, platform)      # names the gift, never "get access" (31 Dec 2026)
+            elif url and platform == "instagram" and _bio_has_link():
                 cta = f"Comment {kw} to get access \u2014 or tap the link in my bio."
             else:
                 cta = f"Comment {kw} and I\u2019ll send it to you."
@@ -777,8 +796,9 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
     # Your Wish audios + the ebook), so the line promises exactly that and nothing else. Four
     # wordings turn with the clip's variant so first lines do not repeat. A caption whose own first
     # line already asks (the planner's, an Episode's) is left as written. Not AR (Yaren's captions).
-    if (mine_only and platform == "instagram" and ask != "question" and kw
-            and cta and f"Comment {kw}" in cta and cred_prefix(brand) != "WB"):
+    if (mine_only and platform == "instagram" and kw and cred_prefix(brand) != "WB"
+            and ((ask != "question" and cta and f"Comment {kw}" in cta)
+                 or (ask == "question" and _is_kt(brand)))):   # 31 Dec 2026: KT question posts ask too
         _first = next((l for l in body if l.strip()), "")
         if "comment" not in _first.lower():
             _v = variant if isinstance(variant, int) else 0
@@ -792,13 +812,15 @@ def caption_for(platform, caption, brand="", keyword="", ask="", variant=None):
                 f"The full method is in a free audio training. Comment {kw} and I\u2019ll send it to you.",
                 f"This is one piece of it. Comment {kw} for the Your Wish Is Your Command audio + ebook, free.",
             )[_v % 4]
-            if _is_kt(brand) and free_call_link():
-                # FREE CALL FIRST UNTIL DEC 31 (22 Dec 2026, Kamay). The DM now opens on the free call
-                # + the audios, so the ask names both, with the deadline. Still never names Kevin.
-                # 25 Dec 2026, Kamay ("work with this ... yes to all"): one lead line, his wording, without
-                # Kevin's name in it (the Nov 23 public-figure rule above still stands).
-                _lead = (f"Comment {kw} and I\u2019ll send you the free recorded call plus the Your Wish Is Your Command "
-                         f"audio and ebook. The recording comes down after Dec 31.")
+            if _is_kt(brand):
+                # FREE CALL FIRST UNTIL DEC 31 (22 Dec 2026), then the Wish full audio + ebook in his words: the one
+                # KT line (kt_offer_line, 31 Dec 2026). Still never names Kevin (Nov 23 public-figure rule).
+                _lead = kt_offer_line(kw, platform)
+            if _is_kt(brand):   # the same full ask is not said twice (31 Dec 2026)
+                out = [(l.replace(_lead, "").strip() if _lead in l else l) for l in out]
+                out = [l for i_, l in enumerate(out) if l.strip() or (i_ and out[i_ - 1].strip())]
+                while out and not out[-1].strip():
+                    out.pop()
             out = [_lead, ""] + out
     if tags:
         out += [""] + tags
