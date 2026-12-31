@@ -1,5 +1,5 @@
 {"_why": "30 Dec 2026: every key that dies on a date, so nobody finds out from a silent TikTok. The watchdog emails from alarm_days before. After renewing, change the date here.",
  "keys": [
-  {"name": "Buffer key (KT + WB TikTok)", "expires": "2027-01-03", "alarm_days": 21, "fix": "Buffer > Settings > API > New Key (longest expiry), copy it, run ~/Kamay/bin/buffer_key.sh"},
+  {"name": "Buffer key (KT + WB TikTok)", "expires": "2027-12-29", "alarm_days": 21, "fix": "Buffer > Settings > API > New Key (longest expiry), copy it, run ~/Kamay/bin/buffer_key.sh"},
   {"name": "Meta access (Instagram + Facebook posting and DMs)", "expires": "2027-03-07", "alarm_days": 30, "fix": "one Facebook sign-in, with Claude"}
  ]}
