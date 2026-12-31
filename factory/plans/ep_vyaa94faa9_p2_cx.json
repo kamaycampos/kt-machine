@@ -1,0 +1,26 @@
+{
+ "source": "vyaa94faa9.mp4",
+ "test": false,
+ "brand": "KT_FROMX",
+ "note": "31 Dec 2026 - same clip built again: one or more captions off his voice (kt_sync_check, every caption). From ep_vyaa94faa9_p2.json",
+ "replaces": {
+  "NEVER-GAVE-A-SPEECH-ON-HOW-TO": "KT_FROM/01_NEVER-GAVE-A-SPEECH-ON-HOW-TO_89s.mp4"
+ },
+ "same_clip": true,
+ "clips": [
+  {
+   "slug": "NEVER-GAVE-A-SPEECH-ON-HOW-TO",
+   "in": 0.0,
+   "out": 92.1,
+   "start_words": "I never gave a speech",
+   "end_words": "your wish is your command.",
+   "hook": [
+    "Never take advice",
+    "from people who failed"
+   ],
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"I never gave a speech on how to make money or how to manifest anything until I had generated over $5 billion in business. Now, you find another guy out there, and there may be one. I don't know who they are. All of the people out there teaching how to manifest, how to manifest goals and dreams, how to create your reality with your mind, they have never done anything.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook_kind": "headline"
+  }
+ ]
+}

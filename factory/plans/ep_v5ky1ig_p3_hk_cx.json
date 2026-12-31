@@ -1,0 +1,26 @@
+{
+ "source": "v5ky1ig.mp4",
+ "test": false,
+ "brand": "KT_HOW10HX",
+ "note": "31 Dec 2026 - same clip built again: one or more captions off his voice (kt_sync_check, every caption). From ep_v5ky1ig_p3_hk.json",
+ "replaces": {
+  "YOU-PUT-IT-UP": "KT_HOW10H/01_YOU-PUT-IT-UP_99s.mp4"
+ },
+ "same_clip": true,
+ "clips": [
+  {
+   "slug": "YOU-PUT-IT-UP",
+   "in": 0.0,
+   "out": 103.36,
+   "start_words": "You put it up, and",
+   "end_words": "it starts giving you heat.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You put it up, and you drive people to that landing page, or you have affiliates drive people and pay them a commission, and you sit back, and you collect the money. That's how today it's easier than ever before. Easier than ever before. This is The Kevin Trudeau Show. I am exposing the corruption in government and in major multinational corporations. We're telling you the things that they don't want you to know that will make your life better.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "How to get affiliates",
+    "to sell for you"
+   ],
+   "hook_kind": "headline"
+  }
+ ]
+}

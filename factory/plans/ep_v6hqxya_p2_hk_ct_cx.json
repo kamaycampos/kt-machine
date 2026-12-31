@@ -1,0 +1,26 @@
+{
+ "source": "v6hqxya.mp4",
+ "test": false,
+ "brand": "KT_WHY5HTX",
+ "note": "31 Dec 2026 - same clip built again: one or more captions off his voice (kt_sync_check, every caption). From ep_v6hqxya_p2_hk_ct.json",
+ "replaces": {
+  "IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS": "KT_WHY5HT/01_IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS_97s.mp4"
+ },
+ "same_clip": true,
+ "clips": [
+  {
+   "slug": "IF-YOURE-IN-BUSINESS-YOUR-PLANT-BURNS",
+   "in": 19.4,
+   "out": 115.64,
+   "start_words": "If you're in business, your",
+   "end_words": "situations that I'm facing with.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"If you're in business, your plant burns down. You lose several major clients in one week, majorly affecting your cash flow. The bank calls a note. You get turned down on a credit application that you thought for sure you were going to get approved for, and you needed that money to build your business, and it didn't happen. You get turned down for the mortgage. You get fired from a job. Your partner leaves you that you get a surprise filing for divorce.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "Never panic when",
+    "everything goes wrong"
+   ],
+   "hook_kind": "headline"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "source": "v596rrd.mp4",
+ "test": false,
+ "brand": "KT_HOW17X",
+ "note": "31 Dec 2026 - same clip built again: one or more captions off his voice (kt_sync_check, every caption). From ep_v596rrd_p2.json",
+ "replaces": {
+  "IF-YOU-GO-TO-KTLEGALFUND": "KT_HOW17/01_IF-YOU-GO-TO-KTLEGALFUND_93s.mp4"
+ },
+ "same_clip": true,
+ "clips": [
+  {
+   "slug": "IF-YOU-GO-TO-KTLEGALFUND",
+   "in": 853.1,
+   "out": 945.26,
+   "start_words": "if you go to ktlegalfund.com",
+   "end_words": "world as a movie critic.",
+   "hook": [
+    "Do this if you",
+    "want absolute protection"
+   ],
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"if you go to ktlegalfund.com, make a contribution of a thousand dollars, we'll send you one absolutely free. There is a maximum of five. You can't get more than five because it's first come first serve. This is something you should have in your house. I believe the energy there and I've had, you can have machines look at this. I've had psychics look at it and they are blown away by the energy that it radiates.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook_kind": "headline"
+  }
+ ]
+}

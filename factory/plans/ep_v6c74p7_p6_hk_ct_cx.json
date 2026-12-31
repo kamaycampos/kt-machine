@@ -1,0 +1,26 @@
+{
+ "source": "v6c74p7.mp4",
+ "test": false,
+ "brand": "KT_THE22HTX",
+ "note": "31 Dec 2026 - same clip built again: one or more captions off his voice (kt_sync_check, every caption). From ep_v6c74p7_p6_hk_ct.json",
+ "replaces": {
+  "YOU-HAVE-A-BUCKET-OF-THE-COMMON": "KT_THE22HT/01_YOU-HAVE-A-BUCKET-OF-THE-COMMON_94s.mp4"
+ },
+ "same_clip": true,
+ "clips": [
+  {
+   "slug": "YOU-HAVE-A-BUCKET-OF-THE-COMMON",
+   "in": 197.0,
+   "out": 293.0,
+   "start_words": "you have a bucket of",
+   "end_words": "financial security and financial freedom.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"you have a bucket of the common denominators that all successful people know and do, all the traits, all the activities, all the mindsets. But there's very few that use all of them. Does that make sense? And so there's differences, but there are specific patterns that you can follow and duplicate. You duplicate success, you follow the pattern for success, you follow the recipe. But if you break all those down, there are really only three things.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "The secret to following",
+    "the success pattern"
+   ],
+   "hook_kind": "headline"
+  }
+ ]
+}

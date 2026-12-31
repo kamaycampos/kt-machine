@@ -1,0 +1,25 @@
+{
+ "source": "v5gwj11.mp4",
+ "test": false,
+ "brand": "KT_TIPS3X",
+ "note": "31 Dec 2026 - same clip built again: one or more captions off his voice (kt_sync_check, every caption). From ep_v5gwj11_p6.json",
+ "replaces": {
+  "WHAT-DO-YOU-HAVE-IN-YOUR-HOUSE": "KT_TIPS3/02_WHAT-DO-YOU-HAVE-IN-YOUR-HOUSE_96s.mp4"
+ },
+ "same_clip": true,
+ "clips": [
+  {
+   "slug": "WHAT-DO-YOU-HAVE-IN-YOUR-HOUSE",
+   "in": 2389.2,
+   "out": 2484.2,
+   "start_words": "What do you have in",
+   "end_words": "people don't use credit cards.",
+   "hook": [
+    "What do you have",
+    "in your house"
+   ],
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"What do you have in your house that was theirs? A ring, a piece of jewelry, a piece of clothing, a photograph, a book, a piece of furniture. You actually could be in possession of something that has poverty vibrational frequencies attached to it, creating a poverty attractor field. Good chance. Wealthy people have the exact opposite.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom"
+  }
+ ]
+}

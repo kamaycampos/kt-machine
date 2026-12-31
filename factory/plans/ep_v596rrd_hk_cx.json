@@ -1,0 +1,26 @@
+{
+ "source": "v596rrd.mp4",
+ "test": false,
+ "brand": "KT_HOW12HX",
+ "note": "31 Dec 2026 - same clip built again: one or more captions off his voice (kt_sync_check, every caption). From ep_v596rrd_hk.json",
+ "replaces": {
+  "HOW-TO-TALK": "KT_HOW12H/01_HOW-TO-TALK_93s.mp4"
+ },
+ "same_clip": true,
+ "clips": [
+  {
+   "slug": "HOW-TO-TALK",
+   "in": 1427.16,
+   "out": 1519.88,
+   "start_words": "How to talk to somebody",
+   "end_words": "to be the original version.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"How to talk to somebody, how to get into alignment with them, how to create affinity with another person so they like you, they wanna do business with you. And it was a fellow that I met and I had an idea and I called him up and I says, \"Hey, how you doing?\" And he was so excited, \"I'm so glad you called.\" \"You know, I really like you,\" he said, \"because I use these techniques.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "How to talk",
+    "so people like you"
+   ],
+   "hook_kind": "headline"
+  }
+ ]
+}

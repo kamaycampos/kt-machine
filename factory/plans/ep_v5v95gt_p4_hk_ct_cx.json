@@ -1,0 +1,26 @@
+{
+ "source": "v5v95gt.mp4",
+ "test": false,
+ "brand": "KT_THE21HTX",
+ "note": "31 Dec 2026 - same clip built again: one or more captions off his voice (kt_sync_check, every caption). From ep_v5v95gt_p4_hk_ct.json",
+ "replaces": {
+  "HOW-TO-HAVE-POWER": "KT_THE21HT/01_HOW-TO-HAVE-POWER_96s.mp4"
+ },
+ "same_clip": true,
+ "clips": [
+  {
+   "slug": "HOW-TO-HAVE-POWER",
+   "in": 1642.4,
+   "out": 1743.44,
+   "start_words": "There's a lot of good",
+   "end_words": "That's a huge difference.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"There's a lot of good books, How to Have Power and Confidence, and How to Have Confidence and Power in Dealing with People by Les Giblin because people's skills are critical to making money. There's a lot of good books, and they're on my recommended reading list. Most of them are what I would call classics because they're a little older.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "How to have",
+    "power with people"
+   ],
+   "hook_kind": "headline"
+  }
+ ]
+}
