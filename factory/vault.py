@@ -100,11 +100,18 @@ def black_white(vid, idx=None):
     if not MINE:
         return False
     if idx is None:
-        subprocess.run(["gh", "release", "download", "sources", "-R", os.environ.get("GITHUB_REPOSITORY", ""), "-p",
-                        "sources_index.json", "-D", "/tmp", "--clobber"], capture_output=True)
-        try:
-            idx = json.load(open("/tmp/sources_index.json"))
-        except (OSError, ValueError):
+        # the stocker re-saves this list while clips build: for a second or two it is not there (31 Dec 2026: one KT
+        # build stopped on it). Ask again for up to two minutes.
+        import time
+        for n in range(12):
+            subprocess.run(["gh", "release", "download", "sources", "-R", os.environ.get("GITHUB_REPOSITORY", ""), "-p",
+                            "sources_index.json", "-D", "/tmp", "--clobber"], capture_output=True)
+            try:
+                idx = json.load(open("/tmp/sources_index.json"))
+                break
+            except (OSError, ValueError):
+                time.sleep(10 if n < 11 else 0)
+        else:
             raise SystemExit("vault: the show list could not be read - this build is tried again on the next run")
     if not (idx.get(vid) or {}).get("vault"):
         return False
