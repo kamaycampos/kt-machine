@@ -1,0 +1,26 @@
+{
+ "source": "v5y9n6n.mp4",
+ "test": false,
+ "brand": "KT_DELAYHT",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v5y9n6n_hk.json",
+ "replaces": {
+  "HOW-YOU-BECOME-ULTRA": "KT_DELAYH/01_HOW-YOU-BECOME-ULTRA_94s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "HOW-YOU-BECOME-ULTRA",
+   "in": 358.82,
+   "out": 450.9,
+   "start_words": "That's how you become ultra",
+   "end_words": "And that's exactly what happened.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"That's how you become ultra wealthy and ultra powerful. Vanderbilt did it with the railroads. Carnegie did it with steel. J.P. Morgan did it with electricity. And Rockefeller did it with oil. And there are other people that did it in those industry too, but those are the big guys, right? They knew that if they could get into something that everyone had to use, it was not an option.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "How to become ultra",
+    "wealthy and powerful"
+   ],
+   "hook_kind": "headline"
+  }
+ ],
+ "same_clip": true
+}

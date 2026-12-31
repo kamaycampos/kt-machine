@@ -32,6 +32,7 @@ brands, kinds, report, looks = set(), {}, [], {}
 # file takes the old one's slot and the old entry leaves the queue. If it does not pass, nothing
 # changes. A posted or half-posted clip is never touched.
 replaces = {}
+same_clip = set()                                 # rebuilds that keep the waiting clip's own text
 # SECOND CHANCES. 6 Oct 2026: 205 clips planned, 103 queued - and every clip that
 # failed a gate was simply gone, because a plan that yields one clip is "built".
 # Both accounts ran dry. A failed clip is now written here with why it failed,
@@ -160,6 +161,8 @@ for plan, rs in sorted(by_plan.items()):
     for c in passed:
         if (p.get("replaces") or {}).get(c["slug"]):
             replaces[(p["brand"], c["slug"])] = p["replaces"][c["slug"]]
+            if p.get("same_clip"):
+                same_clip.add((p["brand"], c["slug"]))
     for r in rs:
         for f in r["files"]:
             if any(f.startswith(b[:-4]) for b in blocked):
@@ -207,6 +210,12 @@ if brands:
         for k in ("cta_keyword", "cta_kind", "cta_variant"):
             if old.get(k) is not None and new.get(k) is None:
                 new[k] = old[k]
+        # THE SAME CLIP, ONLY BUILT AGAIN (31 Dec 2026, caption timing): the text already polished and checked while it
+        # waited stays, word for word. Only what belongs to the new file (its name, address, size) is new.
+        if (brand, slug) in same_clip:
+            for k, v in old.items():
+                if k not in FILE_KEYS:
+                    new[k] = v
         man["clips"].remove(old)
         report.append(f"- REPLACED `{old_file}` with `{new['file']}` in its slot {new.get('scheduled_at')}")
         print(f"  REPLACED {old_file} -> {new['file']}", flush=True)

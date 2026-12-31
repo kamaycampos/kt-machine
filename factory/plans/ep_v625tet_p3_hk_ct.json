@@ -1,0 +1,26 @@
+{
+ "source": "v625tet.mp4",
+ "test": false,
+ "brand": "KT_THE17HT",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v625tet_p3_hk.json",
+ "replaces": {
+  "YOUR-FUTURE-IS": "KT_THE17H/01_YOUR-FUTURE-IS_100s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "YOUR-FUTURE-IS",
+   "in": 2062.88,
+   "out": 2162.16,
+   "start_words": "Your future is in your",
+   "end_words": "ever again, no matter what.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"Your future is in your hands and when you give that money away today, you're opening up the blessings for decades in the future because you will release attachment to money and you will start trusting God as your source of supply. And I'm hearing this and they let go of the money. And the moment I let go of the money and it went into that basket, it was like I was free. It was like I could see. It was like somebody turned the light on. I had tingles all over my body.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "The secret to releasing",
+    "attachment to money"
+   ],
+   "hook_kind": "headline"
+  }
+ ],
+ "same_clip": true
+}

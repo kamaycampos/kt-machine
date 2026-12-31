@@ -1,0 +1,24 @@
+{
+ "source": "v6xt8s2.mp4",
+ "test": false,
+ "brand": "KT_GINT",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v6xt8s2_p8.json",
+ "replaces": {
+  "SUCCESS-BOOKS-VS-PRACTICE": "KT_GIN/01_SUCCESS-BOOKS-VS-PRACTICE_72s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "SUCCESS-BOOKS-VS-PRACTICE",
+   "in": 1263.1,
+   "out": 1338.02,
+   "start_words": "They're terrific. They teach success",
+   "end_words": "and Bob Proctor's seminars.",
+   "hook": [
+    "How to become more successful"
+   ],
+   "send": "A person who has read all the self-help books but feels stuck, sending to a friend who is also a book junkie but not seeing results, feeling a mix of frustration at the lack of results and hope for a real method.",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says there are many great books like Thinking Grow Rich and The Magic of Thinking Big that teach basic success principles.\n\nKevin Trudeau explains that the Global Information Network goes beyond these authors by drilling down into the specific, practical application of success principles.\n\nWhat is the one book that changed your perspective on success the most?\n\n#kevintrudeau #successmindset #lawofattraction #manifestation #personalgrowth #wealthmindset"
+  }
+ ],
+ "same_clip": true
+}

@@ -1,0 +1,25 @@
+{
+ "source": "v5vyhjt.mp4",
+ "test": false,
+ "brand": "KT_MANIFEST2T",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_v5vyhjt_p3.json",
+ "replaces": {
+  "SUCCESSFUL-PEOPLE-ALWAYS-DO-THIS": "KT_MANIFEST2/01_SUCCESSFUL-PEOPLE-ALWAYS-DO-THIS_41s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "SUCCESSFUL-PEOPLE-ALWAYS-DO-THIS",
+   "in": 2266.0,
+   "out": 2307.0,
+   "start_words": "Successful people are always too",
+   "end_words": "certain amount each month.",
+   "hook": [
+    "Successful people",
+    "are always too busy doing"
+   ],
+   "send": "Someone frustrated with a lack of progress sends this to a friend who keeps complaining about hard work, half inspired by the blunt truth and half eager to adopt the winning mindset",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau shares powerful axioms from his book Nuggets of Gold, explaining that successful people are always willing to do what the other guys are not willing to do.\n\nHe emphasizes that achieving your goals requires taking physical action and following through long after the initial excitement fades.\n\nWhat are you going to stop talking about and finally start doing today?\n\n#kevintrudeau #mindset #manifestation #wealthmindset #successhabits #wish"
+  }
+ ],
+ "same_clip": true
+}

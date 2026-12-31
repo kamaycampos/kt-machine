@@ -1,0 +1,26 @@
+{
+ "source": "vy31b1421e.mp4",
+ "test": false,
+ "brand": "KT_KEVIN8HT",
+ "note": "31 Dec 2026 - caption timing re-build (Kamay: \"why are the captions timing ... so bad delayed\"). Same edges, words and hook; from ep_vy31b1421e_p7_hk.json",
+ "replaces": {
+  "A-MASTERMIND-IS-TWO": "KT_KEVIN8H/01_A-MASTERMIND-IS-TWO_101s.mp4"
+ },
+ "clips": [
+  {
+   "slug": "A-MASTERMIND-IS-TWO",
+   "in": 3226.64,
+   "out": 3332.4,
+   "start_words": "A mastermind is two or",
+   "end_words": "can mimic and model success.",
+   "send": "Someone stuck in the paycheck grind sends this to a friend who keeps saying money is tight - anxiety about staying broke, hope in a rule that costs nothing",
+   "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"A mastermind is two or more people that have the exact same goal that are working in harmony together. That's a mastermind. And when you have that, a new mind is created that is more powerful than each of you individually. It is an amazingly effective technique that every wealthy person uses. Broke people or people that are struggling with manifesting their goals don't have a mastermind. And I can show you how to put one together.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "hook": [
+    "The secret to building",
+    "a mastermind that works"
+   ],
+   "hook_kind": "headline"
+  }
+ ],
+ "same_clip": true
+}
