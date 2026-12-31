@@ -428,6 +428,16 @@ def plan(man):
     from datetime import datetime, timedelta
     now = now_local()
 
+    # NEW CLIPS FIRST, OLD WINNERS LAST (31 Dec 2026). factory/encore.py lines up winners while the last new clips are still
+    # waiting, so the line never reaches zero. Whenever a new clip is unplaced, the winners give their slots back
+    # (not one due within 2 hours or already going out) and are placed again behind every new one.
+    _new = any(not (c.get("done") or c.get("scheduled_at") or c.get("posted_at") or c.get("encore_of")) for c in man["clips"])
+    _soon = (now + timedelta(hours=2)).strftime("%Y-%m-%dT%H:%M")
+    for c in man["clips"] if _new else []:
+        if c.get("encore_of") and c.get("scheduled_at") and str(c["scheduled_at"])[:16] > _soon and not c.get("done") \
+                and not c.get("posted_at") and not c.get("posting") and not any((c.get("status") or {}).values()):
+            c.pop("scheduled_at")
+
     pool = {}
     for i, c in enumerate(man["clips"]):
         if c.get("done") or c.get("scheduled_at") or c.get("posted_at"):
@@ -590,6 +600,7 @@ def plan(man):
             picked = picked or live[0]
             queue.append(folders[picked].pop(0))
             rnd += 1
+        queue.sort(key=lambda i: bool(man["clips"][i].get("encore_of")))      # stable: the mix above stays inside each half
 
         # A DAY HOLDS AS MANY POSTS AS ITS GRID HAS SLOTS - POSTED ONES INCLUDED.
         # 19 Oct 2026: Kamay had WB's one clip of the day posted at 07:40 instead of

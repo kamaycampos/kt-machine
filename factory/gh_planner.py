@@ -536,8 +536,12 @@ def trim(clip, words, msgs):
     return True
 
 
+NOT_HIS, VAULT_IDS, LIB = {}, set(), {}
+
+
 def used_ranges(v, blocks):
-    r = [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", "\n".join(blocks))]
+    r = [(float(a), float(b)) for a, b in NOT_HIS.get(v, [])]      # vault shows: a guest is talking (factory/vault.py)
+    r += [(float(a), float(b)) for a, b in re.findall(r"USED by \S+ \((\d+(?:\.\d+)?)-(\d+(?:\.\d+)?)", "\n".join(blocks))]
     for f in glob.glob(os.path.join(PLANS, f"ep_{v}*.json")):
         try:
             r += [(float(c["in"]), float(c["out"])) for c in json.load(open(f)).get("clips", []) if "in" in c and "out" in c]
@@ -1046,8 +1050,13 @@ def all_episodes():
     out = {}
     for v, e in idx.items():
         if not isinstance(e, dict) or e.get("status") != "stocked" or not e.get("transcript") \
-                or v.lower().startswith("ar_") or (e.get("height") or 0) < 720 or GUEST.search(e.get("title", "")):
+                or v.lower().startswith("ar_") or (e.get("height") or 0) < 720 \
+                or (GUEST.search(e.get("title", "")) and not e.get("vault")):      # a vault show is checked voice by voice
             continue
+        if e.get("vault"):
+            VAULT_IDS.add(v); NOT_HIS[v] = e.get("not_kevin") or []
+            if os.environ.get("VAULT") != "on":
+                continue
         srt = os.path.join(WORK, f"{v}.srt")
         if not os.path.exists(srt) and os.environ.get("TRANSCRIPT_KEY"):
             try:
@@ -1078,6 +1087,30 @@ def _plan_slugs():
     return seen
 
 
+def _grams(text):
+    t = re.findall(r"[a-z0-9']+", text.lower())
+    return {" ".join(t[k:k + 5]) for k in range(len(t) - 4)}
+
+
+def told_before(pool):
+    """HIS WORDS IN EVERY CLIP ALREADY PLANNED, by show (31 Dec 2026). Kevin puts one talk in several videos (a full show, its
+    "TKTS Clips", the YouTube copy): the same words must not go out again from another video as if they were new."""
+    out = {}
+    for f in glob.glob(os.path.join(PLANS, "ep_*.json")):
+        try:
+            p = json.load(open(f)); v = str(p.get("source", ""))[:-4]
+            if v not in pool or p.get("test"):
+                continue
+            ws = load_srt(v)
+            for c in p.get("clips", []):
+                a, b = float(c["in"]), float(c["out"])
+                for g in _grams(" ".join(w[0] for w in ws if a <= w[1] <= b)):
+                    out.setdefault(g, v)
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+    return out
+
+
 def judge_library(pool, titles, target):
     """EVERY WINDOW IS JUDGED ONCE, ACROSS THE WHOLE LIBRARY (27 Dec 2026). The 26-27 Dec runs re-asked the same ~95
     windows of the same ~20 episodes every 3 hours (v5vyhjt, v5i1vo4, v4xs1cn... in 10 of 10 runs), so 54 free calls
@@ -1098,6 +1131,18 @@ def judge_library(pool, titles, target):
             slug = "-".join(re.sub(r"[^A-Za-z0-9 ]", "", " ".join(w["hook"])).upper().split()[:7])
             if key not in judged and slug not in seen:
                 w.update(v=v, key=key); allw.append(w)
+    told, n0 = told_before(pool), len(allw)
+
+    def fresh(w):
+        g = _grams(" ".join(x[0] for x in w["body"]))
+        if g and sum(told.get(x, w["v"]) != w["v"] for x in g) >= .4 * len(g):
+            return False
+        for x in g:
+            told.setdefault(x, w["v"])
+        return True
+    allw = [w for w in allw if fresh(w)]
+    print(f"library: {n0 - len(allw)} moment(s) left out: the same talk is already used from another video")
+    unread_all = list(allw)
     if HOT["topics"]:   # REPLICATE WHAT BREAKS OUT (26 Dec 2026): his moments on a topic that broke out are judged first
         for w in allw:
             body_txt = " ".join(x[0] for x in w["body"])
@@ -1139,6 +1184,9 @@ def judge_library(pool, titles, target):
     os.makedirs(os.path.dirname(JUDGED), exist_ok=True)
     json.dump(judged, open(JUDGED, "w"), indent=0, sort_keys=True)
     print(f"library: {nkept} windows scored 7+ in {len(picks)} episodes")
+    # THE LIBRARY'S COUNT (31 Dec 2026, factory/library.py): what is left decides when more shows come in
+    LIB.update(at=dt.datetime.utcnow().isoformat(timespec="minutes"), episodes=len(pool), vault=len(VAULT_IDS),
+               unread=sum(w["key"] not in judged for w in unread_all), good=0)
     total = 0
     for v, pk in picks.items():
         if total >= target:
@@ -1417,6 +1465,7 @@ def main():
     # CODE WINDOWS FIRST (25 Dec 2026): small judged prompts turn free calls into clips; the whole-episode
     # reading below gets the calls that are left.
     lib = all_episodes()
+    eps = [v for v in eps if v not in VAULT_IDS]      # only the moment-by-moment path knows whose voice it is
     titles = {**lib, **titles}
     pool = eps + sorted((v for v in lib if v not in eps), key=lambda v: float(tried.get(v, 0)))
     pool = [v for v in pool if v not in NOT_KEVIN]
@@ -1508,6 +1557,9 @@ def save_and_push(total, done, tried, tried0, tried_path):
                 theirs = {}
             json.dump({**theirs, **judged}, open(JUDGED, "w"), indent=0, sort_keys=True)
             sh("git", "add", JUDGED, cwd=ROOT)
+        if LIB:
+            lp = os.path.join(ROOT, "state", "library.json")
+            json.dump(LIB, open(lp, "w"), indent=1); sh("git", "add", lp, cwd=ROOT)
         if tried != tried0:
             try:
                 theirs = json.load(open(tried_path))

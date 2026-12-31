@@ -30,6 +30,7 @@ env:
   KT_HEAD: ${{ vars.KT_HEAD }}                     # 'box' = the proven white-box headline + yellow-word captions (27 Nov 2026)
   LOOK_TEST: ${{ vars.LOOK_TEST }}                 # 'classic,cinema' = the 10 Nov look test (build_shard.py)
   KT_BROLL: ${{ vars.KT_BROLL }}                   # wealth moments (shared/kt_broll.py, 29 Dec 2026): off | test (half the KT clips) | all
+  VAULT: ${{ vars.VAULT }}                         # "on" = clips from Kevin's 2009-2012 shows too (factory/vault.py)
   GH_TOKEN: ${{ github.token }}
 jobs:
   stock:

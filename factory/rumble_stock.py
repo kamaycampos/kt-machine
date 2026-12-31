@@ -115,7 +115,12 @@ def main():
         need = min(MAX, len(fresh))
     print(f"{len(waiting)} stocked episode(s) not yet planned; stock target {STOCK}; "
           f"{len(fresh)} new upload(s); fetching {max(need, 0)}")
-    if need <= 0:
+    try:
+        import vault                       # Kevin's 2009-2012 shows (31 Dec 2026, factory/vault.py)
+        vneed = vault.need(idx)
+    except Exception as x:                 # a member's copy may not carry it
+        print(f"vault: off ({type(x).__name__})"); vneed = 0
+    if need <= 0 and vneed <= 0:
         return
     # A FAILED FETCH IS REMEMBERED (5 Oct 2026). Every run spent ~5 minutes on each of
     # five episodes whose saved stream was a signed CDN link that had expired
@@ -178,11 +183,21 @@ def main():
     # before one carrying an old signed CDN file link (those expire and answer 403).
     pick.sort(key=lambda ue: 0 if "/hls-vod/" in (ue[1].get("hls") or "") else 1)
     pick.sort(key=lambda ue: 0 if _vid(ue[0]) in fresh else 1)      # newest uploads first, always
-    stocked, tried = 0, 0
-    for url, e in pick:
-        if stocked >= need or tried >= need * 2:
-            break
-        tried += 1
+    stocked, tried, vdone, vtried = 0, 0, 0, 0
+    old = vault.shelf(cat, idx) if vneed > 0 else []
+    print(f"vault: {len(old)} show(s) on the shelf, bringing in {max(vneed, 0)}")
+    is_old = {u for u, _ in old}
+    for url, e in [x for x in pick if x[0] not in is_old] + old:
+        v_ = url in is_old
+        if v_:
+            if vdone >= vneed or vtried >= vneed * 2:
+                break
+            vtried += 1
+        elif stocked >= need or tried >= need * 2:
+            continue
+        else:
+            tried += 1
+        spans = None
         vid = re.search(r"/(v[a-z0-9]+)-", url)[1]
         mp4 = os.path.join(SRC, f"{vid}.mp4")
         print(f"  {vid}  {e['dur']/60:.0f} min  {e['height']}p  {e['title'][:70]}")
@@ -235,7 +250,10 @@ def main():
                 time.sleep(20 * (attempt + 1))
             if h < want:
                 print(f"    NOTE: kept {h}p, Rumble lists {want}p - the stream refused a better copy")
-        if h < (360 if vid in listed else 720):        # a LISTED episode only needs to be watchable; 720p = the build gate
+        if v_ and h >= 460:
+            spans = vault.prepare(mp4)
+            h = 1080 if spans is not None else 0
+        if h < (360 if vid in listed and not v_ else 720):        # a LISTED episode only needs to be watchable; 720p = the build gate
             print(f"    REFUSED: {h}p - under the {'360' if vid in listed else '720'}p gate")
             idx[vid] = {"title": e["title"], "rumble": url, "status": "rejected", "height": h}
             continue
@@ -271,7 +289,12 @@ def main():
             print(f"    uploaded in {len(files)} parts")
         idx[vid] = {"title": e["title"], "rumble": url, "duration": e["dur"], "height": h,
                     "status": "stocked", "uploaded": time.strftime("%Y-%m-%dT%H:%M")}
-        stocked += 1
+        if v_:
+            idx[vid].update(vault=True, original_height=480, not_kevin=spans)
+            vdone += 1
+            print(f"    VAULT: {sum(b - a for a, b in spans)} of {e['dur']} s are not Kevin's voice and stay closed")
+        else:
+            stocked += 1
         print(f"    STOCKED {h}p")
     # MERGE, NEVER OVERWRITE (12 Dec 2026). This run read the index at its start and may have worked for
     # hours; the Mac's source sync and the inbox import write it too. Uploading the old copy wiped their
