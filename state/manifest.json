@@ -27587,9 +27587,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-06T08:22",
-   "cta_keyword": "WISH",
+   "cta_keyword": "POWER",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_THE26/01_THE-RICH-INVEST-TIME-WISELY_51s.mp4",
@@ -27604,7 +27605,8 @@
    "scheduled_at": "2027-01-06T11:17",
    "cta_keyword": "GOLD",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   }
  ]
 }
