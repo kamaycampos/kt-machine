@@ -26979,7 +26979,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -26997,8 +26997,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"Don't tell anyone your goal. Don't tell anyone your dream or your desire. Don't tell anyone what you're trying to attain. Because the moment you open your mouth and share it with somebody else, that's the moment that dream begins to die. Every single person subconsciously or consciously will try to steal that dream because they want you to fail.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-30T22:43",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2026-12-31T10:50",
+   "tiktok_buffer_at": "2026-12-31T10:50",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_KEVIN2H/01_THE-HIPPOCAMPUS-AND-WEALTH_62s.mp4",
@@ -27616,7 +27618,11 @@
    "status": {},
    "media_tag": "media5",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-07T19:50",
+   "cta_keyword": "MIND",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_MANIFEST2T/01_SUCCESSFUL-PEOPLE-ALWAYS-DO-THIS_41s.mp4",
