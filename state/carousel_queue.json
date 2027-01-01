@@ -511,16 +511,16 @@
    "posted": "2026-12-31T20:33:04+0000"
   },
   "score": {
-   "read_at": "2027-01-01T13:00:35+00:00",
+   "read_at": "2027-01-01T14:02:10+00:00",
    "likes": 13,
    "comments": 2,
-   "views": 576,
-   "reach": 263,
-   "saved": 3,
+   "views": 598,
+   "reach": 273,
+   "saved": 4,
    "shares": 1,
-   "total_interactions": 19,
+   "total_interactions": 20,
    "dms": 1,
-   "dms_per_1000_views": 1.74
+   "dms_per_1000_views": 1.67
   }
  },
  {
@@ -598,7 +598,12 @@
   "at": "2027-01-01T14:00:00+00:00",
   "images": [
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_1_book.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "18122145785465892",
+   "posted": "2027-01-01T14:02:23+00:00"
+  }
  },
  {
   "name": "story-2027-01-01-2_quote",
