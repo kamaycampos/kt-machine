@@ -603,6 +603,22 @@
   "result": {
    "media_id": "18122145785465892",
    "posted": "2027-01-01T14:02:23+00:00"
+  },
+  "score": {
+   "read_at": "2027-01-01T14:04:55+00:00",
+   "likes": 0,
+   "comments": 0,
+   "reach": null,
+   "refused": [
+    "reach",
+    "replies",
+    "views",
+    "navigation"
+   ],
+   "replies": null,
+   "views": null,
+   "navigation": null,
+   "dms": 0
   }
  },
  {
