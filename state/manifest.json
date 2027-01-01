@@ -26439,7 +26439,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media4",
    "cover": true,
@@ -26457,7 +26457,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You will lose money trading coins. The people that I know, the wealthiest people, the billionaires, we don't trade coins. You know what we do? We invest in technology because there are certain coins that have technology backing. And unless you know what's being used and what's planned for that coin, it's planned. It's written out. It's planned behind the scenes. It's in the public domain. So it's not illegal insider information, but it's hard to find.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-30T08:12",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
