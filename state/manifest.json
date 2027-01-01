@@ -27597,7 +27597,12 @@
    "hook": "The secret to breaking old money beliefs",
    "bytes": 20634942,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media5",
    "cover": true,
    "look": "archive",
@@ -27605,7 +27610,16 @@
    "cta_keyword": "MIND",
    "cta_kind": "question",
    "cta_variant": 2,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dhoj3hXB8pL/",
+    "youtube": "https://youtube.com/shorts/T59ithMeF0U"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"If somebody in your ancestors came up with a postulate that it's hard to make money, you have that in your field. You have it in your DNA, which means for you, it's going to be hard to make money. If you have in your ancestries, one of your ancestors says, \"Money is the root of all evil that's in your DNA.\" How can you make money if in your DNA there's a belief, there's an energetic pattern, that money is the root of all evil?\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2026-12-31T19:54",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_WHY5HT/02_NEVER-BEEN-ON-TV_88s.mp4",
