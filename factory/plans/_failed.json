@@ -20127,6 +20127,42 @@
     "The secret to choosing",
     "the right investments"
    ]
+  },
+  "ep_v6bge5y_p8/YOU-MAKE-A-DECISION": {
+   "plan": "ep_v6bge5y_p8",
+   "source": "v6bge5y.mp4",
+   "brand": "KT_THE31",
+   "tries": 1,
+   "why": [
+    "FAIL 01_YOU-MAKE-A-DECISION_96s.mp4: not Kevin - his face in only 3 of 8 frames with a face"
+   ],
+   "slug": "YOU-MAKE-A-DECISION",
+   "in": 481.0,
+   "out": 576.0,
+   "start_words": "You make a decision, I'm",
+   "end_words": "you're another group of people.",
+   "hook": [
+    "The secret to getting",
+    "rich isn't buying courses"
+   ]
+  },
+  "ep_v700gbc_p5/DONT-WANT-TO-QUIT-MY-JOB": {
+   "plan": "ep_v700gbc_p5",
+   "source": "v700gbc.mp4",
+   "brand": "KT_WHY9",
+   "tries": 1,
+   "why": [
+    "FAIL 01_DONT-WANT-TO-QUIT-MY-JOB_99s.mp4: [FAIL] 01_DONT-WANT-TO-QUIT-MY-JOB_99s.mp4                    19 captions vs the sound [every caption: 141, worst-10% 0.05s, 1 over 0.5s]  median +0.04s  worst-10% 0.05s  | words captioned 99%"
+   ],
+   "slug": "DONT-WANT-TO-QUIT-MY-JOB",
+   "in": 1979.0,
+   "out": 2077.0,
+   "start_words": "I don't want to quit",
+   "end_words": "I knew you did.",
+   "hook": [
+    "How to get whatever",
+    "you want in life"
+   ]
   }
  },
  "attempts": {
@@ -20335,7 +20371,7 @@
   "ep_v7htumc_p3": 2,
   "ep_vy25c347d7": 2,
   "ep_vyc71a87b2_p4": 2,
-  "ep_v6bge5y_p8": 1,
-  "ep_v700gbc_p5": 1
+  "ep_v6bge5y_p8": 2,
+  "ep_v700gbc_p5": 2
  }
 }
