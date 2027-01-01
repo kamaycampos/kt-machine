@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2027-01-01 15:46",
+  "updated_utc": "2027-01-01 15:47",
   "per_day_utc": {
    "2026-12-26": {
     "dm1 with button": 102,
@@ -78,7 +78,7 @@
     "follow-up 1": 9,
     "follow-up 3": 4,
     "follow-up 2": 7,
-    "tap wish": 8,
+    "tap wish": 9,
     "last call": 1,
     "keyword comments answered by bot": 16,
     "keyword comments already answered (Meta rule or by hand)": 1,
@@ -1578,8 +1578,11 @@
    "at": "2027-01-01T00:04:46.609860+00:00"
   },
   "1504047645028383": {
-   "open": "wish",
-   "at": "2027-01-01T02:31:41.430845+00:00"
+   "open": "partner",
+   "at": "2027-01-01T15:47:08.454000+00:00",
+   "got": [
+    "wish"
+   ]
   },
   "1232850182758720": {
    "open": "wish",
@@ -1747,7 +1750,7 @@
    "follow-up 1": 9,
    "follow-up 3": 4,
    "follow-up 2": 7,
-   "tap wish": 8,
+   "tap wish": 9,
    "last call": 1
   }
  },
@@ -1944,9 +1947,10 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDE3NzY4NzYxODE5MDM0MDozMzE4MTgzNTYzNjY0NTUzNDg0MjA5NTkyODE1MTYzODAxNgZDZD": "2027-01-01T08:08:43.574707+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTgyOTUyNzg3NjM3NjY5NzozMzE4MTg5MjY0OTczNzUxMDM4NTQ2NDQ2NjQzMTAxNjk2MAZDZD": "2027-01-01T09:00:05.587516+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTE5NzAzNDk1NzY3MDY2MTozMzE4MjE1MDE3NTI2Nzc3MTg4NTYzNTI5MjQzMTkwODg2NAZDZD": "2027-01-01T12:52:57.744484+00:00",
-  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDA1MDc0MTc5NDE2MjY3NDozMzE4MjI1ODkzNTM5NTQ0MjI0MDg5NzkzODgwMjg2ODIyNAZDZD": "2027-01-01T14:31:02.997356+00:00"
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDA1MDc0MTc5NDE2MjY3NDozMzE4MjI1ODkzNTM5NTQ0MjI0MDg5NzkzODgwMjg2ODIyNAZDZD": "2027-01-01T14:31:02.997356+00:00",
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTI5NDk0NDg4MTQ3MjY4NDozMzE4MjM0MzA0ODc5NDM1ODM2MzUwMDgyNDMzMjU5OTI5NgZDZD": "2027-01-01T15:47:03.758538+00:00"
  },
- "read_until": "2027-01-01T15:43:49",
- "read_ok_at": "2027-01-01T15:45:49.937014+00:00",
+ "read_until": "2027-01-01T15:45:11",
+ "read_ok_at": "2027-01-01T15:47:11.414154+00:00",
  "swept": "2026-12-28 typed yes"
 }
