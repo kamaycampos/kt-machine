@@ -26766,7 +26766,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
    },
    "media_tag": "media4",
@@ -26784,8 +26784,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says people who have gone through every seminar by top success gurus and read hundreds of books take his science of personal mastery course and ask how come no one else is talking about it.\n\nHe explains that they teach you how to use your mind, not just your physical brain, using the exact training he received inside secret societies.\n\nWhat would change if you learned the actual mechanics of your mind?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #personaldevelopment #wish",
    "posted_at": "2027-01-01T12:06",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2027-01-01T18:28",
+   "tiktok_buffer_at": "2027-01-01T18:28",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_THE19/01_HOW-TO-CONTROL_76s.mp4",
