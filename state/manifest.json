@@ -27643,7 +27643,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media5",
    "cover": true,
@@ -27661,9 +27661,11 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"I would have never been on TV, on TV infomercials, selling mega memory. We did 450 million dollars worth of mega memories. I would have never done that, ever. Never even thought about it if I didn't have the disaster, if I didn't have the adversity. In every adversity are the seeds of a greater benefit. Unless you have adversity in your life, you are never going to grow. You're not going to grow personally. You're not going to develop mental toughness.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2027-01-01T01:17",
-   "tiktok_retry": true,
    "tiktok_resend": true,
-   "ig_retried": 1
+   "ig_retried": 1,
+   "tt_copy": "2027-01-01T06:44",
+   "tiktok_buffer_at": "2027-01-01T06:44",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_YOUR5/01_WHAT-WERE-THEIR-HABITS_95s.mp4",
