@@ -23,6 +23,7 @@ import poster as P  # noqa: E402
 G = "https://graph.facebook.com/v21.0"
 FROM = os.environ.get("FROM", "2026-12-15")
 APPLY = os.environ.get("APPLY") == "1"
+ONLY = [x for x in os.environ.get("ONLY", "").split(",") if x.strip()]   # FB permalinks to touch (fix runs)
 OLD = re.compile(r"free recorded call|recording comes down|free recording|GIN'?s joining fee|after Dec(ember)? 31|"
                  r"freecallwithkevin|free call|FREE training with Kevin Trudeau: why people fail", re.I)
 
@@ -99,6 +100,20 @@ def audit_need(text):
     return bool(asks) and not any(GIFT in l.replace("'", "\u2019") for l in asks)
 
 
+def fix_vague(text, ig=True):
+    """A caption whose only ask is a short 'Comment X and I'll send it to you' gets the full Wish line on top instead."""
+    if not text or GIFT in text.replace("'", "\u2019"):
+        return ""
+    lines = text.split("\n")
+    i = next((k for k, l in enumerate(lines) if re.match(r'^\s*Comment "?[A-Z]{2,}"?\b.{0,45}$', l)), None)
+    if i is None:
+        return ""
+    kw = re.search(r'Comment "?([A-Z]{2,})', lines[i]).group(1)
+    del lines[i]
+    body = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    return new_line(kw, ig) + "\n\n" + body
+
+
 def audit():
     rep = []
     (ig, tok), miss = P._cfg("IG_USER_ID", "IG_ACCESS_TOKEN", brand="KT_X")
@@ -145,6 +160,10 @@ def main():
         for m in items:
             old = m.get(m["_field"]) or ""
             new = switch(old, ig=False)
+            if ONLY and not any(o in str(m.get("permalink_url")) for o in ONLY):
+                continue
+            if ONLY and not new:
+                new = fix_vague(old, ig=False)
             if not new:
                 continue
             line = f"FB {m['created_time'][:16]} {m['_edge']} {m.get('permalink_url')}"
