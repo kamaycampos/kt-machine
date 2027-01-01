@@ -1,9 +1,29 @@
 # KT library - Kevin's short videos (never posted)
 
-63 videos: 63 YouTube, 0 TikTok. Built by `factory/library_hunt.py` (every 3 h, Mac job ktweekly). Encrypted with FACTORY_KEY in releases `library`, `library2`...; full record in `library_index.json` (release `library`). Plus 37 Telegram videos: TELEGRAM_GOLD.md.
+83 videos: 83 YouTube, 0 TikTok. Built by `factory/library_hunt.py` (every 3 h, Mac job ktweekly). Encrypted with FACTORY_KEY in releases `library`, `library2`...; full record in `library_index.json` (release `library`). Plus 37 Telegram videos: TELEGRAM_GOLD.md.
 
 | id | from | length | size | Kevin's title |
 |---|---|---|---|---|
+| libyc1e45743 | youtube | 0:43 | 1080x1920 | Who you follow matters more than you think. Are you feeding your mind the right things? |
+| liby11395396 | youtube | 0:40 | 1080x1920 | Hung by the tongue! |
+| libyc4d691eb | youtube | 0:31 | 1080x1920 | You've got happiness backwards! |
+| liby873462e9 | youtube | 0:31 | 1080x1920 | Wish, want, or NEED? |
+| libye235f7a8 | youtube | 0:23 | 1080x1920 | Can music kill plants? |
+| libyc4a41682 | youtube | 0:22 | 1080x1920 | Are you building your future or sacrificing it for instant gratification? |
+| liby64821359 | youtube | 0:53 | 1080x1920 | Stop waiting for the perfect plan. Clarity comes from taking action. |
+| liby2acc8ac5 | youtube | 1:02 | 1080x1920 | What if you could actually increase your chances of getting lucky? |
+| liby234c8afa | youtube | 1:05 | 1080x1920 | Is your dream big enough to make you face your greatest fear? |
+| liby01182d5a | youtube | 0:44 | 1080x1920 | If you don't pay attention to the small expenses, you'll never control the big ones. |
+| liby77d6e116 | youtube | 0:44 | 1080x1920 | Most people would rather fit in than be right. Don't be one of them. |
+| liby9d203645 | youtube | 0:23 | 1080x1920 | ONE RIDE WITH THE MILLIONAIRE MAKER |
+| liby2d092118 | youtube | 0:38 | 1080x1920 | Your network can open doors that money alone can't. |
+| libyc0be5cf9 | youtube | 0:13 | 1080x1920 | Look Who's On Fifth Avenue! |
+| libyc7d21ef5 | youtube | 0:46 | 1080x1920 | Care about what you want, but don't become attached to the outcome. |
+| libya80541ec | youtube | 1:13 | 1080x1920 | If You Lost Everything Tomorrow / Kevin Trudeau |
+| libycd6ba24f | youtube | 0:18 | 1080x1920 | What is Freedom REALLY? |
+| libya38b90cf | youtube | 0:37 | 1080x1920 | What if gratitude is actually keeping you stuck? |
+| libya27ef101 | youtube | 1:00 | 1080x1920 | Aliens on Trial: Exhibit A / Kevin Trudeau |
+| liby18b0cd66 | youtube | 1:00 | 1080x1920 | It Happens When You Surrender / Kevin Trudeau |
 | liby6b050cd4 | youtube | 0:39 | 1080x1920 | Successful people don't avoid adversity. They learn how to overcome it. |
 | libya0422dbf | youtube | 0:24 | 1080x1920 | Surround yourself with people who expand your belief in what's possible. |
 | liby8bfcbcdc | youtube | 0:36 | 1080x1920 | Not everyone needs to know what you're working toward. Protect your dreams. |
