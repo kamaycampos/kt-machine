@@ -27088,7 +27088,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
    },
    "media_tag": "media4",
@@ -27106,7 +27106,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"The first group are the people that have never made any money, but they actually teach courses on how to make money, and that's where they make their money. So they really don't know. They know about, but they really don't know. Then the second group of people is somebody who actually made a lot of money on the Internet marketing, but they really don't know what they did. Maybe they just kind of caught lightning in a bottle.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-30T11:14",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
