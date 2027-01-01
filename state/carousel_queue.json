@@ -511,16 +511,16 @@
    "posted": "2026-12-31T20:33:04+0000"
   },
   "score": {
-   "read_at": "2027-01-01T10:00:10+00:00",
-   "likes": 12,
+   "read_at": "2027-01-01T10:59:00+00:00",
+   "likes": 13,
    "comments": 2,
-   "views": 544,
-   "reach": 251,
+   "views": 552,
+   "reach": 254,
    "saved": 3,
-   "shares": 0,
-   "total_interactions": 17,
+   "shares": 1,
+   "total_interactions": 19,
    "dms": 1,
-   "dms_per_1000_views": 1.84
+   "dms_per_1000_views": 1.81
   }
  },
  {
