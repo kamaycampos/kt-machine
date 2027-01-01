@@ -27518,7 +27518,7 @@
     "facebook": "posted",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "posted"
    },
    "media_tag": "media5",
    "cover": true,
@@ -27536,8 +27536,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"A mastermind is two or more people that have the exact same goal that are working in harmony together. That's a mastermind. And when you have that, a new mind is created that is more powerful than each of you individually. It is an amazingly effective technique that every wealthy person uses. Broke people or people that are struggling with manifesting their goals don't have a mastermind. And I can show you how to put one together.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2027-01-01T14:08",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2027-01-01T22:11",
+   "tiktok_buffer_at": "2027-01-01T22:11",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_LOSE2/01_THE-MASTERMIND-WAS-DEFINED_87s.mp4",
@@ -27624,7 +27626,12 @@
    "hook": "The secret to releasing attachment to money",
    "bytes": 26312052,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media5",
    "cover": true,
    "look": "archive",
@@ -27632,7 +27639,16 @@
    "cta_keyword": "WISH",
    "cta_kind": "question",
    "cta_variant": 2,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dhq2L5zobiJ/",
+    "youtube": "https://youtube.com/shorts/nmKHIKH3HEg"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"Your future is in your hands and when you give that money away today, you're opening up the blessings for decades in the future because you will release attachment to money and you will start trusting God as your source of supply. And I'm hearing this and they let go of the money. And the moment I let go of the money and it went into that basket, it was like I was free. It was like I could see. It was like somebody turned the light on. I had tingles all over my body.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2027-01-01T17:13",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_WEALTH21T/01_HOW-TO-GROW-YOUR-HIPPOCAMPUS_106s.mp4",
