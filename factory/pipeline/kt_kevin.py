@@ -23,7 +23,7 @@ import sys
 
 HOME = os.path.expanduser("~/Kamay")
 IS_HIM, SHARE, OTHER_RUN = 0.5, 0.85, 5
-IS_HIM_OLD = 0.42      # his 2009-2012 shows (younger voice, old microphone); set by measurement, see check()
+IS_HIM_OLD = 0.42      # his 2009-2012 shows, and a noisy recording with his face on screen; set by measurement, see check()
 _EX = []
 
 
@@ -81,8 +81,25 @@ def judge(sims, is_him=IS_HIM):
     return True, "Kevin speaks %d%% of the clip" % round(100 * share)
 
 
+def on_camera(mp4):
+    """Kevin's own face in nearly every frame that shows a face (4 or more of them)."""
+    try:
+        from kt_batch_build import kevin_share
+        k = kevin_share(mp4)
+    except Exception as x:                                   # no face answer = the normal line decides
+        print(f"  note: face not read for the voice check ({type(x).__name__}: {x})")
+        return False
+    return bool(k and k[1] >= 4 and k[0] >= 0.85)
+
+
 def check(mp4, old_show=False):
-    return judge(voice_line(mp4), IS_HIM_OLD if old_show else IS_HIM)
+    # A NOISY ROOM (1 Jan 2027): Kevin on his jet, engines running, scored 0.41-0.68 and was refused at 68% "Kevin". Everybody
+    # else measured under 0.42, so when HIS face is on screen the line is 0.42. A guest's voice still fails it.
+    sims = voice_line(mp4)
+    ok, said = judge(sims, IS_HIM_OLD if old_show else IS_HIM)
+    if not ok and not old_show and judge(sims, IS_HIM_OLD)[0] and on_camera(mp4):
+        return judge(sims, IS_HIM_OLD)
+    return ok, said
 
 
 if __name__ == "__main__":

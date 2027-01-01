@@ -26,6 +26,13 @@ is_("a guest talking 10 s is refused", not V.judge([.7] * 60 + [.1] * 7 + [.7] *
 old = [.45, .6, .55, .47, .62, .44, .58, .6, .49, .46]
 is_("his old shows are measured on their own line", V.judge(old, V.IS_HIM_OLD)[0] and not V.judge(old)[0])
 is_("a guest in an old show is still refused", not V.judge([.3] * 30, V.IS_HIM_OLD)[0])
+jet = [.45, .62, .66, .49, .54, .61, .48, .58, .44, .56, .46, .6, .45, .49, .57]
+V.voice_line, V.on_camera = (lambda f: jet), (lambda f: True)
+is_("Kevin in a noisy room passes when his face is on screen", V.check("x")[0])
+V.on_camera = lambda f: False
+is_("the same voice without his face does not", not V.check("x")[0])
+V.voice_line, V.on_camera = (lambda f: [.3] * 30), (lambda f: True)
+is_("a guest talking over his face is still refused", not V.check("x")[0])
 is_("both are switched on in the build", "kt_ending.settle(" in rd("run_plans.py") and "kt_kevin.check(" in rd("build_shard.py")
     and "kevin_share(mp4)" in rd("pipeline", "kt_batch_build.py"))
 is_("their files are here and installed", all(os.path.exists(os.path.join(HERE, "assets", f)) for f in ("kevin_voice_ref.npy", "kevin_face_refs.npy"))
