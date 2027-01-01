@@ -36,7 +36,9 @@ def switch(text, ig=True):
     """Rewrite only the lines that promise the recording or the GIN fee. '' = nothing to change."""
     if not text or not OLD.search(text):
         return ""
-    lines, out, asked = text.split("\n"), [], False
+    lines, out = text.split("\n"), []
+    # an ask that promises only the Wish gift stays as it is, and no second ask is added (31 Dec 2026 FB reels)
+    asked = any(re.search(r"Comment \"?[A-Z]{2,}", l) and not OLD.search(l) for l in lines)
     kw = (re.search(r"Comment \"?([A-Z]{2,})\"?", text) or [None, "WISH"])[1]
     for ln in lines:
         if not OLD.search(ln):
@@ -72,6 +74,7 @@ def ig_media(ig, tok):
 
 
 def fb_items(page, tok):
+    """Reels show up twice (a video and its post): only the video is edited."""
     out = []
     for edge, field in (("videos", "description"), ("posts", "message")):
         url = f"{G}/{page}/{edge}"
@@ -108,7 +111,11 @@ def main():
         rep.append(f"IG: no credentials ({miss})")
     (page, ftok), miss = P.fb_post_cfg("KT_X")
     if not miss:
-        for m in fb_items(page, ftok):
+        items = fb_items(page, ftok)
+        vids = {m["id"] for m in items if m["_edge"] == "videos"}
+        items = [m for m in items if m["_edge"] == "videos"
+                 or not any(f"/reel/{v}" in str(m.get("permalink_url")) for v in vids)]
+        for m in items:
             old = m.get(m["_field"]) or ""
             new = switch(old, ig=False)
             if not new:
