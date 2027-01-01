@@ -268,7 +268,12 @@
   "caption": "",
   "images": [
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_2_quote.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "17937786087161961",
+   "posted": "2027-01-01T00:10:59+00:00"
+  }
  },
  {
   "name": "story-dec31-3_wish",
