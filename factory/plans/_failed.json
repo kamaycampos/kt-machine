@@ -20020,24 +20020,6 @@
     "and finish projects"
    ]
   },
-  "ep_v79sijs_p2/WHAT-IS-YOUR-CREDIT-LIMIT": {
-   "plan": "ep_v79sijs_p2",
-   "source": "v79sijs.mp4",
-   "brand": "KT_CREDIT",
-   "tries": 1,
-   "why": [
-    "FAIL 01_WHAT-IS-YOUR-CREDIT-LIMIT_94s.mp4: [FAIL] 01_WHAT-IS-YOUR-CREDIT-LIMIT_94s.mp4                   41 captions vs the sound [every caption: 98, worst-10% 0.06s, 1 over 0.5s]  median +0.04s  worst-10% 0.06s  | words captioned 100%"
-   ],
-   "slug": "WHAT-IS-YOUR-CREDIT-LIMIT",
-   "in": 1138.88,
-   "out": 1231.44,
-   "start_words": "What is your credit limit?",
-   "end_words": "probably be taken down immediately.",
-   "hook": [
-    "Never max out",
-    "your credit cards"
-   ]
-  },
   "ep_v7htumc_p3/YOUR-MIND-BY-LEARNING-SOMETHING-NEW": {
    "plan": "ep_v7htumc_p3",
    "source": "v7htumc.mp4",
@@ -20072,24 +20054,6 @@
    "hook": [
     "The secret to activating",
     "the law of attraction"
-   ]
-  },
-  "ep_vyc71a87b2_p4/YOU-NEED-TO-MAKE-MORE-MONEY": {
-   "plan": "ep_vyc71a87b2_p4",
-   "source": "vyc71a87b2.mp4",
-   "brand": "KT_THE27",
-   "tries": 1,
-   "why": [
-    "FAIL 01_YOU-NEED-TO-MAKE-MORE-MONEY_86s.mp4: [FAIL] 01_YOU-NEED-TO-MAKE-MORE-MONEY_86s.mp4                 31 captions vs the sound [every caption: 89, worst-10% 0.05s, 1 over 0.5s]  median +0.05s  worst-10% 0.05s  | words captioned 102%"
-   ],
-   "slug": "YOU-NEED-TO-MAKE-MORE-MONEY",
-   "in": 278.8,
-   "out": 367.92,
-   "start_words": "It doesn't mean you need",
-   "end_words": "type of interest or dividend.",
-   "hook": [
-    "The secret to how rich",
-    "people handle money"
    ]
   },
   "ep_v4y99ab_p8/YOU-GOT-TO-FEED-YOUR-MIND-WITH": {
@@ -20144,24 +20108,6 @@
    "hook": [
     "The secret to getting",
     "rich isn't buying courses"
-   ]
-  },
-  "ep_v700gbc_p5/DONT-WANT-TO-QUIT-MY-JOB": {
-   "plan": "ep_v700gbc_p5",
-   "source": "v700gbc.mp4",
-   "brand": "KT_WHY9",
-   "tries": 1,
-   "why": [
-    "FAIL 01_DONT-WANT-TO-QUIT-MY-JOB_99s.mp4: [FAIL] 01_DONT-WANT-TO-QUIT-MY-JOB_99s.mp4                    19 captions vs the sound [every caption: 141, worst-10% 0.05s, 1 over 0.5s]  median +0.04s  worst-10% 0.05s  | words captioned 99%"
-   ],
-   "slug": "DONT-WANT-TO-QUIT-MY-JOB",
-   "in": 1979.0,
-   "out": 2077.0,
-   "start_words": "I don't want to quit",
-   "end_words": "I knew you did.",
-   "hook": [
-    "How to get whatever",
-    "you want in life"
    ]
   }
  },

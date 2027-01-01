@@ -1992,13 +1992,25 @@ def warp_words(words, path):
             # other word stays exactly where it was.
             out, n = [list(w) for w in words], 0
             bare = lambda s: re.sub(r"[^a-z0-9]", "", str(s).lower())
-            for a, e, first in raw.get("exact") or []:
+            for a, e, first, *more in raw.get("exact") or []:
                 t = float(a) + 0.10                      # a caption opens 0.10 s before its word
                 near = [k for k, w in enumerate(out) if abs(w[0] - t) <= 0.30 and bare(w[2]) == bare(first)]
                 if not near:
                     continue
                 k = min(near, key=lambda j: abs(out[j][0] - t)); new = max(0.0, out[k][0] - float(e)); n += 1
                 out[k][0] = new; out[k][1] = max(out[k][1] if e < 0 else new + 0.05, new + 0.05)
+                # THE REST OF THAT CAPTION GOES WITH IT (1 Jan 2027), each word to where it is heard. Moving the first
+                # word alone left the others on screen at the wrong moment, and the clip was refused for it.
+                heard, text = (more + [[], []])[:2]
+                for n_, (h, w_) in enumerate(list(zip(heard, text))[1:], 1):
+                    j = k + n_
+                    if j >= len(out) or bare(out[j][2]) != bare(w_):
+                        break
+                    if h is None:                    # not heard clearly: it moves by what its caption moved
+                        h = out[j][0] - float(e)
+                    h = max(h, out[j - 1][0] + 0.02)
+                    out[j - 1][1] = min(out[j - 1][1], h) if h > out[j - 1][0] + 0.05 else out[j - 1][0] + 0.05
+                    out[j][1] = h + max(0.05, min(0.6, out[j][1] - out[j][0])); out[j][0] = h
                 for j in range(k + 1, len(out)):         # late words behind it never come before it
                     if out[j][0] >= out[j - 1][0]:
                         break

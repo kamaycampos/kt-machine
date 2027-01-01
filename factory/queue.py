@@ -86,6 +86,20 @@ for plan, rs in sorted(by_plan.items()):
         done.append(plan)
     if not passed and p.get("replaces"):
         done.append(plan)                          # the clip it would have replaced stays as it is
+        if p.get("same_clip"):
+            # THE OLD CLIP IS KNOWN TO BE WRONG (1 Jan 2027): a same_clip plan exists only because its captions are off his
+            # voice. It used to keep its slot and post anyway when the re-build failed. Held, never deleted.
+            _mp = os.path.join(MACHINE, "state", "manifest.json")
+            _m, _held = json.load(open(_mp)), []
+            for c in _m["clips"]:
+                if c["file"] in p["replaces"].values() and not c.get("posted_at") and not c.get("posting") \
+                        and not any((c.get("status") or {}).values()):
+                    c["done"], c["done_why"] = True, "captions off his voice and the re-build did not pass"
+                    _held.append(c["file"])
+            if _held:
+                json.dump(_m, open(_mp, "w"), indent=1)
+            report.append(f"- nothing passed: HELD, will not post: {', '.join(_held) or 'nothing was waiting'}")
+            continue
         report.append("- nothing passed: the queued clip(s) stay as they were built")
         continue
     if not passed and not p.get("test"):

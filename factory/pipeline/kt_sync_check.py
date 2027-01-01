@@ -82,6 +82,9 @@ def every_caption(mp4, bursts):
     return second_opinion(mp4, bursts, out, kt_align)
 
 
+HEARD_AT = {}      # caption start -> where each of its words is heard (None = not clear), for the captions that are off
+
+
 def second_opinion(mp4, bursts, graded, kt_align):
     """A caption that looks far off is measured again on its own few seconds of sound (31 Dec 2026).
 
@@ -96,6 +99,7 @@ def second_opinion(mp4, bursts, graded, kt_align):
     x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
     at = {round(b[0], 3): i for i, b in enumerate(bursts)}
     out = []
+    HEARD_AT.clear()
     for a, d in graded:
         i = at.get(round(a, 3))
         if abs(d) > 0.35 and i is not None:
@@ -112,6 +116,10 @@ def second_opinion(mp4, bursts, graded, kt_align):
                 r = None
             if r and r[mark] and r[mark][2] >= 0.5:
                 d = a + LEAD_IN - r[mark][0]
+                # THE WHOLE CAPTION, NOT ITS FIRST WORD (1 Jan 2027): "into this infinite" stood 1.9 s late; the re-time
+                # moved only "into", "this infinite" stayed late and the good clip was thrown away.
+                HEARD_AT[round(a, 3)] = [round(float(v[0]), 3) if v and v[2] >= 0.3 else None
+                                         for v in r[mark:mark + len(bursts[i][2].split())]]
             if abs(d) > 0.35 and heard_there(x, a + LEAD_IN, a + LEAD_IN - d, bursts[i][2].split()[0], kt_align):
                 d = 0.0
         out.append((a, d))
@@ -298,7 +306,9 @@ def check(mp4):
             if os.environ.get("SYNC_ANCHORS"):        # the re-time moves each caption by its own measured error
                 try:
                     starts = {round(b[0], 3): b[2].split()[0] for b in bursts if b[2].split()}
-                    json.dump({"exact": [[a, d, starts.get(round(a, 3), "")] for a, d in sorted(every) if abs(d) > 0.35]}
+                    json.dump({"exact": [[a, d, starts.get(round(a, 3), ""), HEARD_AT.get(round(a, 3)) or [],
+                                           next((b[2].split() for b in bursts if round(b[0], 3) == round(a, 3)), [])]
+                                         for a, d in sorted(every) if abs(d) > 0.35]}
                               if e90 <= EVERY_P90 else sorted(every), open(os.environ["SYNC_ANCHORS"], "w"))
                 except OSError:
                     pass
