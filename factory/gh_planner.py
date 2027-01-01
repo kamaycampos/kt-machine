@@ -1070,6 +1070,56 @@ def _windows(v, used):
     return out
 
 
+# CLIPS THAT OPEN ON A STORY (1 Jan 2027, Kamay: "go"). Measured on KT Instagram, 242 clips matched to their plans: from
+# 16 Nov to 19 Dec, clips whose first words are a story ("I had a buddy of mine", "The supervisor comes over") had a median
+# of 1,094 views, 44.6% early skip and 50% of them passed 1,000 views; all other openings 325 views, 52.5% skip, 24%. They
+# were 27-35% of the clips until the code windows of 25 Dec, which only take promise sentences and refuse I / he / said:
+# then 3%, and skip rose to 58-61%. Here they get their own windows, their own judge and up to half of every run.
+# KT_STORIES=off stops it.
+STORY_ON = KT and os.environ.get("KT_STORIES", "on").lower() != "off"
+_PAST = (r"(?:had|was|were|went|got|said|told|saw|came|bought|called|met|asked|looked|made|sat|walked|started|gave|took|"
+         r"sold|wrote|lost|paid|hired|flew|opened|built|found|knew|lived|worked|owned|ran|stood|turned)")
+STORY_OPEN = re.compile(
+    rf"(?i)^(?:i|we) (?:\w+ )?{_PAST}\b(?! (?:going|talking|saying|just saying)\b)"
+    r"|^i remember\b"
+    rf"|^(?:my|a|an|this|one|the) (?:\w+ ){{0,2}}(?:buddy|friend|guy|man|woman|lady|uncle|father|dad|mother|mom|brother|partner|boss|"
+    rf"client|student|customer|supervisor|waiter|driver|owner|billionaire|millionaire|banker|lawyer|salesman|fellow|kid|boy)\b.{{0,40}}?\b"
+    rf"(?:{_PAST}|comes|says|walks|calls|goes)\b"
+    rf"|^(?:somebody|someone|a guy|this guy) (?:\w+ )?(?:{_PAST}|comes|says|walks|calls|goes)\b")
+STORY_JUDGE = ("You rate short-video clips of Kevin Trudeau telling a TRUE STORY. Rate EVERY numbered window from 1 to 10: "
+               "10 = a stranger understands who and what from the first two sentences, something happens (a scene, a "
+               "surprise, a turn), and it lands on a clear lesson about money, success, business, people or the mind "
+               "before it ends; 1 = needs earlier context (\"he\" or \"it\" never explained), no point, an advert, a guest "
+               "speaking, his court cases or prison, politics, health. Also give the sentence number where the lesson has "
+               "landed (the clip 40-120 s). Reply JSON only, one entry per window: "
+               '{"windows": [{"id": <window id>, "score": <1-10>, "end": <sentence number>}]}.')
+
+
+def _story_windows(v, used):
+    """Windows that open on a sentence where Kevin starts a story. The on-screen hook is written later (review_hooks):
+    the lesson of the story, never a teaser."""
+    ss, out = sentences(v), []
+    bad = lambda t: bool(CRUDE.search(t) or ADS.search(t) or ">>" in t or (HARSH and HARSH.search(t)))
+    for i, (sen, a, b) in enumerate(ss):
+        txt = sen.strip().strip('"'); q = FILLER.sub("", txt)
+        if q != txt or len(q.split()) < 6 or not STORY_OPEN.match(q) or WIND_UP.match(q) or bad(txt):
+            continue                     # the clip must open on the story's own first word, no "so" / "and" before it
+        if any(x - 5 <= a <= y + 5 for x, y in used):
+            continue
+        j, body = i, [(txt, a, b)]
+        while j + 1 < len(ss) and ss[j + 1][2] - a <= 125 and not bad(ss[j + 1][0]):
+            j += 1; body.append(ss[j])
+        if body[-1][2] - a < 45 or any(a < y and body[-1][2] > x for x, y in used):
+            continue
+        text = " ".join(x[0] for x in body)
+        if len(LANE.findall(text)) < 2 or len(OFF_LANE.findall(text)) > 2:
+            continue
+        w = [x.strip('",.;:!?') for x in q.split()[:7]]
+        out.append({"hook": [" ".join(w[:4]), " ".join(w[4:])], "start": a, "body": body, "strong": True, "story": True})
+        used = used + [(a, a + 45)]
+    return out
+
+
 NOT_KEVIN = set()
 
 
@@ -1147,6 +1197,50 @@ def told_before(pool):
     return out
 
 
+def judge_stories(pool, titles, target, judged, fresh, picks):
+    """Story windows, rated once each like the others (keys "story:<show>@<second>" in state/gh_judged.json). Up to half of
+    the run's clips and a third of its calls. Adds the kept ones to picks, first in line."""
+    new, kept = [], []
+    for v in pool:
+        if v in VAULT_IDS or not os.path.exists(os.path.join(WORK, f"{v}.srt")):
+            continue
+        bl = os.path.join(WORK, f"{v}_blocks.txt")
+        blocks = [l for l in open(bl, errors="ignore").read().splitlines() if l.strip()] if os.path.exists(bl) else []
+        for w in _story_windows(v, used_ranges(v, blocks)):
+            w.update(v=v, key=f"story:{v}@{int(w['start'])}")
+            if w["key"] not in judged and fresh(w):
+                new.append(w)
+    want = max(1, target // 2)
+    print(f"stories: {len(new)} moment(s) open on a story and were never rated")
+    for k in range(0, len(new), 6):
+        if out_of_models() or calls >= MAX_CALLS / 3 or len(kept) >= want * 2:
+            break
+        batch = new[k:k + 6]
+        text = "\n\n".join(f"WINDOW {k + n} (episode '{titles.get(w['v'], w['v'])[:70]}'):\n"
+                            + "\n".join(f"  [{m}] {x[0]}" for m, x in enumerate(w["body"])) for n, w in enumerate(batch))
+        got = (ask([{"role": "system", "content": STORY_JUDGE}, {"role": "user", "content": text}]) or {}).get("windows") or []
+        for x in got:
+            try:
+                w = new[int(re.sub(r"\D", "", str(x["id"])))]; sc = float(x.get("score", 0))
+                e = min(int(re.sub(r"\D", "", str(x.get("end", ""))) or len(w["body"]) - 1), len(w["body"]) - 1)
+            except (KeyError, ValueError, TypeError, IndexError, AttributeError):
+                continue
+            if w not in batch:
+                continue
+            judged[w["key"]] = int(sc)
+            if sc >= 8 and e > 0 and w["body"][e][2] - w["start"] >= 40:
+                w["score"] = sc; kept.append((w, e))
+        if got:
+            for w in batch:
+                judged.setdefault(w["key"], 0)
+    kept.sort(key=lambda x: -x[0]["score"])
+    for w, e in kept[:want + 2]:             # two spare: some fall at the checks
+        picks.setdefault(w["v"], []).append((w, e))
+    for w, e in kept[want + 2:]:
+        judged.pop(w["key"], None)           # good but no room today: rated again in a later run
+    print(f"stories: {len(kept)} scored 8+, {min(len(kept), want + 2)} go to the plans")
+
+
 def judge_library(pool, titles, target):
     """EVERY WINDOW IS JUDGED ONCE, ACROSS THE WHOLE LIBRARY (27 Dec 2026). The 26-27 Dec runs re-asked the same ~95
     windows of the same ~20 episodes every 3 hours (v5vyhjt, v5i1vo4, v4xs1cn... in 10 of 10 runs), so 54 free calls
@@ -1199,6 +1293,8 @@ def judge_library(pool, titles, target):
           + (f", {sum(1 for w in allw if w.get('hot'))} on hot topics" if HOT["topics"] else ""))
     print(f"library: {len(cached)} moment(s) rated 7+ earlier and still unused")
     picks, nkept = {}, 0
+    if STORY_ON and not HOT_ONLY[0]:
+        judge_stories(pool, titles, target, judged, fresh, picks)
     for w in sorted(cached, key=lambda w: -judged[w["key"]]):
         picks.setdefault(w["v"], []).append((w, len(w["body"]) - 1)); nkept += 1
     for k in range(0, len(allw), 8):
@@ -1280,17 +1376,20 @@ def split_hook(h):
     return [" ".join(w[:k]), " ".join(w[k:])]
 
 
-def review_hooks(cand, body_of):
+def review_hooks(cand, body_of, stories=()):
     """Every KT hook the best whole thought (29 Dec 2026, Kamay: "follow the pattern", then "Don't be too stiff...
     Always looking for the best"). A fragment, or a hook on no proven opener, goes to the model with Kevin's opening
     sentences and our proven openers as a guide; it keeps a strong hook or writes a better one. One still not whole
     after that drops the clip (check_plan's gate would anyway)."""
     if not KT or not hook_whole or not cand:
         return cand
-    todo = [c for c in cand if hook_whole.problems(c.get("hook")) or not hook_whole.pattern(c.get("hook"))]
+    todo = [c for c in cand if c["slug"] in stories or hook_whole.problems(c.get("hook")) or not hook_whole.pattern(c.get("hook"))]
+    told = set()                 # stories whose opening words were replaced by a real hook
     if todo and not out_of_models():
         text = "\n\n".join(f"CLIP {n}: current hook \"{hook_whole.text(c.get('hook'))}\"\n  Kevin says: "
-                           + body_of.get(c["slug"], "")[:600] for n, c in enumerate(todo))
+                           + (body_of.get(c["slug"], "")[:1800] + "\n  (A STORY: the hook is the lesson it lands on, as a plain "
+                              "headline for the viewer, kind \"headline\"; do not keep the current hook.)"
+                              if c["slug"] in stories else body_of.get(c["slug"], "")[:600]) for n, c in enumerate(todo))
         r = ask([{"role": "system", "content": HOOK_REVIEW}, {"role": "user", "content": text}]) or {}
         for x in r.get("hooks") or []:
             try:
@@ -1304,12 +1403,16 @@ def review_hooks(cand, body_of):
             if not hk:
                 continue
             print(f"    hook {hook_whole.text(c.get('hook'))!r} -> {' / '.join(hk)!r} ({x.get('kind')})")
+            if c["slug"] in stories:
+                if " ".join(hk).lower() == hook_whole.text(c.get("hook")).lower():
+                    continue
+                told.add(c["slug"]); x["kind"] = "headline"
             c["hook"] = hk
             if str(x.get("kind")) == "headline":
                 c["hook_kind"] = "headline"
             else:
                 c.pop("hook_kind", None)
-    keep = [c for c in cand if not hook_whole.problems(c.get("hook"))]
+    keep = [c for c in cand if not hook_whole.problems(c.get("hook")) and (c["slug"] not in stories or c["slug"] in told)]
     for c in cand:
         if c not in keep:
             print(f"    dropped {c['slug']}: hook still not a whole thought ({'; '.join(hook_whole.problems(c.get('hook')))})")
@@ -1318,7 +1421,7 @@ def review_hooks(cand, body_of):
 
 def build_plan(v, title, picks, need, seen):
     words = load_srt(v)
-    cand, hot_slugs, score_of, body_of = [], set(), {}, {}
+    cand, hot_slugs, score_of, body_of, stories = [], set(), {}, {}, set()
     for w, e in picks:
         body = w["body"][:e + 1]
         quote = ""
@@ -1340,13 +1443,15 @@ def build_plan(v, title, picks, need, seen):
         if any(ci < float(o.get("out") or 0) and co > float(o.get("in") or 0) for o in cand):
             continue      # two windows of one plan may not share seconds: the later one waits for another run
         seen.add(c["slug"]); cand.append(clean(c)); score_of[cand[-1]["slug"]] = float(w.get("score", 7))
-        body_of[cand[-1]["slug"]] = " ".join(y[0] for y in body[:4])
+        body_of[cand[-1]["slug"]] = " ".join(y[0] for y in (body if w.get("story") else body[:4]))
+        if w.get("story"):
+            stories.add(cand[-1]["slug"])
         if w.get("hot"):
             hot_slugs.add(cand[-1]["slug"])
     # BEST FIRST (26 Dec 2026, Kamay's growth rules); hot topics before anything else ("Replicate what breaks out").
     cand.sort(key=lambda c: (c["slug"] not in hot_slugs, -score_of.get(c["slug"], 7)))
     cand = gate_words(cand, words)
-    cand = review_hooks(cand, body_of)
+    cand = review_hooks(cand, body_of, stories)
     if not cand:
         return 0
     name = free_name(v); path = os.path.join(PLANS, name + ".json")
@@ -1373,6 +1478,8 @@ def build_plan(v, title, picks, need, seen):
         plan["hot"] or plan.pop("hot")
     if plan["clips"]:
         check(path, plan)
+        if stories:
+            print(f"    opens on a story: {', '.join(c['slug'] for c in plan['clips'] if c['slug'] in stories) or 'none passed'}")
         print(f"  {v} (judged): {len(plan['clips'])} clips -> factory/plans/{name}.json: " + ", ".join(c["slug"] for c in plan["clips"]))
         return len(plan["clips"])
     os.path.exists(path) and os.remove(path)
