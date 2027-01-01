@@ -3663,6 +3663,16 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDM4MDQ4MTQ3NzE1NTk5OTozMzE4MTc2MjU4NTU4MDY0MTI2MTE3NDMwMTY2MzQyODYwOAZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18480999106138765": {
+   "platform": "instagram",
+   "post": "18044851940899272",
+   "keyword": "GOLD",
+   "comment_at": "2027-01-01T07:02:23+0000",
+   "sent_at": "2027-01-01T07:16:26.411816+00:00",
+   "user": "h:d2d169a3f88dcbfd6513",
+   "message": "skipped: already sent to this person",
+   "public_reply": "ok"
   }
  },
  "seen": {
@@ -4028,7 +4038,8 @@
   "17891691615504506": "2027-01-01T05:15:14.911888+00:00",
   "18117407759268339": "2027-01-01T05:41:15.404180+00:00",
   "18355655146248123": "2027-01-01T06:58:40.640421+00:00",
-  "18134789408293517": "2027-01-01T07:02:29.244048+00:00"
+  "18134789408293517": "2027-01-01T07:02:29.244048+00:00",
+  "18480999106138765": "2027-01-01T07:16:26.411816+00:00"
  },
  "errors": [
   {
@@ -4463,13 +4474,6 @@
    "link": "https://www.instagram.com/reel/DhaYVlOB3ck/",
    "posted": "2026-12-26T12:44",
    "noticed": "2026-12-31T16:08"
-  },
-  "18044851940899272": {
-   "hidden": 3,
-   "counts": 5,
-   "link": "https://www.instagram.com/reel/Dho2bAazlqU/",
-   "posted": "2027-01-01T03:36",
-   "noticed": "2027-01-01T07:02"
   }
  },
  "tries": {
