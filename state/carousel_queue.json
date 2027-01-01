@@ -511,16 +511,16 @@
    "posted": "2026-12-31T20:33:04+0000"
   },
   "score": {
-   "read_at": "2027-01-01T17:03:34+00:00",
+   "read_at": "2027-01-01T18:03:58+00:00",
    "likes": 13,
    "comments": 2,
-   "views": 622,
-   "reach": 284,
+   "views": 630,
+   "reach": 287,
    "saved": 4,
    "shares": 1,
    "total_interactions": 20,
    "dms": 1,
-   "dms_per_1000_views": 1.61
+   "dms_per_1000_views": 1.59
   }
  },
  {
@@ -623,7 +623,12 @@
   "at": "2027-01-01T18:00:00+00:00",
   "images": [
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_2_quote.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "18119741047859407",
+   "posted": "2027-01-01T18:04:09+00:00"
+  }
  },
  {
   "name": "story-2027-01-01-3_wish",
