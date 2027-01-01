@@ -20091,6 +20091,42 @@
     "The secret to how rich",
     "people handle money"
    ]
+  },
+  "ep_v4y99ab_p8/YOU-GOT-TO-FEED-YOUR-MIND-WITH": {
+   "plan": "ep_v4y99ab_p8",
+   "source": "v4y99ab.mp4",
+   "brand": "KT_IMPROVING4",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_YOU-GOT-TO-FEED-YOUR-MIND-WITH_97s.mp4` - stray full stop: \"there. at\""
+   ],
+   "slug": "YOU-GOT-TO-FEED-YOUR-MIND-WITH",
+   "in": 1840.88,
+   "out": 1944.04,
+   "start_words": "you got to feed your",
+   "end_words": "then, I get my tape.",
+   "hook": [
+    "How to feed your mind",
+    "every single morning"
+   ]
+  },
+  "ep_v57ytlx_p5/HOW-DID-YOU-CHOOSE-YOUR-INVESTMENTS": {
+   "plan": "ep_v57ytlx_p5",
+   "source": "v57ytlx.mp4",
+   "brand": "KT_CRYPTO5",
+   "tries": 1,
+   "why": [
+    "NOT QUEUED** `01_HOW-DID-YOU-CHOOSE-YOUR-INVESTMENTS_94s.mp4` - opens mid-sentence on \"wisely.\""
+   ],
+   "slug": "HOW-DID-YOU-CHOOSE-YOUR-INVESTMENTS",
+   "in": 483.44,
+   "out": 583.08,
+   "start_words": "How did you choose your",
+   "end_words": "give you some more insight.",
+   "hook": [
+    "The secret to choosing",
+    "the right investments"
+   ]
   }
  },
  "attempts": {
@@ -20298,6 +20334,8 @@
   "ep_v79sijs_p2": 2,
   "ep_v7htumc_p3": 2,
   "ep_vy25c347d7": 2,
-  "ep_vyc71a87b2_p4": 2
+  "ep_vyc71a87b2_p4": 2,
+  "ep_v6bge5y_p8": 1,
+  "ep_v700gbc_p5": 1
  }
 }
