@@ -74,13 +74,13 @@
     "designed reply swapped in": 0
    },
    "2027-01-01": {
-    "dm1 with button": 20,
+    "dm1 with button": 21,
     "follow-up 1": 11,
     "follow-up 3": 4,
     "follow-up 2": 9,
     "tap wish": 11,
     "last call": 1,
-    "keyword comments answered by bot": 20,
+    "keyword comments answered by bot": 21,
     "keyword comments already answered (Meta rule or by hand)": 1,
     "designed reply swapped in": 0
    }
@@ -88,7 +88,7 @@
   "last_call_sent_total": 28,
   "last_call_people_who_wrote_or_tapped_after": 0,
   "errors_last_24h": 0,
-  "people_with_an_offer_open": 222
+  "people_with_an_offer_open": 223
  },
  "people": {
   "1039068795749858": {
@@ -1690,6 +1690,10 @@
   "2180860672798836": {
    "open": "wish",
    "at": "2027-01-01T17:11:11.156469+00:00"
+  },
+  "1842921523610071": {
+   "open": "wish",
+   "at": "2027-01-01T17:57:27.763662+00:00"
   }
  },
  "counts": {
@@ -1769,7 +1773,7 @@
    "tap partner": 2
   },
   "2027-01-01": {
-   "dm1 with button": 20,
+   "dm1 with button": 21,
    "follow-up 1": 11,
    "follow-up 3": 4,
    "follow-up 2": 9,
@@ -1975,7 +1979,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTgzNjg5MjI1ODk1MTY3MzozMzE4MjQwMjQ2NzI4ODk0ODA5MDMxMTg2Mjg5MjEwMTYzMgZDZD": "2027-01-01T16:40:44.921873+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTQyNzI1MTAzMjE5NDgyMDozMzE4MjQ3MDA0NjUwNTA5Mzc1NzY0NDk0MjY1ODc2NDgwMAZDZD": "2027-01-01T17:41:52.000470+00:00"
  },
- "read_until": "2027-01-01T17:54:58",
- "read_ok_at": "2027-01-01T17:56:58.096927+00:00",
+ "read_until": "2027-01-01T17:55:48",
+ "read_ok_at": "2027-01-01T17:57:48.689739+00:00",
  "swept": "2026-12-28 typed yes"
 }
