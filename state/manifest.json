@@ -26515,7 +26515,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -26533,7 +26533,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"You should be charging 995 a month, not a year with a 100% money back guarantee where if a person isn't thrilled, they get another year for free. And I go, \"How are you going to even...\" I mean, that's goofy. These people are scammers. They're going to call you at the end of the year and go, \"Yeah, I'm not thrilled. I want another year for free.\" And they're going to get another year for free anyway. They're just going to take advantage of it. I don't care.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-30T17:39",
-   "tiktok_retry": true,
    "tiktok_resend": true
   },
   {
