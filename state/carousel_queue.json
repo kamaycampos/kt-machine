@@ -590,5 +590,32 @@
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/enemies/slide_7.jpg",
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/carousel/enemies/slide_8.jpg"
   ]
+ },
+ {
+  "name": "story-2027-01-01-1_book",
+  "account": "KT",
+  "kind": "story",
+  "at": "2027-01-01T14:00:00+00:00",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_1_book.jpg"
+  ]
+ },
+ {
+  "name": "story-2027-01-01-2_quote",
+  "account": "KT",
+  "kind": "story",
+  "at": "2027-01-01T18:00:00+00:00",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/dec29-31/day31_2_quote.jpg"
+  ]
+ },
+ {
+  "name": "story-2027-01-01-3_wish",
+  "account": "KT",
+  "kind": "story",
+  "at": "2027-01-02T00:00:00+00:00",
+  "images": [
+   "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/evergreen/wish_31.jpg"
+  ]
  }
 ]
