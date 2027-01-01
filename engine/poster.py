@@ -940,6 +940,32 @@ def set_cover(vid, cover, tok):
         pass
 
 
+# THE YOUTUBE COVER TEST (1 Jan 2027). Since 13 Nov 2026 KT Shorts carry the designed dark 16:9 cover; before,
+# YouTube showed a colour frame of the clip. 78% of KT's Shorts views come from Browse features (Studio, 28 days
+# to 31 Dec), where the cover is what people see, and typical views fell from ~700 to ~150 around the change -
+# but they were already falling, so it is a suspect, not proven. Half the clips (stable hash of the name) skip
+# the designed cover. state/yt_cover_test.json {"on": true} starts it; no file or "on": false = every clip keeps
+# the designed cover. Read it with factory/yt_cover_check.py.
+YT_COVER_TEST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                             "state", "yt_cover_test.json")
+
+
+def yt_cover_arm(name):
+    """'frame' or 'designed' - always the same half for the same clip."""
+    import hashlib
+    return "frame" if int(hashlib.md5(("ytcover:" + str(name)).encode()).hexdigest(), 16) % 2 else "designed"
+
+
+def yt_plain_cover(clip):
+    """True when this KT clip goes to YouTube without the designed cover."""
+    try:
+        with open(YT_COVER_TEST) as fh:
+            on = json.load(fh).get("on") is True
+    except (OSError, ValueError, AttributeError):
+        return False
+    return on and _is_kt(brand_of(clip)) and yt_cover_arm((clip or {}).get("file", "")) == "frame"
+
+
 def youtube(path, caption, public_url, clip=None):
     """Uploads the 59-second cut when one exists, otherwise the full clip.
 
@@ -970,6 +996,8 @@ def youtube(path, caption, public_url, clip=None):
                     _fh.write(_cr.content)
         except Exception:
             pass                   # a cover is a nice-to-have, never a failure
+    if yt_plain_cover(clip):
+        cover = ""                 # the cover test: YouTube keeps a colour frame of the clip
     (cid, secret, refresh), missing = _cfg(
         "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN",
         brand=brand_of(clip))
