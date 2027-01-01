@@ -76,7 +76,7 @@
    "2027-01-01": {
     "dm1 with button": 25,
     "follow-up 1": 12,
-    "follow-up 3": 6,
+    "follow-up 3": 7,
     "follow-up 2": 11,
     "tap wish": 13,
     "last call": 1,
@@ -1520,8 +1520,8 @@
     "wish"
    ],
    "last_call": "2027-01-01T03:53:10.370409+00:00",
-   "fu": 2,
-   "followed": "2027-01-01T11:23:56.767563+00:00"
+   "fu": 3,
+   "followed": "2027-01-01T23:23:14.205490+00:00"
   },
   "1893544894994712": {
    "open": "wish",
@@ -1801,7 +1801,7 @@
   "2027-01-01": {
    "dm1 with button": 25,
    "follow-up 1": 12,
-   "follow-up 3": 6,
+   "follow-up 3": 7,
    "follow-up 2": 11,
    "tap wish": 13,
    "last call": 1,
@@ -2007,7 +2007,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTMwOTAwNDU5MDExNTQ3MzozMzE4Mjg0MDQyMDc5ODMzMDQ0NTI3NDgxMzIzNTcyNDI4OAZDZD": "2027-01-01T23:16:27.481857+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTMwOTAwNDU5MDExNTQ3MzozMzE4Mjg0NTEzNTc1ODcyMjI3MDQ4Njc0NzYwMTE3NDUyOAZDZD": "2027-01-01T23:20:44.588842+00:00"
  },
- "read_until": "2027-01-01T23:21:00",
- "read_ok_at": "2027-01-01T23:23:00.789437+00:00",
+ "read_until": "2027-01-01T23:21:31",
+ "read_ok_at": "2027-01-01T23:23:31.104201+00:00",
  "swept": "2026-12-28 typed yes"
 }
