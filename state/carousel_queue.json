@@ -605,13 +605,13 @@
    "posted": "2027-01-01T14:02:23+00:00"
   },
   "score": {
-   "read_at": "2027-01-01T19:08:34+00:00",
+   "read_at": "2027-01-01T20:10:20+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 14,
+   "reach": 17,
    "replies": 0,
-   "views": 16,
-   "navigation": 13,
+   "views": 21,
+   "navigation": 17,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -630,13 +630,13 @@
    "posted": "2027-01-01T18:04:09+00:00"
   },
   "score": {
-   "read_at": "2027-01-01T19:08:34+00:00",
+   "read_at": "2027-01-01T20:10:20+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 5,
+   "reach": 8,
    "replies": 0,
-   "views": 8,
-   "navigation": 5,
+   "views": 14,
+   "navigation": 10,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
