@@ -78,7 +78,7 @@
     "follow-up 1": 12,
     "follow-up 3": 6,
     "follow-up 2": 11,
-    "tap wish": 12,
+    "tap wish": 13,
     "last call": 1,
     "keyword comments answered by bot": 25,
     "keyword comments already answered (Meta rule or by hand)": 1,
@@ -1713,8 +1713,11 @@
    "at": "2027-01-01T20:34:18.934634+00:00"
   },
   "4818175491776532": {
-   "open": "wish",
-   "at": "2027-01-01T23:16:10.900254+00:00"
+   "open": "partner",
+   "at": "2027-01-01T23:16:34.404912+00:00",
+   "got": [
+    "wish"
+   ]
   }
  },
  "counts": {
@@ -1798,7 +1801,7 @@
    "follow-up 1": 12,
    "follow-up 3": 6,
    "follow-up 2": 11,
-   "tap wish": 12,
+   "tap wish": 13,
    "last call": 1
   }
  },
@@ -1997,9 +2000,10 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTI5NDk0NDg4MTQ3MjY4NDozMzE4MjM0MzA0ODc5NDM1ODM2MzUwMDgyNDMzMjU5OTI5NgZDZD": "2027-01-01T15:47:03.758538+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTgzNjg5MjI1ODk1MTY3MzozMzE4MjQwMjQ2NzI4ODk0ODA5MDMxMTg2Mjg5MjEwMTYzMgZDZD": "2027-01-01T16:40:44.921873+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTQyNzI1MTAzMjE5NDgyMDozMzE4MjQ3MDA0NjUwNTA5Mzc1NzY0NDk0MjY1ODc2NDgwMAZDZD": "2027-01-01T17:41:52.000470+00:00",
-  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3NzgwMzUyMjYxNDQ4MzozMzE4Mjc1MzYwNjMwNjI4Mzk4Mjk0ODQzNTEwOTA4NTE4NAZDZD": "2027-01-01T21:57:56.446890+00:00"
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3NzgwMzUyMjYxNDQ4MzozMzE4Mjc1MzYwNjMwNjI4Mzk4Mjk0ODQzNTEwOTA4NTE4NAZDZD": "2027-01-01T21:57:56.446890+00:00",
+  "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTMwOTAwNDU5MDExNTQ3MzozMzE4Mjg0MDQyMDc5ODMzMDQ0NTI3NDgxMzIzNTcyNDI4OAZDZD": "2027-01-01T23:16:27.481857+00:00"
  },
- "read_until": "2027-01-01T23:14:12",
- "read_ok_at": "2027-01-01T23:16:12.554889+00:00",
+ "read_until": "2027-01-01T23:14:51",
+ "read_ok_at": "2027-01-01T23:16:51.354588+00:00",
  "swept": "2026-12-28 typed yes"
 }
