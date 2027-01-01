@@ -605,20 +605,15 @@
    "posted": "2027-01-01T14:02:23+00:00"
   },
   "score": {
-   "read_at": "2027-01-01T14:04:55+00:00",
+   "read_at": "2027-01-01T15:05:26+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": null,
-   "refused": [
-    "reach",
-    "replies",
-    "views",
-    "navigation"
-   ],
-   "replies": null,
-   "views": null,
-   "navigation": null,
-   "dms": 0
+   "reach": 8,
+   "replies": 0,
+   "views": 9,
+   "navigation": 7,
+   "dms": 0,
+   "dms_per_1000_views": 0.0
   }
  },
  {
