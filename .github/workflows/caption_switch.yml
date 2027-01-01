@@ -1,0 +1,27 @@
+# CAPTION SWITCH (1 Jan 2027, Kamay via Muse): posted KT captions that still promise the recorded call or the
+# GIN fee switch to the Wish audio + ebook line. By hand; apply=1 edits, anything else only lists.
+name: caption-switch
+on:
+  workflow_dispatch:
+    inputs:
+      apply: {required: false, default: "", description: "1 = edit and read back; empty = list only"}
+      from: {required: false, default: "2026-12-15", description: "oldest post date to check"}
+jobs:
+  switch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q requests
+      - env:
+          APPLY: ${{ inputs.apply }}
+          FROM: ${{ inputs.from }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+          FB_POST_PAGE_ID: ${{ secrets.FB_POST_PAGE_ID }}
+          FB_POST_ACCESS_TOKEN: ${{ secrets.FB_POST_ACCESS_TOKEN }}
+        run: python factory/caption_switch.py
