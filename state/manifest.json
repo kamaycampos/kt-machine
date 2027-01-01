@@ -27613,7 +27613,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media5",
@@ -27631,8 +27631,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"If somebody in your ancestors came up with a postulate that it's hard to make money, you have that in your field. You have it in your DNA, which means for you, it's going to be hard to make money. If you have in your ancestries, one of your ancestors says, \"Money is the root of all evil that's in your DNA.\" How can you make money if in your DNA there's a belief, there's an energetic pattern, that money is the root of all evil?\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-31T19:54",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2027-01-01T12:46",
+   "tiktok_buffer_at": "2027-01-01T12:46",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_WHY5HT/02_NEVER-BEEN-ON-TV_88s.mp4",
