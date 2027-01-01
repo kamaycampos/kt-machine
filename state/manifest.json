@@ -28111,9 +28111,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-09T14:27",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "BRAIN",
    "cta_variant": 0,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_THE15TY/01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_94s.mp4",
@@ -28142,9 +28143,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-09T20:03",
-   "cta_keyword": "GOLD",
+   "cta_keyword": "WISH",
    "cta_variant": 2,
-   "cta_kind": "question"
+   "cta_kind": "question",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   },
   {
    "file": "KT_WHY9X/01_DONT-WANT-TO-QUIT-MY-JOB_99s.mp4",
@@ -28157,9 +28159,10 @@
    "cover": true,
    "look": "archive",
    "scheduled_at": "2027-01-09T17:07",
-   "cta_keyword": "MIND",
+   "cta_keyword": "GOLD",
    "cta_variant": 1,
-   "cta_kind": "offer"
+   "cta_kind": "offer",
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
   }
  ]
 }
