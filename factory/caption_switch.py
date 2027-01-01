@@ -90,7 +90,34 @@ def fb_items(page, tok):
     return out
 
 
+GIFT = "I\u2019ll DM you Your Wish Is Your Command, the full audio and ebook"
+
+
+def audit_need(text):
+    """True when a posted caption still asks for a comment without naming the Wish gift (e.g. 'send it to you')."""
+    asks = [l for l in (text or "").split("\n") if re.search(r"Comment \"?[A-Z]{2,}", l)]
+    return bool(asks) and not any(GIFT in l.replace("'", "\u2019") for l in asks)
+
+
+def audit():
+    rep = []
+    (ig, tok), miss = P._cfg("IG_USER_ID", "IG_ACCESS_TOKEN", brand="KT_X")
+    for m in ([] if miss else ig_media(ig, tok)):
+        c = m.get("caption") or ""
+        if audit_need(c) or OLD.search(c):
+            rep.append(f"IG {m['timestamp'][:16]} {m.get('permalink')}\n  NOW: " + c.replace("\n", " / "))
+    (page, ftok), miss = P.fb_post_cfg("KT_X")
+    for m in ([] if miss else fb_items(page, ftok)):
+        c = m.get(m["_field"]) or ""
+        if audit_need(c) or OLD.search(c):
+            rep.append(f"FB {m['created_time'][:16]} {m['_edge']} {m.get('permalink_url')}\n  NOW: " + c.replace("\n", " / "))
+    print(f"caption audit since {FROM}: {len(rep)} posts need the full Wish line")
+    print("\n".join(rep))
+
+
 def main():
+    if os.environ.get("AUDIT") == "1":
+        return audit()
     rep, n_ok, n_fail = [], 0, 0
     (ig, tok), miss = P._cfg("IG_USER_ID", "IG_ACCESS_TOKEN", brand="KT_X")
     if not miss:
