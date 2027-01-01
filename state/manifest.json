@@ -28109,7 +28109,11 @@
    "status": {},
    "media_tag": "media5",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-09T14:27",
+   "cta_keyword": "GOLD",
+   "cta_variant": 0,
+   "cta_kind": "offer"
   },
   {
    "file": "KT_THE15TY/01_THIS-IS-WHY-WEALTHY-PEOPLE-HAVE-COMPLETE_94s.mp4",
@@ -28136,7 +28140,11 @@
    "status": {},
    "media_tag": "media5",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-09T20:03",
+   "cta_keyword": "GOLD",
+   "cta_variant": 2,
+   "cta_kind": "question"
   },
   {
    "file": "KT_WHY9X/01_DONT-WANT-TO-QUIT-MY-JOB_99s.mp4",
@@ -28147,7 +28155,11 @@
    "status": {},
    "media_tag": "media5",
    "cover": true,
-   "look": "archive"
+   "look": "archive",
+   "scheduled_at": "2027-01-09T17:07",
+   "cta_keyword": "MIND",
+   "cta_variant": 1,
+   "cta_kind": "offer"
   }
  ]
 }
