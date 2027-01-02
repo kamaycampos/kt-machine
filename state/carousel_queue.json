@@ -22,10 +22,10 @@
    "posted": "2026-12-26T14:55:21+0000"
   },
   "score": {
-   "read_at": "2027-01-02T08:36:05+00:00",
+   "read_at": "2027-01-02T09:36:26+00:00",
    "likes": 21,
    "comments": 6,
-   "views": 1105,
+   "views": 1107,
    "reach": 515,
    "saved": 13,
    "shares": 3,
@@ -57,7 +57,7 @@
    "posted": "2026-12-28T20:50:46+0000"
   },
   "score": {
-   "read_at": "2027-01-02T08:36:05+00:00",
+   "read_at": "2027-01-02T09:36:26+00:00",
    "likes": 6,
    "comments": 0,
    "views": 688,
@@ -336,7 +336,7 @@
    "posted": "2026-12-29T15:17:00+0000"
   },
   "score": {
-   "read_at": "2027-01-02T08:36:05+00:00",
+   "read_at": "2027-01-02T09:36:26+00:00",
    "likes": 4,
    "comments": 0,
    "views": 328,
@@ -371,16 +371,16 @@
    "posted": "2026-12-29T21:20:09+0000"
   },
   "score": {
-   "read_at": "2027-01-02T08:36:05+00:00",
+   "read_at": "2027-01-02T09:36:26+00:00",
    "likes": 13,
    "comments": 2,
-   "views": 564,
-   "reach": 253,
+   "views": 568,
+   "reach": 255,
    "saved": 9,
    "shares": 2,
    "total_interactions": 27,
    "dms": 1,
-   "dms_per_1000_views": 1.77
+   "dms_per_1000_views": 1.76
   }
  },
  {
@@ -406,10 +406,10 @@
    "posted": "2026-12-30T14:36:27+0000"
   },
   "score": {
-   "read_at": "2027-01-02T08:36:05+00:00",
+   "read_at": "2027-01-02T09:36:26+00:00",
    "likes": 9,
    "comments": 0,
-   "views": 619,
+   "views": 623,
    "reach": 272,
    "saved": 4,
    "shares": 0,
@@ -476,11 +476,11 @@
    "posted": "2026-12-31T15:06:37+0000"
   },
   "score": {
-   "read_at": "2027-01-02T08:36:05+00:00",
+   "read_at": "2027-01-02T09:36:26+00:00",
    "likes": 7,
    "comments": 2,
-   "views": 538,
-   "reach": 220,
+   "views": 539,
+   "reach": 221,
    "saved": 1,
    "shares": 0,
    "total_interactions": 11,
