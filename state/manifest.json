@@ -27948,7 +27948,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
    },
    "media_tag": "media5",
@@ -27966,8 +27966,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"There's a lot of good books, How to Have Power and Confidence, and How to Have Confidence and Power in Dealing with People by Les Giblin because people's skills are critical to making money. There's a lot of good books, and they're on my recommended reading list. Most of them are what I would call classics because they're a little older.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2027-01-02T11:43",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2027-01-02T18:45",
+   "tiktok_buffer_at": "2027-01-02T18:45",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_THE22HTX/01_YOU-HAVE-A-BUCKET-OF-THE-COMMON_94s.mp4",
