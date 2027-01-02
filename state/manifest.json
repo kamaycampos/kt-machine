@@ -27243,14 +27243,13 @@
    "done": false,
    "status": {
     "facebook": "posted",
-    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
     "youtube": "posted",
     "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
    },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2027-01-02T14:15",
+   "scheduled_at": "2027-01-02T15:11",
    "cta_keyword": "WISH",
    "cta_kind": "question",
    "cta_variant": 2,
@@ -27263,7 +27262,11 @@
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"Learn how to use your mind. He also said, I always knew I was going to be rich. I didn't think I ever doubted it for a minute. That goes back to the book, The Magic of Believing that Liberace used. You have to have confidence and know that you're going to manifest what you want. Most people can't because they have counter intention. So they can't believe, they can't really know they're going to manifest. They doubt, doubt will sink a ship.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2027-01-02T14:26",
    "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "ig_retried": 1,
+   "retry_only": [
+    "instagram"
+   ]
   },
   {
    "file": "KT_HOW14/02_WHY-IS-IT-95-OF-THE-PEOPLE_98s.mp4",
