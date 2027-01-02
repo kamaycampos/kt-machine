@@ -27819,14 +27819,13 @@
    "done": false,
    "status": {
     "facebook": "posted",
-    "instagram": "timed out waiting for Instagram to fetch the video (3 min)",
     "youtube": "posted",
     "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
    },
    "media_tag": "media5",
    "cover": true,
    "look": "archive",
-   "scheduled_at": "2027-01-02T07:39",
+   "scheduled_at": "2027-01-02T08:47",
    "cta_keyword": "GOLD",
    "cta_kind": "offer",
    "cta_variant": 0,
@@ -27839,7 +27838,11 @@
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"How to talk to somebody, how to get into alignment with them, how to create affinity with another person so they like you, they wanna do business with you. And it was a fellow that I met and I had an idea and I called him up and I says, \"Hey, how you doing?\" And he was so excited, \"I'm so glad you called.\" \"You know, I really like you,\" he said, \"because I use these techniques.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2027-01-02T08:02",
    "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "ig_retried": 1,
+   "retry_only": [
+    "instagram"
+   ]
   },
   {
    "file": "KT_HOW14X/01_HOW-TO-MAKE-MONEY_99s.mp4",
