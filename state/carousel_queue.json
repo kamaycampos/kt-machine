@@ -511,16 +511,16 @@
    "posted": "2026-12-31T20:33:04+0000"
   },
   "score": {
-   "read_at": "2027-01-02T00:09:45+00:00",
+   "read_at": "2027-01-02T01:08:50+00:00",
    "likes": 15,
    "comments": 2,
-   "views": 677,
-   "reach": 302,
+   "views": 682,
+   "reach": 303,
    "saved": 4,
    "shares": 1,
    "total_interactions": 22,
    "dms": 1,
-   "dms_per_1000_views": 1.48
+   "dms_per_1000_views": 1.47
   }
  },
  {
@@ -605,13 +605,13 @@
    "posted": "2027-01-01T14:02:23+00:00"
   },
   "score": {
-   "read_at": "2027-01-02T00:09:45+00:00",
+   "read_at": "2027-01-02T01:08:50+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 26,
+   "reach": 27,
    "replies": 0,
-   "views": 29,
-   "navigation": 26,
+   "views": 30,
+   "navigation": 27,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -630,7 +630,7 @@
    "posted": "2027-01-01T18:04:09+00:00"
   },
   "score": {
-   "read_at": "2027-01-02T00:09:45+00:00",
+   "read_at": "2027-01-02T01:08:50+00:00",
    "likes": 0,
    "comments": 0,
    "reach": 24,
