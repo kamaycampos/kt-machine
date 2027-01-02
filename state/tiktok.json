@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T12:38",
+ "at": "2027-01-02T18:22",
  "account": "what_do_you_wan7t",
  "profile": {
-  "follower_count": 793,
-  "following_count": 2,
-  "likes_count": 18438,
-  "video_count": 288
+  "likes_count": 18501,
+  "video_count": 288,
+  "follower_count": 796,
+  "following_count": 2
  },
  "videos": {
   "KT_LETGO/01_HER-400-MILLION-DOLLAR-CASTLE-BURNED_76s.mp4": {
@@ -310,7 +310,7 @@
   },
   "KT_ADVERSITYR2R2/01_THE-BOOK-THAT-SOLD-50-MILLION-COPIES_62s.mp4": {
    "id": "7703549510210850079",
-   "view_count": 4675,
+   "view_count": 4676,
    "like_count": 395,
    "comment_count": 4,
    "share_count": 75,
@@ -350,10 +350,10 @@
   },
   "KT_SEVENTYR2R2R2/01_MANIFEST-MONEY-LIKE-AN-AMAZON-ORDER_67s.mp4": {
    "id": "7704047751100779806",
-   "view_count": 326783,
-   "like_count": 6642,
-   "comment_count": 337,
-   "share_count": 295,
+   "view_count": 328502,
+   "like_count": 6693,
+   "comment_count": 339,
+   "share_count": 296,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7704047751100779806?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 67,
    "posted": "2026-11-03T20:40"
@@ -450,7 +450,7 @@
   },
   "KT_BOOKSHELF/01_ELONS-LOCKED-DOOR-RITUAL_53s.mp4": {
    "id": "7704874655219223839",
-   "view_count": 9218,
+   "view_count": 9219,
    "like_count": 65,
    "comment_count": 13,
    "share_count": 3,
@@ -560,7 +560,7 @@
   },
   "KT_UNDERTOWR2/01_FIVE-FRIENDS-YOUR-INCOME_165s.mp4": {
    "id": "7706143189014416670",
-   "view_count": 706,
+   "view_count": 707,
    "like_count": 63,
    "comment_count": 9,
    "share_count": 19,
@@ -780,8 +780,8 @@
   },
   "KT_VAULTWIDER2/01_FORBES-400-LIST-LIES-WIDE_62s.mp4": {
    "id": "7708152396463082765",
-   "view_count": 67191,
-   "like_count": 2932,
+   "view_count": 67215,
+   "like_count": 2933,
    "comment_count": 83,
    "share_count": 287,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708152396463082765?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -790,8 +790,8 @@
   },
   "KT_MIRAGE/01_MANIFEST-A-FERRARI-WITH-A-PHOTO_47s.mp4": {
    "id": "7708198574059736351",
-   "view_count": 15063,
-   "like_count": 1689,
+   "view_count": 15074,
+   "like_count": 1690,
    "comment_count": 27,
    "share_count": 83,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7708198574059736351?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -800,7 +800,7 @@
   },
   "KT_CENTURY/01_MILLIONAIRE-NEEDS-100-MILLION_122s.mp4": {
    "id": "7708240192460606751",
-   "view_count": 7652,
+   "view_count": 7654,
    "like_count": 592,
    "comment_count": 18,
    "share_count": 84,
@@ -910,7 +910,7 @@
   },
   "KT_EPISODE/02_THE-1-500-FIREBIRD_78s.mp4": {
    "id": "7709258726384995615",
-   "view_count": 3450,
+   "view_count": 3451,
    "like_count": 188,
    "comment_count": 11,
    "share_count": 18,
@@ -950,8 +950,8 @@
   },
   "KT_IONSTORMO/01_NEGATIVE-IONS-GROW-YOUR-BRAIN_59s.mp4": {
    "id": "7709620031541316894",
-   "view_count": 5028,
-   "like_count": 459,
+   "view_count": 5033,
+   "like_count": 460,
    "comment_count": 11,
    "share_count": 37,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7709620031541316894?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -1010,7 +1010,7 @@
   },
   "KT_VAULTR2R2/01_HENRY-FORD-EITHER-WAY-RIGHT_43s.mp4": {
    "id": "7710037057179192590",
-   "view_count": 386,
+   "view_count": 387,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 3,
@@ -1050,7 +1050,7 @@
   },
   "KT_DREAMWORLDR2/01_THE-1948-BOOK-GURUS-COPY_82s.mp4": {
    "id": "7710368198218075406",
-   "view_count": 604,
+   "view_count": 606,
    "like_count": 54,
    "comment_count": 0,
    "share_count": 5,
@@ -1440,7 +1440,7 @@
   },
   "KT_SINGER/01_HE-MEMORIZED-1500-STOCK-SYMBOLS_82s.mp4": {
    "id": "7714171090880302350",
-   "view_count": 237,
+   "view_count": 239,
    "like_count": 15,
    "comment_count": 2,
    "share_count": 1,
@@ -1950,7 +1950,7 @@
   },
   "KT_ROBETOOR2/01_SUED-FOR-37-MILLION-HE-SAID-TAKE-IT-ALL_101s.mp4": {
    "id": "7718623380424936718",
-   "view_count": 1201,
+   "view_count": 1205,
    "like_count": 94,
    "comment_count": 0,
    "share_count": 4,
@@ -2060,7 +2060,7 @@
   },
   "unmatched/7719578537405009165": {
    "id": "7719578537405009165",
-   "view_count": 289,
+   "view_count": 290,
    "like_count": 31,
    "comment_count": 0,
    "share_count": 2,
@@ -2270,10 +2270,10 @@
   },
   "KT_CHIEFAIMR2/01_NEVER-TELL-ANYONE-YOUR-GOALS_42s.mp4": {
    "id": "7721456405399588126",
-   "view_count": 2189,
-   "like_count": 322,
+   "view_count": 2226,
+   "like_count": 326,
    "comment_count": 12,
-   "share_count": 71,
+   "share_count": 73,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7721456405399588126?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
    "duration": 43,
    "posted": "2026-12-20T18:34"
@@ -2390,7 +2390,7 @@
   },
   "KT_WEALTH6H/01_WHAT-EVERY-MILLIONAIRE-DID-FIRST_73s.mp4": {
    "id": "7722353941127777549",
-   "view_count": 1093,
+   "view_count": 1095,
    "like_count": 57,
    "comment_count": 0,
    "share_count": 2,
@@ -2500,7 +2500,7 @@
   },
   "KT_NEURO2/02_THE-POVERTY-WAVE-TRAP_64s.mp4": {
    "id": "7723282686646701326",
-   "view_count": 287,
+   "view_count": 288,
    "like_count": 22,
    "comment_count": 0,
    "share_count": 0,
@@ -2510,7 +2510,7 @@
   },
   "KT_MINDSET8/01_WHAT-YOU-RESIST-PERSISTS-IN-LIFE_107s.mp4": {
    "id": "7723339514256592142",
-   "view_count": 409,
+   "view_count": 410,
    "like_count": 48,
    "comment_count": 2,
    "share_count": 2,
@@ -2560,8 +2560,8 @@
   },
   "KT_HOW3/01_THE-BRAIN-IS-A-MUSCLE_55s.mp4": {
    "id": "7723716726633942286",
-   "view_count": 1022,
-   "like_count": 98,
+   "view_count": 1036,
+   "like_count": 99,
    "comment_count": 3,
    "share_count": 2,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7723716726633942286?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2600,7 +2600,7 @@
   },
   "KT_TEACHABILITY2/01_HOW-TO-TEACH-YOURSELF-SUCCESS_61s.mp4": {
    "id": "7724033502357818638",
-   "view_count": 586,
+   "view_count": 587,
    "like_count": 39,
    "comment_count": 4,
    "share_count": 3,
@@ -2680,8 +2680,8 @@
   },
   "KT_ADVERSITY2/01_THE-SECRET-TO-ATTACKING-ADVERSITY_64s.mp4": {
    "id": "7724600431925529869",
-   "view_count": 335,
-   "like_count": 31,
+   "view_count": 336,
+   "like_count": 32,
    "comment_count": 4,
    "share_count": 4,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7724600431925529869?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2730,7 +2730,7 @@
   },
   "KT_INSIDE4/02_HOW-TO-MANIFEST-YOUR-GOALS-DREAMS-AND-DESIRES_58s.mp4": {
    "id": "7724974497979174174",
-   "view_count": 233,
+   "view_count": 234,
    "like_count": 30,
    "comment_count": 4,
    "share_count": 0,
@@ -2750,7 +2750,7 @@
   },
   "unmatched/7725156637693971725": {
    "id": "7725156637693971725",
-   "view_count": 348,
+   "view_count": 350,
    "like_count": 45,
    "comment_count": 2,
    "share_count": 1,
@@ -2760,7 +2760,7 @@
   },
   "KT_THE11/01_YOU-HAD-TO-BE-YOUR-OWN-BOSS_91s.mp4": {
    "id": "7725215219894586637",
-   "view_count": 207,
+   "view_count": 208,
    "like_count": 19,
    "comment_count": 0,
    "share_count": 0,
@@ -2770,7 +2770,7 @@
   },
   "KT_SPIRITUAL2H/01_THE-NEXT-CONCEPT-IS-LETS-BREAK-THE_37s.mp4": {
    "id": "7725349894109613326",
-   "view_count": 198,
+   "view_count": 199,
    "like_count": 16,
    "comment_count": 2,
    "share_count": 0,
@@ -2780,7 +2780,7 @@
   },
   "KT_IFH/01_DONT-TELL-ANYONE_100s.mp4": {
    "id": "7725417976031218958",
-   "view_count": 498,
+   "view_count": 502,
    "like_count": 77,
    "comment_count": 2,
    "share_count": 4,
@@ -2790,8 +2790,8 @@
   },
   "KT_THE12/01_THE-VERY-FIRST-STEP-IS-NOT-IN_99s.mp4": {
    "id": "7725444173372853534",
-   "view_count": 224,
-   "like_count": 19,
+   "view_count": 230,
+   "like_count": 20,
    "comment_count": 1,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7725444173372853534?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2810,7 +2810,7 @@
   },
   "KT_WHY3H/01_YOU-CAN-ONLY-SELL-INFORMATIONAL-FIRST_79s.mp4": {
    "id": "7725589678698663181",
-   "view_count": 186,
+   "view_count": 188,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 0,
@@ -2820,7 +2820,7 @@
   },
   "KT_WHY5HT/02_NEVER-BEEN-ON-TV_88s.mp4": {
    "id": "7725725868282170654",
-   "view_count": 157,
+   "view_count": 167,
    "like_count": 10,
    "comment_count": 1,
    "share_count": 3,
@@ -2830,8 +2830,8 @@
   },
   "KT_GOINGH/01_YOU-LOOK-AT-ALL-OF-THESE-PEOPLE_74s.mp4": {
    "id": "7725792871210683678",
-   "view_count": 256,
-   "like_count": 20,
+   "view_count": 264,
+   "like_count": 21,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7725792871210683678?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2840,7 +2840,7 @@
   },
   "KT_WHY4HT/01_YOUR-ANCESTORS-CAME-UP-WITH-A-POSTULATE_97s.mp4": {
    "id": "7725819063020080397",
-   "view_count": 151,
+   "view_count": 159,
    "like_count": 13,
    "comment_count": 0,
    "share_count": 0,
@@ -2850,7 +2850,7 @@
   },
   "KT_KEVINTRUDEAU/02_HOW-TO-USE-YOUR-MIND_47s.mp4": {
    "id": "7725907455707827469",
-   "view_count": 190,
+   "view_count": 193,
    "like_count": 16,
    "comment_count": 0,
    "share_count": 1,
@@ -2860,8 +2860,8 @@
   },
   "KT_THE17HT/01_YOUR-FUTURE-IS_100s.mp4": {
    "id": "7725965069149867295",
-   "view_count": 161,
-   "like_count": 11,
+   "view_count": 165,
+   "like_count": 12,
    "comment_count": 0,
    "share_count": 0,
    "share_url": "https://www.tiktok.com/@what_do_you_wan7t/video/7725965069149867295?utm_campaign=tt4d_open_api&utm_source=sbawewz4fdz6a5db76",
@@ -2870,7 +2870,7 @@
   },
   "KT_HOW11H/01_A-BROKE-PERSON-THINKS_101s.mp4": {
    "id": "7726100381155052831",
-   "view_count": 4,
+   "view_count": 7,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
@@ -2880,7 +2880,7 @@
   },
   "KT_KEVINTRUDEAU/01_THE-SECRET-SUCCESS-MASTERY-COURSE_51s.mp4": {
    "id": "7726167629647400206",
-   "view_count": 5,
+   "view_count": 17,
    "like_count": 1,
    "comment_count": 0,
    "share_count": 0,
