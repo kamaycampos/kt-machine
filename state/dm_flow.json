@@ -1,6 +1,6 @@
 {
  "summary": {
-  "updated_utc": "2027-01-02 09:12",
+  "updated_utc": "2027-01-02 09:13",
   "per_day_utc": {
    "2026-12-27": {
     "follow-up 1": 29,
@@ -76,7 +76,7 @@
    },
    "2027-01-02": {
     "follow-up 2": 3,
-    "follow-up 1": 1,
+    "follow-up 1": 2,
     "follow-up 3": 6,
     "tap more": 1,
     "dm1 with button": 3,
@@ -1361,7 +1361,9 @@
    "at": "2027-01-02T07:13:02.885793+00:00",
    "got": [
     "wish"
-   ]
+   ],
+   "fu": 1,
+   "followed": "2027-01-02T09:13:08.430591+00:00"
   },
   "1119966284428275": {
    "open": "partner",
@@ -1832,7 +1834,7 @@
   },
   "2027-01-02": {
    "follow-up 2": 3,
-   "follow-up 1": 1,
+   "follow-up 1": 2,
    "follow-up 3": 6,
    "tap more": 1,
    "dm1 with button": 3,
@@ -2032,7 +2034,7 @@
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDU1MDE2OTkyMDMyOTMyMzozMzE4MzM2Nzg2ODM5OTQ5OTcyNDEwODI4Njg1MTU0NzEzNgZDZD": "2027-01-02T07:12:58.401828+00:00",
   "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDM4NzQ4ODc5OTc2NTU2NTozMzE4MzUwMDA1MTkzNTUzODQ0NzYxOTY3MTIzNTQ5Mzg4OAZDZD": "2027-01-02T09:12:20.992582+00:00"
  },
- "read_until": "2027-01-02T09:10:36",
- "read_ok_at": "2027-01-02T09:12:36.139619+00:00",
+ "read_until": "2027-01-02T09:11:08",
+ "read_ok_at": "2027-01-02T09:13:08.430591+00:00",
  "swept": "2026-12-28 typed yes"
 }
