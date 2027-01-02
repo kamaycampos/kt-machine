@@ -3882,6 +3882,15 @@
    "message": "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDQyNjQ2OTg0Njg2OjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3NTUzNDI0Mjg2NTI5MTozMzE4MzMyMzA0NDIyNzY0OTM4NjE1NjkxMDc5Njg2NTUzNgZDZD",
    "flow": true,
    "public_reply": "ok"
+  },
+  "18236245117335821": {
+   "platform": "instagram",
+   "post": "18124456423953443",
+   "keyword": "WISH",
+   "comment_at": "2027-01-02T06:56:16+0000",
+   "sent_at": "2027-01-02T06:56:41.390629+00:00",
+   "user": "h:26396367d05320618516",
+   "message": "skipped: already answered by Meta's rule or by hand"
   }
  },
  "seen": {
@@ -4270,7 +4279,8 @@
   "18123818630465457": "2027-01-01T23:16:05.160336+00:00",
   "17931842151202438": "2027-01-02T04:27:03.373362+00:00",
   "18041153837664733": "2027-01-02T04:30:04.417332+00:00",
-  "18126312994959814": "2027-01-02T06:32:07.931328+00:00"
+  "18126312994959814": "2027-01-02T06:32:07.931328+00:00",
+  "18236245117335821": "2027-01-02T06:56:41.390629+00:00"
  },
  "errors": [
   {
