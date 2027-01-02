@@ -511,16 +511,16 @@
    "posted": "2026-12-31T20:33:04+0000"
   },
   "score": {
-   "read_at": "2027-01-01T23:07:00+00:00",
+   "read_at": "2027-01-02T00:09:45+00:00",
    "likes": 15,
    "comments": 2,
-   "views": 670,
-   "reach": 300,
+   "views": 677,
+   "reach": 302,
    "saved": 4,
    "shares": 1,
    "total_interactions": 22,
    "dms": 1,
-   "dms_per_1000_views": 1.49
+   "dms_per_1000_views": 1.48
   }
  },
  {
@@ -605,13 +605,13 @@
    "posted": "2027-01-01T14:02:23+00:00"
   },
   "score": {
-   "read_at": "2027-01-01T23:07:00+00:00",
+   "read_at": "2027-01-02T00:09:45+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 24,
+   "reach": 26,
    "replies": 0,
-   "views": 27,
-   "navigation": 25,
+   "views": 29,
+   "navigation": 26,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -630,13 +630,13 @@
    "posted": "2027-01-01T18:04:09+00:00"
   },
   "score": {
-   "read_at": "2027-01-01T23:07:00+00:00",
+   "read_at": "2027-01-02T00:09:45+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 21,
+   "reach": 24,
    "replies": 0,
-   "views": 26,
-   "navigation": 23,
+   "views": 28,
+   "navigation": 26,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -648,6 +648,11 @@
   "at": "2027-01-02T00:00:00+00:00",
   "images": [
    "https://raw.githubusercontent.com/kamaycampos/kt-machine/main/docs/stories/evergreen/wish_31.jpg"
-  ]
+  ],
+  "tries": 1,
+  "result": {
+   "media_id": "17922255291665491",
+   "posted": "2027-01-02T00:10:10+00:00"
+  }
  }
 ]
