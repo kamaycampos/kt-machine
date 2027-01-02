@@ -653,6 +653,22 @@
   "result": {
    "media_id": "17922255291665491",
    "posted": "2027-01-02T00:10:10+00:00"
+  },
+  "score": {
+   "read_at": "2027-01-02T00:12:07+00:00",
+   "likes": 0,
+   "comments": 0,
+   "reach": null,
+   "refused": [
+    "reach",
+    "replies",
+    "views",
+    "navigation"
+   ],
+   "replies": null,
+   "views": null,
+   "navigation": null,
+   "dms": 0
   }
  }
 ]
