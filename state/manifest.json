@@ -26747,7 +26747,12 @@
    "hook": "The secret to getting a success PhD",
    "bytes": 17098926,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -26755,7 +26760,16 @@
    "cta_keyword": "BRAIN",
    "cta_variant": 3,
    "cta_kind": "offer",
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/DhrRnWuTIEU/",
+    "youtube": "https://youtube.com/shorts/HeiMriBE5cE"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says when members join the Global Information Network, they get access to two core training programs.\n\nHe explains this is the exact training he received by being in a secret society brotherhood, learning how to think, set goals, overcome adversity, and start a business.\n\nWhat would you master first if you had access to the inner circle training?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #manifestation #wish",
+   "posted_at": "2027-01-01T21:12",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_KEVINTRUDEAU/02_HOW-TO-USE-YOUR-MIND_47s.mp4",
