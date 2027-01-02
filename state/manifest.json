@@ -27945,7 +27945,12 @@
    "hook": "How to have power with people",
    "bytes": 22147441,
    "done": false,
-   "status": {},
+   "status": {
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "facebook": "not for Facebook - last KT Facebook reel was under 4 h ago"
+   },
    "media_tag": "media5",
    "cover": true,
    "look": "archive",
@@ -27953,7 +27958,16 @@
    "cta_keyword": "POWER",
    "cta_kind": "offer",
    "cta_variant": 1,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "instagram": "https://www.instagram.com/reel/Dhs1KLkturE/",
+    "youtube": "https://youtube.com/shorts/HdnKbz0Vc3s"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"There's a lot of good books, How to Have Power and Confidence, and How to Have Confidence and Power in Dealing with People by Les Giblin because people's skills are critical to making money. There's a lot of good books, and they're on my recommended reading list. Most of them are what I would call classics because they're a little older.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2027-01-02T11:43",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_THE22HTX/01_YOU-HAVE-A-BUCKET-OF-THE-COMMON_94s.mp4",
