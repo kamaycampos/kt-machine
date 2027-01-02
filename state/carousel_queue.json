@@ -511,7 +511,7 @@
    "posted": "2026-12-31T20:33:04+0000"
   },
   "score": {
-   "read_at": "2027-01-02T13:18:04+00:00",
+   "read_at": "2027-01-02T14:17:26+00:00",
    "likes": 16,
    "comments": 2,
    "views": 720,
@@ -630,13 +630,13 @@
    "posted": "2027-01-01T18:04:09+00:00"
   },
   "score": {
-   "read_at": "2027-01-02T13:18:04+00:00",
+   "read_at": "2027-01-02T14:17:26+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 38,
+   "reach": 40,
    "replies": 0,
-   "views": 44,
-   "navigation": 39,
+   "views": 47,
+   "navigation": 41,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -655,13 +655,13 @@
    "posted": "2027-01-02T00:10:10+00:00"
   },
   "score": {
-   "read_at": "2027-01-02T13:18:04+00:00",
+   "read_at": "2027-01-02T14:17:26+00:00",
    "likes": 0,
    "comments": 0,
-   "reach": 24,
+   "reach": 26,
    "replies": 2,
-   "views": 30,
-   "navigation": 27,
+   "views": 33,
+   "navigation": 29,
    "dms": 0,
    "dms_per_1000_views": 0.0
   }
@@ -678,6 +678,22 @@
   "result": {
    "media_id": "18265255954308196",
    "posted": "2027-01-02T14:00:54+00:00"
+  },
+  "score": {
+   "read_at": "2027-01-02T14:17:26+00:00",
+   "likes": 0,
+   "comments": 0,
+   "reach": null,
+   "refused": [
+    "reach",
+    "replies",
+    "views",
+    "navigation"
+   ],
+   "replies": null,
+   "views": null,
+   "navigation": null,
+   "dms": 0
   }
  },
  {
