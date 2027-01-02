@@ -26925,8 +26925,13 @@
    "caption": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"A broke person thinks that there's a limit to opportunity and a limit to the amount of money out there. That there's a finite resource of money. They think I just don't have opportunities. I've missed the opportunities. There aren't any more opportunities. I wasn't at the right place at the right time. I missed that chance. I don't have money and it takes money to make money. I can only make so much.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "hook": "Never think like a broke person",
    "bytes": 31616043,
-   "done": false,
-   "status": {},
+   "done": true,
+   "status": {
+    "facebook": "posted",
+    "instagram": "posted",
+    "youtube": "posted",
+    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+   },
    "media_tag": "media4",
    "cover": true,
    "look": "archive",
@@ -26934,7 +26939,17 @@
    "cta_keyword": "MIND",
    "cta_kind": "offer",
    "cta_variant": 4,
-   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER"
+   "kw_list": "WISH,GOLD,DREAM,BRAIN,MIND,POWER",
+   "posting": false,
+   "links": {
+    "facebook": "https://facebook.com/reel/1154366620753947/",
+    "instagram": "https://www.instagram.com/reel/DhrmYY8zdRr/",
+    "youtube": "https://youtube.com/shorts/ySppw5w0pXs"
+   },
+   "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"A broke person thinks that there's a limit to opportunity and a limit to the amount of money out there. That there's a finite resource of money. They think I just don't have opportunities. I've missed the opportunities. There aren't any more opportunities. I wasn't at the right place at the right time. I missed that chance. I don't have money and it takes money to make money. I can only make so much.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
+   "posted_at": "2027-01-02T00:14",
+   "tiktok_retry": true,
+   "tiktok_resend": true
   },
   {
    "file": "KT_IFH/01_DONT-TELL-ANYONE_100s.mp4",
