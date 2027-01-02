@@ -26750,7 +26750,7 @@
    "status": {
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees",
+    "tiktok": "posted",
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out"
    },
    "media_tag": "media4",
@@ -26768,8 +26768,10 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says when members join the Global Information Network, they get access to two core training programs.\n\nHe explains this is the exact training he received by being in a secret society brotherhood, learning how to think, set goals, overcome adversity, and start a business.\n\nWhat would you master first if you had access to the inner circle training?\n\n#kevintrudeau #mindset #successhabits #wealthmindset #manifestation #wish",
    "posted_at": "2027-01-01T21:12",
-   "tiktok_retry": true,
-   "tiktok_resend": true
+   "tiktok_resend": true,
+   "tt_copy": "2027-01-02T11:18",
+   "tiktok_buffer_at": "2027-01-02T11:18",
+   "tiktok_tries": 1
   },
   {
    "file": "KT_KEVINTRUDEAU/02_HOW-TO-USE-YOUR-MIND_47s.mp4",
@@ -27612,7 +27614,7 @@
     "facebook": "not for Facebook - KT Facebook takes 3 reels a day and today's are out",
     "instagram": "posted",
     "youtube": "posted",
-    "tiktok": "waiting - TikTok takes 5 API uploads a day; sent when a slot frees"
+    "tiktok": "not sent - TikTok takes 5 API uploads a day; newer clips went first"
    },
    "media_tag": "media5",
    "cover": true,
@@ -27629,7 +27631,6 @@
    },
    "caption_at_post": "Comment \"WISH\" and I'll send you Kevin Trudeau's free manifesting training.\n\nKevin Trudeau says: \"How do you turn adversity into success? What's the mindset you have to have? Well, let's look at Michael Jordan. Let's look at some successful people. Michael Jordan said obstacles don't have to stop you. If you run into a wall, don't turn around and give up. Figure out how to climb it, go through it, or walk around it. Does that sound very similar to the possibility Thinkers Creed? Of course, it does. He knew the possibility Thinkers Creed.\"\n\nWould you try this?\n\n#kevintrudeau #money #wealthmindset #success #mindset #financialfreedom",
    "posted_at": "2026-12-31T18:13",
-   "tiktok_retry": true,
    "tiktok_resend": true,
    "ig_retried": 1
   },
