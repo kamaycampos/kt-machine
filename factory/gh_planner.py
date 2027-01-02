@@ -1388,7 +1388,8 @@ def review_hooks(cand, body_of, stories=()):
     if todo and not out_of_models():
         text = "\n\n".join(f"CLIP {n}: current hook \"{hook_whole.text(c.get('hook'))}\"\n  Kevin says: "
                            + (body_of.get(c["slug"], "")[:1800] + "\n  (A STORY: the hook is the lesson it lands on, as a plain "
-                              "headline for the viewer, kind \"headline\"; do not keep the current hook.)"
+                              "headline for the viewer, kind \"headline\"; do not keep the current hook. Plain, literal English that is true "
+                              "of this story; never a tease like \"this one word\" or \"the secret power\".)"
                               if c["slug"] in stories else body_of.get(c["slug"], "")[:600]) for n, c in enumerate(todo))
         r = ask([{"role": "system", "content": HOOK_REVIEW}, {"role": "user", "content": text}]) or {}
         for x in r.get("hooks") or []:
@@ -1445,7 +1446,7 @@ def build_plan(v, title, picks, need, seen):
         seen.add(c["slug"]); cand.append(clean(c)); score_of[cand[-1]["slug"]] = float(w.get("score", 7))
         body_of[cand[-1]["slug"]] = " ".join(y[0] for y in (body if w.get("story") else body[:4]))
         if w.get("story"):
-            stories.add(cand[-1]["slug"])
+            stories.add(cand[-1]["slug"]); hot_slugs.add(cand[-1]["slug"])   # engine hot_first: at most 2 such clips a day post early
         if w.get("hot"):
             hot_slugs.add(cand[-1]["slug"])
     # BEST FIRST (26 Dec 2026, Kamay's growth rules); hot topics before anything else ("Replicate what breaks out").
